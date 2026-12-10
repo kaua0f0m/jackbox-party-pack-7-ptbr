@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Três coisas que distraem para gritar enquanto alguém tenta acertar uma bola de golfe",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "erra!|te amo!|alley-oop!|café grátis!|eu sou o seu filho!|ai, dragão!|beijinho, beijinho!|ai, robôs!|por que você não me ama?!",
+   "n": "SafetyQuips"
+  }
+ ]
+}

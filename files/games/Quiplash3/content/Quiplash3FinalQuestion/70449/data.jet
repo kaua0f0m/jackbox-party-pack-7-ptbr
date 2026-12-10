@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Os três passos esquecidos do Cha-Cha Slide",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "deslizar para o meio|pular 20 vezes|dar um mortal para trás|requebrar|sacudir|Macarena|deitar|cochilar|acordar num futuro distante",
+   "n": "SafetyQuips"
+  }
+ ]
+}

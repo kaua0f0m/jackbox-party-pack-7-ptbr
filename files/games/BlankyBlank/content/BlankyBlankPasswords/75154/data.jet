@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "Castelo do Drácula",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "place",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "fictional",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "hard",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "Castelo do Dracula|Dracula's Castle|Draculas Castle|Bran Castle|Bran Castel|Draculas Castel|Dracula's Castel|Dracula Castle|The Dracula Castle",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

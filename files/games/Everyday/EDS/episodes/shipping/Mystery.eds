@@ -1,0 +1,300 @@
+DEF EPISODE "Mystery"
+    SET CHOOSABLE TRUE
+    SET EMERGENCY "EmergencyTasks"
+    SET NAME "O Caso do Subúrbio Assombrado"
+    SET DESCRIPTION "O bairro está em suspense depois de várias denúncias de um <font color='#AF0000'>velho capitão do mar fantasma</font> assombrando as ruas à noite. Cabe à família <font color='#AF0000'>resolver este mistério</font>. Principalmente porque mais ninguém quer."
+    SET SUCCESS_MESSAGE "Ficamos satisfeitos em ler que vocês puseram fim ao reinado de terror do fantasma de araque. O mundo humano tem um velho rabugento a menos para lidar."
+    SET FAILURE_MESSAGE "Desde a última temporada de Paraíso Perdido não víamos um final tão insatisfatório para um mistério. Perguntamos especificamente se vocês queriam o Cérbero falante que resolve crimes, mas não, tinha que ser um gato."
+
+
+    REM : ------------------------------
+
+    REM : SCORE TARGETS
+    INCLUDE "../templates/default/score_target.eds"
+    
+    REM : TASK SCHEDULE
+    INCLUDE "../templates/default/schedule.eds"
+    
+    REM : MEALS
+    INCLUDE "../templates/default/meals.eds"
+
+    REM : ------------------------------
+     
+    REM : ROUND 1 STORY TASKS
+    SCHEDULE TASK "MysteryFindBook" <1 8:00>
+    SCHEDULE TASK "TalkGhostWitness" <1 11:00>
+    SCHEDULE TASK "GhostHunterEquip" <1 13:00>
+
+    REM : ROUND 2 STORY TASKS
+    SCHEDULE TASK "MysteryFootprints" <2 8:00>
+    SCHEDULE TASK "SearchClues" <2 10:00>
+    SCHEDULE TASK "ExamineMachine" <2 13:00>
+    SCHEDULE TASK "WackyGhostChase" <2 15:00>
+
+    REM : ROUND 3 STORY TASKS
+    SCHEDULE TASK "MysteryPapers" <3 8:00>
+    SCHEDULE TASK "MysteryGhostTrap" <3 10:00>
+    SCHEDULE TASK "HideWaitGhost" <3 13:00>
+    SCHEDULE TASK "UnmaskGhost" <3 16:00>
+
+END
+
+
+REM : ------------------------------
+
+REM : Define this episode's story tasks below
+
+REM : Find book about the town's paranormal history
+CLONE DEED "FindID" "MysteryFindBook"
+    SET INSTRUCTIONS "Achar o livro de história paranormal"
+    SET CATEGORY "BOOK"
+END
+
+DEF TASK "MysteryFindBook"
+    SET NAME "Achar o livro sobre a história paranormal da cidade"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "MysteryFindBook"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Talk with witness to the ghost attack
+CLONE DEED "DialogID" "TalkGhostWitness"
+    SET INSTRUCTIONS "Falar com a testemunha"
+    SET CONTENT_ID "MYSTERY_WITNESS"
+END
+
+DEF TASK "TalkGhostWitness"
+    SET NAME "Falar com a testemunha do ataque do fantasma"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "SEARCH_FIND"
+    SET DURATION <8H>
+
+    STEP "1" "TalkGhostWitness"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Set up ghost hutner equipment
+CLONE DEED "Gizmos3" "GhostHunterEquip"
+    SET INSTRUCTIONS "Montar o equipamento"
+    SET NAME "Localizador de Espectros"
+END
+
+DEF TASK "GhostHunterEquip"
+    SET NAME "Montar o equipamento de caça-fantasmas"
+    SET ASKER_NAME "Pedir ajuda para montar o equipamento de caça-fantasmas"
+    SET HELPER_NAME "Ajudar <ASKER> a montar o equipamento de caça-fantasmas"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "GhostHunterEquip"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : --------------------------------------------------
+
+REM : Discover mysterious ghost footrpints
+CLONE DEED "SwipeUp" "MysteryFootprints1"
+    SET INSTRUCTIONS "Pegar a lupa"
+END
+
+CLONE DEED "Nothing3" "MysteryFootprints2"
+    SET INSTRUCTIONS "Examinar o formato da pegada"
+END
+
+CLONE DEED "Hold3" "MysteryFootprints3"
+    SET INSTRUCTIONS "Despejar o gesso do molde"
+END
+
+CLONE DEED "Nothing3" "MysteryFootprints4"
+    SET INSTRUCTIONS "Peraí. Fantasma tem pé?"
+END
+
+DEF TASK "MysteryFootprints"
+    SET NAME "Descobrir misteriosas pegadas de fantasma"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "MysteryFootprints1"
+    STEP "2" "MysteryFootprints2"
+    STEP "3" "MysteryFootprints3"
+    STEP "4" "MysteryFootprints4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : Search the neighborhood for important clues
+CLONE DEED "SearchID" "SearchClues"
+    SET INSTRUCTIONS "Procurar pistas"
+    SET CONTENT_ID "CLUES"
+END
+
+DEF TASK "SearchClues"
+    SET NAME "Vasculhar o bairro atrás de pistas importantes"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "SearchClues"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Examine suspicious machine
+CLONE DEED "Instructions3" "ExamineMachine"
+    SET INSTRUCTIONS "Examinar a máquina suspeita"
+
+    SET MECHANIC_0 "SWIPE_UP"
+    SET INSTRUCTIONS_0 "Remover a lona suspeita"
+    SET MECHANIC_1 "TAP_3"
+    SET INSTRUCTIONS_1 "Ligar a máquina estranha"
+    SET MECHANIC_2 "TAP_HOLD"
+    SET INSTRUCTIONS_2 "Se perguntar o que um projetor holográfico está fazendo no porão do Seu Velhote"
+END
+
+DEF TASK "ExamineMachine"
+    SET NAME "Examinar a máquina suspeita"
+    SET ASKER_NAME "Pedir ajuda para examinar a máquina suspeita"
+    SET HELPER_NAME "Ajudar <ASKER> a examinar a máquina suspeita"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "ExamineMachine"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Get into wacky chase with the ghost
+CLONE DEED "TapAll" "WackyGhostChase"
+    SET INSTRUCTIONS "Pezinhos, não nos falhem agora!"
+END
+
+DEF TASK "WackyGhostChase"
+    SET NAME "Entrar numa perseguição maluca com o fantasma"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "WackyGhostChase"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : ----------------------------------------------------
+
+REM : Discover incriminating financial papers
+CLONE DEED "SwipeBase" "MysteryPapers1"
+    SET INSTRUCTIONS "Folhear papéis jurídicos"
+    SET DIRECTION "RIGHT,RIGHT,RIGHT,RIGHT"
+END
+
+CLONE DEED "Hold2" "MysteryPapers2"
+    SET INSTRUCTIONS "Achar uma página com o nome do Seu Velhote"
+END
+
+CLONE DEED "Nothing3" "MysteryPapers3"
+    SET INSTRUCTIONS "As peças estão começando a se encaixar..."
+END
+
+DEF TASK "MysteryPapers"
+    SET NAME "Descobrir documentos financeiros incriminadores"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "MysteryPapers1"
+    STEP "2" "MysteryPapers2"
+    STEP "3" "MysteryPapers3"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" SUCCESS FAILURE
+END
+
+REM : Set up complicated ghost trap
+CLONE DEED "Instructions4" "MysteryGhostTrap"
+    SET INSTRUCTIONS "Montar a armadilha de fantasma"
+
+    SET MECHANIC_0 "ROTATE_COUNTER"
+    SET INSTRUCTIONS_0 "Girar a polia"
+    SET MECHANIC_1 "TAP_3"
+    SET INSTRUCTIONS_1 "Martelar os pregos"
+    SET MECHANIC_2 "TAP_HOLD"
+    SET INSTRUCTIONS_2 "Levantar a rede"
+    SET MECHANIC_3 "SWIPE_UP"
+    SET INSTRUCTIONS_3 "Armar a garra robótica"
+END
+
+DEF TASK "MysteryGhostTrap"
+    SET NAME "Montar a complicada armadilha de fantasma"
+    SET ASKER_NAME "Pedir ajuda para montar a complicada armadilha de fantasma"
+    SET HELPER_NAME "Ajudar <ASKER> a montar a complicada armadilha de fantasma"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "MysteryGhostTrap"
+    
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Hide and wait for ghost
+CLONE DEED "Nothing3" "HideWaitGhost"
+    SET INSTRUCTIONS "Psiu!"
+    SET PARTICIPATION "ALL"
+END
+
+DEF TASK "HideWaitGhost"
+    SET NAME "Se esconder e esperar o fantasma"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "HideWaitGhost"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Unmask the ghost!
+CLONE DEED "Tap5" "UnmaskGhost1"
+    SET INSTRUCTIONS "Tirar a máscara do fantasma..."
+END
+
+CLONE DEED "Nothing3" "UnmaskGhost2"
+    SET INSTRUCTIONS "Era o Seu Velhote o tempo todo!"
+END
+
+DEF TASK "UnmaskGhost"
+    SET NAME "Desmascarar o fantasma!"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "UnmaskGhost1"
+    STEP "2" "UnmaskGhost2"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" SUCCESS FAILURE
+END

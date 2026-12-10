@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "O seu plano de três passos para fugir da prisão que com certeza vai falhar",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "pegar uma colher|cavar um túnel|até aquela prisão mais bonita ao lado|juntar toda a lã que conseguir|tricotar um avião|voar para o Havaí|dizer “eu amo ficar aqui”|até acreditarem em você|te soltam como punição",
+   "n": "SafetyQuips"
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+MAIN(Classmate): Ei, posso pegar o seu livro emprestado? Deixei o meu cair na lama.
+-ANGRY-> Acho que o convite para a sua festa de aniversário também caiu na lama.
+-SURE-> Claro! Eu faria qualquer coisa por um amigo. Somos amigos, né?
+
+ANGRY(Classmate): Ah, desculpa, é uma festa meio exclusiva, só para algumas pessoas.
+-BYE-> Bem, o meu livro também é bem exclusivo. Tchau!
+-HINT-> Se eu fosse à sua festa, poderia levar as respostas do meu dever para você copiar...
+
+SURE(Classmate): Valeu ou sei lá. Agora tenho que fazer esse dever idiota.
+-BYE-> É, acho que sim. Tchau!
+-HINT-> Você poderia copiar as minhas respostas. Quem sabe eu te entrego na sua festa de aniversário...
+
+BYE(Classmate): Tanto faz, até mais, otário.
+-FAILURE-> Some daqui, cara de bunda!
+-HINT-> Peraí. E se eu deixar você copiar as respostas do meu dever... na sua festa?
+
+HINT(Classmate): Ugh, tá bom. Pode ir, só não faça nada esquisito.
+-SUCCESS-> Valeu, melhor amigo! Te vejo na festança!
+
+
+
+
+

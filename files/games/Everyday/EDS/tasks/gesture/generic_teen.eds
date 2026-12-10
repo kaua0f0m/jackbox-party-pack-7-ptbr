@@ -1,0 +1,318 @@
+REM : Try Not To Pop Zit
+
+CLONE DEED "Tap3" "ZitStep1"
+    SET INSTRUCTIONS "Cutucar"
+END
+
+CLONE DEED "ScrubMedium" "ZitStep2"
+    SET INSTRUCTIONS "Coçar"
+END
+
+CLONE DEED "Hold3" "ZitStep3"
+    SET INSTRUCTIONS "Opa, está sangrando. Faça pressão!"
+END
+
+DEF TASK "DontPopZit"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+    SET THEME "BATHROOM"
+    SET NAME "Tentar não estourar a espinha"
+    SET CAPTAIN "TEENS"
+    SET CATEGORY "LOW"
+    SET LEWD TRUE
+
+    STEP "1" "ZitStep1"
+    STEP "2" "ZitStep2"
+    STEP "3" "ZitStep3"
+    
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" SUCCESS FAILURE
+END
+
+
+REM : Practice Kissing
+
+CLONE DEED "Tap1" "FindMelon"
+    SET INSTRUCTIONS "Achar a melancia na cozinha"
+END
+
+CLONE DEED "Hold5" "HoldMelon"
+    SET INSTRUCTIONS "Fingir que a melancia é alguém que te ama"
+END
+
+CLONE DEED "Tap3" "KissMelon"
+    SET INSTRUCTIONS "Beijar a melancia"
+END
+
+CLONE DEED "Rotate720" "FrenchKissMelon"
+    SET INSTRUCTIONS "Dar um beijo de língua na melancia"
+END
+
+DEF TASK "PracticeKissing"
+    SET NAME "Treinar beijo"
+    SET THEME "MISC"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+    SET CAPTAIN "TEENS"
+    SET CATEGORY "LOW"
+
+    STEP "1" "FindMelon"
+    STEP "2" "HoldMelon"
+    STEP "3" "KissMelon"
+    STEP "4" "FrenchKissMelon"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE 
+END
+
+
+REM : Fantasize (Fantasize)
+
+CLONE DEED "NothingBase" "Bobby"
+    SET DURATION 5S
+    SET INSTRUCTIONS "Fantasiar que está se pegando com o Bobby Qualidee, o ponta do time"
+    SET PARTICIPATION "SOLO"
+END
+
+DEF TASK "Fantasize"
+    SET NAME "Sonhar acordado"
+    SET THEME "MISC"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+    SET CAPTAIN "TEENS"
+    SET CATEGORY "LOW"
+
+    STEP "1" "Bobby"
+
+    NEXT "1" SUCCESS FAILURE 
+END
+
+
+REM : Lift weights (LiftWeights)
+
+CLONE DEED "SwipeUp" "LiftIron1"
+    SET INSTRUCTIONS "Hora de ficar forte! Levante esse peso!"
+END
+
+CLONE DEED "SwipeUp" "LiftIron2"
+    SET INSTRUCTIONS "Levante de novo!"
+END
+
+CLONE DEED "SwipeUp" "LiftIron3"
+    SET INSTRUCTIONS "Mais uma!"
+END
+
+CLONE DEED "Nothing3" "CatchBreath"
+    SET INSTRUCTIONS "Recupere o fôlego. Três repetições bastam de exercício"
+END
+
+DEF TASK "LiftWeights"
+    SET NAME "Levantar pesos"
+    SET THEME "PLAYING"
+    SET CAPTAIN "TEENS"
+    SET CATEGORY "LOW"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+
+    STEP "1" "LiftIron1"
+    STEP "2" "LiftIron2"
+    STEP "3" "LiftIron3"
+    STEP "4" "CatchBreath"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+
+REM : Exude Cool (ExudeCool)
+
+CLONE DEED "Hold3" "StandAround"
+    SET INSTRUCTIONS "Ficar por aí com atitude"
+END
+
+CLONE DEED "Hold3" "StandAround2"
+    SET INSTRUCTIONS "Você parece tão desinteressado agora. Demais."
+END
+
+DEF TASK "ExudeCool"
+    SET NAME "Exalar estilo"
+    SET THEME "MISC"
+    SET CAPTAIN "TEENS"
+    SET CATEGORY "LOW"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+
+    STEP "1" "StandAround"
+    STEP "2" "StandAround2"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" SUCCESS FAILURE
+END
+
+REM : Put on Deodorant
+
+CLONE DEED "SwipeUp" "DeodorantStep1"
+    SET INSTRUCTIONS "Levantar o braço"
+END
+
+CLONE DEED "ScrubMedium" "DeodorantStep2"
+    SET INSTRUCTIONS "Esfregar"
+END
+
+CLONE DEED "Hold5" "DeodorantStep3"
+    SET INSTRUCTIONS "Cheirar"
+END
+
+DEF TASK "Deodorant"
+    SET NAME "Passar desodorante"
+    SET THEME "BATHROOM"
+    SET CAPTAIN "TEENS"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+    SET CATEGORY "LOW"
+
+    STEP "Step1" "DeodorantStep1"
+    STEP "Step2" "DeodorantStep2"
+    STEP "Step3" "DeodorantStep3"
+
+    NEXT "Step1" "Step2" FAILURE
+    NEXT "Step2" "Step3" FAILURE
+    NEXT "Step3" SUCCESS FAILURE
+END
+
+REM : Rewire the stereo speakers
+
+CLONE DEED "Tap2" "RewireSpeakers1"
+    SET INSTRUCTIONS "Bater no velho rádio para ver se você tem o toque do Fonz"
+END
+
+CLONE DEED "SwipeRight" "RewireSpeakers2"
+    SET INSTRUCTIONS "Abrir esse trambolho"
+END
+
+CLONE DEED "SwipeBase" "RewireSpeakers3"
+    SET INSTRUCTIONS "Abanar as faíscas"
+    SET DIRECTION "LEFT,RIGHT"
+END
+
+CLONE DEED "Hold3" "RewireSpeakers4"
+    SET INSTRUCTIONS "Soldar aqueles dois fios soltos"
+END
+
+CLONE DEED "Nothing3" "RewireSpeakers5"
+    SET INSTRUCTIONS "Dance!"
+END
+
+DEF TASK "RewireSpeakers"
+    SET NAME "Refazer a fiação das caixas de som"
+    SET CAPTAIN "TEENS"
+    SET CATEGORY "LOW"
+    SET THEME "RECREATION"
+    SET DURATION <3H>
+
+    STEP "1" "RewireSpeakers1"
+    STEP "2" "RewireSpeakers2"
+    STEP "3" "RewireSpeakers3"
+    STEP "4" "RewireSpeakers4"
+    STEP "5" "RewireSpeakers5"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" "5" FAILURE
+    NEXT "5" SUCCESS FAILURE
+END
+
+REM : Throw up after night of partying
+
+CLONE DEED "Nothing2" "PartyThrowUp1"
+    SET INSTRUCTIONS "Sentir enjoo"
+END
+
+CLONE DEED "Hold2" "PartyThrowUp2"
+    SET INSTRUCTIONS "Tentar segurar o vômito"
+END
+
+CLONE DEED "QuickTap5" "PartyThrowUp3"
+    SET INSTRUCTIONS "Correr para o banheiro!"
+END
+
+CLONE DEED "SwipeDown" "PartyThrowUp4"
+    SET INSTRUCTIONS "Abraçar o vaso sanitário"
+END
+
+DEF TASK "PartyThrowUp"
+    SET NAME "Vomitar depois de uma noite de balada"
+    SET CAPTAIN "TEENS"
+    SET CATEGORY "LOW"
+    SET THEME "BATHROOM"
+    SET LEWD TRUE
+    SET DURATION <3H>
+
+    STEP "1" "PartyThrowUp1"
+    STEP "2" "PartyThrowUp2"
+    STEP "3" "PartyThrowUp3"
+    STEP "4" "PartyThrowUp4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+
+REM : Fix tape stuck in VCR
+
+CLONE DEED "QuickTap5" "FixVCR1"
+    SET INSTRUCTIONS "Bater no videocassete"
+END
+
+CLONE DEED "SwipeUp" "FixVCR2"
+    SET INSTRUCTIONS "Enfiar a mão"
+END
+
+CLONE DEED "SwipeDown" "FixVCR3"
+    SET INSTRUCTIONS "Puxar a fita VHS"
+END
+
+CLONE DEED "Rotate360Counter" "FixVCR4"
+    SET INSTRUCTIONS "A fita magnética se espalhou! Rebobine!"
+END
+
+DEF TASK "FixVCR"
+    SET NAME "Consertar a fita presa no videocassete"
+    SET CAPTAIN "TEENS"
+    SET CATEGORY "LOW"
+    SET THEME "RECREATION"
+    SET DURATION <3H>
+
+    STEP "1" "FixVCR1"
+    STEP "2" "FixVCR2"
+    STEP "3" "FixVCR3"
+    STEP "4" "FixVCR4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : ------------------------------------------------
+REM : Define Task Set
+
+DEF TASKSET "TeenTasks"
+    ADDTASK "DontPopZit"
+    ADDTASK "PracticeKissing"
+    ADDTASK "Fantasize"
+    ADDTASK "LiftWeights"
+    ADDTASK "ExudeCool"
+    ADDTASK "Deodorant"
+    ADDTASK "RewireSpeakers"
+    ADDTASK "PartyThrowUp"
+    ADDTASK "FixVCR"
+END

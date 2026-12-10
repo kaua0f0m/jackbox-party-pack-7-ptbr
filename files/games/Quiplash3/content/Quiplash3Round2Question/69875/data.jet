@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Uma manchete que você gostaria muito de ver no jornal de amanhã",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "Todos os Rios Agora São de Queijo de Nacho|Todas as Histórias de Abdução Alienígena São Comprovadas|Espelhos que Emagrecem São os Mais Precisos",
+   "n": "SafetyQuips"
+  }
+ ]
+}

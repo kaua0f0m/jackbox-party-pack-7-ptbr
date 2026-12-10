@@ -1,0 +1,17 @@
+MAIN(Neighbor): O que é aquele arbusto obsceno que deveria ser?
+-DRAG-> Um ataque de dragão
+-SELF-> Um autorretrato
+-TEST-> Isso é um teste de Rorschach
+-DYING-> Esse arbusto está morrendo
+
+DRAG(Neighbor): Aterrorizante. 
+-SUCCESS-> Os jurados de gramado só respondem à força.
+
+SELF(Neighbor): É perfeito!
+-SUCCESS-> Eu deveria ver um médico
+
+TEST(Neighbor): Ai não... Eu odeio a minha mãe?
+-SUCCESS-> A topiaria diz “sim”
+
+DYING(Neighbor): Isso é ruim para a sua nota de gramado.
+-SUCCESS-> E o arbusto

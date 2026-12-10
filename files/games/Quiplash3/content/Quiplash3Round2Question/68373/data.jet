@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "O thriller erótico que ninguém quer ver: <i>Os Diários Proibidos de</i> <BLANK>",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "as mães do círculo de tricô|meu professor de álgebra|frutos do mar",
+   "n": "SafetyQuips"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Os três termos que a molecada descolada usa hoje em dia para prisão de ventre",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "trava-bunda|não vai|tempos difíceis|antidiarreia|engarrafamento de tora|empurradinhas|aitrava|esforçadores|olho-saltado",
+   "n": "SafetyQuips"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Um lembrete que aparece no celular do Diabo: “Lembre-se de <BLANK> hoje!”",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "sorrir|dar um presente de aniversário para o filho de Deus|comprar ovos, leite e enxofre",
+   "n": "SafetyQuips"
+  }
+ ]
+}

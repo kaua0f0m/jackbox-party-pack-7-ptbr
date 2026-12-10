@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Três coisas que um robô vai precisar dominar antes de ser “humano”",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "ser feliz|ser triste|chorar com comerciais aleatórios|chegar sempre atrasado|inventar desculpas esfarrapadas|se perguntar por que foi demitido|dirigir no trânsito da hora do rush|ficar com raiva de outro motorista|deixar isso estragar o dia",
+   "n": "SafetyQuips"
+  }
+ ]
+}

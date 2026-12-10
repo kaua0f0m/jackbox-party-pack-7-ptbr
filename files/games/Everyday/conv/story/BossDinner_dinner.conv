@@ -1,0 +1,31 @@
+MAIN(Boss): Que refeição adorável.
+-POLITE-> Obrigado, você é gentil demais.
+-CREEPY-> Fiz só para você, meu chefe perfeito!
+-BIRD1-> Não tão lindo quanto o raro pica-pau-bico-de-marfim! Aliás, eu sou muito fã de pássaros.
+
+BIRD1(Boss): Ah, um colega observador de aves! Você reparou naquele tentilhão-roxo fazendo ninho no seu jardim da frente?
+-OFCOURSE-> Claro que reparei!
+-CORRECTBOSS-> Na verdade, acredito que você vai descobrir que é um simples tentilhão-doméstico.
+-HONEST-> Para ser sincero, não sei nada de pássaros...
+
+OFCOURSE(Boss): Te enganei! Aquele é um tentilhão-rosado comum! Como sempre, eu sou o mestre dos pássaros!
+-SUCCESS-> Exatamente o que eu penso.
+
+CORRECTBOSS(Boss): Ai, nossa... Você tem razão.
+-SUCCESS-> Espero que ela não chore.
+
+HONEST(Boss): Respeito a sua honestidade, mas a sua falta de conhecimento sobre aves me enoja.
+-SUCCESS-> É uma vitória mista.
+
+POLITE(Boss): Você tem razão, sou bondoso demais. Lembre-me de reduzir o seu salário.
+-SUCCESS-> Não vou lembrá-la.
+
+CREEPY(Boss): Hã, isso é meio assustador.
+-JOKING-> Haha, só brincando!
+-DOUBLEDOWN-> Posso pintar você?
+
+JOKING(Boss): Tá...
+-SUCCESS-> Salvou!
+
+DOUBLEDOWN(Boss): Só vice-presidentes executivos e acima podem me pintar.
+-SUCCESS-> Perguntar nunca é demais.

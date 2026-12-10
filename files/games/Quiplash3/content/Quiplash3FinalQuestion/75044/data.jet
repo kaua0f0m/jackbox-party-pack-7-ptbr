@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Três desculpas ruins para não dar a uma criança a bicicleta que ela queria de aniversário",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "estava em falta|bicicleta é muito perigosa|não é o seu aniversário|bicicletas foram proibidas hoje|o cachorro comeu|bicicletas nem existem de verdade|a loja estava fechada|eu te dei uma, não dei?|achei que você tinha dito pique",
+   "n": "SafetyQuips"
+  }
+ ]
+}

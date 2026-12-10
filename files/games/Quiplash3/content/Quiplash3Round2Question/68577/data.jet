@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Uma coisa muito perturbadora que um salva-vidas poderia dizer durante um resgate",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "Desculpe, eu sou novo nisso|boca a boca? ah, não.|Eu é que preciso ser salvo",
+   "n": "SafetyQuips"
+  }
+ ]
+}

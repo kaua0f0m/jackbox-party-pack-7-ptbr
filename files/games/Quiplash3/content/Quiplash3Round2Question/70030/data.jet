@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "Quiplash|Quiplash3|Quiplash 3|Quiplash!|Let's play Quiplash|Let's play Quiplash 3",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "Wow, okay. I’m just sitting here minding my business and you cut me down for no reason. You know, if I wasn’t downloading a virus to your device right now, I’d be very uspet.",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "O título do vídeo do YouTube com MAIS comentários negativos",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "“A maioria das crenças está errada”|“Veja como eu ignoro um cachorro que quer carinho”|Michael Jordan era mediano",
+   "n": "SafetyQuips"
+  }
+ ]
+}

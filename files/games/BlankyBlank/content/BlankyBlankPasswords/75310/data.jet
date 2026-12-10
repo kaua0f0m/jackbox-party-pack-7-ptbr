@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "Vampiros de Almas",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "story",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "movie",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "hard",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "invasão|invade",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "Invasion of the Body Snatchers|invading the body snatchers|body snatchers|The Invasion of the Body Snatchers|The Body Snatchers|Invasion of Body Snatchers|The Invasion of Body Snatchers",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

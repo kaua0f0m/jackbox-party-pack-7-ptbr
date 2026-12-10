@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "As três coisas únicas que você oferece ao mundo são...",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "senso de humor|um sorriso lindo|uns haicais incríveis|receitas de pão de banana|receitas de fermentação natural|não, o pessoal já enjoou dessas|um ombro para chorar|um ombro para se apoiar|eu só tenho dois ombros",
+   "n": "SafetyQuips"
+  }
+ ]
+}

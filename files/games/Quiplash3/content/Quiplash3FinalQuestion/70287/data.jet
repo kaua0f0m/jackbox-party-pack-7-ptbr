@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Os três passos para um término de sucesso",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "encontrar em local público|olhar nos olhos|sumir numa bomba de fumaça|ser honesto|nem tão honesto|dizer só que vai se mudar|dizer que é você|e não ela|mas pode ser ela",
+   "n": "SafetyQuips"
+  }
+ ]
+}

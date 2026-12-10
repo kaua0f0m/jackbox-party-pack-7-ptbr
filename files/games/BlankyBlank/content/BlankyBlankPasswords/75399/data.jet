@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "Janela Indiscreta",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "story",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "movie",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "medium",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "janela",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "Rear Window|rearwindow|rare window|reer window",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

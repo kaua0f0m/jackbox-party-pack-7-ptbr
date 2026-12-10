@@ -1,0 +1,32 @@
+MAIN(Contractor): Hora de pagar.
+-POLITE-> Tem algum jeito de baixar esse preço?
+-OUTRAGE-> Isto é um absurdo! Eu me recuso a pagar!
+-AMNESIA-> Não me lembro de ter encomendado uma piscina. Veja bem, eu tenho amnésia.
+
+POLITE(Contractor): Depende. Você é bom em negociar?
+-GOOD-> Só respondo a essa pergunta se você me der cinco reais.
+-BAD-> Só respondo a essa pergunta se eu puder te dar dez reais.
+
+GOOD(Contractor): Você me passou a perna e agora a sua piscina é de graça.
+-SUCCESS-> Aquela fita de autoajuda valeu a pena!
+
+BAD(Contractor): Eu venço esta negociação. Agora você tem que pagar o dobro e ainda instalar a MINHA piscina.
+-SUCCESS-> Podia ter ido melhor.
+
+OUTRAGE(Contractor): A piada é com você. Enchemos a sua piscina de veneno e só eu tenho o antídoto!
+-UNETHICAL-> A natureza complexa do sistema jurídico me desestimula a denunciar este crime.
+-WIN-> Não, a piada é com você porque eu AMO veneno!
+
+WIN(Contractor): Você venceu esta batalha, proprietário. Mas nós venceremos a guerra.
+-SUCCESS-> Cansei de falar com você.
+
+UNETHICAL(Contractor): Era exatamente nisso que eu estava contando.
+-SUCCESS-> Pega logo a minha carteira.
+
+AMNESIA(Contractor): Se você tem amnésia, como se lembra de que tem amnésia?
+-TATOO-> Por uma complicada rede de tatuagens no corpo que me lembram do meu passado.
+-WIN-> Esqueci.
+-BAD-> Tá bom, estou mentindo.
+
+TATOO(Contractor): Não vejo nenhuma tatuagem. E agora também vou cobrar você por esta conversa ridícula.
+-SUCCESS-> Valeu a pena tudo isso.

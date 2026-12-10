@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "<PRONOUN> beer | beer|beeer|<PRONOUN> beerz | beerz|<PRONOUN> booze | booze|beeeer|beeeeer|<ARTICLE> beer | beer|<ARTICLE> booze | booze|<ARTICLE> beers | beers",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "Yup, looks like you spilled a whole keg on there. Well done.",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "DesculpEm galeRa, sem quereR eU deRramei <BLANK> tuuuudo no meU tecla-do",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "leite quente|Guaraná Antarctica|emoções",
+   "n": "SafetyQuips"
+  }
+ ]
+}

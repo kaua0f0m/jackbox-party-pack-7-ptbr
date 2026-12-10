@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "Pikachu",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "person",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "fictional",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "easy",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "elétrico",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "Peekachu|Pikachew|Pickachu|Picachu|Picachew|Pickachue|Pikachue",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio"
+  },
+  {
+   "t": "S",
+   "v": "O Campeão de Seduzir <ANYPLAYER>",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "Seduzir <ANYPLAYER>",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "Todo mundo ficaria impotente diante disso!",
+   "n": "ResponseText"
+  }
+ ]
+}

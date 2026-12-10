@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Três coisas consideradas falta de educação na academia",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "não limpar os aparelhos|usar o equipamento por tempo demais|lamber os halteres|jogar os pesos no chão|demorar demais no banho|fazer uma cabana com as toalhas usadas",
+   "n": "SafetyQuips"
+  }
+ ]
+}

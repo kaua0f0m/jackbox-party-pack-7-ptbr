@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Você sabe que o seu mecânico está te enganando quando ele diz isto",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "Os seus pneus precisam de pilhas novas|Precisamos refazer o eixo do seu porta-malas|Preciso encomendar peças com um cara na Amazônia",
+   "n": "SafetyQuips"
+  }
+ ]
+}

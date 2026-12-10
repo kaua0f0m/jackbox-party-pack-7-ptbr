@@ -1,0 +1,18 @@
+MAIN(Kids): O que vamos fazer hoje à noite!?!!
+-NOTHING-> Nada. Vá dormir!
+-SNACKS-> Concurso de quem come mais lanche
+-HAIR-> Transformações e cortes de cabelo amadores
+-MATCHES-> Quem tem fósforo!?
+
+
+NOTHING(Kids): Vamos quebrar coisas!
+-SUCCESS-> ...talvez a gente precise de atividades
+
+SNACKS(Kids): EEEBAAA!!!!
+-SUCCESS-> Para a cozinha!
+
+HAIR(Kids): EEEBAAA!!!
+-SUCCESS-> Vamos estender as lonas!
+
+MATCHES(Kids): Todos nós!!!
+-SUCCESS-> Para o estoque secreto de fogos!

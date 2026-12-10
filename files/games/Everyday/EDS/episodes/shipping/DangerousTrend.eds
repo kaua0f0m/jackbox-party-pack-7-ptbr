@@ -1,0 +1,347 @@
+DEF EPISODE "DangerousTrend"
+    SET CHOOSABLE TRUE
+    SET EMERGENCY "EmergencyTasks"
+    SET NAME "É a Moda do Mundo"
+    SET DESCRIPTION "Notícia Terrível! Há uma <font color='#AF0000'>nova mania adolescente chamada “gronking”</font>, uma atividade tão obscena e rebelde que nem podemos descrevê-la aqui. Neste episódio muito especial, a família precisa impedir que os filhos caiam nessa tendência tentadora, sem deixar de respeitar a autonomia deles."
+    SET SUCCESS_MESSAGE "Aprendemos uma lição valiosa esta semana. Como humanos de verdade, vocês caíram brevemente numa atividade popular, mas logo descobriram que era uma bobagem. Lembrem-se: a união da família é uma “mania” que nunca sai de moda."
+    SET FAILURE_MESSAGE "Pelo visto, vocês ficaram entre o “gronk” e a parede. Talvez tenhamos que transferir vocês para uma cidade que nem sabe o que significa a palavra “da moda”. Jequié, lá vamos nós!"
+
+
+    REM : ------------------------------
+
+    REM : SCORE TARGETS
+    INCLUDE "../templates/default/score_target.eds"
+    
+    REM : TASK SCHEDULE
+    INCLUDE "../templates/default/schedule.eds"
+    
+    REM : MEALS
+    INCLUDE "../templates/default/meals.eds"
+
+    REM : ------------------------------
+     
+    REM : ROUND 1 STORY TASKS    
+    SCHEDULE TASK "LocalNews" <1 8:00>
+    SCHEDULE TASK "TryGronk" <1 13:00>
+    SCHEDULE TASK "GronkPSA" <1 15:00>
+         
+    REM : ROUND 2 STORY TASKS
+    SCHEDULE TASK "JoinGronkGroup" <2 8:00>
+    SCHEDULE TASK "SpyTeenGronk" <2 10:00>
+    SCHEDULE TASK "HideGronk" <2 13:00>
+    SCHEDULE TASK "SkipSchoolGronk" <2 15:00>
+
+    REM : ROUND 3 STORY TASKS
+    SCHEDULE TASK "SearchGronk" <3 8:00>
+    SCHEDULE TASK "GronkConversation" <3 10:00>
+    SCHEDULE TASK "QuitGronk" <3 13:00>
+    SCHEDULE TASK "GronkPledge1" <3 15:00>
+END
+
+
+REM : ------------------------------
+
+REM : Define this episode's story tasks below
+
+REM : Watch news to learn about 'gronking'
+CLONE DEED "QuickTap3" "LocalNews1"
+    SET INSTRUCTIONS "Mudar de canal para o jornal local"
+END
+
+CLONE DEED "Nothing4" "LocalNews2"
+    SET INSTRUCTIONS "Ouvir o apresentador descrever a nova mania adolescente, o “gronking”"
+END
+
+CLONE DEED "Hold4" "LocalNews3"
+    SET INSTRUCTIONS "Estremecer em pânico moral"
+END
+
+DEF TASK "LocalNews"
+    SET NAME "Assistir ao jornal para saber do “gronking”"
+    SET CAPTAIN "ADULTS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "LocalNews1"
+    STEP "2" "LocalNews2"
+    STEP "3" "LocalNews3"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" SUCCESS FAILURE
+END
+
+REM : Try 'gronking'...just once
+CLONE DEED "Nothing3" "TryGronk1"
+    SET INSTRUCTIONS "Ler sobre o “gronking” na internet"
+END
+
+CLONE DEED "Tap1" "TryGronk2"
+    SET INSTRUCTIONS "Gronk"
+END
+
+CLONE DEED "Nothing3" "TryGronk3"
+    SET INSTRUCTIONS "..."
+END
+
+CLONE DEED "Tap3" "TryGronk4"
+    SET INSTRUCTIONS "Gronk mais"
+END
+
+DEF TASK "TryGronk"
+    SET NAME "Experimentar o “gronking”... só uma vez"
+    SET CAPTAIN "TEENS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "TryGronk1"
+    STEP "2" "TryGronk2"
+    STEP "3" "TryGronk3"
+    STEP "4" "TryGronk4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : Watch anti-gronking PSA
+CLONE DEED "QuickTap3" "GronkPSA1"
+    SET INSTRUCTIONS "Mudar de canal para o programa educativo"
+END
+
+CLONE DEED "Nothing3" "GronkPSA2"
+    SET INSTRUCTIONS "Aprender tudo sobre o “gronking”"
+END
+
+CLONE DEED "Nothing3" "GronkPSA3"
+    SET INSTRUCTIONS "Agora você está ainda mais curioso..."
+END
+
+DEF TASK "GronkPSA"
+    SET NAME "Assistir à campanha “antigronking”"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "GronkPSA1"
+    STEP "2" "GronkPSA2"
+    STEP "3" "GronkPSA3"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" SUCCESS FAILURE
+END
+
+REM : ------------------------------------------------------
+
+REM : Join anti=gronking parents' group
+CLONE DEED "PhoneID" "JoinGronkGroup1"
+    SET INSTRUCTIONS "Ligar para o Cassiel Seraph"
+    SET CONTENT_ID "CASSIEL"
+END
+
+CLONE DEED "DialogID" "JoinGronkGroup2"
+    SET INSTRUCTIONS "Entrar no grupo antigronking"
+    SET CONTENT_ID "DANGEROUSTREND_JOIN"
+END
+
+DEF TASK "JoinGronkGroup"
+    SET NAME "Entrar no grupo de pais antigronking"
+    SET CAPTAIN "ADULTS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "JoinGronkGroup1"
+    STEP "2" "JoinGronkGroup2"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" SUCCESS FAILURE
+END
+
+REM : Spy on teen gronking
+CLONE DEED "Tap3" "SpyTeenGronk1"
+    SET INSTRUCTIONS "Entrar escondido no armário"
+END
+
+CLONE DEED "ScrubMedium" "SpyTeenGronk2"
+    SET INSTRUCTIONS "Se enterrar nas roupas sujas"
+END
+
+CLONE DEED "Hold3" "SpyTeenGronk3"
+    SET INSTRUCTIONS "Não desmaiar com o cheiro"
+END
+
+CLONE DEED "Nothing3" "SpyTeenGronk4"
+    SET INSTRUCTIONS "Observar o gronking"
+END
+
+DEF TASK "SpyTeenGronk"
+    SET NAME "Espionar o gronking do adolescente"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "SpyTeenGronk1"
+    STEP "2" "SpyTeenGronk2"
+    STEP "3" "SpyTeenGronk3"
+    STEP "4" "SpyTeenGronk4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : Hide gronking paraphernalia
+CLONE DEED "SwipeRight" "HideGronk1"
+    SET INSTRUCTIONS "Escancarar o armário"
+END
+
+CLONE DEED "ScrubMedium" "HideGronk2"
+    SET INSTRUCTIONS "Vasculhar as roupas sujas"
+END
+
+CLONE DEED "Tap1" "HideGronk3"
+    SET INSTRUCTIONS "Inserir com cuidado a amada parafernália de gronking"
+END
+
+DEF TASK "HideGronk"
+    SET NAME "Esconder a parafernália de gronking"
+    SET CAPTAIN "TEENS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "HideGronk1"
+    STEP "2" "HideGronk2"
+    STEP "3" "HideGronk3"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" SUCCESS FAILURE
+END
+
+REM : Skip school to go to gronking party
+CLONE DEED "Tap1" "SkipSchoolGronk1"
+    SET INSTRUCTIONS "Descer do ônibus escolar"
+END
+
+CLONE DEED "Hold3" "SkipSchoolGronk2"
+    SET INSTRUCTIONS "Se esconder nos arbustos"
+END
+
+CLONE DEED "QuickTap4" "SkipSchoolGronk3"
+    SET INSTRUCTIONS "Correr rua abaixo até a festa"
+END
+
+DEF TASK "SkipSchoolGronk"
+    SET NAME "Matar aula para ir à festa de gronking"
+    SET CAPTAIN "TEENS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "SkipSchoolGronk1"
+    STEP "2" "SkipSchoolGronk2"
+    STEP "3" "SkipSchoolGronk3"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" SUCCESS FAILURE
+END
+
+REM : -----------------------------------------------
+
+REM : Search teen's room
+CLONE DEED "SearchID" "SearchGronk"
+    SET INSTRUCTIONS "Revistar o quarto do adolescente atrás de parafernália de gronking"
+    SET CONTENT_ID "GRONK"
+END
+
+DEF TASK "SearchGronk"
+    SET NAME "Revistar o quarto do adolescente atrás de parafernália de gronking"
+    SET CAPTAIN "ADULTS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "SearchGronk"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Family conversation about gronking
+CLONE DEED "Nothing5" "GronkConversation"
+    SET INSTRUCTIONS "Todo mundo compartilhe os seus sentimentos sobre o gronking"
+    SET PARTICIPATION "ALL"
+END
+
+DEF TASK "GronkConversation"
+    SET NAME "Conversa em família sobre os perigos do gronking"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "GronkConversation"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Quit gronking cold turkey
+CLONE DEED "SwipeUp" "QuitGronk1"
+    SET INSTRUCTIONS "Jogar a parafernália de gronking pela janela"
+END
+
+CLONE DEED "Rotate180" "QuitGronk2"
+    SET INSTRUCTIONS "Ligar o chuveiro frio"
+END
+
+CLONE DEED "Tap1" "QuitGronk3"
+    SET INSTRUCTIONS "Pendurar um pôster inspirador"
+END
+
+DEF TASK "QuitGronk"
+    SET NAME "Jurar largar o gronking"
+    SET CAPTAIN "TEENS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "QuitGronk1"
+    STEP "2" "QuitGronk2"
+    STEP "3" "QuitGronk3"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" SUCCESS FAILURE
+END
+
+REM : Sign anti-gronking pledge
+CLONE DEED "Tap1" "GronkPledge1"
+    SET INSTRUCTIONS "Assinar o Compromisso dos Pequenos Contra o Gronking"
+END
+
+CLONE DEED "QuickTap3" "GronkPledge2"
+    SET INSTRUCTIONS "Receber 3 fichas de fliperama"
+END
+
+DEF TASK "GronkPledge1"
+    SET NAME "Assinar o compromisso antigronking"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <9H>
+
+    STEP "1" "GronkPledge1"
+    STEP "2" "GronkPledge2"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" SUCCESS FAILURE
+END

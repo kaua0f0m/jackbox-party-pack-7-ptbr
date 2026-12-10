@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "<PRONOUN> mom | mom|<PRONOUN> mother | mother|<PRONOUN> dad | dad|<PRONOUN> father | father|<PRONOUN> parents | parents",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "Yep, originally “Welcome To The Jungle” was called “Welcome To Thanksgiving”. True story.",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Pouca gente sabe: o Guns N’ Roses já se chamou Guns N’ Roses N’ <BLANK>",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "Joãozinho da Silva|Cavalos|Bazares Beneficentes",
+   "n": "SafetyQuips"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "Toys \"R\" Us",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "place",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "brand",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "easy",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "brinquedo",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "Toys R Us|Toys Are Us|Toysrus|Toy r us|Toys R' Us|Toys-R-Us|Toy R Us|Toy Are Us|toyrus",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

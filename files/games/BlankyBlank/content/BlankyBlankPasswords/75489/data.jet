@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "Meninas Malvadas",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "story",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "movie",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "hard",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "malvado|menina",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "Mean Girls|Mean Girl|Meangirls|Meangirl",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

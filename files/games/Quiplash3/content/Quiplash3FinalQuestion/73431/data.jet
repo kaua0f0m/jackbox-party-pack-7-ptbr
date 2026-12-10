@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Três coisas que são os VERDADEIROS tesouros que encontramos pelo caminho",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "amizade|família|um rubi grande, grande|órgãos funcionando|bom crédito|bons sogros|autoestima|boa postura|piadas recorrentes",
+   "n": "SafetyQuips"
+  }
+ ]
+}

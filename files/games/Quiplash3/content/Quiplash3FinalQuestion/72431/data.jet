@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Três cargos que parecem bons demais para ser verdade",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "provador de biscoitos|presidente das sonecas|gastador de dinheiro|vice-presidente das cochiladas|prefeito da Cidade do Bolo|CEO do queijo|Testador de videogame|Evitador de exercício|Piloto de montanha-russa",
+   "n": "SafetyQuips"
+  }
+ ]
+}

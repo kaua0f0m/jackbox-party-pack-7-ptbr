@@ -1,0 +1,18 @@
+MAIN(Neighbor): Você viu o grande jogo ontem à noite?
+-WOW-> Uau, que lançamento!
+-WOW-> Uau, que defesa!
+
+WOW(Neighbor): E aquela mega enterrada no segundo tempo?
+-AMAZING-> É assim que se enterra uma enterrada, em estilo mega!
+-AMAZING-> De todas as mega enterradas que já mega vi, aquela foi a mais mega.
+
+AMAZING(Neighbor): Tem que admitir, aquilo foi esporte de verdade.
+-CHAMPION-> Uhuu! O nosso time é o melhor time!
+-BONSAI-> Na verdade, prefiro cultivar bonsais a assistir a esportes.
+
+BONSAI(Neighbor): Hã? Achei que você era fã de esportes como eu.
+-FAILURE->Não, eu gosto de bonsai. Acho que não podemos ser amigos.
+-CHAMPION->Quer dizer, eu amo esportes! Viva os esportes!
+
+CHAMPION(Neighbor): Acho que este pode ser o nosso ano de ganhar o campeonato.
+-SUCCESS->Seja qual for o esporte de que estamos falando, concordo!

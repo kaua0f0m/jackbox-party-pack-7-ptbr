@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Qual é a cantada mais suave que um jardineiro poderia soltar na Noite dos Solteiros?",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "Já foi ao Éden? Eu já.|Estou arrancando os encontros terríveis pela raiz|Prometo que sou perene",
+   "n": "SafetyQuips"
+  }
+ ]
+}

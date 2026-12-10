@@ -1,0 +1,17 @@
+MAIN(Boss): Jantar? Parece ótimo! Posso levar alguma coisa?
+-NOTHING->  Nada, estamos bem!
+-APPETITE-> Só o seu apetite!
+-MEATLOAFS-> Uns dois bolos de carne!
+-WINE-> Uma garrafa de vinho?
+
+NOTHING(Boss): Não... Você é demais!
+-SUCCESS-> Finalmente. Validação.
+
+APPETITE(Boss): Pode deixar!
+-SUCCESS-> Esta noite vai ser ótima.
+
+MEATLOAFS(Boss): Hã... não.
+-SUCCESS-> Esta noite ficou muito constrangedora... e agora tenho que cozinhar.
+
+WINE(Boss): Pode deixar!
+-SUCCESS-> Esta noite vai ser ótima.

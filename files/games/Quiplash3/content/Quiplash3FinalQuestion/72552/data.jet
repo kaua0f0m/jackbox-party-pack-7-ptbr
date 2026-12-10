@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "As três coisas que a foto do seu perfil de namoro precisa ter se você quer um pouquinho de amor",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "um tigre|um mullet|um contrato com a Netflix|um carro chique|uma corrente de ouro|falta de humildade|uma águia no meu ombro|uma explosão atrás de mim|alvará para fazer essas coisas",
+   "n": "SafetyQuips"
+  }
+ ]
+}

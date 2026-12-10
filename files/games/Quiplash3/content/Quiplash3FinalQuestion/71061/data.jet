@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Esqueça comida, água e abrigo. As três coisas de que você precisa para sobreviver são...",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "sonecas longas|fotos de cachorrinhos|nenhum julgamento|cerveja barata|carne barata|cardiologistas baratos|um amuleto mágico|uma zebra falante e atrevida|faro para a aventura",
+   "n": "SafetyQuips"
+  }
+ ]
+}

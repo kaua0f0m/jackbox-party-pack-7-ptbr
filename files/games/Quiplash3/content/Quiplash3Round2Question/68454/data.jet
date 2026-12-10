@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "O novo boneco de <ANYPLAYER> é perfeito! Toda vez que você puxa o fio ele diz “<BLANK>”",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "Mais tacos!|Eu não quero ir",
+   "n": "SafetyQuips"
+  }
+ ]
+}

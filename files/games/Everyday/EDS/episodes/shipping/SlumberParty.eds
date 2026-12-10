@@ -1,0 +1,428 @@
+DEF EPISODE "SlumberParty"
+    SET CHOOSABLE TRUE
+    SET EMERGENCY "EmergencyTasks"
+    SET NAME "Festa do Pijama e Fuga"
+    SET DESCRIPTION "O caçula da família vai dar a sua primeira <font color='#AF0000'>festa do pijama</font>. Será que ele consegue lidar com a anarquia pura de 8 crianças sob o manto da escuridão? É um desafio noturno, então voltaremos de manhã para ver como vocês se saíram."
+    SET SUCCESS_MESSAGE "Ficamos felizes em saber que todos tiveram magníficas 3 horas e meia de sono! Vocês criaram uma noite de pequenas travessuras, corrente sanguínea cafeinada e gritos de madrugada. Igualzinho a toda festa do pijama humana."
+    SET FAILURE_MESSAGE "Como diz o ditado, “O inferno são quatro crianças”. Não deveríamos nos surpreender que receber oito foi mais do que até o diabo mais resistente aguentaria. Os outros pais não só estão desconfiados do quanto os filhos estão sem dormir, como poderiam jurar que eles estavam bem menos “possuídos pelo mal” quando os deixaram."
+
+
+    REM : ------------------------------
+
+    REM : SCORE TARGETS
+    INCLUDE "../templates/slumberparty/score_target.eds"
+    
+    REM : TASK SCHEDULE
+    INCLUDE "../templates/slumberparty/schedule.eds"
+    
+    REM : MEALS
+    INCLUDE "../templates/slumberparty/meals.eds"
+
+    REM : ------------------------------
+     
+    REM : ROUND 1 STORY TASKS
+    SCHEDULE TASK "WelcomeKids" <1 16:01>
+    SCHEDULE TASK "GatherSnackTray" <1 17:00>
+    SCHEDULE TASK "SlumberWatchScaryMovie" <1 18:00>
+    SCHEDULE TASK "LoadCoffee" <1 18:00>
+
+    REM : ROUND 2 STORY TASKS
+    SCHEDULE TASK "SlumberSneakKid" <2 20:01>
+    SCHEDULE TASK "SlumberScareKids" <2 21:00>
+    SCHEDULE TASK "SlumberSound" <2 21:00>
+    SCHEDULE TASK "SlumberBedTime" <2 22:00>
+
+    REM : ROUND 3 STORY TASKS
+    SCHEDULE TASK "SlumberTeenSneak" <3 0:01>
+    SCHEDULE TASK "SlumberStayUp" <3 1:00>
+    SCHEDULE TASK "HangOutGarage" <3 2:00>
+    SCHEDULE TASK "SlumberQuiet" <3 2:00>
+    SCHEDULE TASK "SlumberBedTimeSeriously" <3 2:30>
+        
+END
+
+
+REM : ------------------------------
+
+REM : Define this episode's story tasks below
+
+REM : Welcome kids at door
+CLONE DEED "DialogID" "DialogGreetKids"
+    SET INSTRUCTIONS "Receber as crianças na porta"
+    SET CONTENT_ID "SLUMBERPARTY_WELCOME"
+END
+
+DEF TASK "WelcomeKids"
+    SET NAME "Receber as crianças na porta"
+    SET CAPTAIN "ADULTS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "DialogGreetKids"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Make snack tray
+CLONE DEED "GatherID" "GatherSnackTray"
+    SET INSTRUCTIONS "Montar a bandeja de petiscos"
+    SET CONTENT_ID "SNACK_TRAY"
+END
+
+DEF TASK "GatherSnackTray"
+    SET NAME "Montar a bandeja de petiscos"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "GatherSnackTray"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Watch scary movie
+CLONE DEED "QuickTap5" "FlipChannelsScary"
+    SET INSTRUCTIONS "Zapear os canais"
+END
+
+CLONE DEED "Hold3" "ChainsawTV"
+    SET INSTRUCTIONS "Nossa... uma motosserra!"
+END
+
+CLONE DEED "Hold5" "GripPillow"
+    SET INSTRUCTIONS "Agarrar a almofada"
+END
+
+CLONE DEED "SwipeUp" "HideEyes"
+    SET INSTRUCTIONS "Esconder os olhos"
+END
+
+DEF TASK "SlumberWatchScaryMovie"
+    SET NAME "Assistir a um filme de terror"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "FlipChannelsScary"
+    STEP "2" "ChainsawTV"
+    STEP "3" "GripPillow"
+    STEP "4" "HideEyes"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : Load up on coffee
+CLONE DEED "SwipeUp" "LoadCoffee1"
+    SET INSTRUCTIONS "Levar a caneca à boca"
+END
+
+CLONE DEED "Hold3" "LoadCoffee2"
+    SET INSTRUCTIONS "Virar tudo"
+END
+
+CLONE DEED "Tap1" "LoadCoffee3"
+    SET INSTRUCTIONS "Olhar a hora"
+END
+
+CLONE DEED "Hold3" "LoadCoffee4"
+    SET INSTRUCTIONS "Continuar virando"
+END
+
+DEF TASK "LoadCoffee"
+    SET NAME "Encher-se de café"
+    SET CAPTAIN "ADULTS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "LoadCoffee1"
+    STEP "2" "LoadCoffee2"
+    STEP "3" "LoadCoffee3"
+    STEP "4" "LoadCoffee4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : ------------------------------------------------
+
+REM : Sneak out
+CLONE DEED "Tap2" "SlumberSneakKid1"
+    SET INSTRUCTIONS "Enfiar almofadas debaixo do cobertor"
+END
+
+CLONE DEED "QuickTap4" "SlumberSneakKid2"
+    SET INSTRUCTIONS "Ir na ponta dos pés até a porta"
+END
+
+CLONE DEED "SwipeRight" "SlumberSneakKid3"
+    SET INSTRUCTIONS "Abrir a porta"
+END
+
+CLONE DEED "Nothing3" "SlumberSneakKid4"
+    SET INSTRUCTIONS "Dar uma última olhada saudosa na antiga vida"
+END
+
+DEF TASK "SlumberSneakKid"
+    SET NAME "Sair de fininho"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "SlumberSneakKid1"
+    STEP "2" "SlumberSneakKid2"
+    STEP "3" "SlumberSneakKid3"
+    STEP "4" "SlumberSneakKid4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+
+    CONSEQUENCE SUCCESS "SlumberSearchKids"
+END
+
+REM : Search for kids who snuck out
+CLONE DEED "SearchID" "SlumberSearch"
+    SET INSTRUCTIONS "Procurar as crianças que fugiram escondidas"
+    SET CONTENT_ID "SLUMBERSEARCH"
+END
+
+DEF TASK "SlumberSearchKids"
+    SET NAME "Procurar as crianças que fugiram escondidas"
+    SET CAPTAIN "MATURE"
+    SET PARTICIPANT "MATURE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "SlumberSearch"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Scare the kids
+
+CLONE DEED "Tap2" "SlumberScareKids1"
+    SET INSTRUCTIONS "Se esconder no armário"
+END
+
+CLONE DEED "ScrubMedium" "SlumberScareKids2"
+    SET INSTRUCTIONS "Arranhar a parede"
+END
+
+CLONE DEED "Nothing3" "SlumberScareKids3"
+    SET INSTRUCTIONS "Esperar..."
+END
+
+CLONE DEED "SwipeUp" "SlumberScareKids4"
+    SET INSTRUCTIONS "Pular e gritar!"
+END
+
+DEF TASK "SlumberScareKids"
+    SET NAME "Assustar as crianças"
+    SET CAPTAIN "TEENS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "SlumberScareKids1"
+    STEP "2" "SlumberScareKids2"
+    STEP "3" "SlumberScareKids3"
+    STEP "4" "SlumberScareKids4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : Investigate scary sound
+CLONE DEED "Tap3" "SlumberSound1"
+    SET INSTRUCTIONS "Descer de fininho"
+END
+
+CLONE DEED "Hold5" "SlumberSound2"
+    SET INSTRUCTIONS "Espiar na esquina..."
+END
+
+CLONE DEED "Nothing3" "SlumberSound3"
+    SET INSTRUCTIONS "É só uma sombra... né?"
+END
+
+CLONE DEED "QuickTap4" "SlumberSound4"
+    SET INSTRUCTIONS "Sair correndo por precaução!"
+END
+
+DEF TASK "SlumberSound"
+    SET NAME "Investigar o barulho assustador"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "SlumberSound1"
+    STEP "2" "SlumberSound2"
+    STEP "3" "SlumberSound3"
+    STEP "4" "SlumberSound4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : Everybody go to bed
+CLONE DEED "Nothing5" "SlumberBedTime"
+    SET INSTRUCTIONS "Ir dormir (ou fingir)"
+    SET PARTICIPATION "ALL"
+END
+
+DEF TASK "SlumberBedTime"
+    SET NAME "Hora de dormir!"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "SlumberBedTime"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : ------------------------------------------------
+
+REM : Teen sneak out for no reason
+CLONE DEED "TravelID" "SlumberTeenSneak"
+    SET INSTRUCTIONS "Bateu vontade de comer hossomaki"
+    SET CONTENT_ID "GAS_N_SUSHI"
+END
+
+DEF TASK "SlumberTeenSneak"
+    SET NAME "Sair para passear"
+    SET ASKER_NAME "Sair para passear com o adolescente"
+    SET HELPER_NAME "Sair para passear com <ASKER>"
+    SET CAPTAIN "TEENS"
+    SET PARTICIPANT "CHILDREN"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "SlumberTeenSneak"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Hang out in garage
+CLONE DEED "Nothing3" "HangOutGarage1"
+    SET INSTRUCTIONS "Ficar na garagem. Evitar as crianças."
+END
+
+CLONE DEED "SwipeDown" "HangOutGarage2"
+    SET INSTRUCTIONS "Bater na lâmpada"
+END
+
+CLONE DEED "Nothing3" "HangOutGarage3"
+    SET INSTRUCTIONS "Isto é chato. Voltar para dentro."
+END
+
+DEF TASK "HangOutGarage"
+    SET NAME "Ficar na garagem"
+    SET CAPTAIN "TEENS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "HangOutGarage1"
+    STEP "2" "HangOutGarage2"
+    STEP "3" "HangOutGarage3"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" SUCCESS FAILURE
+END
+
+REM : Tell kids quiet down
+CLONE DEED "SwipeRight" "SlumberQuiet1"
+    SET INSTRUCTIONS "Escancarar a porta"
+END
+
+CLONE DEED "Hold3" "SlumberQuiet2"
+    SET INSTRUCTIONS "Fazer um barulhão de “Shhhh”"
+END
+
+CLONE DEED "Hold5" "SlumberQuiet3"
+    SET INSTRUCTIONS "Não está funcionando, “SSSSHHHHH” de verdade neles!"
+END
+
+DEF TASK "SlumberQuiet"
+    SET NAME "Mandar as crianças fazerem silêncio"
+    SET CAPTAIN "ADULTS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "SlumberQuiet1"
+    STEP "2" "SlumberQuiet2"
+    STEP "3" "SlumberQuiet3"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" SUCCESS FAILURE
+END
+
+REM : Stay up
+CLONE DEED "Tap1" "SlumberStayUp1"
+    SET INSTRUCTIONS "Fazer uma pergunta simples"
+END
+
+CLONE DEED "Tap2" "SlumberStayUp2"
+    SET INSTRUCTIONS "A conversa se intensifica"
+END
+
+CLONE DEED "Nothing5" "SlumberStayUp3"
+    SET INSTRUCTIONS "Contemplar o infinito"
+END
+
+DEF TASK "SlumberStayUp"
+    SET NAME "Ficar acordado fazendo perguntas existenciais"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "SlumberStayUp1"
+    STEP "2" "SlumberStayUp2"
+    STEP "3" "SlumberStayUp3"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" SUCCESS FAILURE
+END
+
+REM : Go to sleep!!
+CLONE DEED "Nothing5" "SlumberBedTimeSeriously"
+    SET INSTRUCTIONS "SÉRIO."
+    SET PARTICIPATION "ALL"
+END
+
+DEF TASK "SlumberBedTimeSeriously"
+    SET NAME "VÃO DORMIR!!!"
+    SET CAPTAIN "ADULTS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "SlumberBedTimeSeriously"
+
+    NEXT "1" SUCCESS FAILURE
+END

@@ -1,0 +1,1504 @@
+{
+ "content": [
+  {
+   "id": "71367",
+   "position": "middle",
+   "signpost": "Então o que isso quer dizer, exatamente?",
+   "x": false
+  },
+  {
+   "id": "71368",
+   "position": "end",
+   "signpost": "Foi aí que aprendi algo realmente chocante",
+   "x": false
+  },
+  {
+   "id": "71369",
+   "position": "middle",
+   "signpost": "Por que essa informação é importante?",
+   "x": false
+  },
+  {
+   "id": "71370",
+   "position": "end",
+   "signpost": "E agora, qual é o próximo passo?",
+   "x": false
+  },
+  {
+   "id": "71371",
+   "position": "middle",
+   "signpost": "Aqui vai uma coisa interessante...",
+   "x": false
+  },
+  {
+   "id": "71372",
+   "position": "end",
+   "signpost": "E que efeito isso tem no resto do mundo?",
+   "x": false
+  },
+  {
+   "id": "71373",
+   "position": "end",
+   "signpost": "O que eu aprendi com tudo isso?",
+   "x": false
+  },
+  {
+   "id": "71374",
+   "position": "middle",
+   "signpost": "Isso me deu uma ideia",
+   "x": false
+  },
+  {
+   "id": "71375",
+   "position": "middle",
+   "signpost": "A próxima coisa vai realmente te surpreender",
+   "x": false
+  },
+  {
+   "id": "71376",
+   "position": "end",
+   "signpost": "Como será o futuro?",
+   "x": false
+  },
+  {
+   "id": "71377",
+   "position": "middle",
+   "signpost": "Tem uma coisa que eu estava ignorando...",
+   "x": false
+  },
+  {
+   "id": "71378",
+   "position": "end",
+   "signpost": "O que pode ser feito a respeito?",
+   "x": false
+  },
+  {
+   "id": "71379",
+   "position": "middle",
+   "signpost": "Por que isso está acontecendo?",
+   "x": false
+  },
+  {
+   "id": "71380",
+   "position": "end",
+   "signpost": "Como chegamos até aqui?",
+   "x": false
+  },
+  {
+   "id": "71381",
+   "position": "end",
+   "signpost": "Para onde vamos a partir daqui?",
+   "x": false
+  },
+  {
+   "id": "71382",
+   "position": "end",
+   "signpost": "Como isso afeta o seu dia a dia?",
+   "x": false
+  },
+  {
+   "id": "71383",
+   "position": "middle",
+   "signpost": "Eu sei o que você está pensando...",
+   "x": false
+  },
+  {
+   "id": "71384",
+   "position": "middle",
+   "signpost": "Mas eu esqueci de uma coisa...",
+   "x": false
+  },
+  {
+   "id": "71385",
+   "position": "end",
+   "signpost": "Qual é a pior parte de tudo isso?",
+   "x": false
+  },
+  {
+   "id": "71386",
+   "position": "middle",
+   "signpost": "Você deve estar se perguntando... por quê? Bem...",
+   "x": false
+  },
+  {
+   "id": "71387",
+   "position": "end",
+   "signpost": "Mas aí tudo mudou...",
+   "x": false
+  },
+  {
+   "id": "71388",
+   "position": "middle",
+   "signpost": "Esta próxima parte vai te surpreender",
+   "x": false
+  },
+  {
+   "id": "71389",
+   "position": "end",
+   "signpost": "Isso é um problema, então aqui está a solução",
+   "x": false
+  },
+  {
+   "id": "71390",
+   "position": "end",
+   "signpost": "Mas o que isso significa para VOCÊ?",
+   "x": false
+  },
+  {
+   "id": "71391",
+   "position": "middle",
+   "signpost": "Como isso é sequer possível?",
+   "x": false
+  },
+  {
+   "id": "71392",
+   "position": "end",
+   "signpost": "É aí que VOCÊ entra",
+   "x": false
+  },
+  {
+   "id": "71393",
+   "position": "end",
+   "signpost": "Mas o que tudo isso significa?",
+   "x": false
+  },
+  {
+   "id": "71394",
+   "position": "middle",
+   "signpost": "Boa notícia: isso tem um lado bom",
+   "x": false
+  },
+  {
+   "id": "71395",
+   "position": "end",
+   "signpost": "Se você sair daqui lembrando de uma só coisa, que seja esta...",
+   "x": false
+  },
+  {
+   "id": "71396",
+   "position": "middle",
+   "signpost": "Aqui vai a má notícia",
+   "x": false
+  },
+  {
+   "id": "71397",
+   "position": "middle",
+   "signpost": "Tenho uma curiosidade para você",
+   "x": false
+  },
+  {
+   "id": "71398",
+   "position": "middle",
+   "signpost": "Bem, você sabia disso?",
+   "x": false
+  },
+  {
+   "id": "71399",
+   "position": "end",
+   "signpost": "Teve uma coisa que mudou tudo para mim",
+   "x": false
+  },
+  {
+   "id": "71400",
+   "position": "middle",
+   "signpost": "A próxima coisa explodiu a minha cabeça",
+   "x": false
+  },
+  {
+   "id": "71401",
+   "position": "end",
+   "signpost": "Nada disso importa por causa disto...",
+   "x": false
+  },
+  {
+   "id": "71402",
+   "position": "middle",
+   "signpost": "Mas eu não estava pronto para encarar a verdade...",
+   "x": false
+  },
+  {
+   "id": "71403",
+   "position": "end",
+   "signpost": "Por fim, aqui está o que conecta tudo",
+   "x": false
+  },
+  {
+   "id": "71404",
+   "position": "end",
+   "signpost": "Eu sou uma pessoa melhor por causa disso?",
+   "x": false
+  },
+  {
+   "id": "71405",
+   "position": "end",
+   "signpost": "Quem é o responsável por isso?",
+   "x": false
+  },
+  {
+   "id": "71406",
+   "position": "middle",
+   "signpost": "Você sabia do fato a seguir?",
+   "x": false
+  },
+  {
+   "id": "71407",
+   "position": "end",
+   "signpost": "Pare um segundo e imagine isto",
+   "x": false
+  },
+  {
+   "id": "71408",
+   "position": "middle",
+   "signpost": "Você acreditaria se eu te dissesse isto",
+   "x": false
+  },
+  {
+   "id": "71409",
+   "position": "end",
+   "signpost": "Existe um único motivo para isso",
+   "x": false
+  },
+  {
+   "id": "71410",
+   "position": "middle",
+   "signpost": "Isso é uma coisa boa?",
+   "x": false
+  },
+  {
+   "id": "71411",
+   "position": "middle",
+   "signpost": "Isso pode ser ruim, e eu vou te dizer por quê",
+   "x": false
+  },
+  {
+   "id": "71412",
+   "position": "middle",
+   "signpost": "Aqui está uma coisa que eu fiquei maravilhado ao descobrir",
+   "x": false
+  },
+  {
+   "id": "71413",
+   "position": "end",
+   "signpost": "Não acredito que estou dizendo isso, mas...",
+   "x": false
+  },
+  {
+   "id": "71414",
+   "position": "middle",
+   "signpost": "Por favor, imagine este cenário",
+   "x": false
+  },
+  {
+   "id": "71415",
+   "position": "end",
+   "signpost": "Sabendo disso, quero que você imagine isto",
+   "x": false
+  },
+  {
+   "id": "71416",
+   "position": "middle",
+   "signpost": "Se você quer culpar alguma coisa, culpe isto",
+   "x": false
+  },
+  {
+   "id": "71593",
+   "position": "middle",
+   "signpost": "Mas as aparências enganam...",
+   "x": false
+  },
+  {
+   "id": "71595",
+   "position": "middle",
+   "signpost": "Aqui está uma informação de explodir a mente",
+   "x": false
+  },
+  {
+   "id": "71599",
+   "position": "middle",
+   "signpost": "Aqui vai um lado positivo disso",
+   "x": false
+  },
+  {
+   "id": "71600",
+   "position": "middle",
+   "signpost": "Aqui está o pensamento revolucionário que mudou tudo",
+   "x": false
+  },
+  {
+   "id": "71603",
+   "position": "middle",
+   "signpost": "“Eureca!”, gritei quando vi isto",
+   "x": false
+  },
+  {
+   "id": "71605",
+   "position": "middle",
+   "signpost": "Eu soube que estava no caminho de algo grande porque...",
+   "x": false
+  },
+  {
+   "id": "71606",
+   "position": "middle",
+   "signpost": "Olha, eu preciso tirar isto do peito...",
+   "x": false
+  },
+  {
+   "id": "71607",
+   "position": "middle",
+   "signpost": "Aqui vai uma opinião impopular",
+   "x": false
+  },
+  {
+   "id": "71608",
+   "position": "middle",
+   "signpost": "Venha comigo por esta toca de coelho...",
+   "x": false
+  },
+  {
+   "id": "71610",
+   "position": "middle",
+   "signpost": "Em meio à névoa de confusão, uma coisa me guiava...",
+   "x": false
+  },
+  {
+   "id": "71611",
+   "position": "end",
+   "signpost": "Carregue a seguinte verdade com você para sempre...",
+   "x": false
+  },
+  {
+   "id": "71613",
+   "position": "end",
+   "signpost": "Nunca esqueça o que você aprendeu hoje...",
+   "x": false
+  },
+  {
+   "id": "71616",
+   "position": "end",
+   "signpost": "A sua vida nunca mais será a mesma por causa deste fato",
+   "x": false
+  },
+  {
+   "id": "71618",
+   "position": "end",
+   "signpost": "Agora é com você. Então, o que você deve fazer?",
+   "x": false
+  },
+  {
+   "id": "71622",
+   "position": "end",
+   "signpost": "Por que lembrar de uma coisa só se você pode lembrar destas três",
+   "x": false
+  },
+  {
+   "id": "71640",
+   "position": "end",
+   "signpost": "Todo mundo precisa fazer a sua parte. Então, aqui vai o que você pode fazer",
+   "x": false
+  },
+  {
+   "id": "71641",
+   "position": "end",
+   "signpost": "Não fique aí parado! Faça esta próxima coisa!",
+   "x": false
+  },
+  {
+   "id": "71644",
+   "position": "middle",
+   "signpost": "O que vem a seguir é um mito muito comum",
+   "x": false
+  },
+  {
+   "id": "71663",
+   "position": "middle",
+   "signpost": "Este conhecimento tem um preço terrível...",
+   "x": false
+  },
+  {
+   "id": "71665",
+   "position": "middle",
+   "signpost": "Isso não vai me render amigos, mas precisa ser dito...",
+   "x": false
+  },
+  {
+   "id": "71668",
+   "position": "middle",
+   "signpost": "Aqui vai uma analogia útil",
+   "x": false
+  },
+  {
+   "id": "71670",
+   "position": "middle",
+   "signpost": "Mas, por outro lado...",
+   "x": false
+  },
+  {
+   "id": "71671",
+   "position": "middle",
+   "signpost": "Primeiro, vamos olhar para a história",
+   "x": false
+  },
+  {
+   "id": "71685",
+   "position": "end",
+   "signpost": "Acontece que a resposta estava dentro de mim o tempo todo",
+   "x": false
+  },
+  {
+   "id": "71686",
+   "position": "middle",
+   "signpost": "Não quero te assustar, mas...",
+   "x": false
+  },
+  {
+   "id": "71687",
+   "position": "middle",
+   "signpost": "Eu tenho a habilidade necessária para dominar esta situação",
+   "x": false
+  },
+  {
+   "id": "71688",
+   "position": "middle",
+   "signpost": "Eu estraguei tudo, e foi por isso que isto aconteceu",
+   "x": false
+  },
+  {
+   "id": "71689",
+   "position": "end",
+   "signpost": "Foi engraçado ver quem apareceu para me ajudar",
+   "x": false
+  },
+  {
+   "id": "71690",
+   "position": "end",
+   "signpost": "Considerando tudo, esta é a pior parte",
+   "x": false
+  },
+  {
+   "id": "71691",
+   "position": "middle",
+   "signpost": "Como eu ia saber que, o tempo todo, eu estava me apaixonando por...",
+   "x": false
+  },
+  {
+   "id": "71692",
+   "position": "middle",
+   "signpost": "Devemos ter medo?",
+   "x": false
+  },
+  {
+   "id": "71693",
+   "position": "middle",
+   "signpost": "A culpa é minha?",
+   "x": false
+  },
+  {
+   "id": "71694",
+   "position": "end",
+   "signpost": "Confuso? Claro. Aqui vai uma coisa que eu sei",
+   "x": false
+  },
+  {
+   "id": "71695",
+   "position": "middle",
+   "signpost": "Quero te contar uma história...",
+   "x": false
+  },
+  {
+   "id": "71696",
+   "position": "middle",
+   "signpost": "Existe uma conspiração secreta envolvida?",
+   "x": false
+  },
+  {
+   "id": "71697",
+   "position": "end",
+   "signpost": "4 de cada 5 especialistas concordam com o seguinte",
+   "x": false
+  },
+  {
+   "id": "71698",
+   "position": "end",
+   "signpost": "Aqui vai uma verdade ainda mais desconfortável",
+   "x": false
+  },
+  {
+   "id": "71699",
+   "position": "end",
+   "signpost": "A culpa é minha, e eis o porquê",
+   "x": false
+  },
+  {
+   "id": "71700",
+   "position": "middle",
+   "signpost": "Aqui vai uma coisa que não me deixa dormir à noite",
+   "x": false
+  },
+  {
+   "id": "71701",
+   "position": "end",
+   "signpost": "Você vai rir quando eu mostrar o que eu fiz...",
+   "x": false
+  },
+  {
+   "id": "71702",
+   "position": "middle",
+   "signpost": "De jeito nenhum você nega este fato",
+   "x": false
+  },
+  {
+   "id": "71947",
+   "position": "middle",
+   "signpost": "Só existe uma explicação para isto",
+   "x": false
+  },
+  {
+   "id": "71949",
+   "position": "middle",
+   "signpost": "Acontece que eu estava fazendo a pergunta errada. Então perguntei isto...",
+   "x": false
+  },
+  {
+   "id": "71950",
+   "position": "end",
+   "signpost": "Não há nada a fazer... ou há? Há, e é isto...",
+   "x": false
+  },
+  {
+   "id": "71951",
+   "position": "end",
+   "signpost": "Isto é só o começo, e eis o porquê",
+   "x": false
+  },
+  {
+   "id": "71952",
+   "position": "middle",
+   "signpost": "Mas por que eu deveria me importar?",
+   "x": false
+  },
+  {
+   "id": "71956",
+   "position": "end",
+   "signpost": "Resumindo em termos simples...",
+   "x": false
+  },
+  {
+   "id": "71957",
+   "position": "middle",
+   "signpost": "É impossível exagerar a importância disto, e eis o porquê",
+   "x": false
+  },
+  {
+   "id": "71958",
+   "position": "end",
+   "signpost": "Está confuso? Deixa eu explicar de forma simples",
+   "x": false
+  },
+  {
+   "id": "71959",
+   "position": "end",
+   "signpost": "Felizmente, eu tenho a resposta...",
+   "x": false
+  },
+  {
+   "id": "71960",
+   "position": "middle",
+   "signpost": "Como chegamos a este ponto?",
+   "x": false
+  },
+  {
+   "id": "71961",
+   "position": "middle",
+   "signpost": "Mas eu não estava preparado para esta reviravolta chocante",
+   "x": false
+  },
+  {
+   "id": "71962",
+   "position": "end",
+   "signpost": "Aqui vai algo que me faz sentir bem com essa situação",
+   "x": false
+  },
+  {
+   "id": "71963",
+   "position": "end",
+   "signpost": "E assim chegamos ao meu último ponto...",
+   "x": false
+  },
+  {
+   "id": "71964",
+   "position": "end",
+   "signpost": "Não é tão ruim quanto parece, por causa disto",
+   "x": false
+  },
+  {
+   "id": "71965",
+   "position": "end",
+   "signpost": "Antes de ir embora hoje, lembre-se disto",
+   "x": false
+  },
+  {
+   "id": "71994",
+   "position": "middle",
+   "signpost": "Mas o oposto também é verdade...",
+   "x": false
+  },
+  {
+   "id": "71995",
+   "position": "end",
+   "signpost": "Num mundo ideal, poderíamos ter isto",
+   "x": false
+  },
+  {
+   "id": "71996",
+   "position": "middle",
+   "signpost": "Em vez de mostrar os números, quero mostrar isto",
+   "x": false
+  },
+  {
+   "id": "71997",
+   "position": "end",
+   "signpost": "Esta é a minha promessa para você...",
+   "x": false
+  },
+  {
+   "id": "72001",
+   "position": "middle",
+   "signpost": "Até crianças entendem este fato simples...",
+   "x": false
+  },
+  {
+   "id": "72002",
+   "position": "end",
+   "signpost": "Posso resumir isto mostrando isto aqui",
+   "x": false
+  },
+  {
+   "id": "72003",
+   "position": "middle",
+   "signpost": "Pode parecer ridículo, mas eis por que é muito sério",
+   "x": false
+  },
+  {
+   "id": "72005",
+   "position": "end",
+   "signpost": "Grave esta imagem na sua memória...",
+   "x": false
+  },
+  {
+   "id": "72008",
+   "position": "middle",
+   "signpost": "Nada vai te deixar mais bravo do que isto",
+   "x": false
+  },
+  {
+   "id": "72034",
+   "position": "middle",
+   "signpost": "Feche os olhos e imagine o que poderia ser...",
+   "x": false
+  },
+  {
+   "id": "72035",
+   "position": "end",
+   "signpost": "Considerando tudo, é assim que o amanhã poderia ser...",
+   "x": false
+  },
+  {
+   "id": "72036",
+   "position": "middle",
+   "signpost": "Aqui está o que a maioria das pessoas não entende",
+   "x": false
+  },
+  {
+   "id": "72037",
+   "position": "end",
+   "signpost": "O que os dados nos dizem é óbvio...",
+   "x": false
+  },
+  {
+   "id": "72039",
+   "position": "end",
+   "signpost": "Há uma conclusão desconfortável a que precisamos chegar",
+   "x": false
+  },
+  {
+   "id": "72041",
+   "position": "middle",
+   "signpost": "O lugar mais óbvio para começar é aqui...",
+   "x": false
+  },
+  {
+   "id": "72086",
+   "position": "middle",
+   "signpost": "Aqui vai algo em que você provavelmente não pensou",
+   "x": false
+  },
+  {
+   "id": "72087",
+   "position": "end",
+   "signpost": "O que deve ser feito a respeito?",
+   "x": false
+  },
+  {
+   "id": "72088",
+   "position": "middle",
+   "signpost": "Vou fazer este próximo ponto com cuidado...",
+   "x": false
+  },
+  {
+   "id": "72090",
+   "position": "end",
+   "signpost": "Chega, por causa disto",
+   "x": false
+  },
+  {
+   "id": "72091",
+   "position": "middle",
+   "signpost": "Eu me considero responsável pelo que aconteceu depois...",
+   "x": false
+  },
+  {
+   "id": "72092",
+   "position": "middle",
+   "signpost": "Finalmente tive que admitir que o seguinte era verdade...",
+   "x": false
+  },
+  {
+   "id": "72093",
+   "position": "middle",
+   "signpost": "Mas, sinceramente, quem se importa?",
+   "x": false
+  },
+  {
+   "id": "72094",
+   "position": "end",
+   "signpost": "Como é que eu posso fazer disso um assunto sobre mim?",
+   "x": false
+  },
+  {
+   "id": "72279",
+   "position": "middle",
+   "signpost": "Onde isso começou?",
+   "x": false
+  },
+  {
+   "id": "72280",
+   "position": "middle",
+   "signpost": "Agora, vamos considerar o outro lado desta situação...",
+   "x": false
+  },
+  {
+   "id": "72282",
+   "position": "middle",
+   "signpost": "Apertem os cintos para o que aconteceu depois...",
+   "x": false
+  },
+  {
+   "id": "72286",
+   "position": "end",
+   "signpost": "Deixe-me encerrar com isto...",
+   "x": false
+  },
+  {
+   "id": "72287",
+   "position": "end",
+   "signpost": "Vamos dar as mãos e concordar em uma coisa",
+   "x": false
+  },
+  {
+   "id": "72288",
+   "position": "end",
+   "signpost": "Não seja como eu, e aqui está o que vai te ajudar...",
+   "x": false
+  },
+  {
+   "id": "72289",
+   "position": "middle",
+   "signpost": "Faça a si mesmo uma pergunta...",
+   "x": false
+  },
+  {
+   "id": "72292",
+   "position": "end",
+   "signpost": "Só existe um jeito de consertar isso",
+   "x": false
+  },
+  {
+   "id": "72295",
+   "position": "middle",
+   "signpost": "Existe um componente-chave em tudo isso",
+   "x": false
+  },
+  {
+   "id": "72296",
+   "position": "end",
+   "signpost": "Lembre-se de duas coisas: nº 1: eu sou o melhor, e nº 2...",
+   "x": false
+  },
+  {
+   "id": "72297",
+   "position": "middle",
+   "signpost": "Não se preocupe. Estou aqui para ajudar, e este é o meu plano",
+   "x": false
+  },
+  {
+   "id": "72307",
+   "position": "middle",
+   "signpost": "Boas notícias! Existe um jeito melhor!",
+   "x": false
+  },
+  {
+   "id": "72308",
+   "position": "middle",
+   "signpost": "Eu tive que ir muito, muito mais fundo. Então, é para cá que eu fui",
+   "x": false
+  },
+  {
+   "id": "72309",
+   "position": "middle",
+   "signpost": "Opa, opa, opa, vamos voltar um pouquinho...",
+   "x": false
+  },
+  {
+   "id": "72310",
+   "position": "middle",
+   "signpost": "Hora de apontar culpados...",
+   "x": false
+  },
+  {
+   "id": "72311",
+   "position": "middle",
+   "signpost": "Só um idiota de verdade contestaria este fato",
+   "x": false
+  },
+  {
+   "id": "72315",
+   "position": "middle",
+   "signpost": "Vou cantar esta próxima parte...",
+   "x": false
+  },
+  {
+   "id": "72321",
+   "position": "middle",
+   "signpost": "Não diga que eu não avisei, mas...",
+   "x": false
+  },
+  {
+   "id": "72327",
+   "position": "end",
+   "signpost": "A resposta estava na minha frente o tempo todo...",
+   "x": false
+  },
+  {
+   "id": "72340",
+   "position": "middle",
+   "signpost": "Tenha coragem de aceitar esta verdade",
+   "x": false
+  },
+  {
+   "id": "72346",
+   "position": "middle",
+   "signpost": "Lembre-se da parábola vista nesta próxima imagem",
+   "x": false
+  },
+  {
+   "id": "72355",
+   "position": "middle",
+   "signpost": "Eu digo esta próxima coisa a um alto custo pessoal",
+   "x": false
+  },
+  {
+   "id": "72358",
+   "position": "middle",
+   "signpost": "Este fato vai destruir o seu cérebro",
+   "x": false
+  },
+  {
+   "id": "72372",
+   "position": "middle",
+   "signpost": "Prepare-se para ficar com raiva do meu próximo ponto",
+   "x": false
+  },
+  {
+   "id": "72375",
+   "position": "middle",
+   "signpost": "Este próximo fato simples mudou a minha vida...",
+   "x": false
+  },
+  {
+   "id": "72376",
+   "position": "end",
+   "signpost": "Sou um herói? Sou. Deixa eu mostrar por quê",
+   "x": false
+  },
+  {
+   "id": "72377",
+   "position": "middle",
+   "signpost": "Tape os ouvidos se for covarde. Se não, ouça isto...",
+   "x": false
+  },
+  {
+   "id": "72379",
+   "position": "middle",
+   "signpost": "Toda história tem um vilão. Nesta história, é este...",
+   "x": false
+  },
+  {
+   "id": "72385",
+   "position": "middle",
+   "signpost": "Você deve estar se perguntando: por que eu sou o especialista? Eis o porquê...",
+   "x": false
+  },
+  {
+   "id": "72388",
+   "position": "end",
+   "signpost": "Gostaria de deixar um poema para acompanhar esta próxima imagem...",
+   "x": false
+  },
+  {
+   "id": "72392",
+   "position": "end",
+   "signpost": "Esta próxima parte do meu discurso vai mudar a sua vida para sempre...",
+   "x": false
+  },
+  {
+   "id": "72394",
+   "position": "middle",
+   "signpost": "Aqui vai um pedacinho de boa notícia...",
+   "x": false
+  },
+  {
+   "id": "72395",
+   "position": "end",
+   "signpost": "Legalmente eu não posso dizer isto, mas lá vai...",
+   "x": false
+  },
+  {
+   "id": "72396",
+   "position": "middle",
+   "signpost": "Um sábio místico que mora na floresta me deu este conselho...",
+   "x": false
+  },
+  {
+   "id": "72433",
+   "position": "middle",
+   "signpost": "Tenho uma boa e uma má notícia, mas aqui está a má notícia dita com carinho...",
+   "x": false
+  },
+  {
+   "id": "72434",
+   "position": "middle",
+   "signpost": "Há muito, muito tempo, algo incrível aconteceu...",
+   "x": false
+  },
+  {
+   "id": "72435",
+   "position": "middle",
+   "signpost": "Esta próxima imagem vai te dar esperança, e eis o porquê...",
+   "x": false
+  },
+  {
+   "id": "72436",
+   "position": "middle",
+   "signpost": "Peço desculpas por esta próxima imagem, mas você precisa ver a verdade...",
+   "x": false
+  },
+  {
+   "id": "72437",
+   "position": "middle",
+   "signpost": "Gente poderosa não quer que eu te conte o seguinte fato...",
+   "x": false
+  },
+  {
+   "id": "72439",
+   "position": "middle",
+   "signpost": "Vou compartilhar com você uma opinião polêmica...",
+   "x": false
+  },
+  {
+   "id": "72446",
+   "position": "middle",
+   "signpost": "Ainda confuso? Aqui vai um jeito fácil de visualizar...",
+   "x": false
+  },
+  {
+   "id": "72447",
+   "position": "middle",
+   "signpost": "Esta próxima imagem vai te convencer de que eu sei do que estou falando...",
+   "x": false
+  },
+  {
+   "id": "72455",
+   "position": "middle",
+   "signpost": "Para explicar, deixe-me contar uma história interessante...",
+   "x": false
+  },
+  {
+   "id": "72456",
+   "position": "middle",
+   "signpost": "Como o carvalho que nasce de uma pequena semente, aqui vai um fato pequeno, mas importante...",
+   "x": false
+  },
+  {
+   "id": "72457",
+   "position": "end",
+   "signpost": "Preparem-se, vem aí um despejo de informação em 3... 2... 1...",
+   "x": false
+  },
+  {
+   "id": "72458",
+   "position": "middle",
+   "signpost": "Que horas são? Hora de esclarecer alguns mal-entendidos... em ponto",
+   "x": false
+  },
+  {
+   "id": "72460",
+   "position": "middle",
+   "signpost": "Se esta próxima informação não te emociona, você não tem alma",
+   "x": true
+  },
+  {
+   "id": "72475",
+   "position": "middle",
+   "signpost": "Por favor, memorize com atenção tudo o que vou dizer...",
+   "x": false
+  },
+  {
+   "id": "72477",
+   "position": "middle",
+   "signpost": "Contemple esta verdade iluminadora...",
+   "x": false
+  },
+  {
+   "id": "72478",
+   "position": "middle",
+   "signpost": "Por que eu sou qualificado para falar disso? Deixe-me mostrar o meu histórico...",
+   "x": false
+  },
+  {
+   "id": "72481",
+   "position": "middle",
+   "signpost": "Os especialistas estão muito preocupados, e eis o porquê...",
+   "x": false
+  },
+  {
+   "id": "72483",
+   "position": "middle",
+   "signpost": "Quando ouvi esta próxima coisa, eu surtei...",
+   "x": false
+  },
+  {
+   "id": "72492",
+   "position": "end",
+   "signpost": "Eu guardei este segredo por muito tempo...",
+   "x": false
+  },
+  {
+   "id": "72494",
+   "position": "end",
+   "signpost": "Toda a história da humanidade vinha se preparando para esta próxima coisa que vou dizer...",
+   "x": false
+  },
+  {
+   "id": "72497",
+   "position": "middle",
+   "signpost": "Antes de continuarmos, preciso tirar uma coisa do peito...",
+   "x": false
+  },
+  {
+   "id": "72498",
+   "position": "middle",
+   "signpost": "Este é o maior obstáculo a superar...",
+   "x": false
+  },
+  {
+   "id": "72501",
+   "position": "middle",
+   "signpost": "O que os especialistas dizem sobre isso?",
+   "x": false
+  },
+  {
+   "id": "72503",
+   "position": "middle",
+   "signpost": "Permitam-me fazer o advogado do diabo por um instante...",
+   "x": false
+  },
+  {
+   "id": "72704",
+   "position": "middle",
+   "signpost": "Mas é aqui que a coisa esquenta",
+   "x": false
+  },
+  {
+   "id": "72705",
+   "position": "end",
+   "signpost": "Como se isso não bastasse para explodir a sua mente, mastigue esta...",
+   "x": false
+  },
+  {
+   "id": "72707",
+   "position": "end",
+   "signpost": "Finalmente, você está pronto para ser iluminado. Lá vem...",
+   "x": false
+  },
+  {
+   "id": "72708",
+   "position": "middle",
+   "signpost": "Bata cabeça com isso por um momento, depois considere isto...",
+   "x": false
+  },
+  {
+   "id": "72709",
+   "position": "middle",
+   "signpost": "Deixe-me ser bem claro sobre uma coisa...",
+   "x": false
+  },
+  {
+   "id": "72710",
+   "position": "end",
+   "signpost": "Tudo isso aponta para uma verdade essencial",
+   "x": false
+  },
+  {
+   "id": "72711",
+   "position": "end",
+   "signpost": "O que isso significa para os humanos?",
+   "x": false
+  },
+  {
+   "id": "72713",
+   "position": "end",
+   "signpost": "Tudo se resume a isto",
+   "x": false
+  },
+  {
+   "id": "72714",
+   "position": "end",
+   "signpost": "Se você me perguntasse ano passado, eu nunca acreditaria que diria isto, mas...",
+   "x": false
+  },
+  {
+   "id": "72723",
+   "position": "middle",
+   "signpost": "Não tem como dizer este próximo ponto com gentileza, então não vou...",
+   "x": false
+  },
+  {
+   "id": "72724",
+   "position": "middle",
+   "signpost": "Não tenho orgulho demais para admitir que o que fiz em seguida foi errado...",
+   "x": false
+  },
+  {
+   "id": "72727",
+   "position": "end",
+   "signpost": "Para quem podemos ligar para consertar isto?",
+   "x": false
+  },
+  {
+   "id": "72730",
+   "position": "middle",
+   "signpost": "Este próximo ponto é um pouco de partir o coração...",
+   "x": false
+  },
+  {
+   "id": "72731",
+   "position": "end",
+   "signpost": "Se você realmente se importa comigo, vai fazer o que eu mandar. Primeiro...",
+   "x": false
+  },
+  {
+   "id": "72732",
+   "position": "end",
+   "signpost": "Só existe uma coisa que podemos fazer para preservar o nosso futuro, e é...",
+   "x": false
+  },
+  {
+   "id": "72733",
+   "position": "end",
+   "signpost": "Agora convoco todos a usar o maior recurso da humanidade...",
+   "x": false
+  },
+  {
+   "id": "72734",
+   "position": "middle",
+   "signpost": "Por que eu pareço tão furioso? Eu te conto por quê!",
+   "x": false
+  },
+  {
+   "id": "72736",
+   "position": "end",
+   "signpost": "Tudo o que peço é fé cega em mim e na minha visão, que é a seguinte...",
+   "x": false
+  },
+  {
+   "id": "72737",
+   "position": "middle",
+   "signpost": "Tente não focar nos aspectos negativos. Em vez disso, foque nos SUPERnegativos, como...",
+   "x": false
+  },
+  {
+   "id": "72738",
+   "position": "middle",
+   "signpost": "Deixe-me contar uma história vagamente relacionada a este assunto...",
+   "x": false
+  },
+  {
+   "id": "72739",
+   "position": "middle",
+   "signpost": "Você pode estar se perguntando: “Eu sou o problema?” Sim, e eis o porquê...",
+   "x": false
+  },
+  {
+   "id": "72839",
+   "position": "middle",
+   "signpost": "Aqui está um mantra que eu repito para mim todas as manhãs",
+   "x": false
+  },
+  {
+   "id": "72841",
+   "position": "middle",
+   "signpost": "Esta próxima imagem me lembra um velho ditado...",
+   "x": false
+  },
+  {
+   "id": "72842",
+   "position": "middle",
+   "signpost": "Isto vai te arrancar as meias...",
+   "x": false
+  },
+  {
+   "id": "72843",
+   "position": "middle",
+   "signpost": "Quando você ouvir esta próxima parte, peço desculpas desde já por fazer você chorar...",
+   "x": false
+  },
+  {
+   "id": "72844",
+   "position": "middle",
+   "signpost": "Aqui vai algo que parece ruim, mas na verdade é muito bom...",
+   "x": false
+  },
+  {
+   "id": "72845",
+   "position": "middle",
+   "signpost": "Existe um grande problema que todo mundo ignora...",
+   "x": false
+  },
+  {
+   "id": "72846",
+   "position": "middle",
+   "signpost": "Quer provas? Aqui estão",
+   "x": false
+  },
+  {
+   "id": "72847",
+   "position": "middle",
+   "signpost": "Tenho um recado para todos os meus haters...",
+   "x": false
+  },
+  {
+   "id": "72936",
+   "position": "middle",
+   "signpost": "Se tiver alguma criança na plateia, tape os ouvidos, porque...",
+   "x": true
+  },
+  {
+   "id": "72937",
+   "position": "middle",
+   "signpost": "Em nome da justiça, vamos falar do argumento contrário e por que ele é idiota",
+   "x": false
+  },
+  {
+   "id": "72939",
+   "position": "end",
+   "signpost": "Não sobrou muito a dizer, então vou gritar o meu próximo ponto",
+   "x": false
+  },
+  {
+   "id": "72940",
+   "position": "middle",
+   "signpost": "Compartilho esta próxima coisa porque considero todos aqui, menos um de vocês, meus amigos",
+   "x": false
+  },
+  {
+   "id": "72941",
+   "position": "end",
+   "signpost": "Tenho poucos segundos, então deixe-me dizer isto...",
+   "x": false
+  },
+  {
+   "id": "72942",
+   "position": "middle",
+   "signpost": "Você provavelmente tem muitas perguntas, e eu não vou responder nenhuma. Em vez disso, considere isto...",
+   "x": false
+  },
+  {
+   "id": "72943",
+   "position": "end",
+   "signpost": "Sou uma pessoa melhor agora? Sou, e eis o porquê...",
+   "x": false
+  },
+  {
+   "id": "72944",
+   "position": "middle",
+   "signpost": "Como belo gênio que sou, é meu dever falar sobre este assunto importante",
+   "x": false
+  },
+  {
+   "id": "72945",
+   "position": "end",
+   "signpost": "Eu precisava que você me entendesse, e agora preciso que você me tema",
+   "x": false
+  },
+  {
+   "id": "72947",
+   "position": "end",
+   "signpost": "Você pode estar perguntando: “O que eu posso fazer?” Primeiro, pare de gritar. Segundo...",
+   "x": false
+  },
+  {
+   "id": "72948",
+   "position": "end",
+   "signpost": "Obrigado pelo seu tempo, e obrigado por isto...",
+   "x": false
+  },
+  {
+   "id": "72998",
+   "position": "middle",
+   "signpost": "Abra a boca, porque aqui vai outra mordida saborosa de informação...",
+   "x": false
+  },
+  {
+   "id": "72999",
+   "position": "middle",
+   "signpost": "Antes de pensar em me desafiar, preste atenção neste aviso...",
+   "x": false
+  },
+  {
+   "id": "73000",
+   "position": "middle",
+   "signpost": "Eis por que eu sou o Steve Jobs de saber do que estou falando, vezes 100...",
+   "x": false
+  },
+  {
+   "id": "73001",
+   "position": "end",
+   "signpost": "Espero que você tenha aprendido algo hoje, e se não aprendeu, eis o que eu sugiro...",
+   "x": false
+  },
+  {
+   "id": "73003",
+   "position": "end",
+   "signpost": "Pegue papel e caneta e anote isto...",
+   "x": false
+  },
+  {
+   "id": "73004",
+   "position": "middle",
+   "signpost": "Passei anos falando deste próximo ponto no meu blog...",
+   "x": false
+  },
+  {
+   "id": "73006",
+   "position": "middle",
+   "signpost": "Quando eu disse esta próxima coisa na biblioteca da minha cidade, me baniram para sempre...",
+   "x": false
+  },
+  {
+   "id": "73009",
+   "position": "middle",
+   "signpost": "Não, você não está alucinando. O que você vai ver é real...",
+   "x": false
+  },
+  {
+   "id": "73010",
+   "position": "middle",
+   "signpost": "Segurem os aplausos, porque vou dar a melhor notícia de todas...",
+   "x": false
+  },
+  {
+   "id": "73011",
+   "position": "middle",
+   "signpost": "A frase que vou dizer podem ser as cinco palavras mais importantes já ditas na história humana...",
+   "x": false
+  },
+  {
+   "id": "73457",
+   "position": "middle",
+   "signpost": "Ninguém pode me parar! Ninguém, exceto talvez...",
+   "x": false
+  },
+  {
+   "id": "73458",
+   "position": "middle",
+   "signpost": "Algo está cheirando mal, e eu vou te dizer o que é...",
+   "x": false
+  },
+  {
+   "id": "73459",
+   "position": "middle",
+   "signpost": "Existem muitas perguntas a considerar, mas vou responder só a que eu gosto",
+   "x": false
+  },
+  {
+   "id": "73462",
+   "position": "end",
+   "signpost": "De quem é a culpa? Da sua mãe. Desculpe, estou sendo grosseiro. Talvez seja...",
+   "x": true
+  },
+  {
+   "id": "73969",
+   "position": "middle",
+   "signpost": "Isto me lembra outro ponto, só um pouco relacionado...",
+   "x": false
+  },
+  {
+   "id": "73971",
+   "position": "middle",
+   "signpost": "Pensei nesta próxima coisa de cueca...",
+   "x": true
+  },
+  {
+   "id": "73972",
+   "position": "middle",
+   "signpost": "Preparem-se, porque este próximo slide vai chatear vocês...",
+   "x": false
+  },
+  {
+   "id": "73973",
+   "position": "middle",
+   "signpost": "Sendo direto, este próximo ponto é uma porcaria",
+   "x": false
+  },
+  {
+   "id": "73974",
+   "position": "middle",
+   "signpost": "Aqui vai uma curiosidade saborosa...",
+   "x": false
+  },
+  {
+   "id": "73975",
+   "position": "middle",
+   "signpost": "Sinto muito por ter que trazer esta notícia...",
+   "x": false
+  },
+  {
+   "id": "73977",
+   "position": "end",
+   "signpost": "Peguem as pranchetas de nota, porque estou prestes a cravar a aterrissagem",
+   "x": false
+  },
+  {
+   "id": "73979",
+   "position": "end",
+   "signpost": "Sou só um palestrante, em pé diante de uma plateia, fazendo uma única pergunta...",
+   "x": false
+  },
+  {
+   "id": "73980",
+   "position": "middle",
+   "signpost": "Deixando de lado os “fatos”, o que nós “realmente” sabemos?",
+   "x": false
+  }
+ ]
+}

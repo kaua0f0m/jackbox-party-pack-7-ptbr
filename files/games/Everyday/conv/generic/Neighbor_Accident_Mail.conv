@@ -1,0 +1,17 @@
+MAIN(Neighbor): Oi, vizinho, acho que peguei a sua correspondência por engano. Aqui está.
+-THANKS-> Obrigado, bom amigo
+-KEEPIT-> Pode ficar
+-THIEF-> Ladrão!
+-REWARD-> Aqui está a sua recompensa!
+
+THANKS(Neighbor): Sem problema, amigão!
+-SUCCESS-> Gente boa é gente boa
+
+KEEPIT(Neighbor): Valeu! Tem cupons aqui!
+-SUCCESS-> Fui simpático, mas perdi ótimas promoções
+
+THIEF(Neighbor): Como pôde! Vou guardar este panfleto para secar as minhas lágrimas!
+-SUCCESS-> Foi totalmente desnecessário
+
+REWARD(Neighbor): Aqui está a sua recompensa!
+-SUCCESS-> O vizinho precisava mesmo daqueles R$ 2 em moedas

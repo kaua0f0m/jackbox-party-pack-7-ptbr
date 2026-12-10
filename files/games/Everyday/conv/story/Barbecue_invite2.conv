@@ -1,0 +1,17 @@
+MAIN(Butcher): Imagino que você não tenha lugar para mais um.
+-COURSE-> Claro!
+-FAMILY-> É só família.
+-CHAIRS-> Estamos sem cadeiras.
+-NOT-> Sim, mas você não.
+
+COURSE(Butcher): Ótimo! Vou levar as crianças.
+-SUCCESS-> O quintal está lotando...
+
+FAMILY(Butcher): Entendo.
+-SUCCESS-> Esquece, você pode vir!
+
+CHAIRS(Butcher): Posso sentar no chão.
+-SUCCESS-> Tá bom, você pode vir!
+
+NOT(Butcher): Posso só mandar os meus filhos?
+-SUCCESS->...beleza.

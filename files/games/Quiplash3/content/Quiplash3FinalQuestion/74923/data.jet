@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "O seu plano de três passos para criar um monstro estilo Frankenstein",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "dar um choque nele com um raio|dar um paletó a ele|e parafusos no pescoço?|achar um cara grandão|trazer ele de volta à vida|torcer para virar amigo dele",
+   "n": "SafetyQuips"
+  }
+ ]
+}

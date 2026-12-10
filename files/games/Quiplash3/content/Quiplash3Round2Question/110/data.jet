@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Se um candidato fizesse isso, ele ganharia o meu voto na hora",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "Chocolate grátis para todo mundo|Falou a verdade, né??|Usou uma bandana do Naruto",
+   "n": "SafetyQuips"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Uma coisa muito mais difícil de fazer se você está com diarreia",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "dizer “eu não estou com diarreia”|ficar com prisão de ventre|agachamentos profundos de potência",
+   "n": "SafetyQuips"
+  }
+ ]
+}

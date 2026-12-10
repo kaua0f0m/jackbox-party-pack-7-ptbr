@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Cachorros são tão ingênuos que acreditam que <BLANK>",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "Beanie Babies vão se valorizar|a maioria das propagandas|não tem nada dentro do petisco de esconder remédio",
+   "n": "SafetyQuips"
+  }
+ ]
+}

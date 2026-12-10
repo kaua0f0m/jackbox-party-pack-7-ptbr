@@ -1,0 +1,29 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "thing-noun-complex",
+   "n": "Name"
+  },
+  {
+   "t": "B",
+   "v": "false",
+   "n": "Optional"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Amount"
+  },
+  {
+   "t": "S",
+   "v": "2",
+   "n": "MaxChoices"
+  },
+  {
+   "t": "S",
+   "v": "branco",
+   "n": "Placeholder"
+  }
+ ]
+}

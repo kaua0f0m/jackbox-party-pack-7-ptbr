@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "chá de bolinhas",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "thing",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "edible",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "medium",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "cha de bolinhas|bubble tea|boba|boba tea|pearl tea|bubble milk tea|pearl milk tea|tapioca ball tea|tapioca tea|boba smoothie",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

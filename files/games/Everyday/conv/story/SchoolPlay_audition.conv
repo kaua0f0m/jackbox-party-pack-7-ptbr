@@ -1,0 +1,18 @@
+MAIN(Audition): Pode começar o seu texto de audição...
+-HARK-> “Atenção! Um dinossauro...”
+-OUCH-> “Ai! Estou morrendo...”
+-YOWZA-> “Nossa! A Rainha...”
+-LINE-> “...Fala?” 
+
+
+HARK(Audition): Muito assustador! Você ficou com o papel!
+-SUCCESS-> Eu consegui mesmo ver aquele dinossauro.
+
+OUCH(Audition): Muito triste! Você ficou com o papel!
+-SUCCESS-> *Fazer uma grande reverência*
+
+YOWZA(Audition): Sátira muito inteligente! Você ficou com o papel!
+-SUCCESS-> Eu acertei bem no “Nossa”
+
+LINE(Audition): ...Você vai fazer uma pedra que não fala.
+-SUCCESS-> Por que não podem usar uma pedra cenográfica?

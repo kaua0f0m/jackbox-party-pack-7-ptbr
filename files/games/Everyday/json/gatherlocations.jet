@@ -1,0 +1,2554 @@
+{
+ "payload": [
+  {
+   "id": "KITCHEN",
+   "name": "A Cozinha",
+   "containers": [
+    {
+     "id": "SPICE_RACK",
+     "name": "Porta-Temperos",
+     "bgColor": "FFFFFF",
+     "textColor": "000000",
+     "contents": [
+      {
+       "id": "SALT",
+       "name": "Sal",
+       "bgColor": "f3f3f3",
+       "textColor": "000000"
+      },
+      {
+       "id": "GREEN_PEPPER",
+       "name": "Pimentão Verde",
+       "bgColor": "0e5328",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "CAYENNE_PEPPER",
+       "name": "Pimenta Ardida",
+       "bgColor": "f7372e",
+       "textColor": "000000"
+      },
+      {
+       "id": "CINNAMON",
+       "name": "Canela",
+       "bgColor": "54170f",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "PARSLEY",
+       "name": "Salsinha",
+       "bgColor": "0e5328",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "TARRAGON",
+       "name": "Estragão",
+       "bgColor": "698d2f",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "THYME",
+       "name": "Tomilho",
+       "bgColor": "334a0f",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "BASIL",
+       "name": "Manjericão",
+       "bgColor": "045200",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "RED_PEPPER_FLAKES",
+       "name": "Pimenta em Flocos",
+       "bgColor": "6b0b0b",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "ROSEMARY",
+       "name": "Alecrim",
+       "bgColor": "28420e",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "SOY_SAUCE",
+       "name": "Molho de Soja",
+       "bgColor": "f7372e",
+       "textColor": "000000"
+      },
+      {
+       "id": "BLACK_PEPPER",
+       "name": "Pimenta-do-Reino",
+       "bgColor": "222222",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "PAPRIKA",
+       "name": "Páprica",
+       "bgColor": "c33711",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "PITCH",
+       "name": "Piche em Pó",
+       "bgColor": "222222",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "GARAM_MASALA",
+       "name": "Garam Masala",
+       "bgColor": "e87c42",
+       "textColor": "000000"
+      },
+      {
+       "id": "NUTMEG",
+       "name": "Noz-Moscada",
+       "bgColor": "ca7129",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "CORIANDER",
+       "name": "Coentro",
+       "bgColor": "c33711",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "GINGER",
+       "name": "Gengibre",
+       "bgColor": "698d2f",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "TURMERIC",
+       "name": "Cúrcuma",
+       "bgColor": "ef6512",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "OREGANO",
+       "name": "Orégano",
+       "bgColor": "29450e",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "NATTO",
+       "name": "Pó de Nattomoto",
+       "bgColor": "9c5c29",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "CUMIN",
+       "name": "Cominho",
+       "bgColor": "843d1a",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "ALLSPICE",
+       "name": "Pimenta-da-Jamaica",
+       "bgColor": "36200a",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "CURRY_POWDER",
+       "name": "Curry em Pó",
+       "bgColor": "f7372e",
+       "textColor": "000000"
+      },
+      {
+       "id": "AJWAIN_SEED",
+       "name": "Semente de Ajwain",
+       "bgColor": "36200a",
+       "textColor": "ffffff"
+      }
+     ]
+    },
+    {
+     "id": "PANTRY",
+     "name": "A Despensa",
+     "bgColor": "FFFFFF",
+     "textColor": "000000",
+     "contents": [
+      {
+       "id": "SPAM",
+       "name": "Spam",
+       "bgColor": "142a86",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "ONION",
+       "name": "Cebola",
+       "bgColor": "e5e0c7",
+       "textColor": "000000"
+      },
+      {
+       "id": "BELL_PEPPER",
+       "name": "Pimentão",
+       "bgColor": "ce2614",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "CANNED_PEACHES",
+       "name": "Pêssegos em Calda",
+       "bgColor": "e87c42",
+       "textColor": "000000"
+      },
+      {
+       "id": "OATMEAL",
+       "name": "Aveia",
+       "bgColor": "d4d4af",
+       "textColor": "000000"
+      },
+      {
+       "id": "FLOUR",
+       "name": "Farinha",
+       "bgColor": "ededdb",
+       "textColor": "000000"
+      },
+      {
+       "id": "BROWN_SUGAR",
+       "name": "Açúcar Mascavo",
+       "bgColor": "532c1d",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "VANILLA",
+       "name": "Baunilha",
+       "bgColor": "fef7bb",
+       "textColor": "000000"
+      },
+      {
+       "id": "CANNED_TUNA",
+       "name": "Atum em Lata",
+       "bgColor": "d1c988",
+       "textColor": "000000"
+      },
+      {
+       "id": "CRACKERS",
+       "name": "Biscoitos Salgados",
+       "bgColor": "f3f7d8",
+       "textColor": "000000"
+      },
+      {
+       "id": "BREAD",
+       "name": "Pão",
+       "bgColor": "d1c17f",
+       "textColor": "000000"
+      },
+      {
+       "id": "PEANUT_BUTTER",
+       "name": "Pasta de Amendoim",
+       "bgColor": "9c5c29",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "SUGAR",
+       "name": "Açúcar",
+       "bgColor": "effdff",
+       "textColor": "000000"
+      },
+      {
+       "id": "SYRUP",
+       "name": "Calda",
+       "bgColor": "843d1a",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "BREAD_CRUMBS",
+       "name": "Farinha de Rosca",
+       "bgColor": "8d3901",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "VEGETABLE_OIL",
+       "name": "Óleo Vegetal",
+       "bgColor": "fcf796",
+       "textColor": "000000"
+      },
+      {
+       "id": "CANNED_SOUP",
+       "name": "Sopa em Lata",
+       "bgColor": "9f0101",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "GARLIC",
+       "name": "Alho",
+       "bgColor": "f7f6e1",
+       "textColor": "000000"
+      },
+      {
+       "id": "RICE",
+       "name": "Arroz",
+       "bgColor": "FFFFFF",
+       "textColor": "000000"
+      },
+      {
+       "id": "CARROTS",
+       "name": "Cenouras",
+       "bgColor": "de6207",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "NOODLES",
+       "name": "Macarrão",
+       "bgColor": "f7f6e1",
+       "textColor": "000000"
+      },
+      {
+       "id": "MACARONI",
+       "name": "Macarrão Cotovelo",
+       "bgColor": "F3D342",
+       "textColor": "000000"
+      },
+      {
+       "id": "SQUASH",
+       "name": "Abóbora",
+       "bgColor": "e87c42",
+       "textColor": "000000"
+      },
+      {
+       "id": "JAR_TAR",
+       "name": "Pote de Alcatrão",
+       "bgColor": "222222",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "SWEET_POTATOES",
+       "name": "Batatas-Doces",
+       "bgColor": "e87c42",
+       "textColor": "000000"
+      },
+      {
+       "id": "SOY_BEANS",
+       "name": "Grãos de Soja",
+       "bgColor": "d8c1ba",
+       "textColor": "000000"
+      },
+      {
+       "id": "ZUCCHINI",
+       "name": "Abobrinha",
+       "bgColor": "689E24",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "BOWTIE_PASTA",
+       "name": "Macarrão Gravatinha",
+       "bgColor": "F3D342",
+       "textColor": "000000"
+      },
+      {
+       "id": "SEAWEED",
+       "name": "Nori",
+       "bgColor": "1f872b",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "VINEGAR",
+       "name": "Vinagre",
+       "bgColor": "ffffff",
+       "textColor": "000000"
+      },
+      {
+       "id": "LENTILS",
+       "name": "Lentilhas",
+       "bgColor": "9f0101",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "TOMATOES",
+       "name": "Tomates",
+       "bgColor": "e23311",
+       "textColor": "000000"
+      },
+      {
+       "id": "PLANTAINS",
+       "name": "Bananas-da-Terra",
+       "bgColor": "dcb61c",
+       "textColor": "000000"
+      },
+      {
+       "id": "GARBANZO",
+       "name": "Grão-de-Bico",
+       "bgColor": "eb8282",
+       "textColor": "000000"
+      },
+      {
+       "id": "BULGUR",
+       "name": "Trigo Bulgur",
+       "bgColor": "d4d4af",
+       "textColor": "000000"
+      },
+      {
+       "id": "BROTH",
+       "name": "Caldo",
+       "bgColor": "774c2f",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "POTATOES",
+       "name": "Batatas",
+       "bgColor": "51290f",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "OLIVE_OIL",
+       "name": "Azeite",
+       "bgColor": "b4ce6e",
+       "textColor": "000000"
+      },
+      {
+       "id": "HONEY",
+       "name": "Mel",
+       "bgColor": "dcb61c",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "SALT_VINEGAR_ALMONDS",
+       "name": "Amêndoas com Sal e Vinagre",
+       "bgColor": "142a86",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "SULFUR",
+       "name": "Melado de Enxofre",
+       "bgColor": "f7372e",
+       "textColor": "000000"
+      },
+      {
+       "id": "MARSHMALLOW_FLUFF",
+       "name": "Creme de Marshmallow",
+       "bgColor": "d7e6f1",
+       "textColor": "000000"
+      },
+      {
+       "id": "SESAME_OIL",
+       "name": "Óleo de Gergelim",
+       "bgColor": "ffffff",
+       "textColor": "000000"
+      },
+      {
+       "id": "POTATO_CHIPS",
+       "name": "Batata Chips",
+       "bgColor": "e6dd8d",
+       "textColor": "000000"
+      },
+      {
+       "id": "BRIMSTONE",
+       "name": "Enxofre Ardente",
+       "bgColor": "9f0101",
+       "textColor": "FFFFFF"
+      },
+      {
+       "id": "BANANAS",
+       "name": "Bananas",
+       "bgColor": "dcb61c",
+       "textColor": "000000"
+      },
+      {
+       "id": "COCKTAIL_NUTS",
+       "name": "Mix de Castanhas",
+       "bgColor": "8c561c",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "COOKIES",
+       "name": "Biscoitos",
+       "bgColor": "8d3901",
+       "textColor": "ffffff"
+      }
+     ]
+    },
+    {
+     "id": "REFRIGERATOR",
+     "name": "A Geladeira",
+     "bgColor": "FFFFFF",
+     "textColor": "000000",
+     "contents": [
+      {
+       "id": "EGGS",
+       "name": "Ovos",
+       "bgColor": "f3f7d8",
+       "textColor": "000000"
+      },
+      {
+       "id": "MILK",
+       "name": "Leite",
+       "bgColor": "ffffff",
+       "textColor": "000000"
+      },
+      {
+       "id": "HAM",
+       "name": "Presunto",
+       "bgColor": "eb8282",
+       "textColor": "000000"
+      },
+      {
+       "id": "MAYONNAISE",
+       "name": "Maionese",
+       "bgColor": "f5f1dd",
+       "textColor": "000000"
+      },
+      {
+       "id": "BUTTER",
+       "name": "Manteiga",
+       "bgColor": "ede38e",
+       "textColor": "000000"
+      },
+      {
+       "id": "KIMCHI",
+       "name": "Kimchi",
+       "bgColor": "ea9233",
+       "textColor": "000000"
+      },
+      {
+       "id": "HEAVY_CREAM",
+       "name": "Creme de Leite",
+       "bgColor": "ebebeb",
+       "textColor": "000000"
+      },
+      {
+       "id": "PARMESAN",
+       "name": "Parmesão",
+       "bgColor": "f7eec7",
+       "textColor": "000000"
+      },
+      {
+       "id": "MUSTARD",
+       "name": "Mostarda",
+       "bgColor": "ab9c20",
+       "textColor": "000000"
+      },
+      {
+       "id": "LETTUCE",
+       "name": "Alface",
+       "bgColor": "83da7c",
+       "textColor": "000000"
+      },
+      {
+       "id": "CHICKEN_BREAST",
+       "name": "Peito de Frango",
+       "bgColor": "d8c1ba",
+       "textColor": "000000"
+      },
+      {
+       "id": "CHUCK_ROAST",
+       "name": "Acém",
+       "bgColor": "883b2e",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "RAT_LIVER",
+       "name": "Fígado de Rato",
+       "bgColor": "9f0101",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "ORANGE_JUICE",
+       "name": "Suco de Laranja",
+       "bgColor": "db7c20",
+       "textColor": "000000"
+      },
+      {
+       "id": "LEFTOVER_CASSEROLE",
+       "name": "Sobras de Caçarola",
+       "bgColor": "bba146",
+       "textColor": "000000"
+      },
+      {
+       "id": "KETCHUP",
+       "name": "Ketchup",
+       "bgColor": "9f0101",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "CHEDDAR_CHEESE",
+       "name": "Queijo Cheddar",
+       "bgColor": "ea9233",
+       "textColor": "000000"
+      },
+      {
+       "id": "GROUND_PORK",
+       "name": "Carne de Porco Moída",
+       "bgColor": "eb8282",
+       "textColor": "000000"
+      },
+      {
+       "id": "GROUND_BEEF",
+       "name": "Carne Moída",
+       "bgColor": "9f0101",
+       "textColor": "FFFFFF"
+      },
+      {
+       "id": "HALF_AND_HALF",
+       "name": "Leite com Creme",
+       "bgColor": "effdff",
+       "textColor": "000000"
+      },
+      {
+       "id": "BURNT_HAM",
+       "name": "Presunto Queimado",
+       "bgColor": "301103",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "PINEAPPLE_JUICE",
+       "name": "Suco de Abacaxi",
+       "bgColor": "f7eec7",
+       "textColor": "000000"
+      },
+      {
+       "id": "LIMES",
+       "name": "Limões",
+       "bgColor": "498f33",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "SODA",
+       "name": "Refrigerante",
+       "bgColor": "311206",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "COOL_WHIP",
+       "name": "Chantilly",
+       "bgColor": "e5eaf1",
+       "textColor": "000000"
+      },
+      {
+       "id": "SOUR_CREAM",
+       "name": "Creme Azedo",
+       "bgColor": "ebebeb",
+       "textColor": "000000"
+      },
+      {
+       "id": "CELERY",
+       "name": "Aipo",
+       "bgColor": "389846",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "PIE",
+       "name": "Torta",
+       "bgColor": "e0a96e",
+       "textColor": "000000"
+      },
+      {
+       "id": "LEMON_JUICE",
+       "name": "Suco de Limão",
+       "bgColor": "f0eb5e",
+       "textColor": "000000"
+      },
+      {
+       "id": "CHIVES",
+       "name": "Cebolinha",
+       "bgColor": "1f872b",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "STRING_CHEESE",
+       "name": "Queijo Palito",
+       "bgColor": "ededdb",
+       "textColor": "000000"
+      }
+     ]
+    },
+    {
+     "id": "FREEZER",
+     "name": "O Freezer",
+     "bgColor": "FFFFFF",
+     "textColor": "000000",
+     "contents": [
+      {
+       "id": "ICE",
+       "name": "Gelo",
+       "bgColor": "ffffff",
+       "textColor": "000000"
+      },
+      {
+       "id": "FISH",
+       "name": "Peixe",
+       "bgColor": "f1cd99",
+       "textColor": "000000"
+      },
+      {
+       "id": "FROZEN_PEAS",
+       "name": "Ervilhas Congeladas",
+       "bgColor": "389846",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "FROZEN_STRAWBERRIES",
+       "name": "Morangos Congelados",
+       "bgColor": "e22d4b",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "TV_DINNER",
+       "name": "Prato Congelado",
+       "bgColor": "502514",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "POPSICLES",
+       "name": "Picolés",
+       "bgColor": "f72e4a",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "SPIDER_TEETH",
+       "name": "Dentes de Aranha Gelados",
+       "bgColor": "83da7c",
+       "textColor": "000000"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "FLOWER_SHOP",
+   "name": "A Floricultura",
+   "containers": [
+    {
+     "id": "FLOWERS",
+     "name": "Flores",
+     "bgColor": "FFFFFF",
+     "textColor": "000000",
+     "contents": [
+      {
+       "id": "RED_ROSES",
+       "name": "Rosas Vermelhas",
+       "bgColor": "9f0101",
+       "textColor": "FFFFFF"
+      },
+      {
+       "id": "TULIPS",
+       "name": "Tulipas",
+       "bgColor": "F1F1F1",
+       "textColor": "000000"
+      },
+      {
+       "id": "CARNATIONS",
+       "name": "Cravos",
+       "bgColor": "EC8589",
+       "textColor": "000000"
+      },
+      {
+       "id": "SNAPDRAGONS",
+       "name": "Bocas-de-Leão",
+       "bgColor": "DF494C",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "CHRYSANTHEMUM",
+       "name": "Crisântemo",
+       "bgColor": "AB4081",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "DAFFODIL",
+       "name": "Narciso",
+       "bgColor": "DEA706",
+       "textColor": "000000"
+      },
+      {
+       "id": "LILIES",
+       "name": "Lírios",
+       "bgColor": "F9D1D6",
+       "textColor": "000000"
+      },
+      {
+       "id": "DAHLIAS",
+       "name": "Dálias",
+       "bgColor": "7C0125",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "PEONIES",
+       "name": "Peônias",
+       "bgColor": "F9608A",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "SWEETHEART_ROSES",
+       "name": "Rosas Miniatura",
+       "bgColor": "D15163",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "SUNFLOWERS",
+       "name": "Girassóis",
+       "bgColor": "F5D802",
+       "textColor": "000000"
+      },
+      {
+       "id": "IRISES",
+       "name": "Íris",
+       "bgColor": "9A77E7",
+       "textColor": "000000"
+      },
+      {
+       "id": "GLADIOLUS",
+       "name": "Gladíolo",
+       "bgColor": "FF5126",
+       "textColor": "000000"
+      },
+      {
+       "id": "DAISES",
+       "name": "Margaridas",
+       "bgColor": "FAFAFA",
+       "textColor": "E58712"
+      },
+      {
+       "id": "LAVENDER",
+       "name": "Lavanda",
+       "bgColor": "9A64C0",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "HYDRANGEAS",
+       "name": "Hortênsias",
+       "bgColor": "83AFD0",
+       "textColor": "000000"
+      }
+     ]
+    },
+    {
+     "id": "GREENERY",
+     "name": "Folhagens",
+     "bgColor": "FFFFFF",
+     "textColor": "000000",
+     "contents": [
+      {
+       "id": "IVY",
+       "name": "Hera",
+       "bgColor": "344637",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "EUCALYTPUS",
+       "name": "Eucalipto",
+       "bgColor": "3F7162",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "BOXWOOD",
+       "name": "Buxo",
+       "bgColor": "9FB63D",
+       "textColor": "000000"
+      },
+      {
+       "id": "FERN",
+       "name": "Samambaia",
+       "bgColor": "8DBF50",
+       "textColor": "000000"
+      },
+      {
+       "id": "DUSTY_MILLER",
+       "name": "Cinerária",
+       "bgColor": "D2D3D7",
+       "textColor": "000000"
+      },
+      {
+       "id": "LEATHER_LEAF",
+       "name": "Samambaia-Couro",
+       "bgColor": "7BB46D",
+       "textColor": "000000"
+      },
+      {
+       "id": "MONSTERA",
+       "name": "Costela-de-Adão",
+       "bgColor": "384506",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "BABYS_BREATH",
+       "name": "Mosquitinho",
+       "bgColor": "FDFEFA",
+       "textColor": "000000"
+      },
+      {
+       "id": "GRASS",
+       "name": "Capins",
+       "bgColor": "709433",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "BELLS_OF_IRELAND",
+       "name": "Sinos-da-Irlanda",
+       "bgColor": "5A9003",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "BANANA_LEAF",
+       "name": "Folha de Bananeira",
+       "bgColor": "4B8D26",
+       "textColor": "ffffff"
+      }
+     ]
+    },
+    {
+     "id": "VASES",
+     "name": "Vasos",
+     "bgColor": "FFFFFF",
+     "textColor": "000000",
+     "contents": [
+      {
+       "id": "CERAMIC",
+       "name": "Cerâmica",
+       "bgColor": "E8E7E3",
+       "textColor": "000000"
+      },
+      {
+       "id": "MASON_JAR",
+       "name": "Pote de Vidro",
+       "bgColor": "D0D6E0",
+       "textColor": "000000"
+      },
+      {
+       "id": "TERRECOTTA",
+       "name": "Terracota",
+       "bgColor": "9C4C3C",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "CRYSTAL",
+       "name": "Cristal",
+       "bgColor": "F7F7F5",
+       "textColor": "000000"
+      },
+      {
+       "id": "METAL_BUCKET",
+       "name": "Balde de Metal",
+       "bgColor": "ABB5B4",
+       "textColor": "000000"
+      },
+      {
+       "id": "GRANDMAS_OLD_VASE",
+       "name": "O Vaso Antigo da Vovó",
+       "bgColor": "D8CFC5",
+       "textColor": "000000"
+      },
+      {
+       "id": "A_POT",
+       "name": "Um Pote",
+       "bgColor": "DBA07C",
+       "textColor": "000000"
+      },
+      {
+       "id": "MILK_BOTTLE",
+       "name": "Garrafa de Leite",
+       "bgColor": "E1E1E1",
+       "textColor": "000000"
+      },
+      {
+       "id": "SQUARE",
+       "name": "Quadrado",
+       "bgColor": "7B947F",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "TWISTY",
+       "name": "Torcido",
+       "bgColor": "474C71",
+       "textColor": "ffffff"
+      }
+     ]
+    },
+    {
+     "id": "RIBBON",
+     "name": "Fita",
+     "bgColor": "FFFFFF",
+     "textColor": "000000",
+     "contents": [
+      {
+       "id": "SATIN",
+       "name": "Cetim",
+       "bgColor": "E3AC1D",
+       "textColor": "000000"
+      },
+      {
+       "id": "GROSGRAIN",
+       "name": "Gorgurão",
+       "bgColor": "6E7FBD",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "RICKRACK",
+       "name": "Galão Zigue-Zague",
+       "bgColor": "ECC2D7",
+       "textColor": "000000"
+      },
+      {
+       "id": "VELVET",
+       "name": "Veludo",
+       "bgColor": "B84B6A",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "RAFFIA",
+       "name": "Ráfia",
+       "bgColor": "DABE9E",
+       "textColor": "000000"
+      },
+      {
+       "id": "TWILL",
+       "name": "Sarja",
+       "bgColor": "6E8568",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "PAPER",
+       "name": "Papel",
+       "bgColor": "F96A2C",
+       "textColor": "ffffff"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "SPACE",
+   "name": "Prateleira de Materiais",
+   "containers": [
+    {
+     "id": "BIN1",
+     "name": "Caixa 1",
+     "bgColor": "FFFFFF",
+     "textColor": "000000",
+     "contents": [
+      {
+       "id": "BODYRASH",
+       "name": "Assadura Corporal",
+       "bgColor": "ebebeb",
+       "textColor": "000000"
+      },
+      {
+       "id": "BODYWASH",
+       "name": "Sabonete Líquido",
+       "bgColor": "ebebeb",
+       "textColor": "000000"
+      },
+      {
+       "id": "ROCKS",
+       "name": "Pedras",
+       "bgColor": "ebebeb",
+       "textColor": "000000"
+      },
+      {
+       "id": "SMOCKS",
+       "name": "Jalecos",
+       "bgColor": "ebebeb",
+       "textColor": "000000"
+      },
+      {
+       "id": "SOCKS",
+       "name": "Meias",
+       "bgColor": "ebebeb",
+       "textColor": "000000"
+      },
+      {
+       "id": "STOCKS",
+       "name": "Ações",
+       "bgColor": "ebebeb",
+       "textColor": "000000"
+      },
+      {
+       "id": "UNDERWEAR",
+       "name": "Cuecas",
+       "bgColor": "ebebeb",
+       "textColor": "000000"
+      }
+     ]
+    },
+    {
+     "id": "BIN2",
+     "name": "Caixa 2",
+     "bgColor": "FFFFFF",
+     "textColor": "000000",
+     "contents": [
+      {
+       "id": "SPOOLS",
+       "name": "Carretéis de Coleção",
+       "bgColor": "ebebeb",
+       "textColor": "000000"
+      },
+      {
+       "id": "SHOES",
+       "name": "Sapatos Confortáveis",
+       "bgColor": "ebebeb",
+       "textColor": "000000"
+      },
+      {
+       "id": "STOOLS",
+       "name": "Banquinhos Confortáveis",
+       "bgColor": "ebebeb",
+       "textColor": "000000"
+      },
+      {
+       "id": "CORRECTIVE",
+       "name": "Sapatos Ortopédicos",
+       "bgColor": "ebebeb",
+       "textColor": "000000"
+      },
+      {
+       "id": "MACAROON",
+       "name": "Pedacinhos de Macaron",
+       "bgColor": "ebebeb",
+       "textColor": "000000"
+      },
+      {
+       "id": "MAROON",
+       "name": "Botas Vinho",
+       "bgColor": "ebebeb",
+       "textColor": "000000"
+      },
+      {
+       "id": "MOONBOATS",
+       "name": "Barcos da Lua",
+       "bgColor": "ebebeb",
+       "textColor": "000000"
+      },
+      {
+       "id": "MOONBOOTS",
+       "name": "Botas Lunares",
+       "bgColor": "ebebeb",
+       "textColor": "000000"
+      }
+     ]
+    },
+    {
+     "id": "BIN3",
+     "name": "Caixa 3",
+     "bgColor": "FFFFFF",
+     "textColor": "000000",
+     "contents": [
+      {
+       "id": "BOOKSTAIRSD",
+       "name": "Livro Sobre as Escadas (Descendo)",
+       "bgColor": "ebebeb",
+       "textColor": "000000"
+      },
+      {
+       "id": "BOOKSTAIRSU",
+       "name": "Livro Sobre as Escadas (Subindo)",
+       "bgColor": "ebebeb",
+       "textColor": "000000"
+      },
+      {
+       "id": "BOOKSTARS",
+       "name": "Livro Sobre as Estrelas (Celestes)",
+       "bgColor": "ebebeb",
+       "textColor": "000000"
+      },
+      {
+       "id": "BOOKHOLLY",
+       "name": "Livro Sobre as Estrelas (de Hollywood)",
+       "bgColor": "ebebeb",
+       "textColor": "000000"
+      },
+      {
+       "id": "RECORDALLHUMOROUS",
+       "name": "Registro da História Engraçada do Zé",
+       "bgColor": "ebebeb",
+       "textColor": "000000"
+      },
+      {
+       "id": "RECORDALLHUMAN",
+       "name": "Registro de Toda a História Humana",
+       "bgColor": "ebebeb",
+       "textColor": "000000"
+      },
+      {
+       "id": "RECORDALLHUMMUS",
+       "name": "Registro de Toda a História do Homus",
+       "bgColor": "ebebeb",
+       "textColor": "000000"
+      },
+      {
+       "id": "ROATRIPPLAY",
+       "name": "Playlist de Viagem de Carro",
+       "bgColor": "ebebeb",
+       "textColor": "000000"
+      },
+      {
+       "id": "ROADWORKPLAY",
+       "name": "Playlist de Obras na Estrada",
+       "bgColor": "ebebeb",
+       "textColor": "000000"
+      },
+      {
+       "id": "ROLLEDTARP",
+       "name": "Playlist da Lona Enrolada",
+       "bgColor": "ebebeb",
+       "textColor": "000000"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VIDEO_STORE",
+   "name": "Locadora de Vídeo",
+   "containers": [
+    {
+     "id": "ACTION",
+     "name": "Ação",
+     "bgColor": "FFFFFF",
+     "textColor": "000000",
+     "contents": [
+      {
+       "id": "ANGRYCARBOYS",
+       "name": "Os Carros Zangados",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "APOCALYPSELA",
+       "name": "Apocalipse Mais Tarde",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "BEEFYDOGATTA",
+       "name": "Esquadrão de Cães Parrudos",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "BLUNTEDGES",
+       "name": "Pontas Cegas",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "BOMBSFORLUNC",
+       "name": "Bombas no Almoço",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "CUTTINGINLIN",
+       "name": "Furando a Fila",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "DEATHONSAFAR",
+       "name": "Morte no Safári",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "THEDOUGLASVE",
+       "name": "O Veredito Douglas: Recarregado",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "GUYPUNCHER3:",
+       "name": "Soca-Soca 3: O Acerto de Contas",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "HARDSLAPPING",
+       "name": "Tapa Pesado",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "HUGEEXPLOSIO",
+       "name": "Explosão Gigante, Mulherzinhas",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "JACKSONFRAMB",
+       "name": "Jackson Framboise está... ESMAGADO",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "KILLSAPLENTY",
+       "name": "Mortes à Vontade",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "KISSLICKSHOO",
+       "name": "Beija, Lambe, Atira, Morre",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "THEMANWHOCOU",
+       "name": "O Homem Que Não Conseguia Não Explodir",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "MISTERKARATE",
+       "name": "Mister Karatê",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "MT.ST.‘SPLOS",
+       "name": "Monte Explosão",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "NEVERSAYCAUT",
+       "name": "Nunca Diga Cuidado",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "STEP-DAUGHTE",
+       "name": "Academia de Guerreiras Enteadas",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "THESPYWHOWAS",
+       "name": "O Espião Que Me Achava Tanto Faz",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "THETOOMUCHAB",
+       "name": "Os Exageradíssimos",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "TROUBLELLC",
+       "name": "Confusão S.A.",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      }
+     ]
+    },
+    {
+     "id": "ADVENTURE",
+     "name": "Aventura",
+     "bgColor": "FFFFFF",
+     "textColor": "000000",
+     "contents": [
+      {
+       "id": "3KIDS&1NUNGO",
+       "name": "3 Crianças e 1 Freira Fazem Trilha",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "AHOY!PIRATES",
+       "name": "Ahoy! Piratas à Beça",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "DADKNOWSTHEW",
+       "name": "O Pai Sabe o Caminho",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "DRONEFINDSAH",
+       "name": "Drone Encontra um Lar",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "THEFIGHT-A-L",
+       "name": "A Turma do Briga-Briga",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "FUNHAVERS",
+       "name": "Os Divertidões",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "JENWHEN:TIME",
+       "name": "Jen Quando: A Dobradora do Tempo",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "MACHETEGUYS(",
+       "name": "Caras do Facão (Edição Picadinho Total)",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "MERMAIDSWAMP",
+       "name": "Pântano das Sereias",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "MYTHOFTHELEG",
+       "name": "Mito da Lenda: O Conto da Jornada",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "THEPLEASE-TO",
+       "name": "Os Podem-Tocáveis",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "QUICKSANDDAN",
+       "name": "Areia Movediça Dan e Sua Banda de Areia Movediça",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "REXSUTURE:DO",
+       "name": "Rex Sutura: Cirurgião de Cães",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "RHINOROUNDUP",
+       "name": "Rodeio de Rinocerontes",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "SEVERALCHASE",
+       "name": "Várias Perseguições",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "SHOVEPALSPAR",
+       "name": "Parceiros de Pá Parte III: A Pazada Final",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "SHOWDOWNATTH",
+       "name": "Duelo no Shopping a Céu Aberto",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "THETREASUREO",
+       "name": "O Tesouro da Carteira do Tio Zé",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "TOOMANYSNAKE",
+       "name": "Cobras Demais!",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "TREASURETYKE",
+       "name": "Pequenos Tesouros",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      }
+     ]
+    },
+    {
+     "id": "COMEDY",
+     "name": "Comédia",
+     "bgColor": "FFFFFF",
+     "textColor": "000000",
+     "contents": [
+      {
+       "id": "AVERYWACKYPR",
+       "name": "Uma Oração Muito Maluca",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "BILLYMEETSAW",
+       "name": "Billy Conhece uma Morsa",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "BOATLOADO’FR",
+       "name": "Um Navio Cheio de Salsichas",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "CHASTECONTEM",
+       "name": "Contemplação Casta na Cidade",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "THECHIMPANZE",
+       "name": "O Chimpanzé Que Usava Roupas e Fazia Trapalhadas",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "CRUMMYDAYFOR",
+       "name": "Dia Furado para Crudités",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "DINOSAURCLOW",
+       "name": "Palhaço Dinossauro",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "DUCKDEMOCRAC",
+       "name": "Democracia dos Patos",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "GOLDENRETRIE",
+       "name": "Golden Retriever, Doutor",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "HELP!MYDADIS",
+       "name": "Socorro! Meu Pai É um Cachorro!",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "HULLABALOO:U",
+       "name": "Alvoroço: Sem Censura",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "IHAVEMADEATE",
+       "name": "Eu Fiz uma Torta de Pizza Horrível",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "INCONTINENT&",
+       "name": "Incontinente e Incontinentíssimo",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "JOENUTZGOEST",
+       "name": "Zé Amendoim Vai a Paris",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "THISMANISRUD",
+       "name": "Este Homem É Grosseiro",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "NO,NOTMYGROI",
+       "name": "Não, Na Virilha Não!",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "THEOLD-TIMEY",
+       "name": "A Meia Hora de Risadaria dos Rapazes do Esquete Antigão",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "PASSIVEAGGRE",
+       "name": "Guerra de Torta Passivo-Agressiva",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "VEGETABLESFO",
+       "name": "Legumes de Sobremesa?!",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "WEDGIEUNIVER",
+       "name": "Universidade da Cueca Enfiada",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      }
+     ]
+    },
+    {
+     "id": "DOCMENTARY",
+     "name": "Documentário",
+     "bgColor": "FFFFFF",
+     "textColor": "000000",
+     "contents": [
+      {
+       "id": "ANIMALSBEING",
+       "name": "Animais Sendo Completamente Rabugentos",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "CARLDREAMSOF",
+       "name": "Carl Sonha com Creme de Milho",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "CLOWNFISH",
+       "name": "Peixe-Palhaço",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "COAL:THECOMB",
+       "name": "Carvão: O Milagre Combustível",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "FREEYOLO",
+       "name": "Free Yolo",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "FUNWARFACTSF",
+       "name": "Curiosidades de Guerra para Pais",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "HAIRSTYLESOF",
+       "name": "Penteados da Década de 1650",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "THEHISTORYOF",
+       "name": "A História do Farelo",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "HORSESHAVENO",
+       "name": "Cavalos Não Têm o Direito de Ser Tão Bonitos",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "KELP",
+       "name": "Alga",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "MAKINGAMUDDE",
+       "name": "Fazendo um Mudder",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "NINEHOURSOFT",
+       "name": "Nove Horas Falando do Presidente Polk",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "THERUBBERPLA",
+       "name": "A Seringueira e Você",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "RYAN:WEINTER",
+       "name": "Ryan: Nós o Entrevistamos",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "SPACEISN’TRE",
+       "name": "O Espaço Não Existe",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "TIMETOGETMAD",
+       "name": "Hora de Ficar Bravo",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "WATCHYOURBAC",
+       "name": "Cuidado com Quem Te Vê: Um Tratado sobre o Autovoyeurismo",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "WATERFEST:AF",
+       "name": "Festival da Água: Um Festival Que Deu Muito Certo",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "WHICHSENATOR",
+       "name": "Qual Senador Não Fez Besteira Feia?",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "WHOOPSIE:IDI",
+       "name": "Ops: Eu Cometi um Crime de Colarinho Branco",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      }
+     ]
+    },
+    {
+     "id": "DRAMA",
+     "name": "Drama",
+     "bgColor": "FFFFFF",
+     "textColor": "000000",
+     "contents": [
+      {
+       "id": "AVERYSICKDOG",
+       "name": "Um Cachorro Muito Doente",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "ALLTHATWASLE",
+       "name": "Tudo o Que Restou",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "BADVIBESFROM",
+       "name": "Mau Astral do Kevin Hoje",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "BOUNDLESSGRI",
+       "name": "Dor Sem Limites, Petiscos Contados",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "THECOUNTESSA",
+       "name": "A Condessa e a Contessa",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "COUSINBETRAY",
+       "name": "Traição de Primo",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "THECUTICLEDR",
+       "name": "Os Dramas da Cutícula",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "DISINTEREST",
+       "name": "Desinteresse",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "THEENDLESSMO",
+       "name": "O Luto Sem Fim Parte XXXVII",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "ESOTERICESOT",
+       "name": "Esoterismo Esotérico",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "GLORIFYINGSA",
+       "name": "Glorificando a Tristeza",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "HEARTEXPLOSI",
+       "name": "Corações Explodindo",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "THEHORSEDIES",
+       "name": "O Cavalo Morre, Espera, Você Não Escreveu Isso no Título, Né, Dan?",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "IPROMISEDI’D",
+       "name": "Prometi Que Lembraria de Você, Mas Esqueci",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "INLOVEWITHTW",
+       "name": "Apaixonada por Dois Vice-Reis",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "LASTDAYOFTHE",
+       "name": "O Último Dia dos Palhaços de Rodeio da Neblina",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "LOVEISAFIB",
+       "name": "O Amor É uma Mentirinha",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "RICHMANLEARN",
+       "name": "Homem Rico Aprende a Lição",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "THESECRETLIF",
+       "name": "A Vida Secreta do Queijo",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "THEYWEREMEAN",
+       "name": "Eles Foram Maus",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "THEVANDERBUN",
+       "name": "A Concordância Vanderbunk",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "WEEP",
+       "name": "CHORE",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      }
+     ]
+    },
+    {
+     "id": "HORROR",
+     "name": "Terror",
+     "bgColor": "FFFFFF",
+     "textColor": "000000",
+     "contents": [
+      {
+       "id": "THEBADSKULL",
+       "name": "O Crânio do Mal",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "BLOODONTHEFE",
+       "name": "Sangue na Samambaia",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "BLOOD,MAYBE",
+       "name": "Sangue, Talvez",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "CLIMATECHANG",
+       "name": "Mudança Climática",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "SPOOKED2:2SP",
+       "name": "Arrepio 2: 2 Arrepios",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "THECORPORATE",
+       "name": "O Massacre do Workshop Corporativo",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "DAREWOLF",
+       "name": "Lobisdesafio",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "DON’TTOUCHTH",
+       "name": "Não Encosta Nisso!",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "THEEDIBLECOF",
+       "name": "O Caixão Comestível",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "EVILBOAT",
+       "name": "Barco do Mal",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "FRANKENSTEIN",
+       "name": "Frankenstein Conhece os Sogros",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "GHOSTROACH:E",
+       "name": "Barata Fantasma: Infestação Etérea",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "GHOULS!GHOUL",
+       "name": "Monstros! Monstros! Monstros!",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "GREASYGRIMYG",
+       "name": "Entranhas Gordurosas de Esquilo",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "HAUNTEDASCAN",
+       "name": "Mal-Assombrado ao Extremo",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "HOUSEOFACOUP",
+       "name": "A Casa de Uns Cadáveres",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "ICKYSCENESWI",
+       "name": "Cenas Nojentas com Música Assustadora",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "MOREBLOODTHA",
+       "name": "Mais Sangue do Que Você Esperava",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "MR.CHOPPYTHE",
+       "name": "Sr. Picadinho, o Manequim Que Comete Crimes",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "THENECKTHATW",
+       "name": "O Pescoço Que Não Parava de Crescer",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "SKELETONSARE",
+       "name": "Esqueletos São Uns Babacas",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "STABBING&GAB",
+       "name": "Facadas e Fofocas",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "THATKNIFEFEL",
+       "name": "O Cara da Faca Voltou",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "TURNSOUTWE’R",
+       "name": "Acontece Que Somos Fantasmas",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "YOURINSIDESA",
+       "name": "Suas Entranhas Estão do Lado de Fora",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      }
+     ]
+    },
+    {
+     "id": "MYSTERY",
+     "name": "Mistério",
+     "bgColor": "FFFFFF",
+     "textColor": "000000",
+     "contents": [
+      {
+       "id": "THECASEOFTHE",
+       "name": "O Caso da Mala Roubada",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "CHURCHOFTHEK",
+       "name": "A Igreja da Faca",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "THECRIMELIME",
+       "name": "O Crime do Limão",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "DAVEDIDIT",
+       "name": "Foi o Dave",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "DETECTIVECON",
+       "name": "Detetive Guardalegal",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "DIAGNOSIS:SH",
+       "name": "Diagnóstico: Palhaçada",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "ENHANCE!AFOR",
+       "name": "Aumenta! Uma Aventura de Olhar Foto Forense",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "THEGO-KARTMU",
+       "name": "Os Assassinatos do Kart",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "HERBERTACHRI",
+       "name": "Herberta Christine Apresenta um Mistério de Cornelius Thornwhistle: Crime na Mansão da Cornwallis-Smythe S.A. (Estábulos Incluídos)",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "THEHOUSETHAT",
+       "name": "A Casa Que Só Tinha Mordomos",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "IDON’THAVEAD",
+       "name": "Eu Não Tenho Campainha?!",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "ILOVETHESUSP",
+       "name": "Eu Amo o Suspeito",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "IWANTCLUES!",
+       "name": "Eu Quero Pistas!",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "JUSTWAITIN’F",
+       "name": "Só Esperando o Assassinato",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "THELITTLERID",
+       "name": "O Pequeno Enigma do Violino do Meio",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "MAYBEHEDROWN",
+       "name": "Talvez Ele Tenha Se Afogado",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "MYSTERYATQUE",
+       "name": "Mistério na Mansão Interrogação",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "POISONISKETO",
+       "name": "Veneno É Low Carb",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "QUESTIONMARX",
+       "name": "Interrogação Marx",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "SHERLOCKBONE",
+       "name": "Sherlock Ossos",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "UNSATISFYING",
+       "name": "Conclusão Insatisfatória",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "THEVANISHEDB",
+       "name": "O Bumbum Desaparecido",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      }
+     ]
+    },
+    {
+     "id": "ROMANCE",
+     "name": "Romance",
+     "bgColor": "FFFFFF",
+     "textColor": "000000",
+     "contents": [
+      {
+       "id": "ASTEWFORTWO",
+       "name": "Um Ensopado para Dois",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "ATIMETOTOUCH",
+       "name": "Hora de Tocar",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "AMOREO’CLOCK",
+       "name": "Hora do Amore",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "BETWIXTLOVEA",
+       "name": "Entre o Amor e o Desejo",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "THEBIGSMOOCH",
+       "name": "O Grande Beijoca",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "BORINGATFIRS",
+       "name": "Chato no Começo",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "CASUALFRIDAY",
+       "name": "Sextas Casuais com a Cassie",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "FALLINGINTOA",
+       "name": "Caindo em um Relacionamento Outonal",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "FOREVERDULL",
+       "name": "Sem Graça para Sempre",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "THEGENERALTH",
+       "name": "A Latejada Geral",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "HERECOMETHEL",
+       "name": "Lá Vêm os Lábios",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "IKNOWTHOSELI",
+       "name": "Eu Conheço Esses Lábios",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "IWANNAHOLDYO",
+       "name": "Quero Segurar a Sua Panturrilha",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "KISSMEI'MCLE",
+       "name": "Me Beija, Eu Sou Esperto",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "THEMUSKOFLON",
+       "name": "O Cheiro da Saudade",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "SCENT",
+       "name": "Perfume",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "SOMEBODYLOVE",
+       "name": "Alguém Ama o Francisco",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "STRAWBERRYHU",
+       "name": "Morango Gatão",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "TEMPORARYISF",
+       "name": "Temporário É Para Sempre",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "WEDDINGONTHE",
+       "name": "Casamento em Movimento",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "WHO’LLKISSPA",
+       "name": "Quem Vai Beijar a Patrícia",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      }
+     ]
+    },
+    {
+     "id": "SCI_FI",
+     "name": "Ficção Científica",
+     "bgColor": "FFFFFF",
+     "textColor": "000000",
+     "contents": [
+      {
+       "id": "A.B.D.U.C.T.",
+       "name": "S.E.Q.U.E.S.T.R.O.: Seres Extraterrestres Que Usam Evidentes Safadezas Totalmente Reprováveis Contra Ouro-Pretanos",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "ANALLEGORYFO",
+       "name": "Uma Alegoria dos Nossos Tempos Modernos, no Espaço",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "THEBIGGESTBA",
+       "name": "O Maior Estrondo",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "CLEANTHESTAR",
+       "name": "Limpe a Nave Espacial",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "DURNROBITTRI",
+       "name": "Esse Robô Besta Me Enganou de Novo",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "FRATERNALCLO",
+       "name": "Clones Fraternos",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "HUMANSARETHE",
+       "name": "Humanos São o Vírus: Uma Produção Spoilers",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "LASERCOP",
+       "name": "Policial Laser",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "LET’SSHOOTTH",
+       "name": "Vamos Lançar Esses Velhotes na Órbita",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "LUCKYNUMBERI",
+       "name": "Número da Sorte Infinito",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "NASAVSMOONSH",
+       "name": "NASA contra o Tubarão da Lua",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "THENOTGREATP",
+       "name": "O Planeta Nem Tão Bom",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "PEWPEWPEWPEW",
+       "name": "Piu Piu Piu Piu Piu",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "RADIOACTIVEA",
+       "name": "Rádio Radioativo Ativo",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "TECHNOSCAPE:",
+       "name": "Tecnopaisagem: Caçadores de Recompensa Ciborgues do Ano de 1995",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "TIMEMIME",
+       "name": "Mímico do Tempo",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "UTI:UNIDENTI",
+       "name": "ITU: Inteligência Terrestre Unidentificada",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "WEREBUILTLIN",
+       "name": "Nós Reconstruímos o Lincoln",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "WHYSQUIDDNA?",
+       "name": "Por Que DNA de Lula?",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "YIKES,NOTGOO",
+       "name": "Eita, Não Faz Bem para a Terra",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      }
+     ]
+    },
+    {
+     "id": "THRILLER",
+     "name": "Suspense",
+     "bgColor": "FFFFFF",
+     "textColor": "000000",
+     "contents": [
+      {
+       "id": "CHASEOFTHEPU",
+       "name": "A Perseguição dos Perseguidores",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "THEDENTISTHU",
+       "name": "O Palpite do Dentista",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "DIAL9FORANOU",
+       "name": "Disque 9 para Linha Externa",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "EMBEZZLEMENT",
+       "name": "Ilha do Desvio de Dinheiro",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "FAKEBUTT,REA",
+       "name": "Bumbum Falso, Assassino Verdadeiro",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "THEFILBERBIX",
+       "name": "Os Assassinatos de Filberbixby",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "FRENEMYFILES",
+       "name": "Arquivos dos Inimigos Amigos",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "GENTLEMANWEI",
+       "name": "Cavalheiro Esquisitão",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "HERCONFUSING",
+       "name": "O Recado Confuso Dela",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "IKNOWWHATYOU",
+       "name": "Eu Sei o Que Você Fez Cinco Minutos Atrás",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "MAMAMAFIA",
+       "name": "Mamãe Máfia",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "MYDRYCLEANER",
+       "name": "Minha Lavanderia, Meu Inimigo",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "THENECKLACEN",
+       "name": "O Colar Que Ninguém Queria",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "PHONECOP",
+       "name": "Policial do Telefone",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "RETIREDASSAS",
+       "name": "Assassino Aposentado Mata de Novo",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "THESECRETEVE",
+       "name": "O Segredo Que Todo Mundo Sabia",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "SPEEDWALKING",
+       "name": "O Homem da Caminhada Rápida",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "STRANGERSONA",
+       "name": "Estranhos em um Grupo de Mensagens",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "STRESSFULTEN",
+       "name": "Tensão Estressante",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "TICKTOCK,BOM",
+       "name": "Tique-Taque, Relógio-Bomba",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      },
+      {
+       "id": "TREACHERYATT",
+       "name": "Traição na Praia da Traição",
+       "bgColor": "607ed2",
+       "textColor": "ffffff"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

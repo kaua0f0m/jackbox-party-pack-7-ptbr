@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Pelas suas ações, as três coisas em que você mais provavelmente vai reencarnar na próxima vida",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "um frigobar de cerveja | poltrona reclinável | Nintendo Switch|uma tartaruga|um caracol|talvez um unicórnio|um esquilo|um morcego|o primeiro morcego-esquilo do mundo",
+   "n": "SafetyQuips"
+  }
+ ]
+}

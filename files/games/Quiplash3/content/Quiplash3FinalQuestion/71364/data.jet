@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Três coisas que o seu corpo faz quando você conhece o amor da sua vida",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "o coração dispara|a respiração acelera|todo o cabelo cai|palmas suadas|joelhos tremem|não consegue parar de gritar|o pulso acelera|as mãos dormem|isso é um infarto",
+   "n": "SafetyQuips"
+  }
+ ]
+}

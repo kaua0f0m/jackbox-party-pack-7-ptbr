@@ -1,0 +1,26 @@
+MAIN(Jogging Club President): E aí! Sou só o presidente simpático do clube de corrida do bairro, querendo saber se você quer se juntar a nós esta manhã? 
+-POLITENO-> Não, obrigado, corri uma vez ano passado, então já estou servido.
+-RUDENO-> Ou corre ou anda, qualquer outra coisa é uma abominação!
+-JOGYES-> Eu estava querendo estrear aquele abrigo...
+-NOTHANKS-> Não posso falar com estranhos suados...
+
+
+POLITENO(Jogging Club President): Uma quantidade respeitável de corrida mesmo! Continue assim! 
+-SUCCESS-> Mentir é a forma mais segura de exercício.
+
+
+RUDENO(Jogging Club President): Você vai mudar de ideia! A gente vai te procurar toda semana até você aceitar.
+-SUCCESS-> Hora de se mexer.
+
+
+JOGYES(Jogging Club President): AGORA sim! Vamos pra calçada!
+-SUCCESS-> Você é um sonho de cetim!
+
+NOTHANKS(Jogging Club President): Não sou um estranho suado, sou um amigo suado! 
+-SUCCESS-> Volte quando for um conhecido seco. Bom dia!
+-TRYAGAIN-> Ah! Nesse caso...
+
+TRYAGAIN(Jogging Club President): Então você vem correr?
+-POLITENO-> Não, obrigado, corri uma vez ano passado, então já estou servido.
+-RUDENO-> Ou corre ou anda, qualquer outra coisa é uma abominação!
+-JOGYES-> Eu estava querendo estrear aquele abrigo...

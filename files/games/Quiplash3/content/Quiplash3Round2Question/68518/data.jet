@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Suspiro... por que é impossível encontrar um homem decente hoje em dia?",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "É mais divertido caçar Pokémon|ocupados demais jogando WoW|eles ainda estão em quarentena",
+   "n": "SafetyQuips"
+  }
+ ]
+}

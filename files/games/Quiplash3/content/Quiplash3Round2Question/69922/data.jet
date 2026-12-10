@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Em termos realistas, o terceiro porquinho deveria ter feito a casa com <BLANK>",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "metáforas|repelente de lobo|uma estrutura de concreto com bom isolamento",
+   "n": "SafetyQuips"
+  }
+ ]
+}

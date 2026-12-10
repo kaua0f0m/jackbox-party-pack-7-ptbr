@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "O Mágico de Oz",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "story",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "movie",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "easy",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "mago",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "O Magico de Oz|The Wizard of Oz|Wizard of Oz|Dorothy and the Wizad of Oz",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

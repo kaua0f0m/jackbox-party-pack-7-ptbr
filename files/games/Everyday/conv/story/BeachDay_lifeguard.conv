@@ -1,0 +1,17 @@
+MAIN(Neighbor): O que eu preciso fazer como salva-vidas?
+-PROTECT-> Proteger as crianças
+-YELL-> Gritar com as crianças
+-MOCK-> Zoar as crianças
+-WHISTLE-> Só apitar
+
+PROTECT(Neighbor): Beleza!
+-SUCCESS-> Seja o nosso guardião firme!
+
+YELL(Neighbor): Beleza!
+-SUCCESS-> Aqui está um megafone
+
+MOCK(Neighbor): Hã... eu faço sem a zoeira...
+-SUCCESS-> Ninguém vai zoar essas crianças desobedientes?!?!?
+
+WHISTLE(Neighbor): Beleza!
+-SUCCESS-> Seja o nosso guardião agudo!

@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Uau, Deus acabou de anunciar que cansou de ouvir orações sobre <BLANK>",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "a sua vida amorosa|entrar no céu — relaxa!!|ingressos de show de sertanejo",
+   "n": "SafetyQuips"
+  }
+ ]
+}

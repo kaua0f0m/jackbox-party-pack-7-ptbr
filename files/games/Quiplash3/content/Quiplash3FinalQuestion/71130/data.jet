@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Os três melhores presentes de aniversário para um homem muito triste",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "lenços de papel|lencinhos|um amigo imaginário|um celular novo|um suporte de celular|uma promessa de ligar|um cacto|um gato|um manequim para conversar",
+   "n": "SafetyQuips"
+  }
+ ]
+}

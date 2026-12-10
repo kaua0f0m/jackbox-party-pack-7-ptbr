@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Três coisas esquisitas para fazer de madeira",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "meias|um chapéu|cuecas boxer|dentes postiços|um queixo postiço|uma cabeça postiça|um notebook|um sedã familiar|colchão viscoelástico",
+   "n": "SafetyQuips"
+  }
+ ]
+}

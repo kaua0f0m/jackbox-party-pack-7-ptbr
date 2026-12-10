@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Três coisas que você NUNCA deveria deixar no banheiro de alguém",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "uma avaliação|o seu... você sabe|o seu telefone|presentes de Natal|presentes de aniversário|a não ser que ninguém nunca olhe ali|fios de cabelo soltos|pedaços de unha soltos|dentes soltos",
+   "n": "SafetyQuips"
+  }
+ ]
+}

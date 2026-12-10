@@ -1,0 +1,29 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "navio de cruzeiro",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "thing",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "easy",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "barco",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "cruise ship|cruise line|cruise|cruiseship|cruises|cruise boat|boat cruise|cruza",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

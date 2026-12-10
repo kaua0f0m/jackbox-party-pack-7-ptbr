@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "Professora Helena",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "person",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "fictional",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "hard",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "crespo",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "Ms. Frizzle|Frizzle|Miss Frizzle|Ms Frizzle|Mrs. Frizzle|Mrs Frizzle|Professor Frizzle|Valerie Felicity Frizzle|The Frizz",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

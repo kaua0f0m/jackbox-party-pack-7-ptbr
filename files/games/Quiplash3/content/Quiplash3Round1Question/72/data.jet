@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Dê um nome à continuação de <i>Cats</i>. <i>Cats 2:</i> <BLANK>",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "A Castração|Edição Bola de Pelo|A Guerra Contra os Cachorros",
+   "n": "SafetyQuips"
+  }
+ ]
+}

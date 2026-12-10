@@ -1,0 +1,18 @@
+MAIN(Teacher): O que você está disposto a fazer para melhorar as notas do seu filho?
+-HOMEWORK-> Ajudar com o dever de casa.
+-EXTRA-> Tem ponto extra?
+-YELL-> Gritar bem alto.
+-BRIBE-> Subornos e mais subornos.
+
+
+HOMEWORK(Teacher): Seria ótimo!
+-SUCCESS-> Ih. Agora tenho que aprender francês.
+
+EXTRA(Teacher): Eles poderiam montar uma maquete...
+-SUCCESS-> À loja de artesanato!
+
+YELL(Teacher): Você provavelmente deveria vir aqui.
+-SUCCESS-> Pelo lado bom, posso desligar o telefone!
+
+BRIBE(Politic): Isso pode funcionar com o professor de matemática, mas comigo não!
+-SUCCESS-> Eu nem tinha dinheiro para o suborno mesmo.

@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "A única coisa em que a família inteira concorda na ceia de Natal",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "Passa de uva-passa estraga a farofa|os vizinhos do lado estão se divertindo mais|O cachorro velho não está com uma cara boa",
+   "n": "SafetyQuips"
+  }
+ ]
+}

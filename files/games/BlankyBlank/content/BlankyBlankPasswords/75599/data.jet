@@ -1,0 +1,29 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "Estátua de Davi",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "thing",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "medium",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "Estatua de Davi|Statue of David|David|David of Michelangelo|David Statue|the statue of David|sculpture of david|Michelangelo's David|Michelangelo's statue",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

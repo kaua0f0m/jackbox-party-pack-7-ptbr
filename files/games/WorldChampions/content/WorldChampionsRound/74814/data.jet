@@ -1,0 +1,39 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio"
+  },
+  {
+   "t": "S",
+   "v": "O Campeão de Fã-Clube de <ANYPLAYER>",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "Fã-Clube de <ANYPLAYER>",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "Então é ele que está roubando o seu lixo.",
+   "n": "ResponseText"
+  }
+ ]
+}

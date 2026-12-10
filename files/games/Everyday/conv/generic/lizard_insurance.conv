@@ -1,0 +1,28 @@
+MAIN(Telemarketer): Posso te interessar num seguro para lagartos? 
+-NOTHANKS-> Eu já fiz seguro da minha iguana.
+-GOON-> Parece interessante, conte mais
+-MARK-> Claro, preciso proteger o meu lagartinho!
+-DONOTCALL-> Vai caçar o que fazer, golpista!
+
+
+NOTHANKS(Telemarketer): Sua educação é desagradável. Vou desligar. 
+-SUCCESS-> Mentir é de novo a resposta!
+
+
+GOON(Telemarketer): Ah não, nunca cheguei tão longe... hã... hã... você devia levar o MEU dinheiro!
+-SUCCESS-> Eu sou o mago dos lagartos!
+
+
+MARK(Telemarketer): Excelente, vamos começar com uma cobertura de escamas de R$ 100.000...
+-FAILURE-> Nasce um trouxa por minuto...
+
+
+DONOTCALL(Telemarketer): Ah, você não está falando sério, está?
+-SUCCESS-> Vou desligar com tanta força que a sua avó vai sentir!
+-TRYAGAIN-> Bem, agora me sinto mal. 
+
+
+TRYAGAIN(Telemarketer): Posso te interessar num seguro para lagartos? 
+-NOTHANKS-> Eu já fiz seguro da minha iguana.
+-GOON-> Parece interessante, conte mais
+-MARK-> Claro, preciso proteger o meu lagartinho!

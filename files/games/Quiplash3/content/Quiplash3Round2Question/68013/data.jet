@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Como fazer o cara do aluguel de caiaques dizer: “Eca, pode ficar com ele”",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "Provar o negócio todo|Explicar como você não achou um banheiro|Pedir o barco em casamento",
+   "n": "SafetyQuips"
+  }
+ ]
+}

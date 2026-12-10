@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Se você não tem cachorro... por que tem aquela casinha de cachorro?",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "bom negócio imobiliário|É casa de porco!|alojamento depois de uma noite tensa de jogo de tabuleiro",
+   "n": "SafetyQuips"
+  }
+ ]
+}

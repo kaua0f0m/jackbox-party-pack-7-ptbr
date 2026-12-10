@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "A Viagem de Chihiro",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "story",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "animation",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "hard",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "espírito",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "Spirited Away|Spirit Away|Spirits Away|Spirited Way|Spirits Way|Spirit Way|Spirited Aways|Spirit Aways|Spireted Away|Spiret Away",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "Simplesmente Amor",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "story",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "movie",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "medium",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "amor",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "Love Actually|Love, Actually|Love Actualy|Love, Actualy|Love Actual|Love, Actual",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

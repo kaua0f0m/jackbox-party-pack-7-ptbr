@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Três pedidos frustrantes que um captcha de site pode fazer para provar que você não é um robô",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "achar todos os ônibus|achar todas as faixas de pedestre|achar o sentido da vida|achar todos os carros|achar todos os postes|achar o amor verdadeiro|ler as letras|ler os números|ler O Ladrão de Raios",
+   "n": "SafetyQuips"
+  }
+ ]
+}

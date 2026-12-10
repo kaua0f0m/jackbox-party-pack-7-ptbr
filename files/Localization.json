@@ -1,0 +1,42 @@
+{
+ "table": {
+  "en": {
+   "LANGUAGE_NAME": "English",
+   "LANGUAGE": "Idioma",
+   "INTERNET_CONNECTED": "Achamos a internet!",
+   "INTERNET_DISCONNECTED": "Desculpe, não conseguimos conectar aos servidores da Jackbox Games.<br />Confira se a sua conexão com a internet está funcionando.",
+   "ROOM_DESTROYED": "Desculpe, ocorreu um erro de rede e sua sala foi encerrada.<br />Confira se a sua conexão com a internet está funcionando.",
+   "SOCKET_DISCONNECTED ": "Desculpe, perdemos a conexão com os servidores da Jackbox Games.",
+   "TIMEOUT": "Desculpe, não conseguimos conectar aos servidores da Jackbox Games.<br />Confira se a sua conexão com a internet está funcionando.",
+   "TIMEOUT_INTERNET": "Desculpe, não conseguimos conectar aos servidores.<br />Confira se a sua conexão com a internet está funcionando.",
+   "USER_DISCONNECT": "Desculpe, o servidor desconectou você. Tente de novo.",
+   "USER_ACCESS_DENIED": "Desculpe, não podemos continuar.",
+   "START_PRIVILEGE_ERROR": "Desculpe, não podemos continuar.",
+   "TROPHY_PREPARE_ERROR": "Desculpe, não podemos continuar.",
+   "SAVE_PREPARE_FAIL": "Desculpe, não podemos continuar.",
+   "LICENSE_ERROR": "Desculpe, perdemos a licença deste conteúdo!",
+   "LOST_LICENSE": "Desculpe, perdemos a licença deste conteúdo!",
+   "STEAM_ERROR": "Desculpe, não conseguimos validar a sua licença da Steam.",
+   "TWITCH_PRIME_ERROR": "Desculpe, não conseguimos validar a sua licença da Twitch.",
+   "LOST_DLC": "Desculpe, não encontramos a licença do seu DLC. Voltando ao menu...",
+   "START": "INICIAR",
+   "SKIP": "PULAR",
+   "LOADING": "CARREGANDO",
+   "SWITCH_USER": "TROCAR USUÁRIO",
+   "LEGAL": "Criado e desenvolvido pela Jackbox Games, Inc. Jogo e software © 2020-2023 Jackbox Games, Inc. Todos os direitos reservados. Jackbox Games, o logotipo da cabeça do Jack e o logotipo da Jackbox Games são marcas registradas da Jackbox Games, Inc. Quiplash 3, The Devils and the Details, Champ’d Up, Talking Points, Blather ’Round e Party Pack são marcas comerciais da Jackbox Games, Inc. Todas as outras marcas comerciais e logotipos são propriedade de seus respectivos donos.",
+   "LEGAL_CRIWARE": "Desenvolvido com \"CRIWARE\". CRIWARE é marca comercial da CRI Middleware Co., Ltd.",
+   "LEGAL_FMOD": "Este produto usa o FMOD Sound System da Firelight Technologies",
+   "LEGAL_STADIA": "Não há intenção de endosso ou afiliação entre a Stadia e os fabricantes de controles ou consoles que não sejam da Stadia. STADIA, o farol da Stadia, Google e marcas e logotipos relacionados são marcas comerciais da Google LLC. Todas as outras marcas comerciais são propriedade de seus respectivos donos.",
+   "PAUSE_PAUSED": "PAUSADO",
+   "PAUSE_ARE_YOU_SURE": "QUER SAIR?",
+   "PAUSE_PROGRESS_LOST": "Todo o progresso atual será perdido.",
+   "PAUSE_YES": "SAIR",
+   "PAUSE_NO": "CONTINUAR",
+   "CHOOSE_ON_DEVICE": "Escolha no seu dispositivo"
+  },
+  "fr": {},
+  "it": {},
+  "de": {},
+  "es": {}
+ }
+}

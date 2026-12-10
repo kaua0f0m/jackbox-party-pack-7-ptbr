@@ -1,0 +1,763 @@
+REM : Replace Furnace Filter
+
+CLONE DEED "SwipeLeft" "FilterStep1"
+    SET INSTRUCTIONS "Tirar a tela velha"
+END
+
+CLONE DEED "SwipeRight" "FilterStep2"
+    SET INSTRUCTIONS "Colocar a tela nova"
+END
+
+CLONE DEED "Rotate180" "FilterStep3"
+    SET INSTRUCTIONS "Está de cabeça para baixo"
+END
+
+CLONE DEED "Rotate180Counter" "FilterStep4"
+    SET INSTRUCTIONS "Não... peraí... estava certa da primeira vez"
+END
+
+CLONE DEED "SwipeRight" "FilterStep5"
+    SET INSTRUCTIONS "Colocar de novo"
+END
+
+DEF TASK "FurnaceFilter"
+    SET NAME "Trocar a tela da janela"
+    SET THEME "FIXING"
+    SET CAPTAIN "ADULTS"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+    SET CATEGORY "MEDIUM"
+
+    STEP "Step1" "FilterStep1"
+    STEP "Step2" "FilterStep2"
+    STEP "Step3" "FilterStep3"
+    STEP "Step4" "FilterStep4"
+    STEP "Step5" "FilterStep5"
+
+    NEXT "Step1" "Step2" FAILURE
+    NEXT "Step2" "Step3" FAILURE
+    NEXT "Step3" "Step4" FAILURE
+    NEXT "Step4" "Step5" FAILURE
+    NEXT "Step5" SUCCESS FAILURE
+END
+
+
+REM : Lotion Your Legs
+
+CLONE DEED "SwipeLeft" "LotionStep1"
+    SET INSTRUCTIONS "Espremer a loção"
+END
+
+CLONE DEED "Rotate360" "LotionStep2"
+    SET INSTRUCTIONS "Passar a loção nas panturrilhas"
+END
+
+CLONE DEED "Rotate720" "LotionStep3"
+    SET INSTRUCTIONS "Massagear bem"
+END
+
+DEF TASK "LotionLegs"
+    SET NAME "Passar loção nas pernas"
+    SET THEME "BATHROOM"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+    SET CATEGORY "LOW"
+    SET CAPTAIN "ADULTS"
+
+    STEP "Step1" "LotionStep1"
+    STEP "Step2" "LotionStep2"
+    STEP "Step3" "LotionStep3"
+
+    NEXT "Step1" "Step2" FAILURE
+    NEXT "Step2" "Step3" FAILURE
+    NEXT "Step3" SUCCESS FAILURE
+END
+
+
+REM : Look At Family Photo Album
+
+CLONE DEED "Tap1" "AlbumStep1"
+    SET INSTRUCTIONS "Abrir o álbum de fotos"
+END
+
+CLONE DEED "Nothing5" "AlbumStep2"
+    SET INSTRUCTIONS "Relembrar"
+END
+
+CLONE DEED "Tap1" "AlbumStep3"
+    SET INSTRUCTIONS "Virar a página"
+END
+
+CLONE DEED "Nothing5" "AlbumStep4"
+    SET INSTRUCTIONS "Relembrar"
+END
+
+CLONE DEED "Tap1" "AlbumStep5"
+    SET INSTRUCTIONS "Fechar o livro"
+END
+
+CLONE DEED "SwipeLeft" "AlbumStep6"
+    SET INSTRUCTIONS "Enxugar uma lágrima"
+END
+
+DEF TASK "PhotoAlbum"
+    SET NAME "Olhar o álbum de fotos da família"
+    SET THEME "FAMILY_MOMENT"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+    SET CATEGORY "MEDIUM"
+    SET CAPTAIN "ADULTS"
+
+    STEP "Step1" "AlbumStep1"
+    STEP "Step2" "AlbumStep2"
+    STEP "Step3" "AlbumStep3"
+    STEP "Step4" "AlbumStep4"
+    STEP "Step5" "AlbumStep5"
+    STEP "Step6" "AlbumStep6"
+
+    NEXT "Step1" "Step2" FAILURE
+    NEXT "Step2" "Step3" FAILURE
+    NEXT "Step3" "Step4" FAILURE
+    NEXT "Step4" "Step5" FAILURE
+    NEXT "Step5" "Step6" FAILURE
+    NEXT "Step6" SUCCESS FAILURE
+END
+
+
+REM : Change A Tire
+
+CLONE DEED "Rotate720" "RemoveTire"
+    SET INSTRUCTIONS "Desparafusar"
+END
+
+CLONE DEED "SwipeUp" "MoveTire"
+    SET INSTRUCTIONS "Mover"
+END
+
+CLONE DEED "Rotate720Counter" "ReplaceTire"
+    SET INSTRUCTIONS "Parafusar"
+END
+
+DEF TASK "FixTheTire"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+    SET THEME "FIXING"
+    SET NAME "Consertar o pneu furado"
+    SET CATEGORY "LOW"
+    SET CAPTAIN "ADULTS"
+
+    STEP "REMOVE" "RemoveTire"
+    STEP "MOVE" "MoveTire"
+    STEP "REPLACE" "ReplaceTire"
+    
+    NEXT "REMOVE" "MOVE" FAILURE
+    NEXT "MOVE" "REPLACE" FAILURE
+    NEXT "REPLACE" SUCCESS FAILURE
+END
+
+
+REM : Sort the mail
+
+CLONE DEED "SwipeUp" "OpenEnvelopes"
+    SET INSTRUCTIONS "Abrir envelopes"
+END
+
+CLONE DEED "SwipeRight" "TossCatalogs"
+    SET INSTRUCTIONS "Jogar fora catálogos"
+END
+
+CLONE DEED "Nothing5" "ReunionReflect"
+    SET INSTRUCTIONS "Refletir se vai à reunião de ex-alunos do colégio"
+    SET PARTICIPATION "SOLO"
+END
+
+DEF TASK "SortMail"
+    SET NAME "Separar a correspondência"
+    SET THEME "PAPERWORK"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+    SET CAPTAIN "ADULTS"
+    SET CATEGORY "LOW"
+
+    STEP "1" "OpenEnvelopes"
+    STEP "2" "TossCatalogs"
+    STEP "3" "ReunionReflect"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" SUCCESS FAILURE 
+END
+
+
+REM : Do Taxes (DoTaxes)
+
+CLONE DEED "SwipeBase" "GatherForms"
+    SET DIRECTION "LEFT,LEFT,LEFT,LEFT"
+    SET INSTRUCTIONS "Reunir formulários"
+END
+
+CLONE DEED "TapBase" "ClaimDependents"
+    SET INSTRUCTIONS "Somar os dependentes"
+    SET NUM_TAPS 3
+END
+
+REM : set NUM_TAPS to equal number of young players (aka dependents)? is that a thing? ya know... to prevent tax fraud!
+
+CLONE DEED "SwipeDown" "HideIncome"
+    SET INSTRUCTIONS "Esconder a renda por baixo dos panos"
+END
+
+CLONE DEED "Hold5" "SignTaxes"
+    SET INSTRUCTIONS "Assinar o seu nome"
+END
+
+DEF TASK "DoTaxes"
+    SET NAME "Fazer o imposto de renda"
+    SET THEME "PAPERWORK"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+    SET CAPTAIN "ADULTS"
+    SET CATEGORY "MEDIUM"
+
+    STEP "1" "GatherForms"
+    STEP "2" "ClaimDependents"
+    STEP "3" "HideIncome"
+    STEP "4" "SignTaxes"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE 
+END
+
+
+REM : Get the birds out of the attic (AtticBirds)
+
+CLONE DEED "Tap3" "BirdNests"
+    SET INSTRUCTIONS "Recolher os ninhos"
+END
+
+CLONE DEED "SwipeBase" "BirdMama"
+    SET DIRECTION "UP,UP,UP"
+    SET INSTRUCTIONS "Espantar a mamãe passarinho brava"
+END
+
+CLONE DEED "Nothing5" "BirdCoward"
+    SET INSTRUCTIONS "Se encolher em derrota"
+    SET PARTICIPATION "SOLO"
+END
+
+CLONE DEED "Tap1" "BirdLease"
+    SET INSTRUCTIONS "Ceder o contrato de aluguel do sótão aos pássaros"
+END
+
+DEF TASK "AtticBirds"
+    SET NAME "Tirar os pássaros do sótão"
+    SET THEME "FIXING"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+    SET CAPTAIN "ADULTS"
+    SET CATEGORY "LOW"
+
+    STEP "1" "BirdNests"
+    STEP "2" "BirdMama"
+    STEP "3" "BirdCoward"
+    STEP "4" "BirdLease"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE 
+END
+
+
+REM : Clean Kitchen Counters (CleanKitchenCounters)
+
+CLONE DEED "SwipeBase" "WipeCounter"
+    SET INSTRUCTIONS "Limpar as migalhas"
+    SET DIRECTION "UP,DOWN"
+END
+
+CLONE DEED "QuickTap3" "SprayCounter"
+    SET INSTRUCTIONS "Borrifar o limpador"
+END
+
+CLONE DEED "ScrubBase" "ScrubCounter"
+    SET INSTRUCTIONS "Esfregar até ficar limpo"
+    SET DISTANCE "SHORT"
+END
+
+CLONE DEED "ScrubBase" "HardScrubCounter"
+    SET INSTRUCTIONS "Eca, isso era frango cru? Esfregue com mais força"
+    SET DISTANCE "LONG"
+END
+
+DEF TASK "CleanKitchenCounters"
+    SET NAME "Limpar as bancadas da cozinha"
+    SET THEME "CLEANING"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+    SET CATEGORY "LOW"
+
+    STEP "1" "WipeCounter"
+    STEP "2" "SprayCounter"
+    STEP "3" "ScrubCounter"
+    STEP "4" "HardScrubCounter"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE 
+END
+
+
+REM : Everything's covered in jelly for some reason (ScrubJelly)
+
+CLONE DEED "ScrubBase" "ScrubJelly1"
+    SET INSTRUCTIONS "O que foi que aconteceu aqui?"
+    SET DISTANCE "SHORT"
+END
+
+CLONE DEED "ScrubBase" "ScrubJelly2"
+    SET INSTRUCTIONS "Sério, isso é inaceitável"
+    SET DISTANCE "MEDIUM"
+END
+
+CLONE DEED "ScrubBase" "ScrubJelly3"
+    SET INSTRUCTIONS "Quando foi que a gente comprou geleia??"
+    SET DISTANCE "LONG"
+END
+
+DEF TASK "ScrubJelly"
+    SET NAME "Está tudo coberto de geleia por algum motivo"
+    SET THEME "CLEANING"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+    SET CAPTAIN "ADULTS"
+    SET CATEGORY "LOW"
+
+    STEP "1" "ScrubJelly1"
+    STEP "2" "ScrubJelly2"
+    STEP "3" "ScrubJelly3"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" SUCCESS FAILURE 
+END
+
+
+REM : Rearrange Living Room Furniture
+
+CLONE DEED "SwipeLeft" "LivingRoomStep1"
+    SET INSTRUCTIONS "Um pouco para a esquerda"
+END
+
+CLONE DEED "SwipeLeft" "LivingRoomStep2"
+    SET INSTRUCTIONS "Um pouco para a esquerda"
+END
+
+CLONE DEED "SwipeLeft" "LivingRoomStep3"
+    SET INSTRUCTIONS "Um pouco para a esquerda"
+END
+
+CLONE DEED "SwipeLeft" "LivingRoomStep4"
+    SET INSTRUCTIONS "Um pouco para a esquerda"
+END
+
+CLONE DEED "Hold5" "LivingRoomStep5"
+    SET INSTRUCTIONS "Pronto! Ficou perfeito!"
+END
+
+CLONE DEED "SwipeRight" "LivingRoomStep6"
+    SET INSTRUCTIONS "Deixa para lá, coloque de volta"
+END
+
+DEF TASK "RearrangeLivingRoom"
+    SET NAME "Reorganizar os móveis da sala"
+    SET THEME "DECORATING"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+    SET CATEGORY "MEDIUM"
+
+    STEP "Step1" "LivingRoomStep1"
+    STEP "Step2" "LivingRoomStep2"
+    STEP "Step3" "LivingRoomStep3"
+    STEP "Step4" "LivingRoomStep4"
+    STEP "Step5" "LivingRoomStep5"
+    STEP "Step6" "LivingRoomStep6"
+
+    NEXT "Step1" "Step2" FAILURE
+    NEXT "Step2" "Step3" FAILURE
+    NEXT "Step3" "Step4" FAILURE
+    NEXT "Step4" "Step5" FAILURE
+    NEXT "Step5" "Step6" FAILURE
+    NEXT "Step6" SUCCESS FAILURE
+END
+
+
+REM : Let's Do Some Grilling
+
+CLONE DEED "Rotate90" "Grilling1Step1"
+    SET INSTRUCTIONS "Abrir o gás"
+END
+
+CLONE DEED "QuickTap4" "Grilling1Step2"
+    SET INSTRUCTIONS "Acender o gás"
+END
+
+CLONE DEED "Tap5" "Grilling1Step3"
+    SET INSTRUCTIONS "Colocar várias carnes na grelha"
+END
+
+CLONE DEED "SwipeUp" "Grilling1Step4"
+    SET INSTRUCTIONS "Virar"
+END
+
+DEF TASK "Grilling1"
+    SET NAME "Vamos grelhar"
+    SET THEME "COOKING"
+    SET CAPTAIN "ADULTS"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+    SET CATEGORY "MEDIUM"
+
+    STEP "Step1" "Grilling1Step1"
+    STEP "Step2" "Grilling1Step2"
+    STEP "Step3" "Grilling1Step3"
+    STEP "Step4" "Grilling1Step4"
+
+    NEXT "Step1" "Step2" FAILURE
+    NEXT "Step2" "Step3" FAILURE
+    NEXT "Step3" "Step4" FAILURE
+    NEXT "Step4" SUCCESS FAILURE
+END
+
+
+REM : Let's Do Some Grilling
+
+CLONE DEED "Rotate90" "Grilling2Step1"
+    SET INSTRUCTIONS "Abrir o gás"
+END
+
+CLONE DEED "QuickTap4" "Grilling2Step2"
+    SET INSTRUCTIONS "Acender o gás"
+END
+
+CLONE DEED "QuickTap6" "Grilling2Step3"
+    SET INSTRUCTIONS "Não está acendendo..."
+END
+
+CLONE DEED "Tap1" "Grilling2Step4"
+    SET INSTRUCTIONS "...pegue o extintor de incêndio"
+END
+
+CLONE DEED "Hold5" "Grilling2Step5"
+    SET INSTRUCTIONS "Apagar o fogo"
+END
+
+DEF TASK "Grilling2"
+    SET NAME "Vamos grelhar"
+    SET THEME "COOKING"
+    SET CAPTAIN "ADULTS"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+    SET CATEGORY "MEDIUM"
+
+    STEP "Step1" "Grilling2Step1"
+    STEP "Step2" "Grilling2Step2"
+    STEP "Step3" "Grilling2Step3"
+    STEP "Step4" "Grilling2Step4"
+    STEP "Step5" "Grilling2Step5"
+
+    NEXT "Step1" "Step2" FAILURE
+    NEXT "Step2" "Step3" FAILURE
+    NEXT "Step3" "Step4" FAILURE
+    NEXT "Step4" "Step5" FAILURE
+    NEXT "Step5" SUCCESS FAILURE
+END
+
+
+REM : Family Photo Time
+
+CLONE DEED "Tap1" "FamPhotoStep1"
+    SET INSTRUCTIONS "Tirar a tampa da lente"
+END
+
+CLONE DEED "ScrubShort" "FamPhotoStep2"
+    SET INSTRUCTIONS "Ajustar o ângulo da câmera"
+END
+
+CLONE DEED "Rotate90" "FamPhotoStep3"
+    SET INSTRUCTIONS "Ajustar o timer"
+END
+
+CLONE DEED "Nothing5" "FamPhotoStep4"
+    SET INSTRUCTIONS "Todo mundo se aproxime"
+    SET PARTICIPATION "ALL"
+
+END
+
+DEF TASK "FamPhoto"
+    SET NAME "Hora da foto da família"
+    SET THEME "FAMILY_MOMENT"
+    SET CAPTAIN "ADULTS"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+    SET CATEGORY "HIGH"
+
+    STEP "Step1" "FamPhotoStep1"
+    STEP "Step2" "FamPhotoStep2"
+    STEP "Step3" "FamPhotoStep3"
+    STEP "Step4" "FamPhotoStep4"
+
+    NEXT "Step1" "Step2" FAILURE
+    NEXT "Step2" "Step3" FAILURE
+    NEXT "Step3" "Step4" FAILURE
+    NEXT "Step4" SUCCESS FAILURE
+END
+
+
+REM : Hide Liquor V01 (HideLiquor1)
+
+CLONE DEED "Tap3" "AlcoholBottles"
+    SET INSTRUCTIONS "Recolher as garrafas de bebida alcoólica"
+END
+
+CLONE DEED "SwipeUp" "HideBottles"
+    SET INSTRUCTIONS "Colocar na prateleira alta"
+END
+
+DEF TASK "HideLiquor1"
+    SET NAME "Esconder a bebida das crianças"
+    SET THEME "KITCHEN"
+    SET CAPTAIN "ADULTS"
+    SET CATEGORY "LOW"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+    SET LEWD TRUE
+
+    STEP "1" "AlcoholBottles"
+    STEP "2" "HideBottles"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" SUCCESS FAILURE
+END
+
+REM : Hide Liquor V02 was CUT
+
+REM : Perfectly arrange decorative ceramic figurines
+
+CLONE DEED "SwipeLeft" "CeramicFigurines1"
+    SET INSTRUCTIONS "Mover a leiteira para a esquerda"
+END
+
+CLONE DEED "SwipeRight" "CeramicFigurines2"
+    SET INSTRUCTIONS "Mover a leiteira para a direita"
+END
+
+CLONE DEED "Rotate270" "CeramicFigurines3"
+    SET INSTRUCTIONS "Girar a leiteira"
+END
+
+CLONE DEED "Rotate180Counter" "CeramicFigurines4"
+    SET INSTRUCTIONS "Ajustar a leiteira"
+END
+
+DEF TASK "CeramicFigurines"
+    SET NAME "Arrumar perfeitamente as estatuetas decorativas de cerâmica"
+    SET CAPTAIN "ADULTS"
+    SET CATEGORY "LOW"
+    SET THEME "DECORATING"
+    SET DURATION <3H>
+
+    STEP "1" "CeramicFigurines1"
+    STEP "2" "CeramicFigurines2"
+    STEP "3" "CeramicFigurines3"
+    STEP "4" "CeramicFigurines4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : Pay the bills
+
+CLONE DEED "SwipeRight" "PayBills1"
+    SET INSTRUCTIONS "Abrir a correspondência"
+END
+
+CLONE DEED "SwipeBase" "PayBills2"
+    SET INSTRUCTIONS "Separar as contas"
+    SET DIRECTION "LEFT,RIGHT,LEFT,RIGHT"
+END
+
+CLONE DEED "Tap3" "PayBills3"
+    SET INSTRUCTIONS "Calcular os seus pagamentos"
+END
+
+CLONE DEED "Hold3" "PayBills4"
+    SET INSTRUCTIONS "Gritar de frustração"
+END
+
+CLONE DEED "ScrubShort" "PayBills5"
+    SET INSTRUCTIONS "Assinar os cheques"
+END
+
+DEF TASK "PayBills"
+    SET NAME "Pagar as contas"
+    SET CAPTAIN "ADULTS"
+    SET CATEGORY "MEDIUM"
+    SET THEME "PAPERWORK"
+    SET DURATION <3H>
+
+    STEP "1" "PayBills1"
+    STEP "2" "PayBills2"
+    STEP "3" "PayBills3"
+    STEP "4" "PayBills4"
+    STEP "5" "PayBills5"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" "5" FAILURE
+    NEXT "5" SUCCESS FAILURE
+END
+
+REM : Try to work while the kids are screaming
+
+CLONE DEED "SwipeRight" "ScreamingKids1"
+    SET INSTRUCTIONS "Preparar a sua estação de trabalho"
+END
+
+CLONE DEED "Hold3" "ScreamingKids2"
+    SET INSTRUCTIONS "Não investigar aquela batida"
+END
+
+CLONE DEED "Tap2" "ScreamingKids3"
+    SET INSTRUCTIONS "Enfiar bolinhas de algodão nos ouvidos"
+END
+
+CLONE DEED "Tap3" "ScreamingKids4"
+    SET INSTRUCTIONS "FAÇAM! SILÊNCIO!"
+END
+
+CLONE DEED "Nothing4" "ScreamingKids5"
+    SET INSTRUCTIONS "Finalmente, paz e sossego"
+END
+
+DEF TASK "ScreamingKids"
+    SET NAME "Tentar trabalhar enquanto as crianças gritam"
+    SET CAPTAIN "ADULTS"
+    SET CATEGORY "MEDIUM"
+    SET THEME "PAPERWORK"
+    SET DURATION <3H>
+
+    STEP "1" "ScreamingKids1"
+    STEP "2" "ScreamingKids2"
+    STEP "3" "ScreamingKids3"
+    STEP "4" "ScreamingKids4"
+    STEP "5" "ScreamingKids5"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" "5" FAILURE
+    NEXT "5" SUCCESS FAILURE
+END
+
+REM : Install insulation in the attic
+
+CLONE DEED "SwipeUp" "AtticInsulation1"
+    SET INSTRUCTIONS "Abrir o pacote"
+END
+
+CLONE DEED "SwipeDown" "AtticInsulation2"
+    SET INSTRUCTIONS "Arrancar o material antigo"
+END
+
+CLONE DEED "Hold5" "AtticInsulation3"
+    SET INSTRUCTIONS "Resistir à vontade de provar"
+END
+
+CLONE DEED "Tap1" "AtticInsulation4"
+    SET INSTRUCTIONS "Grampeie!"
+END
+
+DEF TASK "AtticInsulation"
+    SET NAME "Instalar isolamento no sótão"
+    SET CAPTAIN "ADULTS"
+    SET CATEGORY "MEDIUM"
+    SET THEME "FIXING"
+    SET DURATION <3H>
+
+    STEP "1" "AtticInsulation1"
+    STEP "2" "AtticInsulation2"
+    STEP "3" "AtticInsulation3"
+    STEP "4" "AtticInsulation4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : Fix leaky sink
+CLONE DEED "Rotate360" "LeakySink1"
+    SET INSTRUCTIONS "Apertar o cano"
+END
+
+CLONE DEED "Rotate360" "LeakySink2"
+    SET INSTRUCTIONS "Mais forte!"
+END
+
+CLONE DEED "Rotate360" "LeakySink3"
+    SET INSTRUCTIONS "Mais forte!!!"
+END
+
+CLONE DEED "Tap1" "LeakySink4"
+    SET INSTRUCTIONS "Dê uma pancada com a chave inglesa."
+END
+
+DEF TASK "LeakySink"
+    SET NAME "Consertar a pia que vaza"
+    SET CAPTAIN "ADULTS"
+    SET CATEGORY "LOW"
+    SET THEME "FIXING"
+    SET DURATION <3H>
+
+    STEP "1" "LeakySink1"
+    STEP "2" "LeakySink2"
+    STEP "3" "LeakySink3"
+    STEP "4" "LeakySink4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : ------------------------------------------------
+REM : Define Task Set
+
+DEF TASKSET "ParentTasks"
+    ADDTASK "FurnaceFilter"
+    ADDTASK "LotionLegs"
+    ADDTASK "PhotoAlbum"
+    ADDTASK "FixTheTire"
+    ADDTASK "SortMail"
+    ADDTASK "DoTaxes"
+    ADDTASK "AtticBirds"
+    ADDTASK "CleanKitchenCounters"
+    ADDTASK "ScrubJelly"
+    ADDTASK "RearrangeLivingRoom"
+    ADDTASK "Grilling1"
+    ADDTASK "Grilling2"
+    ADDTASK "FamPhoto"
+    ADDTASK "HideLiquor1"
+    ADDTASK "CeramicFigurines"
+    ADDTASK "PayBills"
+    ADDTASK "ScreamingKids"
+    ADDTASK "AtticInsulation"
+    ADDTASK "LeakySink"
+END

@@ -1,0 +1,28 @@
+MAIN(3 Dogs in a Trench Coat): Socorro! Houve um acidente e preciso do seu rim agora mesmo!
+-YES-> Claro! Qualquer coisa pelo meu... Peraí, você não é só três cachorros num sobretudo?
+-NO-> Nunca! Jamais darei os meus rins para... Peraí, você não é só três cachorros num sobretudo?
+-COAT-> Claro, eu... Peraí, você não é só três cachorros num sobretudo?
+-WHY-> ...o que você vai fazer com ele?
+
+
+YES(3 Dogs in a Trench Coat): Au au, caro vizinho. Você passou no meu teste. Fique bem, au!
+-SUCCESS-> Parece que eu sou o alfa!
+
+
+NO(3 Dogs in a Trench Coat): Arf! Maldição! Frustrado de novo! Auuu!
+-SUCCESS-> O rim passa mais um dia onde deve estar, dentro da minha barriga. 
+
+
+COAT(3 Dogs in a Trench Coat): Parece que EU estou latindo para a árvore errada!
+-SUCCESS-> Os roteiristas pedem desculpas por qualquer desgaste mental que esta conversa possa ter causado. 
+
+
+WHY(3 Dogs in a Trench Coat): Não... para comer...
+-FAILURE-> Ah, nesse caso, claro! Qualquer coisa pelo meu vizinho humano.
+-TRYAGAIN-> Explique para mim mais uma vez...
+
+
+TRYAGAIN(3 Dogs in a Trench Coat): Só preciso do seu rim! Não faça disso um caso, amigo!
+-YES-> Claro! Qualquer coisa pelo meu... Peraí, você não é só três cachorros num sobretudo?
+-NO-> Nunca! Jamais darei os meus rins para... Peraí, você não é só três cachorros num sobretudo?
+-COAT-> Claro, eu... Peraí, você não é só três cachorros num sobretudo?

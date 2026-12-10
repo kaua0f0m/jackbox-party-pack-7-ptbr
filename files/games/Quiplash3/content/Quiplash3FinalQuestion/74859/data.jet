@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Três coisas que só dá para fazer na Flórida",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "visitar os Everglades|visitar o EPCOT|lutar contra um mosquito gigante|ver um peixe-boi|nadar com um peixe-boi|descobrir que você odeia peixes-boi",
+   "n": "SafetyQuips"
+  }
+ ]
+}

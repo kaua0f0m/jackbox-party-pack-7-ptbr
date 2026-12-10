@@ -1,0 +1,17 @@
+MAIN(Parent): Qual exatamente é a sua queixa sobre o meu filho?
+-NICE-> São legais DEMAIS
+-CLEAN-> A casa é limpa DEMAIS
+-CHECK-> O meu talão de cheques é equilibrado DEMAIS
+-FEAR-> Tenho medo de mudança
+
+NICE(Parent): Aquele moleque danado. Vou conversar com ele.
+-SUCCESS-> Então é hereditário. 
+
+CLEAN(Parent): Não sabia que isso era um problema
+-SUCCESS-> Não posso mais comer costela no sofá!
+
+CHECK(Parent): Não sabia que isso era um problema.
+-SUCCESS> Isso está tirando todo o mistério divertido das nossas finanças!
+
+FEAR(Parent): ...não posso ajudar com isso.
+-SUCCESS-> Ótimo! Cansei de a sua família melhorar a minha vida!

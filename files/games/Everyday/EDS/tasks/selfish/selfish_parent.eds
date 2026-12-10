@@ -1,0 +1,909 @@
+REM : Stare Blankly Out Window
+
+CLONE DEED "Nothing2" "StareBlanklyOutWindow"
+    SET INSTRUCTIONS "Pensar no que poderia ter sido"
+    SET PARTICIPATION "SOLO"
+END
+
+
+DEF TASK "StareBlanklyOutWindow"
+    SET NAME "Encarar a janela sem expressão"
+    SET THEME "SELFISH"
+    SET CAPTAIN "ADULTS"
+    SET CATEGORY "SELFISH"
+    SET CANCELER "SelfishCanceler"
+    SET EMPTY_BEHAVIOR "FAIL"
+
+    SET DURATION <2H>
+    REM : SELFISH TIMEOUT
+
+    STEP "1" "StareBlanklyOutWindow"
+    
+    NEXT "1" SUCCESS FAILURE
+END
+
+
+
+
+REM : Spend Romantic Time with Partner
+
+CLONE DEED "Rotate90" "RomanceTimeStep1"
+    SET INSTRUCTIONS "Trancar a porta"
+END
+
+CLONE DEED "Tap3" "RomanceTimeStep2"
+    SET INSTRUCTIONS "Acender as velas"
+END
+
+CLONE DEED "Hold5" "RomanceTimeStep3"
+    SET INSTRUCTIONS "Aproveitar o tempo sozinho"
+END
+
+CLONE DEED "Tap1" "RomanceTimeStep4"
+    SET INSTRUCTIONS "Bater na mão comemorando o sucesso"
+END
+
+CLONE DEED "Rotate90Counter" "RomanceTimeStep5"
+    SET INSTRUCTIONS "Destrancar a porta"
+END
+
+DEF TASK "RomanceTime"
+    SET NAME "Passar um tempo romântico com o parceiro"
+    SET THEME "SELFISH"
+    SET CAPTAIN "ADULTS"
+    SET CATEGORY "SELFISH"
+    SET CANCELER "SelfishCanceler"
+    SET EMPTY_BEHAVIOR "FAIL"
+    SET LEWD TRUE
+
+    SET DURATION <2H>
+    REM : SELFISH TIMEOUT
+
+    STEP "Step1" "RomanceTimeStep1"
+    STEP "Step2" "RomanceTimeStep2"
+    STEP "Step3" "RomanceTimeStep3"
+    STEP "Step4" "RomanceTimeStep4"
+    STEP "Step5" "RomanceTimeStep5"
+
+    NEXT "Step1" "Step2" FAILURE
+    NEXT "Step2" "Step3" FAILURE
+    NEXT "Step3" "Step4" FAILURE
+    NEXT "Step4" "Step5" FAILURE
+    NEXT "Step5" SUCCESS FAILURE
+END
+
+
+REM : Yell Swear Words in Closet
+
+CLONE DEED "Rotate90" "SwearWordStep1"
+    SET INSTRUCTIONS "Trancar a porta"
+END
+
+CLONE DEED "Hold5" "SwearWordStep2"
+    SET INSTRUCTIONS "Gritar o seu palavrão FAVORITO"
+END
+
+CLONE DEED "Hold5" "SwearWordStep3"
+    SET INSTRUCTIONS "Respirar fundo"
+END
+
+CLONE DEED "Rotate90Counter" "SwearWordStep4"
+    SET INSTRUCTIONS "Destrancar a porta"
+END
+
+DEF TASK "SwearWord"
+    SET NAME "Gritar palavrões no armário"
+    SET THEME "SELFISH"
+    SET CAPTAIN "ADULTS"
+    SET CATEGORY "SELFISH"
+    SET CANCELER "SelfishCanceler"
+    SET EMPTY_BEHAVIOR "FAIL"
+    SET DURATION <2H>
+    REM : SELFISH TIMEOUT
+    SET LEWD TRUE
+
+    STEP "Step1" "SwearWordStep1"
+    STEP "Step2" "SwearWordStep2"
+    STEP "Step3" "SwearWordStep3"
+    STEP "Step4" "SwearWordStep4"
+
+    NEXT "Step1" "Step2" FAILURE
+    NEXT "Step2" "Step3" FAILURE
+    NEXT "Step3" "Step4" FAILURE
+    NEXT "Step4" SUCCESS FAILURE
+END
+
+REM : Pour a *Sizable* Glass of Wine
+
+CLONE DEED "Tap1" "PourWineStep1"
+    SET INSTRUCTIONS "Tirar a rolha"
+END
+
+CLONE DEED "Hold5" "PourWineStep2"
+    SET INSTRUCTIONS "Servir... por um bom tempo"
+END
+
+CLONE DEED "SwipeUp" "PourWineStep3"
+    SET INSTRUCTIONS "Jogar a garrafa fora"
+END
+
+DEF TASK "PourWine"
+    SET NAME "Servir uma taça *considerável* de vinho"
+    SET THEME "SELFISH"
+    SET CAPTAIN "ADULTS"
+    SET CATEGORY "SELFISH"
+    SET CANCELER "SelfishCanceler"
+    SET EMPTY_BEHAVIOR "FAIL"
+    SET LEWD TRUE
+
+    SET DURATION <2H>
+    REM : SELFISH TIMEOUT
+
+    STEP "Step1" "PourWineStep1"
+    STEP "Step2" "PourWineStep2"
+    STEP "Step3" "PourWineStep3"
+
+    NEXT "Step1" "Step2" FAILURE
+    NEXT "Step2" "Step3" FAILURE
+    NEXT "Step3" SUCCESS FAILURE
+END
+
+REM : Change Radio to Adult Contemporary
+
+CLONE DEED "Rotate270" "AdultRadioStep1"
+    SET INSTRUCTIONS "Achar a estação de adulto"
+END
+
+CLONE DEED "Rotate90Counter" "AdultRadioStep2"
+    SET INSTRUCTIONS "Ugh... mudaram de lugar"
+END
+
+CLONE DEED "Rotate270" "AdultRadioStep3"
+    SET INSTRUCTIONS "Cadê?!?!"
+END
+
+CLONE DEED "Nothing5" "AdultRadioStep4"
+    SET INSTRUCTIONS "Aí está! Curta as baladas doces"
+END
+
+DEF TASK "AdultContemp"
+    SET NAME "Mudar o rádio para a estação de músicas adultas"
+    SET THEME "SELFISH"
+    SET CAPTAIN "ADULTS"
+    SET CATEGORY "SELFISH"
+    SET CANCELER "SelfishCanceler"
+    SET EMPTY_BEHAVIOR "FAIL"
+
+    SET DURATION <2H>
+    REM : SELFISH TIMEOUT
+
+    STEP "Step1" "AdultRadioStep1"
+    STEP "Step2" "AdultRadioStep2"
+    STEP "Step3" "AdultRadioStep3"
+    STEP "Step4" "AdultRadioStep4"
+
+    NEXT "Step1" "Step2" FAILURE
+    NEXT "Step2" "Step3" FAILURE
+    NEXT "Step3" "Step4" FAILURE
+    NEXT "Step4" SUCCESS FAILURE
+END
+
+
+REM : Hide too well in Hide & Seek
+
+CLONE DEED "Hold5" "HideAndSeek1"
+    SET INSTRUCTIONS "Correr para o armário"
+END
+
+CLONE DEED "Tap1" "HideAndSeek2"
+    SET INSTRUCTIONS "Trancar a porta"
+END
+
+CLONE DEED "NothingBase" "HideAndSeek3"
+    SET INSTRUCTIONS "Aproveitar o silêncio"
+    SET DURATION 5S
+END
+
+DEF TASK "HideAndSeek"
+    SET NAME "Se esconder bem demais no pique-esconde"
+    SET CAPTAIN "ADULTS"
+    SET THEME "SELFISH"
+    SET CATEGORY "SELFISH"
+    SET CANCELER "SelfishCanceler"
+    SET EMPTY_BEHAVIOR "FAIL"
+    SET DURATION <2H>
+    REM : SELFISH TIMEOUT
+
+    STEP "1" "HideAndSeek1"
+    STEP "2" "HideAndSeek2"
+    STEP "3" "HideAndSeek3"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" SUCCESS FAILURE
+END
+
+REM : Ignore calls from in-laws
+
+CLONE DEED "Tap1" "IgnoreInLaws1"
+    SET INSTRUCTIONS "Atender o telefone, o seu sogro está ligando!"
+END
+
+CLONE DEED "Hold5" "IgnoreInLaws2"
+    SET INSTRUCTIONS "Fingir que não está"
+END
+
+CLONE DEED "SwipeBase" "IgnoreInLaws3"
+    SET INSTRUCTIONS "Procurar desculpas"
+    SET DIRECTION "DOWN,DOWN,DOWN"
+END
+
+CLONE DEED "QuickTap5" "IgnoreInLaws4"
+    SET INSTRUCTIONS "Caiu na caixa postal! Oba! Agora você pode brincar no celular!"
+END
+
+DEF TASK "IgnoreInLaws"
+    SET NAME "Ignorar a ligação dos sogros"
+    SET CAPTAIN "ADULTS"
+    SET THEME "SELFISH"
+    SET CATEGORY "SELFISH"
+    SET CANCELER "SelfishCanceler"
+    SET EMPTY_BEHAVIOR "FAIL"
+    SET DURATION <2H>
+    REM : SELFISH TIMEOUT
+
+    STEP "1" "IgnoreInLaws1"
+    STEP "2" "IgnoreInLaws2"
+    STEP "3" "IgnoreInLaws3"
+    STEP "4" "IgnoreInLaws4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : Call old friend to catch-up
+
+CLONE DEED "PhoneBase" "CatchUpCall1"
+    SET CATEGORY "RESIDENCE"
+END
+
+CLONE DEED "Nothing5" "CatchUpCall2"
+    SET INSTRUCTIONS "Trocar gentilezas"
+END
+
+CLONE DEED "NothingBase" "CatchUpCall3"
+    SET DURATION 5S
+    SET INSTRUCTIONS "Eles estão falando... e falando..."
+END
+
+CLONE DEED "Hold3" "CatchUpCall4"
+    SET INSTRUCTIONS "Dar uma desculpa para desligar"
+END
+
+DEF TASK "CatchUpCall"
+    SET NAME "Ligar para um velho amigo para botar o papo em dia"
+    SET CAPTAIN "ADULTS"
+    SET THEME "SELFISH"
+    SET CATEGORY "SELFISH"
+    SET CANCELER "SelfishCanceler"
+    SET EMPTY_BEHAVIOR "FAIL"
+    SET DURATION <2H>
+    REM : SELFISH TIMEOUT
+
+    STEP "1" "CatchUpCall1"
+    STEP "2" "CatchUpCall2"
+    STEP "3" "CatchUpCall3"
+    STEP "4" "CatchUpCall4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : Brew a nice cup of tea
+
+CLONE DEED "Tap1" "BrewTea1"
+    SET INSTRUCTIONS "Tirar o chá de camomila do armário"
+END
+
+CLONE DEED "Rotate90Counter" "BrewTea2"
+    SET INSTRUCTIONS "Ligar o fogo"
+END
+
+CLONE DEED "Nothing5" "BrewTea3"
+    SET INSTRUCTIONS "Deixar em infusão"
+END
+
+CLONE DEED "SwipeUp" "BrewTea4"
+    SET INSTRUCTIONS "Dar um belo gole devagar"
+END
+
+DEF TASK "BrewTea"
+    SET NAME "Preparar uma boa xícara de chá"
+    SET CAPTAIN "ADULTS"
+    SET THEME "SELFISH"
+    SET CATEGORY "SELFISH"
+    SET CANCELER "SelfishCanceler"
+    SET EMPTY_BEHAVIOR "FAIL"
+    SET DURATION <2H>
+    REM : SELFISH TIMEOUT
+
+    STEP "1" "BrewTea1"
+    STEP "2" "BrewTea2"
+    STEP "3" "BrewTea3"
+    STEP "4" "BrewTea4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+
+REM : Enjoy a boring book about the Navy
+
+CLONE DEED "SwipeLeft" "BoringBook1"
+    SET INSTRUCTIONS "Folhear as páginas"
+END
+
+CLONE DEED "SwipeRight" "BoringBook2"
+    SET INSTRUCTIONS "Conferir o índice remissivo"
+END
+
+CLONE DEED "Tap1" "BoringBook3"
+    SET INSTRUCTIONS "Assentir com sabedoria"
+END
+
+CLONE DEED "Hold5" "BoringBook4"
+    SET INSTRUCTIONS "Considerar as implicações históricas do que acabou de ler"
+END
+
+DEF TASK "BoringBook"
+    SET NAME "Curtir um livro chato sobre a Marinha"
+    SET CAPTAIN "ADULTS"
+    SET THEME "SELFISH"
+    SET CATEGORY "SELFISH"
+    SET CANCELER "SelfishCanceler"
+    SET EMPTY_BEHAVIOR "FAIL"
+    SET DURATION <2H>
+    REM : SELFISH TIMEOUT
+
+    STEP "1" "BoringBook1"
+    STEP "2" "BoringBook2"
+    STEP "3" "BoringBook3"
+    STEP "4" "BoringBook4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : Have a midlife crisis
+
+CLONE DEED "Nothing2" "MidlifeCrisis1"
+    SET INSTRUCTIONS "Perceber que a sua vida está pela metade"
+END
+
+CLONE DEED "Hold2" "MidlifeCrisis2"
+    SET INSTRUCTIONS "Perceber que desperdiçou tantas oportunidades"
+END
+
+CLONE DEED "Tap5" "MidlifeCrisis3"
+    SET INSTRUCTIONS "Sentir pavor"
+END
+
+CLONE DEED "SwipeUp" "MidlifeCrisis4"
+    SET INSTRUCTIONS "Vestir a jaqueta de couro que não serve mais"
+END
+
+CLONE DEED "PhoneCategory" "MidlifeCrisis5"
+    SET INSTRUCTIONS "Ligar para a concessionária para comprar uma moto"
+    SET CATEGORY "CAR"
+END
+
+DEF TASK "MidlifeCrisis"
+    SET NAME "Ter uma crise de meia-idade"
+    SET CAPTAIN "ADULTS"
+    SET THEME "SELFISH"
+    SET CATEGORY "SELFISH"
+    SET CANCELER "SelfishCanceler"
+    SET EMPTY_BEHAVIOR "FAIL"
+    SET DURATION <2H>
+    REM : SELFISH TIMEOUT
+
+    STEP "1" "MidlifeCrisis1"
+    STEP "2" "MidlifeCrisis2"
+    STEP "3" "MidlifeCrisis3"
+    STEP "4" "MidlifeCrisis4"
+    STEP "5" "MidlifeCrisis5"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" "5" FAILURE
+    NEXT "5" SUCCESS FAILURE
+END
+
+REM : Read steamy romance novel
+
+CLONE DEED "SwipeLeft" "SteamyRomanceNovel1"
+    SET INSTRUCTIONS "Abrir “Abismos do Desejo”"
+END
+
+CLONE DEED "Nothing5" "SteamyRomanceNovel2"
+    SET INSTRUCTIONS "Ler a prosa apaixonada"
+END
+
+CLONE DEED "Hold5" "SteamyRomanceNovel3"
+    SET INSTRUCTIONS "Pôr a mão no peito"
+END
+
+CLONE DEED "SwipeRight" "SteamyRomanceNovel4"
+    SET INSTRUCTIONS "Fechar o livro rapidinho e soltar o ar"
+END
+
+DEF TASK "SteamyRomanceNovel"
+    SET NAME "Preparar o romance quente"
+    SET CAPTAIN "ADULTS"
+    SET THEME "SELFISH"
+    SET CATEGORY "SELFISH"
+    SET CANCELER "SelfishCanceler"
+    SET EMPTY_BEHAVIOR "FAIL"
+    SET DURATION <2H>
+    SET LEWD TRUE
+
+    STEP "1" "SteamyRomanceNovel1"
+    STEP "2" "SteamyRomanceNovel2"
+    STEP "3" "SteamyRomanceNovel3"
+    STEP "4" "SteamyRomanceNovel4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : Watch a telenovela
+
+CLONE DEED "Rotate180" "WatchTelenovela1"
+    SET INSTRUCTIONS "Ligar a TV"
+END
+
+CLONE DEED "Tap4" "WatchTelenovela2"
+    SET INSTRUCTIONS "Ver o Rafael confrontar a Glória sobre o misterioso incêndio"
+END
+
+CLONE DEED "Nothing2" "WatchTelenovela3"
+    SET INSTRUCTIONS "Descobrir que o Ronaldo não morreu no incêndio"
+END
+
+CLONE DEED "Tap4" "WatchTelenovela4"
+    SET INSTRUCTIONS "Ofegar. Rafael tira a máscara. Ele era o Ronaldo o tempo todo"
+END
+
+DEF TASK "WatchTelenovela"
+    SET NAME "Assistir a uma novela"
+    SET CAPTAIN "ADULTS"
+    SET THEME "SELFISH"
+    SET CATEGORY "SELFISH"
+    SET CANCELER "SelfishCanceler"
+    SET EMPTY_BEHAVIOR "FAIL"
+    SET DURATION <2H>
+
+    STEP "1" "WatchTelenovela1"
+    STEP "2" "WatchTelenovela2"
+    STEP "3" "WatchTelenovela3"
+    STEP "4" "WatchTelenovela4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : Stash bag of candy in your secret hiding spot
+
+CLONE DEED "SwipeUp" "StashCandy1"
+    SET INSTRUCTIONS "Subir numa cadeira"
+END
+
+CLONE DEED "Rotate720Counter" "StashCandy2"
+    SET INSTRUCTIONS "Desparafusar o painel de ventilação"
+END
+
+CLONE DEED "Hold2" "StashCandy3"
+    SET INSTRUCTIONS "Colocar um saco de doces no duto de ar"
+END
+
+DEF TASK "StashCandy"
+    SET NAME "Esconder um saco de doces no seu esconderijo secreto"
+    SET CAPTAIN "ADULTS"
+    SET THEME "SELFISH"
+    SET CATEGORY "SELFISH"
+    SET CANCELER "SelfishCanceler"
+    SET EMPTY_BEHAVIOR "FAIL"
+    SET DURATION <2H>
+
+    STEP "1" "StashCandy1"
+    STEP "2" "StashCandy2"
+    STEP "3" "StashCandy3"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" SUCCESS FAILURE
+END
+
+REM : Quiety sneak old toys into donation box
+
+CLONE DEED "Hold2" "DonateToys1"
+    SET INSTRUCTIONS "Esperar os seus filhos se distraírem"
+END
+
+CLONE DEED "SwipeDown" "DonateToys2"
+    SET INSTRUCTIONS "Jogar fora um bicho de pelúcia surrado"
+END
+
+CLONE DEED "SwipeDown" "DonateToys3"
+    SET INSTRUCTIONS "Jogar fora os blocos de montar em que você vive pisando"
+END
+
+CLONE DEED "SwipeDown" "DonateToys4"
+    SET INSTRUCTIONS "Jogar fora gibis que você não sabe que são valiosos"
+END
+
+CLONE DEED "Hold2" "DonateToys5"
+    SET INSTRUCTIONS "Dar de ombros quando os filhos perguntam onde estão as coisas deles"
+END
+
+DEF TASK "DonateToys"
+    SET NAME "Colocar escondido brinquedos velhos na caixa de doação"
+    SET CAPTAIN "ADULTS"
+    SET THEME "SELFISH"
+    SET CATEGORY "SELFISH"
+    SET CANCELER "SelfishCanceler"
+    SET EMPTY_BEHAVIOR "FAIL"
+    SET DURATION <2H>
+
+    STEP "1" "DonateToys1"
+    STEP "2" "DonateToys2"
+    STEP "3" "DonateToys3"
+    STEP "4" "DonateToys4"
+    STEP "5" "DonateToys5"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" "5" FAILURE
+    NEXT "5" SUCCESS FAILURE
+END
+
+REM : Dump entire stack of mail in the trash
+
+CLONE DEED "Hold2" "TrashMail1"
+    SET INSTRUCTIONS "Encarar uma pilha enorme de envelopes fechados"
+END
+
+CLONE DEED "SwipeUp" "TrashMail2"
+    SET INSTRUCTIONS "Pegar tudo nos braços"
+END
+
+CLONE DEED "SwipeDown" "TrashMail3"
+    SET INSTRUCTIONS "Longe dos olhos, longe do coração"
+END
+
+DEF TASK "TrashMail"
+    SET NAME "Jogar a pilha inteira de correspondência no lixo"
+    SET CAPTAIN "ADULTS"
+    SET THEME "SELFISH"
+    SET CATEGORY "SELFISH"
+    SET CANCELER "SelfishCanceler"
+    SET EMPTY_BEHAVIOR "FAIL"
+    SET DURATION <2H>
+
+    STEP "1" "TrashMail1"
+    STEP "2" "TrashMail2"
+    STEP "3" "TrashMail3"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" SUCCESS FAILURE
+END
+
+REM : Order garish novelty wind chime
+
+CLONE DEED "PhoneBase" "OrderWindChime1"
+    SET INSTRUCTIONS "Comprar o sino dos ventos mais barulhento que tiver"
+    SET CONTENT_ID "PORCH_DEBRIS"
+END
+
+DEF TASK "OrderWindChime"
+    SET NAME "Encomendar um sino dos ventos de novidade espalhafatoso"
+    SET CAPTAIN "ADULTS"
+    SET THEME "SELFISH"
+    SET CATEGORY "SELFISH"
+    SET CANCELER "SelfishCanceler"
+    SET EMPTY_BEHAVIOR "FAIL"
+    SET DURATION <2H>
+
+    STEP "1" "OrderWindChime1"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Post embarrassing baby photos of your teen child online
+
+CLONE DEED "Tap3" "PostBabyPhotos1"
+    SET INSTRUCTIONS "Entrar no site de rede social"
+END
+
+CLONE DEED "SwipeUp" "PostBabyPhotos2"
+    SET INSTRUCTIONS "Postar foto do bebê com uma toquinha adorável"
+END
+
+CLONE DEED "SwipeUp" "PostBabyPhotos3"
+    SET INSTRUCTIONS "Postar foto do bebê tomando banho"
+END
+
+CLONE DEED "SwipeUp" "PostBabyPhotos4"
+    SET INSTRUCTIONS "Postar foto do bebê chorando por causa da fralda cheia"
+END
+
+CLONE DEED "QuickTap3" "PostBabyPhotos5"
+    SET INSTRUCTIONS "Marcar o seu filho"
+END
+
+DEF TASK "PostBabyPhotos"
+    SET NAME "Postar fotos constrangedoras de bebê do seu filho adolescente na internet"
+    SET CAPTAIN "ADULTS"
+    SET THEME "SELFISH"
+    SET CATEGORY "SELFISH"
+    SET CANCELER "SelfishCanceler"
+    SET EMPTY_BEHAVIOR "FAIL"
+    SET DURATION <2H>
+
+    STEP "1" "PostBabyPhotos1"
+    STEP "2" "PostBabyPhotos2"
+    STEP "3" "PostBabyPhotos3"
+    STEP "4" "PostBabyPhotos4"
+    STEP "5" "PostBabyPhotos5"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" "5" FAILURE
+    NEXT "5" SUCCESS FAILURE
+END
+
+REM : Complain about kids these days
+
+CLONE DEED "DialogBase" "KidsTheseDays1"
+    SET INSTRUCTIONS "Reclamar dos jovens de hoje em dia"
+    SET CONTENT_ID "COMPLAIN_ABOUT_KIDS"
+END
+
+DEF TASK "KidsTheseDays"
+    SET NAME "Reclamar dos jovens de hoje em dia"
+    SET CAPTAIN "ADULTS"
+    SET THEME "SELFISH"
+    SET CATEGORY "SELFISH"
+    SET CANCELER "SelfishCanceler"
+    SET EMPTY_BEHAVIOR "FAIL"
+    SET DURATION <2H>
+
+    STEP "1" "KidsTheseDays1"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Recite a motivational mantra to yourself
+
+CLONE DEED "DialogBase" "MotivationalMantra1"
+    SET INSTRUCTIONS "Recitar um mantra motivacional para si mesmo"
+    SET CONTENT_ID "MOTIVATIONAL_MANTRA"
+END
+
+DEF TASK "MotivationalMantra"
+    SET NAME "Recitar um mantra motivacional para si mesmo"
+    SET CAPTAIN "ADULTS"
+    SET THEME "SELFISH"
+    SET CATEGORY "SELFISH"
+    SET CANCELER "SelfishCanceler"
+    SET EMPTY_BEHAVIOR "FAIL"
+    SET DURATION <2H>
+
+    STEP "1" "MotivationalMantra1"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Stand out in yard to be alone for a minute
+
+CLONE DEED "SwipeUp" "AloneInYard1"
+    SET INSTRUCTIONS "Sair"
+END
+
+CLONE DEED "Nothing2" "AloneInYard2"
+    SET INSTRUCTIONS "Curtir a solidão"
+END
+
+CLONE DEED "Hold2" "AloneInYard3"
+    SET INSTRUCTIONS "Ignorar os gritos dentro de casa"
+END
+
+CLONE DEED "Nothing2" "AloneInYard4"
+    SET INSTRUCTIONS "Escutar o sussurro do vento nas árvores"
+END
+
+DEF TASK "AloneInYard"
+    SET NAME "Ficar no quintal para ter um minuto sozinho"
+    SET CAPTAIN "ADULTS"
+    SET THEME "SELFISH"
+    SET CATEGORY "SELFISH"
+    SET CANCELER "SelfishCanceler"
+    SET EMPTY_BEHAVIOR "FAIL"
+    SET DURATION <2H>
+
+    STEP "1" "AloneInYard1"
+    STEP "2" "AloneInYard2"
+    STEP "3" "AloneInYard3"
+    STEP "4" "AloneInYard4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : Sign up for a beef jerky of the month club
+
+CLONE DEED "PhoneBase" "BeefJerkyClub1"
+    SET INSTRUCTIONS "Assinar a caixa mensal de carne"
+    SET CONTENT_ID "CLEARANCE-ME"
+END
+
+DEF TASK "BeefJerkyClub"
+    SET NAME "Entrar no clube de charque do mês"
+    SET CAPTAIN "ADULTS"
+    SET THEME "SELFISH"
+    SET CATEGORY "SELFISH"
+    SET CANCELER "SelfishCanceler"
+    SET EMPTY_BEHAVIOR "FAIL"
+    SET DURATION <2H>
+
+    STEP "1" "BeefJerkyClub1"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Disobey doctor's diet recommendations
+
+CLONE DEED "SwipeUp" "DisobeyDiet1"
+    SET INSTRUCTIONS "Pegar salgadinhos de colesterol cobertos de açúcar"
+END
+
+CLONE DEED "Tap1" "DisobeyDiet2"
+    SET INSTRUCTIONS "Segurar o saco sobre a boca"
+END
+
+CLONE DEED "Rotate180" "DisobeyDiet3"
+    SET INSTRUCTIONS "Virar o saco de cabeça para baixo"
+END
+
+CLONE DEED "Hold5" "DisobeyDiet4"
+    SET INSTRUCTIONS "Inspirar"
+END
+
+DEF TASK "DisobeyDiet"
+    SET NAME "Desobedecer às recomendações de dieta do médico"
+    SET CAPTAIN "ADULTS"
+    SET THEME "SELFISH"
+    SET CATEGORY "SELFISH"
+    SET CANCELER "SelfishCanceler"
+    SET EMPTY_BEHAVIOR "FAIL"
+    SET DURATION <2H>
+
+    STEP "1" "DisobeyDiet1"
+    STEP "2" "DisobeyDiet2"
+    STEP "3" "DisobeyDiet3"
+    STEP "4" "DisobeyDiet4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : Buy useless crap from TV
+
+CLONE DEED "PhoneCategory" "UselessCrap1"
+    SET INSTRUCTIONS "Ligar para comprar porcaria inútil da TV"
+    SET CATEGORY "SHOPPING"
+END
+
+DEF TASK "UselessCrap"
+    SET NAME "Comprar porcaria inútil da TV"
+    SET CAPTAIN "ADULTS"
+    SET THEME "SELFISH"
+    SET CATEGORY "SELFISH"
+    SET CANCELER "SelfishCanceler"
+    SET EMPTY_BEHAVIOR "FAIL"
+    SET DURATION <2H>
+    SET LEWD TRUE
+
+    STEP "1" "UselessCrap1"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Take a Loooooong Bath
+CLONE DEED "Tap1" "LongBath1"
+    SET INSTRUCTIONS "Trancar a porta"
+END
+
+CLONE DEED "Rotate180Counter" "LongBath2"
+    SET INSTRUCTIONS "Abrir a água"
+END
+
+CLONE DEED "QuickTap3" "LongBath3"
+    SET INSTRUCTIONS "Jogar bombas de banho"
+END
+
+CLONE DEED "Nothing3" "LongBath4"
+    SET INSTRUCTIONS "Ignorar as crianças e relaxar"
+END
+
+DEF TASK "LongBath"
+    SET NAME "Tomar um banho looooongo"
+    SET CAPTAIN "ADULTS"
+    SET THEME "SELFISH"
+    SET CATEGORY "SELFISH"
+    SET CANCELER "SelfishCanceler"
+    SET EMPTY_BEHAVIOR "FAIL"
+    SET DURATION <2H>
+
+    STEP "1" "LongBath1"
+    STEP "2" "LongBath2"
+    STEP "3" "LongBath3"
+    STEP "4" "LongBath4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+
+
+REM : ------------------------------------------------
+REM : Define Task Set
+
+DEF TASKSET "SelfishParent"
+    ADDTASK "StareBlanklyOutWindow"
+    ADDTASK "RomanceTime"
+    ADDTASK "SwearWord"
+    ADDTASK "PourWine"
+    ADDTASK "AdultContemp"
+    ADDTASK "HideAndSeek"
+    ADDTASK "IgnoreInLaws"
+    ADDTASK "CatchUpCall"
+    ADDTASK "BrewTea"
+    ADDTASK "BoringBook"
+    ADDTASK "MidlifeCrisis"
+    ADDTASK "SteamyRomanceNovel"
+    ADDTASK "WatchTelenovela"
+    ADDTASK "StashCandy"
+    ADDTASK "DonateToys"
+    ADDTASK "TrashMail"
+    ADDTASK "OrderWindChime"
+    ADDTASK "PostBabyPhotos"
+    ADDTASK "MotivationalMantra"
+    ADDTASK "AloneInYard"
+    ADDTASK "BeefJerkyClub"
+    ADDTASK "DisobeyDiet"
+    ADDTASK "UselessCrap"
+    ADDTASK "LongBath"
+END

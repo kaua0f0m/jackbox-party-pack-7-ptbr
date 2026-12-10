@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Três palavras que podem descrever a sua família ou uma ida ao banheiro",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "insistente|tenso|grudento|trabalhador|antiquado|bem-intencionado|molengão|mal-humorado|grande",
+   "n": "SafetyQuips"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "As três metas principais do seu primeiro mandato como Governante da Terra",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "arrumar um trono bem legal|mandar os inimigos para o espaço|sorvete grátis para todos|proibir os pássaros|odiar o silêncio|criar novos pássaros por engenharia genética|fazer todo dia ser terça|chamar todo mundo de Toni|Premiere grátis para todos",
+   "n": "SafetyQuips"
+  }
+ ]
+}

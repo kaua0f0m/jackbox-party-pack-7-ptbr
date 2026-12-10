@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Três sinais de que você está ficando chato",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "as suas festas são às 8 da manhã|e você serve leite semidesnatado|todo mundo vai embora às 9|você compra uma casa|se empolga com o gramado|começa um podcast de jardinagem",
+   "n": "SafetyQuips"
+  }
+ ]
+}

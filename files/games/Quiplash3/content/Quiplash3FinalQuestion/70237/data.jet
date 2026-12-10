@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "As três maneiras mais dolorosas de um esquilo te machucar",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "morder as suas orelhas|arranhar os seus olhos|arruinar o seu crédito|roer o seu cabo de internet|roer o seu cabo de luz|fazer cocô no seu travesseiro|jogar bolotas em você|jogar lixo em você|jogar insultos em você",
+   "n": "SafetyQuips"
+  }
+ ]
+}

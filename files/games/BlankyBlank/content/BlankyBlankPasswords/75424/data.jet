@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "O Diário da Princesa",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "story",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "movie",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "medium",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "princesa",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "O Diario da Princesa|The Princess Diaries|Princess Diaries|The Princess Diary|Princess Diary|The Princess's Diary|The Princes Diaries|The Princes Diary",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

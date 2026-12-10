@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Três jeitos de dar uma melhorada na sua próxima reunião do clube do livro",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "um livro sobre lobisomens|um mapa do tesouro|uma sétima garrafa de vinho!|uma abdução alienígena|uma apendicectomia de emergência|bufê de nachos|só audiolivros|ou séries de TV|ou simplesmente cancelar",
+   "n": "SafetyQuips"
+  }
+ ]
+}

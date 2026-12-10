@@ -1,0 +1,29 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "Sonda Voyager",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "thing",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "hard",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "Voyager Probe|voyager|the voyager probe|voyager spacecraft|voyager program|voyager 1|voyager 2|voyager probes|the voyager probes",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

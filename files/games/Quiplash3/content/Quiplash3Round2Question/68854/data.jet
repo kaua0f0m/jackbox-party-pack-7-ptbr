@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "Schmitty|Shmitty|Smitty|Schmittie|Smittie|<ARTICLE> Quiplash host | Quiplash host|<ARTICLE> host of Quiplash | host of Quiplash|Schmity|Shmity|Smity",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "Okay. Better or worse? Better or worse? Okay, this answer definitely made me feel worse. Thanks a lot.",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "O que a tabela de visão soletra quando o oftalmologista te odeia em segredo",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "E U T O D E I O|V O C E E L I X O|OLHOS BONITOS PERDEDOR",
+   "n": "SafetyQuips"
+  }
+ ]
+}

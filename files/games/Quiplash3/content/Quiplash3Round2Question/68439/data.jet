@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "É fácil irritar <ANYPLAYER>. É só <BLANK>",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "ficar ligando sem querer|sumir da face da Terra por 60 dias|bater na porta às 5 da manhã",
+   "n": "SafetyQuips"
+  }
+ ]
+}

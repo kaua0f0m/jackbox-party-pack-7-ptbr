@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "As três tendências mais quentes do verão serão <BLANK>, <BLANK> e <BLANK>",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "ficar ao ar livre|deixar o cabelo crescer|virar um pé-grande|sentir falta da primavera|sentir falta do outono|não sentir falta do inverno|comprar telescópios|esquecer dos telescópios|vender telescópios",
+   "n": "SafetyQuips"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+MAIN(Vice Principal): Por que você está faltando à escola?
+-FUNERAL-> Funeral do avô
+-MINOR-> Fazendo uma cirurgia pequena
+-MAJOR-> Fazendo uma cirurgia grande
+-SURGERY-> Fazendo uma cirurgia amadora
+
+FUNERAL(Vice Principal): Quantos avôs você tem?
+-SUCCESS-> Já usei essa 5 vezes, mas sempre funciona!
+
+MINOR(Vice Principal): Ah, boa sorte!
+-SUCCESS-> Espero ganhar um cesto de frutas. 
+
+MAJOR(Vice Principal): Ah, super boa sorte!
+-SUCCESS-> Espero ganhar um cesto de frutas bem grande. 
+
+SURGERY(Vice Principal): Isso parece ilegal, mas não me pagam o bastante para me envolver na vida dos alunos, então não vou fazer perguntas.
+-SUCCESS-> Viva a apatia institucional!

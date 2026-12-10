@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "Capitão Jean-Luc Picard",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "person",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "fictional",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "medium",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "estrela",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "Capitao Jean-Luc Picard|Captain Jean-Luc Picard|Captain Picard|Picard|Jon Luc Picard|Patrick Stewart|Jean-Luc Picard|Capt. Picard|Captain Jean Luc Picard|John Luke Picard|John Luc Picard",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

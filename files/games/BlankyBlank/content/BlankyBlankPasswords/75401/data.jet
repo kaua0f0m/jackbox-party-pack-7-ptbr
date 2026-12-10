@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "The Big Bang Theory",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "story",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "tv",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "easy",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "grande|bang|teoria",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "Big Bang Theory|Big Bang|The Big Bang",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

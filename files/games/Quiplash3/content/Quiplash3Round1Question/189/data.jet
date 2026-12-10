@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "poos|poops|turds|poohs|poo poos|poo-poos|pooh poohs|pooh-poohs",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "It goes without saying, but that means you’re (bleep) out of luck.",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Você sabe que a raspadinha não vai pagar muito quando o objetivo é achar três <BLANK>",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "bitucas de cigarro|meias furadas|caroços de cereja",
+   "n": "SafetyQuips"
+  }
+ ]
+}

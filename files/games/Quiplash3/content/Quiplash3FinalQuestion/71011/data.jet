@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Três coisas que você nunca deveria usar para rechear um taco",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "arrependimento|urânio gasto|coentro|insetos mortos|insetos vivos|a não ser que você goste|ursinhos de goma|minhocas de goma|evite qualquer “goma”",
+   "n": "SafetyQuips"
+  }
+ ]
+}

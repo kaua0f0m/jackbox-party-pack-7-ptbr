@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "chocolate|chocolate sauce|chocolate bar|chocolate candy|chocolat|choclate|chocolet",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "Melts in your mouth, not in your hair.",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "O que toda mulher esconde debaixo da franja",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "um terceiro olho que tudo vê|uma franja menor e pior|uma tatuagem minúscula do Pernalonga",
+   "n": "SafetyQuips"
+  }
+ ]
+}

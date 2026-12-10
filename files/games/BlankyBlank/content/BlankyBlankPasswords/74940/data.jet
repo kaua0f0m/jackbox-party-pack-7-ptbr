@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "Triângulo das Bermudas",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "place",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "water",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "medium",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "triângulo",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "Triangulo das Bermudas|Bermuda Triangle|the bermuda triangle",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

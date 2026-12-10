@@ -1,0 +1,241 @@
+DEF TASK "BaseAudience"
+    SET DURATION <3H>
+    SET THEME "AUDIENCE"
+    SET CATEGORY "AUDIENCE"
+END
+
+
+REM : Give a treat
+REM : Spawned by EAT_BUGS
+CLONE DEED "SwipeUp" "AudienceGiveKittyTreat1"
+    SET INSTRUCTIONS "Pegar os petiscos"
+END
+
+CLONE DEED "Tap1" "AudienceGiveKittyTreat2"
+    SET INSTRUCTIONS "Oferecer ao gato"
+END
+
+CLONE DEED "Hold2" "AudienceGiveKittyTreat3"
+    SET INSTRUCTIONS "Gatinho bonzinho"
+END
+
+CLONE TASK "BaseAudience" "AudienceGiveKittyTreat"
+    SET NAME "<CATNAME>, o gato, pegou um inseto. Dê um petisco a ele"
+
+    STEP "1" "AudienceGiveKittyTreat1"
+    STEP "2" "AudienceGiveKittyTreat2"
+    STEP "3" "AudienceGiveKittyTreat3"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" SUCCESS FAILURE
+END
+
+REM : Take picture
+REM : Spawned by POSE_FOR_PIC
+CLONE DEED "SwipeUp" "AudienceTakeKittyPic1"
+    SET INSTRUCTIONS "Pegar o celular"
+END
+
+CLONE DEED "Hold2" "AudienceTakeKittyPic2"
+    SET INSTRUCTIONS "Segure essa pose, <CATNAME>!"
+END
+
+CLONE DEED "Tap1" "AudienceTakeKittyPic3"
+    SET INSTRUCTIONS "Consegui!"
+END
+
+CLONE DEED "Tap3" "AudienceTakeKittyPic4"
+    SET INSTRUCTIONS "Postar nas redes sociais"
+END
+
+CLONE TASK "BaseAudience" "AudienceTakeKittyPic"
+    SET NAME "<CATNAME>, o gato, está posando. Tire uma foto fofa."
+
+    STEP "1" "AudienceTakeKittyPic1"
+    STEP "2" "AudienceTakeKittyPic2"
+    STEP "3" "AudienceTakeKittyPic3"
+    STEP "4" "AudienceTakeKittyPic4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : Pet Belly
+REM : Spawned by SHOW_BELLY
+CLONE DEED "ScrubMedium" "AudiencePetKitty1"
+    SET INSTRUCTIONS "Faça cafuné nessa barriga!"
+END
+
+CLONE TASK "BaseAudience" "AudiencePetKitty"
+    SET NAME "Fazer carinho na barriga de <CATNAME>, o gato"
+
+    STEP "1" "AudiencePetKitty1"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Clip claws
+REM : Spawned by SHOW_CLAWS
+CLONE DEED "Tap5" "AudienceClipClaws1"
+    SET INSTRUCTIONS "Cortar essas garras com cuidado"
+END
+
+CLONE TASK "BaseAudience" "AudienceClipClaws"
+    SET NAME "Rápido! Corte as garras de <CATNAME>"
+
+    STEP "1" "AudienceClipClaws1"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Fix the vacuum
+REM : Spawned by FIGHT_VACUUM
+CLONE DEED "PhoneBase" "AudienceFixVacuum1"
+    SET INSTRUCTIONS "Ligar para o Conserto Rápido de Aspiradores"
+    SET CONTENT_ID "FIX_A_VAC"
+END
+
+CLONE TASK "BaseAudience" "AudienceFixVacuum"
+    SET NAME "<CATNAME>, o gato, quebrou o robô aspirador. Ligue para o fabricante."
+    SET CAPTAIN "MATURE"
+
+    STEP "1" "AudienceFixVacuum1"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Clean litter
+REM : Spawned by DESTROY_LITTER
+CLONE DEED "SwipeBase" "AudienceCleanLitter1"
+    SET INSTRUCTIONS "Varrer a areia"
+    SET DIRECTION "LEFT,RIGHT,LEFT,RIGHT,LEFT,RIGHT"
+END
+
+CLONE TASK "BaseAudience" "AudienceCleanLitter"
+    SET NAME "<CATNAME>, o gato, fez bagunça. Varra a areia do gato."
+
+    STEP "1" "AudienceCleanLitter1"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Move the cat
+REM : Spawned by LAY_ON_LAPTOP
+CLONE DEED "Hold3" "AudienceMoveKitty1"
+    SET INSTRUCTIONS "Anda! Sai!"
+END
+
+CLONE TASK "BaseAudience" "AudienceMoveKitty"
+    SET NAME "Empurrar <CATNAME>, o gato, para fora do notebook"
+
+    STEP "1" "AudienceMoveKitty1"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Take cat to the vet
+REM : Spawned by VOMIT
+CLONE DEED "TravelBase" "AudienceVetTrip1"
+    SET INSTRUCTIONS "Ir ao veterinário"
+    SET CATEGORY "VET"
+END
+
+CLONE TASK "BaseAudience" "AudienceVetTrip"
+    SET NAME "<CATNAME> está vomitando. Leve ao veterinário"
+    SET ASKER_NAME "Arranjar carona para levar <CATNAME> ao veterinário"
+    SET HELPER_NAME "Levar <ASKER> de carro para levar <CATNAME> ao veterinário"
+    SET CAPTAIN "MATURE"
+
+    STEP "1" "AudienceVetTrip1"
+    
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Search for the cat
+REM : Spawned by DART_OUT
+CLONE DEED "SearchID" "AudienceFindKitty1"
+    SET INSTRUCTIONS "Procurar o gato perdido"
+    SET CONTENT_ID "OUTSIDE"
+END
+
+CLONE TASK "BaseAudience" "AudienceFindKitty"
+    SET NAME "<CATNAME>, o gato, saiu de casa!"
+
+    STEP "1" "AudienceFindKitty1"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Scold the cat
+REM : Spawned by SCRATCH_CHAIR
+CLONE DEED "DialogBase" "AudienceScoldKitty1"
+    SET INSTRUCTIONS "Gatinho mau!"
+    SET CONTENT_ID "AUDIENCE_SCOLD"      
+END
+
+CLONE TASK "BaseAudience" "AudienceScoldKitty"
+    SET NAME "Dar bronca em <CATNAME>, o gato, por arranhar a poltrona boa"
+
+    STEP "1" "AudienceScoldKitty1"
+    
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Pick up items
+REM : Spawned by KNOCK_ITEMS
+CLONE DEED "Tap5" "AudiencePickUp1"
+    SET INSTRUCTIONS "Juntar todas as coisas"
+END
+
+CLONE TASK "BaseAudience" "AudiencePickUp"
+    SET NAME "Juntar todas as coisas que <CATNAME>, o gato, derrubou da mesa"
+
+    STEP "1" "AudiencePickUp1"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Get new water
+REM : Spawned by PAW_WATER
+CLONE DEED "Rotate360" "AudienceGetWater1"
+    SET INSTRUCTIONS "Abrir a torneira"
+END
+
+CLONE DEED "Hold2" "AudienceGetWater2"
+    SET INSTRUCTIONS "Encher"
+END
+
+CLONE DEED "Tap1" "AudienceGetWater3"
+    SET INSTRUCTIONS "Desistir e dar este copo também ao gato"
+END
+
+CLONE TASK "BaseAudience" "AudienceGetWater"
+    SET NAME "<CATNAME>, o gato, enfiou a pata na sua água de novo. Pegue um copo limpo."
+
+    STEP "1" "AudienceGetWater1"
+    STEP "2" "AudienceGetWater2"
+    STEP "3" "AudienceGetWater3"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" SUCCESS FAILURE
+END
+
+REM : Pet belly (trap)
+REM : Spawned by SHOW_BELLY_TRAP
+CLONE DEED "Tap5" "AudiencePetKitty2"
+    SET INSTRUCTIONS "Era uma armadilha!"
+END
+
+CLONE TASK "BaseAudience" "AudiencePetKittyScratch"
+    SET NAME "Fazer carinho na barriga de <CATNAME>, o gato"
+
+    STEP "1" "AudiencePetKitty1"
+    STEP "2" "AudiencePetKitty2"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" SUCCESS FAILURE
+END

@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "beer|beers|booze|alcohol|liquor|wine|whiskey|scotch|tequila|gin|vodka|rum|margaritas",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "You know what, what a (bleeping bleep)! He probably destroyed all the good stuff too . Hmm, I guess I could drink this hand sanitizer. (gulps) (Schmitty retching). Oh god, that was a mistake. It needs like vermouth or something.",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "O Thanos foi longe demais desta vez! Ele destruiu metade dos <BLANK> do universo.",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "Bombons Sonho de Valsa|filmes da Marvel|pacotes de quatro rolos de papel higiênico",
+   "n": "SafetyQuips"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "A história em três atos da sua vida, até agora",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "eu nasci|eu fiz faculdade|foi caro|eu era uma criança feliz|um adolescente menos feliz|aí eu lutei com um lobisomem|eu cresci numa cidade pequena|conheci o amor da minha vida|ganhei um cachorro semana passada",
+   "n": "SafetyQuips"
+  }
+ ]
+}

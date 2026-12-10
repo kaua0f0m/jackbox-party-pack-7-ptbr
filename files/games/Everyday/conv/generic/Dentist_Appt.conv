@@ -1,0 +1,17 @@
+MAIN(Dentist): Qual é o motivo da sua visita?
+-CLEAN-> Preciso de uma limpeza
+-PAIN-> A boca está cheia de dor
+-HUM-> Os dentes estão zumbindo
+-MISS-> Só estou com saudade de você
+
+CLEAN(Dentist): Ótimo! Te vejo segunda
+-SUCCESS-> Espero não ter parecido desesperado
+
+PAIN(Dentist): Ih! Te vejo segunda
+-SUCCESS-> Obrig... aaaaAAAAHH!!!!
+
+HUM(Dentist): Sim, eu consigo ouvi-los.
+-SUCCESS-> Te vejo segunda! Bzzzzzzzzz
+
+MISS(Dentist): Isso... não é um motivo para uma visita.
+-FAILURE-> Dentes saudáveis idiotas. 

@@ -1,0 +1,13 @@
+MAIN(Witness): Eu vi o fantasma! Foi aterrorizante!
+-DO-> O que ele fez?
+-LOOK-> Como ele era?
+-SINGLE-> Parecia solteiro? É para uma amiga.
+
+DO(Witness): Ele andou por aí! Devagar! E meio que gemeu!
+-SUCCESS-> O meu primeiro suspeito é o meu avô...
+
+LOOK(Witness): Roupas esfarrapadas, barba rala, pele pálida...
+-SUCCESS-> Primeira pista: esse fantasma precisa de um visual novo.
+
+SINGLE(Witness): Estranhamente, reparei numa aliança de casamento. Era igualzinha à que o Velho Velhote usa...
+-SUCCESS-> Isto é um beco sem saída total.

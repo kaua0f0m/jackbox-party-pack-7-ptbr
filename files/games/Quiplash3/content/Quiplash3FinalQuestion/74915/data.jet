@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "As três lesões mais comuns sofridas pelo Papai Noel",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "bunda de chaminé|pulmão de rena|urticária de visgo|ataque de pássaros|atingido por um raio|mordida de criança mal-agradecida",
+   "n": "SafetyQuips"
+  }
+ ]
+}

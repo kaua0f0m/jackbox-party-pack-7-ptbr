@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "Hi, I'm Schmitty|Schmitty|Shmitty|Smitty|Schmittie|Shmittie|Smittie|Hi I'm Schmitty|Hi I'm Shmitty|Hi I'm Smitty|Hi I'm Schmittie|Hi I'm Shmittie",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "You know it’s funny, you’d think that would work, but I’ve tried it and surprisingly it really backfired.",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Quer chamar atenção? Vá a um bar de solteiros com uma camiseta escrito “<BLANK>”",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "a primeira rodada é por minha conta!|a sua mãe me odiaria|garantia de devolução do dinheiro",
+   "n": "SafetyQuips"
+  }
+ ]
+}

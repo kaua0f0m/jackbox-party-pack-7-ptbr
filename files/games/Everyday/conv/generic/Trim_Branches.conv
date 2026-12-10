@@ -1,0 +1,18 @@
+MAIN(Neighbor): Você poderia podar os galhos da sua árvore?
+-RIGHT-> Agora mesmo!
+-FINE-> UGH.... TÁ BOM!
+-LOVE-> Não, eu adoro eles!
+-COOK-> Por um biscoito
+
+
+RIGHT(Neighbor): Obrigado!
+-SUCCESS-> Obrigado VOCÊ por me dar a chance de cortar coisas
+
+FINE(Neighbor): UGH.... Obrigado!
+-SUCCESS-> UGH... De nada! VOCÊ É UM AMIGO MARAVILHOSO!!!
+
+LOVE(Neighbor): Nossa, desculpa
+-SUCCESS-> Agora faça como o meu melhor amigo e se mande! 
+
+COOK(Neighbor): Meio biscoito!
+-SUCCESS-> Fechado!

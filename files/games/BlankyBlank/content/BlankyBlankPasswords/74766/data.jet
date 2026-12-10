@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "Missão Madrinha de Casamento",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "story",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "movie",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "medium",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "Missao Madrinha de Casamento|Bridesmaids|Bridemaids|Bridesmaid|Bridemaid|Brides Maids|Bride Maids|Brides Maid|Bride Maid",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

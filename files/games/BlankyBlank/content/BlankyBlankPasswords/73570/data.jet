@@ -1,0 +1,29 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "zoológico",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "place",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "easy",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "animal",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "zoologico|zoo|the zoo|a zoo|zoos",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

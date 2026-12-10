@@ -1,0 +1,518 @@
+DEF EPISODE "BigDance"
+    SET CHOOSABLE TRUE
+    SET EMERGENCY "EmergencyTasks"
+    SET NAME "Dilemas do Baile"
+    SET DESCRIPTION "Chegou a hora do <font color='#AF0000'>Baile de Primavera</font>! Esteja lá ou seja evitado pelo resto da vida escolar."
+    SET SUCCESS_MESSAGE "Parabéns por um baile oficialmente dançado. O baile foi tudo o que um baile deve ser: seguro, desajeitado, um pouco travesso e, acima de tudo, suado."
+    SET FAILURE_MESSAGE "Não víamos um evento dar tão errado desde a Máscara da Morte Rubra. Esperamos que vocês tenham gostado da volta de carro em silêncio, porque ninguém vai assinar o seu anuário pela próxima década."
+
+
+    REM : ------------------------------
+
+    REM : SCORE TARGETS
+    INCLUDE "../templates/longweekend/score_target.eds"
+    
+    REM : TASK SCHEDULE
+    INCLUDE "../templates/longweekend/schedule.eds"
+    
+    REM : MEALS
+    INCLUDE "../templates/longweekend/meals.eds"
+
+    REM : ------------------------------
+     
+    REM : ROUND 1 STORY TASKS
+    SCHEDULE TASK "AskDateDance" <1 8:00>
+    SCHEDULE TASK "PickOutBalloons" <1 10:00>
+    SCHEDULE TASK "ChaperoneSupply" <1 12:00>
+    SCHEDULE TASK "ShaveForDance" <1 14:00>
+    SCHEDULE TASK "PickOutfitDance" <1 16:00>
+         
+    REM : ROUND 2 STORY TASKS
+    SCHEDULE TASK "GatherCorsage" <2 8:00>
+    SCHEDULE TASK "PickUpDate" <2 13:00>
+    SCHEDULE TASK "TooManyPics" <2 14:00>
+    SCHEDULE TASK "SneakIntoDance" <2 15:00>
+    SCHEDULE TASK "RespectfulDance" <2 15:00>
+    
+    REM : ROUND 3 STORY TASKS
+    SCHEDULE TASK "StinkBomb" <3 18:01>
+    SCHEDULE TASK "ChaperoneFight" <3 19:00>
+    SCHEDULE TASK "SmoochTime" <3 20:00>
+        
+END
+
+
+REM : ------------------------------
+
+
+REM : Pick out balloons
+CLONE DEED "Tap2" "PickUpBalloons"
+    SET INSTRUCTIONS "Pegar uns balões soltos"
+END
+
+CLONE DEED "Hold3" "BlowUp"
+    SET INSTRUCTIONS "Encher!"
+END
+
+CLONE DEED "SwipeBase" "ArrangeBalloons"
+    SET INSTRUCTIONS "Arrumar!"
+    SET DIRECTION "LEFT,RIGHT,DOWN"
+END
+
+CLONE DEED "Nothing2" "AdmireArch"
+    SET INSTRUCTIONS "Admirar o seu arco magnífico"
+END
+
+DEF TASK "PickOutBalloons"
+    SET NAME "Escolher os balões para o baile"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "PickUpBalloons"
+    STEP "2" "BlowUp"
+    STEP "3" "ArrangeBalloons"
+    STEP "4" "AdmireArch"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : Ask someone to dance
+
+CLONE DEED "DialogID" "AskDateDance"
+    SET INSTRUCTIONS "Arranjar um par!"
+    SET CONTENT_ID "BIGDANCE_GETDATE"
+END
+
+DEF TASK "AskDateDance"
+    SET NAME "Convidar alguém para o baile"
+    SET CAPTAIN "TEENS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "AskDateDance"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Chaperone supplies
+CLONE DEED "PhoneID" "CallChaperoneStore"
+    SET INSTRUCTIONS "Ligar para a loja de suprimentos de monitores"
+    SET CONTENT_ID "CHAP_PIER"
+END
+
+CLONE DEED "SwipeUp" "GoodTissues"
+    SET INSTRUCTIONS "Gastar com os lenços de papel bons"
+END
+
+CLONE DEED "Tap3" "GearUpChaperone"
+    SET INSTRUCTIONS "Prepare-se!"
+END
+
+DEF TASK "ChaperoneSupply"
+    SET NAME "Ligar para a loja de suprimentos de monitores"
+    SET CAPTAIN "ADULTS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "CallChaperoneStore"
+    STEP "2" "GoodTissues"
+    STEP "3" "GearUpChaperone"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" SUCCESS FAILURE
+END
+
+
+
+REM : Help pick outfit
+CLONE DEED "Instructions4" "PickOutfitDance"
+    SET INSTRUCTIONS "Escolher a roupa perfeita"
+
+    SET MECHANIC_0 "SWIPE_UP"
+    SET INSTRUCTIONS_0 "Vestir aquela calça"
+    SET MECHANIC_1 "SWIPE_DOWN"
+    SET INSTRUCTIONS_1 "Não, essa calça não. Tire"
+    SET MECHANIC_2 "ROTATE_CLOCK"
+    SET INSTRUCTIONS_2 "Começar a montagem de transformação"
+    SET MECHANIC_3 "TAP_3"
+    SET INSTRUCTIONS_3 "Adicionar uma gravata-borboleta para finalizar"
+END
+
+DEF TASK "PickOutfitDance"
+    SET NAME "Escolher a roupa perfeita para o baile"
+    SET ASKER_NAME "Ajudar a escolher a roupa perfeita para o baile"
+    SET HELPER_NAME "Provar roupas com <ASKER> para o baile"
+    SET CAPTAIN "CHILDREN"
+    SET PARTICIPANT "TEENS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "PickOutfitDance"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+
+REM : Shave for the dance
+CLONE DEED "Tap3" "DabShaving"
+    SET INSTRUCTIONS "Passar creme de barbear"
+END
+
+CLONE DEED "SwipeDown" "CarefulShave"
+    SET INSTRUCTIONS "Barbear com cuidado..."
+END
+
+CLONE DEED "SwipeBase" "BloodyShave"
+    SET INSTRUCTIONS "Só... precisa... aguentar..."
+    SET DIRECTION "LEFT,RIGHT,LEFT,RIGHT"
+END
+
+CLONE DEED "SwipeDown" "RinseOffShave"
+    SET INSTRUCTIONS "Enxágue!"
+END
+
+DEF TASK "ShaveForDance"
+    SET NAME "Fazer a barba para o baile"
+    SET CAPTAIN "TEENS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "DabShaving"
+    STEP "2" "CarefulShave"
+    STEP "3" "BloodyShave"
+    STEP "4" "RinseOffShave"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : ----------------------------------------------
+
+CLONE DEED "SwipeBase" "SwipeThroughDisguises"
+    SET INSTRUCTIONS "Escolher o disfarce perfeito"
+    SET DIRECTION "LEFT,LEFT,LEFT"
+END
+
+CLONE DEED "Tap3" "StackKids"
+    SET INSTRUCTIONS "Empilhe!"
+END
+
+CLONE DEED "Hold3" "KeepBalance"
+    SET INSTRUCTIONS "Mantenha o equilíbrio"
+END
+
+CLONE DEED "Tap2" "WalkAdult"
+    SET INSTRUCTIONS "Andar como um humano adulto"
+END
+
+DEF TASK "SneakIntoDance"
+    SET NAME "Entrar escondido no baile"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "SwipeThroughDisguises"
+    STEP "2" "StackKids"
+    STEP "3" "KeepBalance"
+    STEP "4" "WalkAdult"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+
+REM : Gather corsage
+CLONE DEED "GatherBase" "GatherCorsage"
+    SET INSTRUCTIONS "Reunir ingredientes para o corsage"
+    SET CONTENT_ID "PROM_CORSAGE"
+END
+
+DEF TASK "GatherCorsage"
+    SET DURATION <3H>
+    SET NAME "Reunir itens para um corsage"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET CAPTAINLESS_BEHAVIOR "KICK_ALL"
+
+    STEP "1" "GatherCorsage"
+
+    NEXT "1" SUCCESS FAILURE
+
+    CONSEQUENCE SUCCESS "ArrangeCorsage"
+END
+
+REM : Arrange corsage
+
+CLONE DEED "SwipeUp" "ReadTut"
+    SET INSTRUCTIONS "Ler o tutorial"
+END
+
+CLONE DEED "Rotate180" "InspectFlower"
+    SET INSTRUCTIONS "Inspecionar a flor perfeita"
+END
+
+CLONE DEED "SwipeBase" "BabyBreath"
+    SET INSTRUCTIONS "Agora um pouco de mosquitinho..."
+    SET DIRECTION "LEFT,RIGHT"
+END
+
+CLONE DEED "Hold1" "Dashing"
+    SET INSTRUCTIONS "Elegante!"
+END
+
+DEF TASK "ArrangeCorsage"
+    SET NAME "Montar o seu próprio corsage"
+    SET CAPTAIN "TEENS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "ReadTut"
+    STEP "2" "InspectFlower"
+    STEP "3" "BabyBreath"
+    STEP "4" "Dashing"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+
+REM : Pick up date
+CLONE DEED "TravelCategory" "PickUpDate"
+    SET INSTRUCTIONS "Buscar o par"
+    SET CATEGORY "RESIDENCE"
+END
+
+DEF TASK "PickUpDate"
+    SET NAME "Dirigir para buscar o par"
+    SET ASKER_NAME "Arranjar carona para buscar o par"
+    SET HELPER_NAME "Levar <ASKER> de carro para buscar o par"
+    SET CAPTAIN "ADULTS"
+    SET PARTICIPANT "TEENS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "PickUpDate"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Take too many pictures
+CLONE DEED "Tap1" "SayCheese"
+    SET INSTRUCTIONS "Diga xis!"
+END
+
+CLONE DEED "Tap1" "SillyOne"
+    SET INSTRUCTIONS "Agora uma engraçada"
+END
+
+CLONE DEED "Tap3" "OneMore"
+    SET INSTRUCTIONS "Mais uma..."
+END
+
+CLONE DEED "QuickTap3" "OneMoreMore"
+    SET INSTRUCTIONS "Só mais uma..."
+END
+
+DEF TASK "TooManyPics"
+    SET NAME "Tirar fotos demais do casal"
+    SET CAPTAIN "ADULTS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "SayCheese"
+    STEP "2" "SillyOne"
+    STEP "3" "OneMore"
+    STEP "4" "OneMoreMore"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : Dance at a respectful distance
+CLONE DEED "Hold2" "TouchShoulders"
+    SET INSTRUCTIONS "Encostar de leve os ombros"
+END
+
+CLONE DEED "SwipeLeft" "MoreSpace"
+    SET INSTRUCTIONS "Talvez um pouco mais de espaço"
+END
+
+CLONE DEED "SwipeLeft" "EvenMoreSpace"
+    SET INSTRUCTIONS "Só mais um pouquinho"
+END
+
+CLONE DEED "SwipeBase" "Sway"
+    SET INSTRUCTIONS "Balance de leve!"
+    SET DIRECTION "RIGHT,LEFT,RIGHT,LEFT"
+END
+
+DEF TASK "RespectfulDance"
+    SET NAME "Dançar a uma distância respeitosa"
+    SET CAPTAIN "TEENS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "TouchShoulders"
+    STEP "2" "MoreSpace"
+    STEP "3" "EvenMoreSpace"
+    STEP "4" "Sway"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : ----------------------------------------
+
+CLONE DEED "SwipeBase" "ShakeStink"
+    SET INSTRUCTIONS "Chacoalhar a bomba de fedor"
+    SET DIRECTION "UP,DOWN"
+END
+
+CLONE DEED "Hold2" "PullPin"
+    SET INSTRUCTIONS "Puxar o pino"
+END
+
+CLONE DEED "SwipeLeft" "TossStink"
+    SET INSTRUCTIONS "Jogar debaixo da arquibancada"
+END
+
+CLONE DEED "Tap3" "CheeseIt"
+    SET INSTRUCTIONS "Vazar!"
+END
+
+DEF TASK "StinkBomb"
+    SET NAME "Soltar a pegadinha da bomba de fedor"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "ShakeStink"
+    STEP "2" "PullPin"
+    STEP "3" "TossStink"
+    STEP "4" "CheeseIt"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+
+    CONSEQUENCE SUCCESS "DefuseStinkBomb"
+END
+
+REM : Defuse stink bomb
+CLONE DEED "Gizmos3" "DefuseStinkBomb"
+    SET INSTRUCTIONS "Desarmar a pegadinha da bomba de fedor"
+END
+
+DEF TASK "DefuseStinkBomb"
+    SET NAME "Desarmar a pegadinha da bomba de pia"
+    SET ASKER_NAME "Pedir ajuda para desarmar a bomba de fedor"
+    SET HELPER_NAME "Ajudar <ASKER> a desarmar a bomba de fedor"
+    SET CAPTAIN "ADULTS"
+    SET PARTICIPANT "YOUNG"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "DefuseStinkBomb"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Chaperone fight
+CLONE DEED "Nothing2" "ThoughtfulDiscussion"
+    SET INSTRUCTIONS "Ter uma discussão ponderada"
+END
+
+CLONE DEED "ScrubShort" "ConsiderPoint"
+    SET INSTRUCTIONS "Considerar o ponto de vista oposto"
+END
+
+CLONE DEED "Tap3" "DefendPosition"
+    SET INSTRUCTIONS "Defender a sua posição"
+END
+
+CLONE DEED "Hold2" "LeavePeacefully"
+    SET INSTRUCTIONS "Sair em paz"
+END
+
+DEF TASK "ChaperoneFight"
+    SET NAME "Brigar com outro monitor"
+    SET CAPTAIN "ADULTS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "ThoughtfulDiscussion"
+    STEP "2" "ConsiderPoint"
+    STEP "3" "DefendPosition"
+    STEP "4" "LeavePeacefully"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : Go in for the smoooch
+CLONE DEED "SwipeBase" "LipsReady"
+    SET INSTRUCTIONS "Preparar..."
+    SET DIRECTION "LEFT,RIGHT"
+END
+
+CLONE DEED "Hold3" "AimLips"
+    SET INSTRUCTIONS "Mirar..."
+END
+
+CLONE DEED "Tap3" "LipsFire"
+    SET INSTRUCTIONS "Fogo!"
+END
+
+CLONE DEED "Nothing3" "BracesLocked"
+    SET INSTRUCTIONS "Os aparelhos travaram! Chamem a enfermeira!"
+END
+
+DEF TASK "SmoochTime"
+    SET NAME "Partir para o beijo"
+    SET CAPTAIN "TEENS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "LipsReady"
+    STEP "2" "AimLips"
+    STEP "3" "LipsFire"
+    STEP "4" "BracesLocked"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+

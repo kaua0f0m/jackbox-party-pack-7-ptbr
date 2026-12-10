@@ -1,0 +1,17 @@
+MAIN(Agent): Vocês têm um som legal. Como vocês se chamam?
+-SIN-> “Os Pecadores Unidos”
+-HECK-> “A Casa do Capeta”
+-PITCH-> “O Bando do Tridente”
+-BRIM-> “A Família Enxofre”
+
+SIN(Agent): Bom o bastante! Vamos assinar!
+-SUCCESS-> Vamos gastar o dinheiro já!
+
+HECK(Agent): Mude para algo mais ousado e vocês estão dentro.
+-SUCCESS-> Já estamos nos vendendo!
+
+PITCH(Agent): Ótimo! Tenho o festival perfeito para vocês!
+-SUCCESS-> Espero que termine em “-palooza”.
+
+BRIM(Agent): Bom o bastante! Vamos assinar!
+-SUCCESS-> Vamos gastar o dinheiro já!

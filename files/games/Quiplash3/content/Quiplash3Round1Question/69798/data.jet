@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Um presente que o seu padrasto se esforçou muito para escolher... então seja gentil",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "pulseiras da amizade|ingressos para um jogo de basquete em que você ficará em silêncio|carrinhos de brinquedo paraguaios",
+   "n": "SafetyQuips"
+  }
+ ]
+}

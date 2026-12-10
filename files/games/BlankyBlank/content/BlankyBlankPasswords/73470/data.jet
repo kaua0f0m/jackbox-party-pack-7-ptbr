@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "As Crônicas de Nárnia",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "story",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "boovie",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "easy",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "leão|bruxa|guarda-roupa",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "As Cronicas de Narnia|The Chronicles of Narnia|Narnia|The Lion the Witch and the Wardrobe|The Lion, the Witch and the Wardrobe|Chronicles of Narnia|The Lion, the Witch, and the Wardrobe|The Chronicals of Narnia|Chronicals of Narnia",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

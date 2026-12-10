@@ -1,0 +1,39 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio"
+  },
+  {
+   "t": "S",
+   "v": "O Campeão de “Não Vim Aqui Para Fazer Amigos”",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "“Não Vim Aqui Para Fazer Amigos”",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "E missão cumprida!",
+   "n": "ResponseText"
+  }
+ ]
+}

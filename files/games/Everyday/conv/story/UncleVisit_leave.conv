@@ -1,0 +1,18 @@
+MAIN(Uncle Gorbo): Minha querida família, o que devemos fazer agora?
+-LATE-> Está ficando bem tarde...
+-RACE-> Corrida até a sua casa!
+-HIDE-> Brincar de esconde-esconde sem nunca procurar?
+-OTHER-> Devíamos ver outras famílias.
+
+
+LATE(Uncle Gorbo): Tá bom! Eu fico para dormir!
+-SUCCESS-> Acho que vou dormir na banheira
+
+RACE(Uncle Gorbo): Deixa eu me alongar um pouco!
+-SUCCESS-> Isso pode funcionar...
+
+HIDE(Uncle Gorbo): Deixa eu me alongar um pouco!
+-SUCCESS-> Isso pode funcionar...
+
+OTHER(Uncle Gorbo): Mas eu já encontrei o melhor!
+-SUCCESS-> Maldito incômodo adorável!

@@ -1,0 +1,16 @@
+MAIN(Teacher): Olá, quem fala?
+-HONEST-> Sou eu, o seu aluno dedicado.
+-PRANK-> Aqui é o banco. Estamos ligando para avisar que o seu dinheiro acabou.
+
+HONEST(Teacher): Ah, olá, e aí?
+-FAILURE-> Nada, só queria dar um oi porque eu amo muito a escola. Tchau.
+
+PRANK(Teacher): O quê! Como isso aconteceu?!
+-MESSUP-> *risadinha*
+-PRANKDONE->A sua conta foi sinalizada porque você tem uma chave F.E.D.O.R. ruim.
+
+MESSUP(Teacher): Peraí, a sua voz é familiar...
+-SUCCESS->*desliga rápido*
+
+PRANKDONE(Teacher): Eu tenho um fedido ruim... Peraí... Ei!
+-SUCCESS-> Hahahaha! *desliga*

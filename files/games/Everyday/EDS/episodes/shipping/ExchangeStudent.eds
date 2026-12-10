@@ -1,0 +1,440 @@
+DEF EPISODE "ExchangeStudent"
+    SET CHOOSABLE TRUE
+    SET EMERGENCY "EmergencyTasks"
+    SET NAME "Uma Troca Justa"
+    SET DESCRIPTION "Um <font color='#AF0000'>estudante de intercâmbio</font> de Portões Perolados, Iowa, vai ficar com a família no fim de semana. Tentem fazê-lo se sentir em casa, ok?"
+    SET SUCCESS_MESSAGE "Nossa rede de mães nos informou que o estudante se sentiu bem-vindo no seu lar. Parabéns por aprenderem como as pessoas devem se dar bem, uma lição que a maioria de nós aprendeu no jardim de infância. Ah, e guardem aquela receita de chá gelado!"
+    SET FAILURE_MESSAGE "Que azar, anfitriões. Ouvimos relatos de que o seu estudante não se sentiu nem um pouco envolvido pelo amor da sua família! Que cada gole de chá gelado refrescante arda com a lembrança do seu fracasso."
+
+
+    REM : ------------------------------
+
+    REM : SCORE TARGETS
+    INCLUDE "../templates/default/score_target.eds"
+    
+    REM : TASK SCHEDULE
+    INCLUDE "../templates/default/schedule.eds"
+    
+    REM : MEALS
+    INCLUDE "../templates/default/meals.eds"
+
+    REM : ------------------------------
+     
+    REM : ROUND 1 STORY TASKS
+    SCHEDULE TASK "PickUpEx" <1 8:00>
+    SCHEDULE TASK "MakeHousePresentable" <1 10:00>
+    SCHEDULE TASK "WelcomeStudent" <1 13:00>
+         
+    REM : ROUND 2 STORY TASKS
+    SCHEDULE TASK "IntellectualConvo" <2 8:00>
+    SCHEDULE TASK "TextBigWord" <2 10:00>
+    SCHEDULE TASK "RearrangeBookcase" <2 13:00>
+    SCHEDULE TASK "CallExParents" <2 15:00>
+    SCHEDULE TASK "CollegeApEx" <2 18:00>
+    
+    REM : ROUND 3 STORY TASKS
+    SCHEDULE TASK "Melancholy" <3 8:00>
+    SCHEDULE TASK "Glower" <3 10:00>
+    SCHEDULE TASK "DeadLizard" <3 13:00>
+    SCHEDULE TASK "PlayPretendEx" <3 15:00>
+    SCHEDULE TASK "TeaRevenge" <3 18:00>
+
+END
+
+
+REM : ------------------------------
+
+REM : Define this episode's story tasks below
+
+REM : Drive to pick up student at the train station
+CLONE DEED "TravelID" "PickUpEx"
+    SET INSTRUCTIONS "Buscar o estudante na estação de trem"
+    SET CONTENT_ID "ASTERTRAIN"
+END
+
+DEF TASK "PickUpEx"
+    SET NAME "Buscar o estudante de intercâmbio na estação de trem"
+    SET CAPTAIN "MATURE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "PickUpEx"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Make the house presentable for exchange student
+CLONE DEED "Instructions4" "MakeHousePresentable"
+    SET INSTRUCTIONS "Deixar a casa apresentável"
+
+    SET MECHANIC_0 "TAP_3"
+    SET INSTRUCTIONS_0 "Tirar o pó do sofá"
+    SET MECHANIC_1 "SWIPE_LEFT"
+    SET INSTRUCTIONS_1 "Lavar os rodapés"
+    SET MECHANIC_2 "ROTATE_CLOCK"
+    SET INSTRUCTIONS_2 "Polir as maçanetas"
+    SET MECHANIC_3 "TAP_HOLD"
+    SET INSTRUCTIONS_3 "Admirar o seu trabalho"
+END
+
+DEF TASK "MakeHousePresentable"
+    SET NAME "Deixar a casa apresentável para o estudante de intercâmbio"
+    SET ASKER_NAME "Pedir ajuda para deixar a casa apresentável para o estudante de intercâmbio"
+    SET HELPER_NAME "Ajudar <ASKER> a deixar a casa apresentável para o estudante de intercâmbio"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "MakeHousePresentable"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Welcome student to the family
+CLONE DEED "Tap1" "WelcomeStudent1"
+    SET INSTRUCTIONS "Dar o presente de boas-vindas ao estudante"
+END
+
+CLONE DEED "Tap1" "WelcomeStudent2"
+    SET INSTRUCTIONS "Receber o bilhete de agradecimento imediato dele"
+END
+
+CLONE DEED "Hold2" "WelcomeStudent3"
+    SET INSTRUCTIONS "Engolir o aborrecimento"
+END
+
+DEF TASK "WelcomeStudent"
+    SET NAME "Dar boas-vindas ao estudante na família"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "WelcomeStudent1"
+    STEP "2" "WelcomeStudent2"
+    STEP "3" "WelcomeStudent3"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" SUCCESS FAILURE
+END
+
+REM : ----------------------------------------
+
+CLONE DEED "Hold3" "IntellectualConvo1"
+    SET INSTRUCTIONS "Considerar uma pergunta profunda"
+END
+
+CLONE DEED "QuickTap3" "IntellectualConvo2"
+    SET INSTRUCTIONS "Rir intelectualmente"
+END
+
+CLONE DEED "SwipeLeft" "IntellectualConvo3"
+    SET INSTRUCTIONS "Aceitar a oferta de chá gelado fresquinho"
+END
+
+CLONE DEED "Nothing2" "IntellectualConvo4"
+    SET INSTRUCTIONS "Refrescante!"
+END
+
+DEF TASK "IntellectualConvo"
+    SET NAME "Ter uma conversa intelectual com o estudante"
+    SET CAPTAIN "ADULTS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "IntellectualConvo1"
+    STEP "2" "IntellectualConvo2"
+    STEP "3" "IntellectualConvo3"
+    STEP "4" "IntellectualConvo4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : Look up big word exchange student used
+CLONE DEED "TextBase" "TextBigWord"
+    SET CATEGORY "BIGWORDS"
+END
+
+DEF TASK "TextBigWord"
+    SET NAME "Pesquisar a palavra difícil que o estudante de intercâmbio usou"
+    SET ASKER_NAME "Pedir ajuda para pesquisar a palavra difícil que o estudante usou"
+    SET HELPER_NAME "Ajudar <ASKER> a pesquisar a palavra difícil que o estudante usou"
+    SET CAPTAIN "YOUNG"
+    SET PARTICIPANT "ADULTS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "TextBigWord"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Re-rearreange the book case student rearranged
+CLONE DEED "Nothing2" "RearrangeBookcase1"
+    SET INSTRUCTIONS "Dizer ao estudante que ficou ótimo"
+END
+
+CLONE DEED "Hold3" "RearrangeBookcase2"
+    SET INSTRUCTIONS "Garantir que foram embora"
+END
+
+CLONE DEED "QuickTap3" "RearrangeBookcase3"
+    SET INSTRUCTIONS "Quem organiza por cor??"
+END
+
+CLONE DEED "Hold2" "RearrangeBookcase4"
+    SET INSTRUCTIONS "Colocar tudo de volta no lugar"
+END
+
+DEF TASK "RearrangeBookcase"
+    SET NAME "Reorganizar a estante que o estudante de intercâmbio reorganizou"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "RearrangeBookcase1"
+    STEP "2" "RearrangeBookcase2"
+    STEP "3" "RearrangeBookcase3"
+    STEP "4" "RearrangeBookcase4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : Call student's parents
+CLONE DEED "DialogID" "CallExParents"
+    SET INSTRUCTIONS "Ligar para os pais do estudante de intercâmbio"
+    SET CONTENT_ID "EXCHANGESTUDENT_PARENT"
+END
+
+DEF TASK "CallExParents"
+    SET NAME "Ligar para os pais do estudante de intercâmbio"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "CallExParents"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Work on college applications with student
+CLONE DEED "QuickTap5" "CollegeApEx1"
+    SET INSTRUCTIONS "Escrever a sua redação"
+END
+
+CLONE DEED "SwipeRight" "CollegeApEx2"
+    SET INSTRUCTIONS "Dar uma espiada nas notas do estudante"
+END
+
+CLONE DEED "Hold2" "CollegeApEx3"
+    SET INSTRUCTIONS "Como assim precisamos de atividades extracurriculares?!"
+END
+
+CLONE DEED "Nothing3" "CollegeApEx4"
+    SET INSTRUCTIONS "Desespero."
+END
+
+DEF TASK "CollegeApEx"
+    SET NAME "Trabalhar nas inscrições da faculdade com o estudante de intercâmbio"
+    SET CAPTAIN "TEENS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "CollegeApEx1"
+    STEP "2" "CollegeApEx2"
+    STEP "3" "CollegeApEx3"
+    STEP "4" "CollegeApEx4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : -------------------------------------
+
+REM : Sink into melancholy
+CLONE DEED "Instructions4" "Melancholy"
+    SET INSTRUCTIONS "Afundar na melancolia"
+
+    SET MECHANIC_0 "SWIPE_LEFT"
+    SET INSTRUCTIONS_0 "Fechar as cortinas"
+    SET MECHANIC_1 "TAP_HOLD"
+    SET INSTRUCTIONS_1 "Considerar o futuro desconhecido"
+    SET MECHANIC_2 "SWIPE_LEFT"
+    SET INSTRUCTIONS_2 "Se jogar no sofá"
+    SET MECHANIC_3 "SWIPE_RIGHT"
+    SET INSTRUCTIONS_3 "Se jogar no outro sofá"
+END
+
+DEF TASK "Melancholy"
+    SET NAME "Afundar na melancolia"
+    SET ASKER_NAME "Ajudar o adolescente a afundar na melancolia"
+    SET HELPER_NAME "Pedir a ajuda de <ASKER> para afundar na melancolia"
+    SET CAPTAIN "TEENS"
+    SET PARTICIPANT "CHILDREN"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "Melancholy"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Glower on the stoop
+CLONE DEED "Tap1" "Glower1"
+    SET INSTRUCTIONS "Fuzilar o estudante de intercâmbio com os olhos"
+END
+
+CLONE DEED "QuickTap3" "Glower2"
+    SET INSTRUCTIONS "Fuzilar com mais força"
+END
+
+CLONE DEED "SwipeLeft" "Glower3"
+    SET INSTRUCTIONS "Aceitar a oferta de chá gelado do estudante"
+END
+
+CLONE DEED "Hold2" "Glower4"
+    SET INSTRUCTIONS "Refrescante!"
+END
+
+CLONE DEED "QuickTap3" "Glower5"
+    SET INSTRUCTIONS "Voltar a fuzilar com os olhos"
+END
+
+DEF TASK "Glower"
+    SET NAME "Fuzilar o estudante de intercâmbio com os olhos na entrada"
+    SET CAPTAIN "TEENS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "Glower1"
+    STEP "2" "Glower2"
+    STEP "3" "Glower3"
+    STEP "4" "Glower4"
+    STEP "5" "Glower5"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" "5" FAILURE
+    NEXT "5" SUCCESS FAILURE
+END
+
+REM : Show student dead lizard
+CLONE DEED "SwipeBase" "DeadLizard1"
+    SET INSTRUCTIONS "Vasculhar o mato alto"
+    SET DIRECTION "LEFT,RIGHT"
+END
+
+CLONE DEED "Tap2" "DeadLizard2"
+    SET INSTRUCTIONS "Cutucar com um graveto!"
+END
+
+CLONE DEED "Hold2" "DeadLizard3"
+    SET INSTRUCTIONS "Ver o estudante de intercâmbio trazê-lo de volta à vida"
+END
+
+CLONE DEED "Tap2" "DeadLizard4"
+    SET INSTRUCTIONS "Cutucar com um graveto o lagarto vivo e chato"
+END
+
+DEF TASK "DeadLizard"
+    SET NAME "Mostrar ao estudante de intercâmbio o lagarto morto que você achou"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "DeadLizard1"
+    STEP "2" "DeadLizard2"
+    STEP "3" "DeadLizard3"
+    STEP "4" "DeadLizard4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : Play pretend with student
+CLONE DEED "SwipeRight" "PlayPretendEx1"
+    SET INSTRUCTIONS "Pegar as bonecas boas"
+END
+
+CLONE DEED "Hold3" "PlayPretendEx2"
+    SET INSTRUCTIONS "Sonhar com um mundo mágico"
+END
+
+CLONE DEED "Nothing3" "PlayPretendEx3"
+    SET INSTRUCTIONS "Contemplar maravilhado o poder da imaginação do estudante"
+END
+
+CLONE DEED "Hold3" "PlayPretendEx4"
+    SET INSTRUCTIONS "Sentir inferioridade pela primeira vez"
+END
+
+DEF TASK "PlayPretendEx"
+    SET NAME "Brincar de faz de conta com o estudante de intercâmbio"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "PlayPretendEx1"
+    STEP "2" "PlayPretendEx2"
+    STEP "3" "PlayPretendEx3"
+    STEP "4" "PlayPretendEx4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : Pour out jug of iced tea on student as revenge
+CLONE DEED "Instructions5" "TeaRevenge"
+    SET INSTRUCTIONS "Despejar uma jarra de chá gelado no estudante como vingança"
+
+    SET MECHANIC_0 "ROTATE_CLOCK"
+    SET INSTRUCTIONS_0 "Mexer o seu chá"
+    SET MECHANIC_1 "TAP_HOLD"
+    SET INSTRUCTIONS_1 "Deixar gelar..."
+    SET MECHANIC_2 "TAP_3"
+    SET INSTRUCTIONS_2 "Se aproximar de fininho do seu inimigo..."
+    SET MECHANIC_3 "TAP_HOLD"
+    SET INSTRUCTIONS_3 "Prepare-se..."
+    SET MECHANIC_4 "TAP"
+    SET INSTRUCTIONS_4 "Refrescante!"
+END
+
+DEF TASK "TeaRevenge"
+    SET NAME "Despejar uma jarra de chá gelado no estudante como vingança"
+    SET ASKER_NAME "Pedir ajuda para despejar uma jarra de chá gelado no estudante como vingança"
+    SET HELPER_NAME "Ajudar <ASKER> a despejar uma jarra de chá gelado no estudante como vingança"
+    SET CAPTAIN "CHILDREN"
+    SET PARTICIPANT "MATURE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "TeaRevenge"
+
+    NEXT "1" SUCCESS FAILURE
+END

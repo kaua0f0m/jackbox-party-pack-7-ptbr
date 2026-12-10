@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "Quiplash|Quiplash3|Quiplash 3|Quiplash!",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "Yeah, you don’t say “Quiplash” during your wedding. You save it for the wedding night.",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "A pior coisa para dizer no lugar de “aceito” no seu casamento",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "\"outra pessoa aceita\"|\"Tá bom\" *dá de ombros*|\"Pergunte de novo mais tarde\"",
+   "n": "SafetyQuips"
+  }
+ ]
+}

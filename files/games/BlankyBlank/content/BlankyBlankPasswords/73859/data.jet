@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "Canal do Panamá",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "place",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "water",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "medium",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "rio",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "Canal do Panama|Panama Canal|Canal de Panama|The Panama Canal|Panamá Canal|Canal de Panamá|The Panamá Canal|The Panama Cannel|Panama Cannel|Panama Canel|The Panama Canel",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

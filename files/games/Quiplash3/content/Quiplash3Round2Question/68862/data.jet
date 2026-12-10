@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "Quiplash|Quiplash3|Quiplash 3|this game|this game we're playing|Quiplash!",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "Eureka! I think you found an Easter egg! But seriously, we’re better than geometry, right? I mean, right??",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "A invenção mais inteligente de Euclides foi a geometria. A mais idiota foi <BLANK>",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "a álgebra|um barco para a terra firme|hashi do tamanho de palito de dente",
+   "n": "SafetyQuips"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "A pior forma de terminar o discurso do padrinho de casamento",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "Boa sorte, você vai precisar|Se vocês tiverem filhos, eu nunca vou perdoar|Você pode ser minha ex-mulher, mas não é minha ex-amiga",
+   "n": "SafetyQuips"
+  }
+ ]
+}

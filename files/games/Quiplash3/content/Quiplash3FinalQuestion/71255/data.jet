@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Três coisas que você encontra no banheiro da sua tia... AGORA MESMO",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "conchas do mar|quadro de um barco|crânio de um marinheiro afogado|vaso sanitário|papel higiênico|mas folha simples!|potpourri|sabonete de potpourri|pasta de dente de potpourri",
+   "n": "SafetyQuips"
+  }
+ ]
+}

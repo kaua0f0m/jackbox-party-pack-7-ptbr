@@ -1,0 +1,39 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio"
+  },
+  {
+   "t": "S",
+   "v": "O Campeão de <ANYPLAYER> Daqui a Vinte Anos",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "<ANYPLAYER> Daqui a Vinte Anos",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "Envelheceu como bom vinho!",
+   "n": "ResponseText"
+  }
+ ]
+}

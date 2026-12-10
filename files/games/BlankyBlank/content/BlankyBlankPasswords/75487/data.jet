@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "O Pequeno Príncipe",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "story",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "book",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "medium",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "pequeno|príncipe",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "O Pequeno Principe|The Little Prince|Little Prince|Le Petit Prince|The Petit Prince|Le Petite Prince|The Littel Prince|Littel Prince",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

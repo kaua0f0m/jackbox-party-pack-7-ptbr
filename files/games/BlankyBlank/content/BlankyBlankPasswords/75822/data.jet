@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "arame farpado",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "thing",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "thing",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "medium",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "farpado",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "barbed wire|barb wire|razor wire|concertina wire|barbedwire|barbwire|barbbed wire|barbed wires|barb wires|bobbed wire|bobbed wires|bob wire",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

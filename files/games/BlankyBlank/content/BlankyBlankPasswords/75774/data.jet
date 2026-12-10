@@ -1,0 +1,29 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "plástico-bolha",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "thing",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "medium",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "embrulho|bolha",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "plastico-bolha|bubble wrap|bubble pack|air bubble wrapping|bubblewrap|bubble wrapping|bubblewrapping|bubblepack",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

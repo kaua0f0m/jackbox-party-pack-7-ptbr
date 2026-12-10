@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "O Clube das Babás",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "story",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "book",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "medium",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "O Clube das Babas|The Baby-Sitters Club|The Babysitters Club|BSC|The Baby Sitters Club|Baby Sitters Club|Babysitters Club|Baby-Sitters Club",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

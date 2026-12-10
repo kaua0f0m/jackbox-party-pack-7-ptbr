@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "Tatooine",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "place",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "fictional",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "hard",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "guerra nas estrelas|jedi|sabre de luz|luke|força|cabana",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "tattoine|tattooine|planet tatooine|tatoene|tattoene|tatooene",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

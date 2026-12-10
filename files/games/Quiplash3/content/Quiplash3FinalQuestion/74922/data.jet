@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Três momentos estranhos para começar a gritar “Vrum! Vrum! Vrum!”",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "durante os votos de casamento|num recital de escola|depois de uma grande corrida|enquanto acaricia um gato|enquanto come um taco|enquanto apresenta um programa de rádio|ao fazer compras no mercado|ao arrumar a cama|qualquer hora fora de um carro",
+   "n": "SafetyQuips"
+  }
+ ]
+}

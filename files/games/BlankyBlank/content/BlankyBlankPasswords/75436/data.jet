@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "Sonho de uma Noite de Verão",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "story",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "play",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "hard",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "noite|sonho",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "Sonho de uma Noite de Verao|A Midsummer Night's Dream|Midsummer Night's Dream|A Midsummer Nights Dream|Midsummer Nights Dream|Midsummer",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Três coisas estranhas para um fisiculturista gritar enquanto faz agachamentos pesados",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "Mostarda!|Ketchup!|Molho vinagrete!|Meu Porão Está Vazando!|Preciso de Uma Empresa de Reparos!|Alguma indicação?!|Esta|Academia|É Assombrada!",
+   "n": "SafetyQuips"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Você nunca poderia namorar alguém que <BLANK>, <BLANK> ou <BLANK>",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "odeia karaokê|come amendoim sem sal|odeia pinguins|lambe os dedos|lambe a boca|lambe qualquer coisa. eca|fica pendurado na janela do carona|do carro do melhor amigo|tentando me cantar",
+   "n": "SafetyQuips"
+  }
+ ]
+}

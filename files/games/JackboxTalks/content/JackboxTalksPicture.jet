@@ -1,0 +1,5356 @@
+{
+ "content": [
+  {
+   "altText": "Pessoa enterrada em macarrão, menos o rosto",
+   "id": "72163",
+   "name": "Pessoa enterrada em macarrão, menos o rosto",
+   "x": false
+  },
+  {
+   "altText": "Chef furioso fatiando um tomate no ar",
+   "id": "72164",
+   "name": "Chef furioso fatiando um tomate no ar",
+   "x": false
+  },
+  {
+   "altText": "Cachorro de balão perto de um cacto",
+   "id": "72165",
+   "name": "Cachorro de balão perto de um cacto",
+   "x": false
+  },
+  {
+   "altText": "Dois croissants dentro de uma calcinha de renda",
+   "id": "72166",
+   "name": "Dois croissants dentro de uma calcinha de renda",
+   "x": true
+  },
+  {
+   "altText": "Mulher glamorosa abanando dinheiro",
+   "id": "72180",
+   "name": "Mulher glamorosa abanando dinheiro",
+   "x": false
+  },
+  {
+   "altText": "Hippie com cara de choque",
+   "id": "72181",
+   "name": "Hippie com cara de choque",
+   "x": false
+  },
+  {
+   "altText": "Executiva de monociclo tomando um espresso pequeno na estrada",
+   "id": "72182",
+   "name": "Executiva de monociclo tomando um espresso pequeno na estrada",
+   "x": false
+  },
+  {
+   "altText": "Criança e filhote comendo da mesma tigela",
+   "id": "72183",
+   "name": "Criança e filhote comendo da mesma tigela",
+   "x": false
+  },
+  {
+   "altText": "Rei e rainha renascentistas comprando vinho num supermercado moderno",
+   "id": "72184",
+   "name": "Rei e rainha renascentistas comprando vinho num supermercado moderno",
+   "x": false
+  },
+  {
+   "altText": "Rainha renascentista conduzindo uma reunião de negócios moderna",
+   "id": "72186",
+   "name": "Rainha renascentista conduzindo uma reunião de negócios moderna",
+   "x": false
+  },
+  {
+   "altText": "Executivo de coroa escaneando o rosto numa fotocopiadora",
+   "id": "72187",
+   "name": "Executivo de coroa escaneando o rosto numa fotocopiadora",
+   "x": false
+  },
+  {
+   "altText": "Homem usando vários óculos escuros",
+   "id": "72188",
+   "name": "Homem usando vários óculos escuros",
+   "x": false
+  },
+  {
+   "altText": "Funcionária de escritório agachada em cima da mesa",
+   "id": "72189",
+   "name": "Funcionária de escritório agachada em cima da mesa",
+   "x": false
+  },
+  {
+   "altText": "Colmeia com abelhas",
+   "id": "72190",
+   "name": "Colmeia com abelhas",
+   "x": false
+  },
+  {
+   "altText": "Menino magricela beijando o próprio bíceps",
+   "id": "72191",
+   "name": "Menino magricela beijando o próprio bíceps",
+   "x": false
+  },
+  {
+   "altText": "Placa com setas marcadas \"JEITO ANTIGO\" e \"JEITO NOVO\"",
+   "id": "72192",
+   "name": "Placa com setas marcadas \"JEITO ANTIGO\" e \"JEITO NOVO\"",
+   "x": false
+  },
+  {
+   "altText": "Areia rosa com braços e pernas de Barbie para fora",
+   "id": "72193",
+   "name": "Areia rosa com braços e pernas de Barbie para fora",
+   "x": false
+  },
+  {
+   "altText": "Homem alegre de terno segurando uma faca",
+   "id": "72194",
+   "name": "Homem alegre de terno segurando uma faca",
+   "x": false
+  },
+  {
+   "altText": "Executivo sorrateiro colando um \"me chute\" nas costas do colega",
+   "id": "72195",
+   "name": "Executivo sorrateiro colando um \"me chute\" nas costas do colega",
+   "x": false
+  },
+  {
+   "altText": "Reunião de escritório com sacos de papel na cabeça de todo mundo",
+   "id": "72196",
+   "name": "Reunião de escritório com sacos de papel na cabeça de todo mundo",
+   "x": false
+  },
+  {
+   "altText": "Cachorro solitário olhando a chuva",
+   "id": "72197",
+   "name": "Cachorro solitário olhando a chuva",
+   "x": false
+  },
+  {
+   "altText": "Homem aflito batendo na própria cabeça com uma marreta",
+   "id": "72198",
+   "name": "Homem aflito batendo na própria cabeça com uma marreta",
+   "x": false
+  },
+  {
+   "altText": "Cadela paciente com um donut na cabeça",
+   "id": "72207",
+   "name": "Cadela paciente com um donut na cabeça",
+   "x": false
+  },
+  {
+   "altText": "Homem e mulher com o rosto colado no vidro da janela",
+   "id": "72208",
+   "name": "Homem e mulher com o rosto colado no vidro da janela",
+   "x": false
+  },
+  {
+   "altText": "Mulher de cabelo azul com uma bala na língua",
+   "id": "72220",
+   "name": "Mulher de cabelo azul com uma bala na língua",
+   "x": false
+  },
+  {
+   "altText": "Mulher tomando café com o rosto coberto pelo cabelo",
+   "id": "72221",
+   "name": "Mulher tomando café com o rosto coberto pelo cabelo",
+   "x": false
+  },
+  {
+   "altText": "Mão segurando a ilustração de um cérebro",
+   "id": "72224",
+   "name": "Mão segurando a ilustração de um cérebro",
+   "x": false
+  },
+  {
+   "altText": "Mulher cortando uma única ervilha",
+   "id": "72225",
+   "name": "Mulher cortando uma única ervilha",
+   "x": false
+  },
+  {
+   "altText": "Mulher despreocupada na praia",
+   "id": "72228",
+   "name": "Mulher despreocupada na praia",
+   "x": false
+  },
+  {
+   "altText": "Homem escondido debaixo do cobertor por causa de um filme de terror",
+   "id": "72229",
+   "name": "Homem escondido debaixo do cobertor por causa de um filme de terror",
+   "x": false
+  },
+  {
+   "altText": "Balões coloridos com rostos sorridentes",
+   "id": "72232",
+   "name": "Balões coloridos com rostos sorridentes",
+   "x": false
+  },
+  {
+   "altText": "Mulher minúscula empurrando os ponteiros de um relógio gigante",
+   "id": "72234",
+   "name": "Mulher minúscula empurrando os ponteiros de um relógio gigante",
+   "x": false
+  },
+  {
+   "altText": "Homem abstrato se desmanchando enquanto anda",
+   "id": "72237",
+   "name": "Homem abstrato se desmanchando enquanto anda",
+   "x": false
+  },
+  {
+   "altText": "Mão fazendo carinho no focinho de um cavalo",
+   "id": "72238",
+   "name": "Mão fazendo carinho no focinho de um cavalo",
+   "x": false
+  },
+  {
+   "altText": "Cientistas rurais observando vacas",
+   "id": "72239",
+   "name": "Cientistas rurais observando vacas",
+   "x": false
+  },
+  {
+   "altText": "Dardo no centro do alvo",
+   "id": "72240",
+   "name": "Dardo no centro do alvo",
+   "x": false
+  },
+  {
+   "altText": "Mulher surpresa apontando para fora da tela",
+   "id": "72241",
+   "name": "Mulher surpresa apontando para fora da tela",
+   "x": false
+  },
+  {
+   "altText": "Peixinho dourado pulando para águas maiores",
+   "id": "72244",
+   "name": "Peixinho dourado pulando para águas maiores",
+   "x": false
+  },
+  {
+   "altText": "Vaso sanitário e bidê",
+   "id": "72245",
+   "name": "Vaso sanitário e bidê",
+   "x": false
+  },
+  {
+   "altText": "Criança pequena caindo de cara no chão",
+   "id": "72246",
+   "name": "Criança pequena caindo de cara no chão",
+   "x": false
+  },
+  {
+   "altText": "Mulher gritando na frente do computador",
+   "id": "72247",
+   "name": "Mulher gritando na frente do computador",
+   "x": false
+  },
+  {
+   "altText": "Gráfico em ciclo dizendo Visão, Estratégia, Execução, Sucesso",
+   "id": "72250",
+   "name": "Gráfico em ciclo dizendo Visão, Estratégia, Execução, Sucesso",
+   "x": false
+  },
+  {
+   "altText": "Adulto entregando um presente a uma criança",
+   "id": "72251",
+   "name": "Adulto entregando um presente a uma criança",
+   "x": false
+  },
+  {
+   "altText": "Pera fresca em formato de bunda",
+   "id": "72252",
+   "name": "Pera fresca em formato de bunda",
+   "x": true
+  },
+  {
+   "altText": "Mulher animada segurando dinheiro em meio a confetes",
+   "id": "72253",
+   "name": "Mulher animada segurando dinheiro em meio a confetes",
+   "x": false
+  },
+  {
+   "altText": "Fantoche de meia com olhinhos móveis",
+   "id": "72254",
+   "name": "Fantoche de meia com olhinhos móveis",
+   "x": false
+  },
+  {
+   "altText": "Cachorro trabalhando no computador",
+   "id": "72255",
+   "name": "Cachorro trabalhando no computador",
+   "x": false
+  },
+  {
+   "altText": "Família recortada em papel apoiada em várias mãos",
+   "id": "72256",
+   "name": "Família recortada em papel apoiada em várias mãos",
+   "x": false
+  },
+  {
+   "altText": "Boneco de gengibre triste",
+   "id": "72257",
+   "name": "Boneco de gengibre triste",
+   "x": false
+  },
+  {
+   "altText": "Homem empolgado com o que vê no celular",
+   "id": "72258",
+   "name": "Homem empolgado com o que vê no celular",
+   "x": false
+  },
+  {
+   "altText": "Executivo sendo esticado como uma mola",
+   "id": "72259",
+   "name": "Executivo sendo esticado como uma mola",
+   "x": false
+  },
+  {
+   "altText": "Mulher de calça jeans pulando com uma placa escrita Liquidação",
+   "id": "72262",
+   "name": "Mulher de calça jeans pulando com uma placa escrita Liquidação",
+   "x": false
+  },
+  {
+   "altText": "Cientista esquisito gritando com béqueres na mão",
+   "id": "72263",
+   "name": "Cientista esquisito gritando com béqueres na mão",
+   "x": false
+  },
+  {
+   "altText": "Homem de óculos futuristas coberto de rolos de papel higiênico",
+   "id": "72264",
+   "name": "Homem de óculos futuristas coberto de rolos de papel higiênico",
+   "x": false
+  },
+  {
+   "altText": "Mulher fazendo ponte em cima da mesa de reunião enquanto os colegas aplaudem",
+   "id": "72352",
+   "name": "Mulher fazendo ponte em cima da mesa de reunião enquanto os colegas aplaudem",
+   "x": false
+  },
+  {
+   "altText": "Alguém sentado no chão com uma caixa grande cobrindo a cabeça",
+   "id": "72353",
+   "name": "Alguém sentado no chão com uma caixa grande cobrindo a cabeça",
+   "x": false
+  },
+  {
+   "altText": "Colega de trabalho gorila numa reunião",
+   "id": "72354",
+   "name": "Colega de trabalho gorila numa reunião",
+   "x": false
+  },
+  {
+   "altText": "Mulher trabalhando numa baia com as pernas de alguém de cabeça para baixo ao lado",
+   "id": "72356",
+   "name": "Mulher trabalhando numa baia com as pernas de alguém de cabeça para baixo ao lado",
+   "x": false
+  },
+  {
+   "altText": "Duas pessoas de terno com a cabeça enfiada em cada lado de um duto de ar gigante",
+   "id": "72357",
+   "name": "Duas pessoas de terno com a cabeça enfiada em cada lado de um duto de ar gigante",
+   "x": false
+  },
+  {
+   "altText": "Papai Noel com uma lista de crianças malcomportadas",
+   "id": "72359",
+   "name": "Papai Noel com uma lista de crianças malcomportadas",
+   "x": false
+  },
+  {
+   "altText": "Bebê com vergonha da mãe com uma panela na cabeça",
+   "id": "72360",
+   "name": "Bebê com vergonha da mãe com uma panela na cabeça",
+   "x": false
+  },
+  {
+   "altText": "Cachorro cheirando o traseiro de outro cachorro",
+   "id": "72361",
+   "name": "Cachorro cheirando o traseiro de outro cachorro",
+   "x": true
+  },
+  {
+   "altText": "Gato e cachorro batendo as patas sobre o lixo derramado",
+   "id": "72362",
+   "name": "Gato e cachorro batendo as patas sobre o lixo derramado",
+   "x": false
+  },
+  {
+   "altText": "Criança no computador com um saco de papel de cara triste na cabeça",
+   "id": "72363",
+   "name": "Criança no computador com um saco de papel de cara triste na cabeça",
+   "x": false
+  },
+  {
+   "altText": "Pernas de uma pessoa saindo de um sofá",
+   "id": "72364",
+   "name": "Pernas de uma pessoa saindo de um sofá",
+   "x": false
+  },
+  {
+   "altText": "Cachorro de roupa social atendendo dois telefones",
+   "id": "72365",
+   "name": "Cachorro de roupa social atendendo dois telefones",
+   "x": false
+  },
+  {
+   "altText": "Mulher furiosa soltando fumaça pelas orelhas",
+   "id": "72366",
+   "name": "Mulher furiosa soltando fumaça pelas orelhas",
+   "x": false
+  },
+  {
+   "altText": "Cenouras em posições sensuais",
+   "id": "72367",
+   "name": "Cenouras em posições sensuais",
+   "x": true
+  },
+  {
+   "altText": "Executiva de olhos vendados pisando para fora de um penhasco",
+   "id": "72368",
+   "name": "Executiva de olhos vendados pisando para fora de um penhasco",
+   "x": false
+  },
+  {
+   "altText": "Família sentada no sofá, mas o pai está com uma caixa na cabeça",
+   "id": "72369",
+   "name": "Família sentada no sofá, mas o pai está com uma caixa na cabeça",
+   "x": false
+  },
+  {
+   "altText": "Papai Noel tomando sol de roupa de banho",
+   "id": "72398",
+   "name": "Papai Noel tomando sol de roupa de banho",
+   "x": false
+  },
+  {
+   "altText": "Gatinho astronauta em órbita",
+   "id": "72399",
+   "name": "Gatinho astronauta em órbita",
+   "x": false
+  },
+  {
+   "altText": "Homem olhando para um cérebro gigante flutuando",
+   "id": "72400",
+   "name": "Homem olhando para um cérebro gigante flutuando",
+   "x": false
+  },
+  {
+   "altText": "Menina surpresa chutando a perna para o alto de alegria",
+   "id": "72401",
+   "name": "Menina surpresa chutando a perna para o alto de alegria",
+   "x": false
+  },
+  {
+   "altText": "Criança pequena de vestido vermelho com cara de nada impressionada",
+   "id": "72402",
+   "name": "Criança pequena de vestido vermelho com cara de nada impressionada",
+   "x": false
+  },
+  {
+   "altText": "Cobra beijando o nariz de uma mulher",
+   "id": "72403",
+   "name": "Cobra beijando o nariz de uma mulher",
+   "x": false
+  },
+  {
+   "altText": "Uma lâmpada acesa ao lado de várias apagadas",
+   "id": "72404",
+   "name": "Uma lâmpada acesa ao lado de várias apagadas",
+   "x": false
+  },
+  {
+   "altText": "Gatinho fazendo careta",
+   "id": "72405",
+   "name": "Gatinho fazendo careta",
+   "x": false
+  },
+  {
+   "altText": "Um rosto bravo no meio de vários sorridentes",
+   "id": "72406",
+   "name": "Um rosto bravo no meio de vários sorridentes",
+   "x": false
+  },
+  {
+   "altText": "Checklist em branco com três marcações",
+   "id": "72407",
+   "name": "Checklist em branco com três marcações",
+   "x": false
+  },
+  {
+   "altText": "Criancinha dando mamadeira para um bezerro",
+   "id": "72408",
+   "name": "Criancinha dando mamadeira para um bezerro",
+   "x": false
+  },
+  {
+   "altText": "Cachorro mordendo uma mão",
+   "id": "72409",
+   "name": "Cachorro mordendo uma mão",
+   "x": false
+  },
+  {
+   "altText": "Esquilo chocado",
+   "id": "72410",
+   "name": "Esquilo chocado",
+   "x": false
+  },
+  {
+   "altText": "Mulher fazendo compras entre corredores desfocados",
+   "id": "72411",
+   "name": "Mulher fazendo compras entre corredores desfocados",
+   "x": false
+  },
+  {
+   "altText": "Executivo empurrando outro executivo deitado como Super-Homem numa cadeira de rodinhas",
+   "id": "72412",
+   "name": "Executivo empurrando outro executivo deitado como Super-Homem numa cadeira de rodinhas",
+   "x": false
+  },
+  {
+   "altText": "Mulher analisando dados no computador",
+   "id": "72413",
+   "name": "Mulher analisando dados no computador",
+   "x": false
+  },
+  {
+   "altText": "Mulher meditando no escritório",
+   "id": "72414",
+   "name": "Mulher meditando no escritório",
+   "x": false
+  },
+  {
+   "altText": "Lixeira pegando fogo",
+   "id": "72415",
+   "name": "Lixeira pegando fogo",
+   "x": false
+  },
+  {
+   "altText": "Cachorro esquisito com uma mão no lugar da cabeça",
+   "id": "72416",
+   "name": "Cachorro esquisito com uma mão no lugar da cabeça",
+   "x": false
+  },
+  {
+   "altText": "Esquilo-listrado fotografando outro esquilo-listrado",
+   "id": "72417",
+   "name": "Esquilo-listrado fotografando outro esquilo-listrado",
+   "x": false
+  },
+  {
+   "altText": "Pug triste olhando pela janela",
+   "id": "72418",
+   "name": "Pug triste olhando pela janela",
+   "x": false
+  },
+  {
+   "altText": "Cachorro sonolento",
+   "id": "72419",
+   "name": "Cachorro sonolento",
+   "x": false
+  },
+  {
+   "altText": "Braço tatuado segurando uma toranja",
+   "id": "72420",
+   "name": "Braço tatuado segurando uma toranja",
+   "x": false
+  },
+  {
+   "altText": "Mulher gritando na frente de um tornado de dinheiro",
+   "id": "72421",
+   "name": "Mulher gritando na frente de um tornado de dinheiro",
+   "x": false
+  },
+  {
+   "altText": "Várias mãos juntas",
+   "id": "72422",
+   "name": "Várias mãos juntas",
+   "x": false
+  },
+  {
+   "altText": "Elefante rosa num fundo rosa",
+   "id": "72423",
+   "name": "Elefante rosa num fundo rosa",
+   "x": false
+  },
+  {
+   "altText": "Dois homens descendo uma escada de trenó",
+   "id": "72424",
+   "name": "Dois homens descendo uma escada de trenó",
+   "x": false
+  },
+  {
+   "altText": "Menino de terno trabalhando num notebook no banco de trás de um carro",
+   "id": "72426",
+   "name": "Menino de terno trabalhando num notebook no banco de trás de um carro",
+   "x": false
+  },
+  {
+   "altText": "Rojão amarrado numa tartaruga com rodinhas",
+   "id": "72427",
+   "name": "Rojão amarrado numa tartaruga com rodinhas",
+   "x": false
+  },
+  {
+   "altText": "Várias mulheres abraçando árvores",
+   "id": "72788",
+   "name": "Várias mulheres abraçando árvores",
+   "x": false
+  },
+  {
+   "altText": "Rosto de mulher sendo sugado para dentro do notebook",
+   "id": "72789",
+   "name": "Rosto de mulher sendo sugado para dentro do notebook",
+   "x": false
+  },
+  {
+   "altText": "Mulher espiando por cima da divisória da baia",
+   "id": "72790",
+   "name": "Mulher espiando por cima da divisória da baia",
+   "x": false
+  },
+  {
+   "altText": "Uma mão segurando chocolate e outra segurando uma maçã",
+   "id": "72791",
+   "name": "Uma mão segurando chocolate e outra segurando uma maçã",
+   "x": false
+  },
+  {
+   "altText": "Telefone de disco amarelo com uma banana no lugar do fone",
+   "id": "72792",
+   "name": "Telefone de disco amarelo com uma banana no lugar do fone",
+   "x": false
+  },
+  {
+   "altText": "Homem apavorado na banheira ao lado de uma barbatana de tubarão",
+   "id": "72793",
+   "name": "Homem apavorado na banheira ao lado de uma barbatana de tubarão",
+   "x": false
+  },
+  {
+   "altText": "Duas pessoas enrolando um fardo de feno",
+   "id": "72794",
+   "name": "Duas pessoas enrolando um fardo de feno",
+   "x": false
+  },
+  {
+   "altText": "Espiral abstrata do tempo com números de relógio",
+   "id": "72795",
+   "name": "Espiral abstrata do tempo com números de relógio",
+   "x": false
+  },
+  {
+   "altText": "Silhuetas de pessoas erguendo as mãos diante de uma luz azul brilhante",
+   "id": "72796",
+   "name": "Silhuetas de pessoas erguendo as mãos diante de uma luz azul brilhante",
+   "x": false
+  },
+  {
+   "altText": "Gota de orvalho numa folha de grama",
+   "id": "72797",
+   "name": "Gota de orvalho numa folha de grama",
+   "x": false
+  },
+  {
+   "altText": "Cachorro de botas laranja vestido de folhagem",
+   "id": "72798",
+   "name": "Cachorro de botas laranja vestido de folhagem",
+   "x": false
+  },
+  {
+   "altText": "Dedos fazendo uma moldura",
+   "id": "72799",
+   "name": "Dedos fazendo uma moldura",
+   "x": false
+  },
+  {
+   "altText": "Tartaruga virada de barriga para cima",
+   "id": "72800",
+   "name": "Tartaruga virada de barriga para cima",
+   "x": false
+  },
+  {
+   "altText": "Homem de óculos espiando por cima da mesa",
+   "id": "72801",
+   "name": "Homem de óculos espiando por cima da mesa",
+   "x": false
+  },
+  {
+   "altText": "Pêndulo de Newton, brinquedo de mesa com bolinhas",
+   "id": "72802",
+   "name": "Pêndulo de Newton, brinquedo de mesa com bolinhas",
+   "x": false
+  },
+  {
+   "altText": "Criança dentro de um canhão de circo",
+   "id": "72803",
+   "name": "Criança dentro de um canhão de circo",
+   "x": false
+  },
+  {
+   "altText": "Cavalos atrevidos gritando",
+   "id": "72804",
+   "name": "Cavalos atrevidos gritando",
+   "x": false
+  },
+  {
+   "altText": "Galo surpreso",
+   "id": "72805",
+   "name": "Galo surpreso",
+   "x": false
+  },
+  {
+   "altText": "Pé-Grande na floresta",
+   "id": "72806",
+   "name": "Pé-Grande na floresta",
+   "x": false
+  },
+  {
+   "altText": "Criança executiva cansada usando colar cervical",
+   "id": "72807",
+   "name": "Criança executiva cansada usando colar cervical",
+   "x": false
+  },
+  {
+   "altText": "Criança de óculos olhando chocada para o notebook",
+   "id": "72808",
+   "name": "Criança de óculos olhando chocada para o notebook",
+   "x": false
+  },
+  {
+   "altText": "Letra F vermelha circulada num papel",
+   "id": "72809",
+   "name": "Letra F vermelha circulada num papel",
+   "x": false
+  },
+  {
+   "altText": "Água caindo na cabeça de uma mulher sorridente",
+   "id": "72810",
+   "name": "Água caindo na cabeça de uma mulher sorridente",
+   "x": false
+  },
+  {
+   "altText": "Colegas de trabalho usando óculos de realidade virtual",
+   "id": "72811",
+   "name": "Colegas de trabalho usando óculos de realidade virtual",
+   "x": false
+  },
+  {
+   "altText": "Close de olhos com maquiagem dramática",
+   "id": "72812",
+   "name": "Close de olhos com maquiagem dramática",
+   "x": false
+  },
+  {
+   "altText": "Fantoche e criança ligados a uma máquina de cérebro improvisada",
+   "id": "72813",
+   "name": "Fantoche e criança ligados a uma máquina de cérebro improvisada",
+   "x": false
+  },
+  {
+   "altText": "Porta mágica brilhando numa floresta",
+   "id": "72814",
+   "name": "Porta mágica brilhando numa floresta",
+   "x": false
+  },
+  {
+   "altText": "Mulher se dividindo em vários rostos emotivos",
+   "id": "72815",
+   "name": "Mulher se dividindo em vários rostos emotivos",
+   "x": false
+  },
+  {
+   "altText": "Duas torradas queimadas, uma sorridente e uma emburrada",
+   "id": "72816",
+   "name": "Duas torradas queimadas, uma sorridente e uma emburrada",
+   "x": false
+  },
+  {
+   "altText": "Mulher prestes a apostar corrida com guepardos",
+   "id": "72817",
+   "name": "Mulher prestes a apostar corrida com guepardos",
+   "x": false
+  },
+  {
+   "altText": "Executivo empurrando de volta um punho gigante",
+   "id": "72818",
+   "name": "Executivo empurrando de volta um punho gigante",
+   "x": false
+  },
+  {
+   "altText": "Mulher subindo uma escada com um elefante nas costas",
+   "id": "72819",
+   "name": "Mulher subindo uma escada com um elefante nas costas",
+   "x": false
+  },
+  {
+   "altText": "Mulher feliz caminhando no parque e dançando ao som de música",
+   "id": "72820",
+   "name": "Mulher feliz caminhando no parque e dançando ao som de música",
+   "x": false
+  },
+  {
+   "altText": "Dois punhos batendo um no outro e soltando raios",
+   "id": "72821",
+   "name": "Dois punhos batendo um no outro e soltando raios",
+   "x": false
+  },
+  {
+   "altText": "Pessoa segurando a base de uma escada que vai até o céu",
+   "id": "72822",
+   "name": "Pessoa segurando a base de uma escada que vai até o céu",
+   "x": false
+  },
+  {
+   "altText": "Homem empurrando uma rocha morro acima",
+   "id": "72824",
+   "name": "Homem empurrando uma rocha morro acima",
+   "x": false
+  },
+  {
+   "altText": "Churrasqueira soltando fumaça rosa",
+   "id": "72825",
+   "name": "Churrasqueira soltando fumaça rosa",
+   "x": false
+  },
+  {
+   "altText": "Camaleão verde num fundo rosa",
+   "id": "72826",
+   "name": "Camaleão verde num fundo rosa",
+   "x": false
+  },
+  {
+   "altText": "Boneca suja e assustadora",
+   "id": "72827",
+   "name": "Boneca suja e assustadora",
+   "x": false
+  },
+  {
+   "altText": "Gato rasgando papel higiênico",
+   "id": "72828",
+   "name": "Gato rasgando papel higiênico",
+   "x": false
+  },
+  {
+   "altText": "Pernas de jeans e tênis saindo de uma banheira",
+   "id": "72829",
+   "name": "Pernas de jeans e tênis saindo de uma banheira",
+   "x": false
+  },
+  {
+   "altText": "Mão estendida de uma pessoa se afogando",
+   "id": "72830",
+   "name": "Mão estendida de uma pessoa se afogando",
+   "x": true
+  },
+  {
+   "altText": "Folha gigante ao vento com uma pessoa minúscula agarrada nela",
+   "id": "72831",
+   "name": "Folha gigante ao vento com uma pessoa minúscula agarrada nela",
+   "x": false
+  },
+  {
+   "altText": "Homem recebendo uma notícia surpreendente ao telefone",
+   "id": "72832",
+   "name": "Homem recebendo uma notícia surpreendente ao telefone",
+   "x": false
+  },
+  {
+   "altText": "Contas coloridas derramando de tubos de ensaio",
+   "id": "72834",
+   "name": "Contas coloridas derramando de tubos de ensaio",
+   "x": false
+  },
+  {
+   "altText": "Mãos erguendo várias ferramentas de trabalho",
+   "id": "72835",
+   "name": "Mãos erguendo várias ferramentas de trabalho",
+   "x": false
+  },
+  {
+   "altText": "Coração e dinheiro numa balança equilibrada",
+   "id": "72836",
+   "name": "Coração e dinheiro numa balança equilibrada",
+   "x": false
+  },
+  {
+   "altText": "Cabeça atravessando o teto",
+   "id": "72837",
+   "name": "Cabeça atravessando o teto",
+   "x": false
+  },
+  {
+   "altText": "Engenheiro trabalhando em canos e válvulas",
+   "id": "72849",
+   "name": "Engenheiro trabalhando em canos e válvulas",
+   "x": false
+  },
+  {
+   "altText": "Linha atravessando um labirinto",
+   "id": "72850",
+   "name": "Linha atravessando um labirinto",
+   "x": false
+  },
+  {
+   "altText": "Mulher de vestido vermelho na floresta segurando fumaça azul",
+   "id": "72851",
+   "name": "Mulher de vestido vermelho na floresta segurando fumaça azul",
+   "x": false
+  },
+  {
+   "altText": "Enfeites com rostos triste, feliz e neutro",
+   "id": "72852",
+   "name": "Enfeites com rostos triste, feliz e neutro",
+   "x": false
+  },
+  {
+   "altText": "Mão segurando dominós que estão caindo",
+   "id": "72853",
+   "name": "Mão segurando dominós que estão caindo",
+   "x": false
+  },
+  {
+   "altText": "Técnico em eletrônica com óculos de proteção",
+   "id": "72854",
+   "name": "Técnico em eletrônica com óculos de proteção",
+   "x": false
+  },
+  {
+   "altText": "Despertador com um kiwi no lugar do mostrador",
+   "id": "72855",
+   "name": "Despertador com um kiwi no lugar do mostrador",
+   "x": false
+  },
+  {
+   "altText": "Linha de montagem cheia de garrafas de suco de laranja",
+   "id": "72856",
+   "name": "Linha de montagem cheia de garrafas de suco de laranja",
+   "x": false
+  },
+  {
+   "altText": "Três barbatanas de tubarão num dia lindo",
+   "id": "72857",
+   "name": "Três barbatanas de tubarão num dia lindo",
+   "x": false
+  },
+  {
+   "altText": "Um ovo fora da caixa ao lado de cinco ainda dentro",
+   "id": "72858",
+   "name": "Um ovo fora da caixa ao lado de cinco ainda dentro",
+   "x": false
+  },
+  {
+   "altText": "Pessoa pegando fogo como se nada estivesse acontecendo",
+   "id": "72859",
+   "name": "Pessoa pegando fogo como se nada estivesse acontecendo",
+   "x": false
+  },
+  {
+   "altText": "Três dardos no centro de um alvo preto e branco",
+   "id": "72860",
+   "name": "Três dardos no centro de um alvo preto e branco",
+   "x": false
+  },
+  {
+   "altText": "Senhora atordoada",
+   "id": "72861",
+   "name": "Senhora atordoada",
+   "x": false
+  },
+  {
+   "altText": "Funcionários de depósito com um notebook",
+   "id": "72862",
+   "name": "Funcionários de depósito com um notebook",
+   "x": false
+  },
+  {
+   "altText": "Executivo andando por uma floresta verde misteriosa",
+   "id": "72863",
+   "name": "Executivo andando por uma floresta verde misteriosa",
+   "x": false
+  },
+  {
+   "altText": "Béqueres azuis de DNA",
+   "id": "72864",
+   "name": "Béqueres azuis de DNA",
+   "x": false
+  },
+  {
+   "altText": "Modelo mostrando a frente e as costas de uma camiseta preta lisa",
+   "id": "72865",
+   "name": "Modelo mostrando a frente e as costas de uma camiseta preta lisa",
+   "x": false
+  },
+  {
+   "altText": "Prateleiras de depósito com caixas",
+   "id": "72866",
+   "name": "Prateleiras de depósito com caixas",
+   "x": false
+  },
+  {
+   "altText": "Leitõezinhos fofos no chiqueiro",
+   "id": "72867",
+   "name": "Leitõezinhos fofos no chiqueiro",
+   "x": false
+  },
+  {
+   "altText": "Várias chaminés soltando poluição industrial",
+   "id": "72868",
+   "name": "Várias chaminés soltando poluição industrial",
+   "x": false
+  },
+  {
+   "altText": "Pessoa de negócios empurrando setas de gráfico para cima com o dedo",
+   "id": "72869",
+   "name": "Pessoa de negócios empurrando setas de gráfico para cima com o dedo",
+   "x": false
+  },
+  {
+   "altText": "Pedras equilibradas numa balança de pedra",
+   "id": "72870",
+   "name": "Pedras equilibradas numa balança de pedra",
+   "x": false
+  },
+  {
+   "altText": "Avião de papel saindo de um esquadrão de outros aviões de papel",
+   "id": "72871",
+   "name": "Avião de papel saindo de um esquadrão de outros aviões de papel",
+   "x": false
+  },
+  {
+   "altText": "Grupo de mãos segurando um troféu pequeno",
+   "id": "72872",
+   "name": "Grupo de mãos segurando um troféu pequeno",
+   "x": false
+  },
+  {
+   "altText": "Pessoa de negócios com os tornozelos acorrentados a bolas de ferro",
+   "id": "72873",
+   "name": "Pessoa de negócios com os tornozelos acorrentados a bolas de ferro",
+   "x": false
+  },
+  {
+   "altText": "Homem de gorro de Papai Noel abrindo uma caixa",
+   "id": "72874",
+   "name": "Homem de gorro de Papai Noel abrindo uma caixa",
+   "x": false
+  },
+  {
+   "altText": "Senhor cultivando verduras",
+   "id": "72875",
+   "name": "Senhor cultivando verduras",
+   "x": false
+  },
+  {
+   "altText": "Pessoa surpresa espiando de binóculos pela janela",
+   "id": "72876",
+   "name": "Pessoa surpresa espiando de binóculos pela janela",
+   "x": false
+  },
+  {
+   "altText": "Mão segurando uma lâmpada com planta, cercada por um gráfico circular de usos",
+   "id": "72877",
+   "name": "Mão segurando uma lâmpada com planta, cercada por um gráfico circular de usos",
+   "x": false
+  },
+  {
+   "altText": "Dois enormes reservatórios industriais esféricos",
+   "id": "72878",
+   "name": "Dois enormes reservatórios industriais esféricos",
+   "x": false
+  },
+  {
+   "altText": "A Terra vista da Lua",
+   "id": "72879",
+   "name": "A Terra vista da Lua",
+   "x": false
+  },
+  {
+   "altText": "Duas pessoas conversando com uma nuvem de tempestade sobre a cabeça",
+   "id": "72880",
+   "name": "Duas pessoas conversando com uma nuvem de tempestade sobre a cabeça",
+   "x": false
+  },
+  {
+   "altText": "Silhuetas de pessoas socando o ar diante de uma paisagem urbana",
+   "id": "72881",
+   "name": "Silhuetas de pessoas socando o ar diante de uma paisagem urbana",
+   "x": false
+  },
+  {
+   "altText": "Rei de xadrez cercado de peças derrubadas",
+   "id": "72882",
+   "name": "Rei de xadrez cercado de peças derrubadas",
+   "x": false
+  },
+  {
+   "altText": "Homem de cabelo branco com olhar intenso e dedos nas têmporas, usando controle mental",
+   "id": "72883",
+   "name": "Homem de cabelo branco com olhar intenso e dedos nas têmporas, usando controle mental",
+   "x": false
+  },
+  {
+   "altText": "Executivo erguendo uma grande seta de gráfico",
+   "id": "72884",
+   "name": "Executivo erguendo uma grande seta de gráfico",
+   "x": false
+  },
+  {
+   "altText": "Bola de boliche derrubando os pinos",
+   "id": "72885",
+   "name": "Bola de boliche derrubando os pinos",
+   "x": false
+  },
+  {
+   "altText": "Mãe fazendo ioga com notebook e bebê",
+   "id": "72886",
+   "name": "Mãe fazendo ioga com notebook e bebê",
+   "x": false
+  },
+  {
+   "altText": "Cinco druidas sem rosto de túnica preta",
+   "id": "72887",
+   "name": "Cinco druidas sem rosto de túnica preta",
+   "x": false
+  },
+  {
+   "altText": "Casal nervoso espiando de uma barraca de acampamento na sala de estar",
+   "id": "72888",
+   "name": "Casal nervoso espiando de uma barraca de acampamento na sala de estar",
+   "x": false
+  },
+  {
+   "altText": "Bebê de roupa social gritando num escritório do tamanho de um bebê",
+   "id": "72921",
+   "name": "Bebê de roupa social gritando num escritório do tamanho de um bebê",
+   "x": false
+  },
+  {
+   "altText": "Esqueleto de alguém que ficou na espera, ainda segurando o fone",
+   "id": "72922",
+   "name": "Esqueleto de alguém que ficou na espera, ainda segurando o fone",
+   "x": false
+  },
+  {
+   "altText": "Placa apontando para o Medo de um lado e para a Coragem do outro",
+   "id": "72923",
+   "name": "Placa apontando para o Medo de um lado e para a Coragem do outro",
+   "x": false
+  },
+  {
+   "altText": "Céu imenso e nublado com um homem pequeno olhando para cima",
+   "id": "72924",
+   "name": "Céu imenso e nublado com um homem pequeno olhando para cima",
+   "x": false
+  },
+  {
+   "altText": "Mulher gritando com post-its no rosto inteiro escritos Filhos, Reunião e Jantar",
+   "id": "72925",
+   "name": "Mulher gritando com post-its no rosto inteiro escritos Filhos, Reunião e Jantar",
+   "x": false
+  },
+  {
+   "altText": "Três pessoas correndo por caminhos que se juntam numa seta comum",
+   "id": "72926",
+   "name": "Três pessoas correndo por caminhos que se juntam numa seta comum",
+   "x": false
+  },
+  {
+   "altText": "O número 5",
+   "id": "72927",
+   "name": "O número 5",
+   "x": false
+  },
+  {
+   "altText": "Gráfico de curva de sino",
+   "id": "72928",
+   "name": "Gráfico de curva de sino",
+   "x": false
+  },
+  {
+   "altText": "Mulher linda posando e se desfazendo em pó",
+   "id": "72929",
+   "name": "Mulher linda posando e se desfazendo em pó",
+   "x": false
+  },
+  {
+   "altText": "Balões levando uma pessoa para o espaço sideral",
+   "id": "72930",
+   "name": "Balões levando uma pessoa para o espaço sideral",
+   "x": false
+  },
+  {
+   "altText": "Canos de esgoto despejando numa fonte de água",
+   "id": "72931",
+   "name": "Canos de esgoto despejando numa fonte de água",
+   "x": false
+  },
+  {
+   "altText": "O número 1",
+   "id": "72932",
+   "name": "O número 1",
+   "x": false
+  },
+  {
+   "altText": "Casal todo enfaixado como múmias numa sala de espera",
+   "id": "73178",
+   "name": "Casal todo enfaixado como múmias numa sala de espera",
+   "x": false
+  },
+  {
+   "altText": "Homem à mesa de jantar num pasto com uma vaca",
+   "id": "73179",
+   "name": "Homem à mesa de jantar num pasto com uma vaca",
+   "x": false
+  },
+  {
+   "altText": "Dentadura grudada numa maçã",
+   "id": "73180",
+   "name": "Dentadura grudada numa maçã",
+   "x": false
+  },
+  {
+   "altText": "Senhor cortando a grama com uma tesoura",
+   "id": "73181",
+   "name": "Senhor cortando a grama com uma tesoura",
+   "x": false
+  },
+  {
+   "altText": "Banda de garagem em que todas as integrantes são avós",
+   "id": "73182",
+   "name": "Banda de garagem em que todas as integrantes são avós",
+   "x": false
+  },
+  {
+   "altText": "Homem com fantasia de gorila por baixo da roupa, sentado na cama ao lado de uma mala",
+   "id": "73183",
+   "name": "Homem com fantasia de gorila por baixo da roupa, sentado na cama ao lado de uma mala",
+   "x": false
+  },
+  {
+   "altText": "Mulher em pé num escritório vazio usando uma cabeça de cavalo de borracha",
+   "id": "73184",
+   "name": "Mulher em pé num escritório vazio usando uma cabeça de cavalo de borracha",
+   "x": false
+  },
+  {
+   "altText": "Executivo pendurado do lado de fora de um muro",
+   "id": "73185",
+   "name": "Executivo pendurado do lado de fora de um muro",
+   "x": false
+  },
+  {
+   "altText": "Grupo de executivos fazendo reunião no meio de um campo aberto",
+   "id": "73186",
+   "name": "Grupo de executivos fazendo reunião no meio de um campo aberto",
+   "x": false
+  },
+  {
+   "altText": "Dois ratos trabalhando juntos para tirar o queijo da ratoeira com segurança",
+   "id": "73187",
+   "name": "Dois ratos trabalhando juntos para tirar o queijo da ratoeira com segurança",
+   "x": false
+  },
+  {
+   "altText": "Homem feliz segurando um brócolis inteiro na ponta do garfo",
+   "id": "73188",
+   "name": "Homem feliz segurando um brócolis inteiro na ponta do garfo",
+   "x": false
+  },
+  {
+   "altText": "Mulher olhando num espelho de mão e vendo um reflexo feio de bruxa",
+   "id": "73189",
+   "name": "Mulher olhando num espelho de mão e vendo um reflexo feio de bruxa",
+   "x": false
+  },
+  {
+   "altText": "Noiva com luvas de boxe vermelhas em posição de luta",
+   "id": "73190",
+   "name": "Noiva com luvas de boxe vermelhas em posição de luta",
+   "x": false
+  },
+  {
+   "altText": "Macaco de brinquedo com pratos e cara assustadora",
+   "id": "73191",
+   "name": "Macaco de brinquedo com pratos e cara assustadora",
+   "x": false
+  },
+  {
+   "altText": "Miolo de maçã comido se olhando no espelho e vendo o reflexo de uma maçã inteira",
+   "id": "73192",
+   "name": "Miolo de maçã comido se olhando no espelho e vendo o reflexo de uma maçã inteira",
+   "x": false
+  },
+  {
+   "altText": "Caracol de corrida sobre rodas com escapamento",
+   "id": "73193",
+   "name": "Caracol de corrida sobre rodas com escapamento",
+   "x": false
+  },
+  {
+   "altText": "Três buldogues de peruca, cartola e roupa de gente",
+   "id": "73194",
+   "name": "Três buldogues de peruca, cartola e roupa de gente",
+   "x": false
+  },
+  {
+   "altText": "Mulher tirando uma máscara realista do rosto de outra mulher",
+   "id": "73195",
+   "name": "Mulher tirando uma máscara realista do rosto de outra mulher",
+   "x": false
+  },
+  {
+   "altText": "Homem caindo enquanto a impressora do escritório cospe uma onda impossível de papel",
+   "id": "73196",
+   "name": "Homem caindo enquanto a impressora do escritório cospe uma onda impossível de papel",
+   "x": false
+  },
+  {
+   "altText": "Idosos meditando na aula de ioga veem um senhor no meio começar a flutuar",
+   "id": "73197",
+   "name": "Idosos meditando na aula de ioga veem um senhor no meio começar a flutuar",
+   "x": false
+  },
+  {
+   "altText": "Fatia de pão de forma com pasta de amendoim e um picles inteiro por cima",
+   "id": "73198",
+   "name": "Fatia de pão de forma com pasta de amendoim e um picles inteiro por cima",
+   "x": false
+  },
+  {
+   "altText": "Esqueleto no banco do motorista olhando para a câmera e mandando mensagem",
+   "id": "73199",
+   "name": "Esqueleto no banco do motorista olhando para a câmera e mandando mensagem",
+   "x": false
+  },
+  {
+   "altText": "Mulher de óculos e maria-chiquinha mordendo um pé de alface inteiro",
+   "id": "73200",
+   "name": "Mulher de óculos e maria-chiquinha mordendo um pé de alface inteiro",
+   "x": false
+  },
+  {
+   "altText": "Homem saindo de uma porta para o corredor com as pernas escondidas, parecendo voar",
+   "id": "73201",
+   "name": "Homem saindo de uma porta para o corredor com as pernas escondidas, parecendo voar",
+   "x": false
+  },
+  {
+   "altText": "Filhote de buldogue francês andando na praia com cara de choque",
+   "id": "73202",
+   "name": "Filhote de buldogue francês andando na praia com cara de choque",
+   "x": false
+  },
+  {
+   "altText": "Mulher num patinete no escritório com um foguete nas costas enquanto os colegas assistem",
+   "id": "73212",
+   "name": "Mulher num patinete no escritório com um foguete nas costas enquanto os colegas assistem",
+   "x": false
+  },
+  {
+   "altText": "Gatinho deitado usando um tutu amarelo",
+   "id": "73213",
+   "name": "Gatinho deitado usando um tutu amarelo",
+   "x": false
+  },
+  {
+   "altText": "Bebê fazendo cara de convencido",
+   "id": "73214",
+   "name": "Bebê fazendo cara de convencido",
+   "x": false
+  },
+  {
+   "altText": "Gato branco adulto em pé sobre um filhote que espia por cima de uma borda",
+   "id": "73215",
+   "name": "Gato branco adulto em pé sobre um filhote que espia por cima de uma borda",
+   "x": false
+  },
+  {
+   "altText": "Três pessoas de cara assustadora, com jaleco e máscara, segurando equipamentos médicos sobre um paciente",
+   "id": "73217",
+   "name": "Três pessoas de cara assustadora, com jaleco e máscara, segurando equipamentos médicos sobre um paciente",
+   "x": false
+  },
+  {
+   "altText": "Homem prensado contra a parede de vidro de um escritório cheio de papel amassado até o teto",
+   "id": "73218",
+   "name": "Homem prensado contra a parede de vidro de um escritório cheio de papel amassado até o teto",
+   "x": false
+  },
+  {
+   "altText": "Barbeiro passando a máquina num homem cujo cabelo é uma cerca viva redonda e aparada",
+   "id": "73219",
+   "name": "Barbeiro passando a máquina num homem cujo cabelo é uma cerca viva redonda e aparada",
+   "x": false
+  },
+  {
+   "altText": "Três corpos de executivos de terno com cabeça de zebra, de gavião e de cachorro",
+   "id": "73220",
+   "name": "Três corpos de executivos de terno com cabeça de zebra, de gavião e de cachorro",
+   "x": false
+  },
+  {
+   "altText": "Homem com um grampo enorme na cabeça, causando dor de cabeça",
+   "id": "73221",
+   "name": "Homem com um grampo enorme na cabeça, causando dor de cabeça",
+   "x": false
+  },
+  {
+   "altText": "Mulher gritando com o colega por um megafone",
+   "id": "73222",
+   "name": "Mulher gritando com o colega por um megafone",
+   "x": false
+  },
+  {
+   "altText": "Cachorro lambendo a janela de olhos fechados",
+   "id": "73223",
+   "name": "Cachorro lambendo a janela de olhos fechados",
+   "x": false
+  },
+  {
+   "altText": "Mulher de vestido retrô vermelho e salto tomando chá sentada na bancada da cozinha",
+   "id": "73224",
+   "name": "Mulher de vestido retrô vermelho e salto tomando chá sentada na bancada da cozinha",
+   "x": false
+  },
+  {
+   "altText": "Dois avós vestidos de adolescentes com chiclete e skate",
+   "id": "73225",
+   "name": "Dois avós vestidos de adolescentes com chiclete e skate",
+   "x": false
+  },
+  {
+   "altText": "Gato branco com três olhos",
+   "id": "73226",
+   "name": "Gato branco com três olhos",
+   "x": false
+  },
+  {
+   "altText": "Mulher morena dançando com um tocador de música e balançando muito o cabelo",
+   "id": "73227",
+   "name": "Mulher morena dançando com um tocador de música e balançando muito o cabelo",
+   "x": false
+  },
+  {
+   "altText": "Homem de touca de natação e óculos nadando numa poça no asfalto",
+   "id": "73228",
+   "name": "Homem de touca de natação e óculos nadando numa poça no asfalto",
+   "x": false
+  },
+  {
+   "altText": "Mulher loira sobrecarregada no meio de um closet cheio de roupas coloridas",
+   "id": "73229",
+   "name": "Mulher loira sobrecarregada no meio de um closet cheio de roupas coloridas",
+   "x": false
+  },
+  {
+   "altText": "Microscópio desperta uma ideia",
+   "id": "73230",
+   "name": "Microscópio desperta uma ideia",
+   "x": false
+  },
+  {
+   "altText": "Tenista caído numa quadra azul cercado de dezenas de bolas de tênis",
+   "id": "73231",
+   "name": "Tenista caído numa quadra azul cercado de dezenas de bolas de tênis",
+   "x": false
+  },
+  {
+   "altText": "Homem de mala no meio de um lago chuvoso segurando um guarda-chuva",
+   "id": "73232",
+   "name": "Homem de mala no meio de um lago chuvoso segurando um guarda-chuva",
+   "x": false
+  },
+  {
+   "altText": "Tiranossauro saindo de um megafone na cabeça de uma pessoa",
+   "id": "73233",
+   "name": "Tiranossauro saindo de um megafone na cabeça de uma pessoa",
+   "x": false
+  },
+  {
+   "altText": "Mulher de braços cruzados olhando irritada para o par do outro lado da mesa",
+   "id": "73234",
+   "name": "Mulher de braços cruzados olhando irritada para o par do outro lado da mesa",
+   "x": false
+  },
+  {
+   "altText": "Chef barbudo segurando garfo e faca com um cogumelo e um ramo de ervas no rosto como bigode",
+   "id": "73235",
+   "name": "Chef barbudo segurando garfo e faca com um cogumelo e um ramo de ervas no rosto como bigode",
+   "x": false
+  },
+  {
+   "altText": "Executiva de óculos sobrecarregada, cercada de pilhas de revistas e tecnologia velha",
+   "id": "73236",
+   "name": "Executiva de óculos sobrecarregada, cercada de pilhas de revistas e tecnologia velha",
+   "x": false
+  },
+  {
+   "altText": "Mulher numa sala enfumaçada, de máscara e óculos, vindo em direção à câmera com luvas e desentupidor",
+   "id": "73237",
+   "name": "Mulher numa sala enfumaçada, de máscara e óculos, vindo em direção à câmera com luvas e desentupidor",
+   "x": false
+  },
+  {
+   "altText": "Foto em preto e branco de um dragão-barbudo se aproximando de soldadinhos de brinquedo",
+   "id": "73238",
+   "name": "Foto em preto e branco de um dragão-barbudo se aproximando de soldadinhos de brinquedo",
+   "x": false
+  },
+  {
+   "altText": "Close do rosto de um camelo bebericando numa caneca laranja",
+   "id": "73239",
+   "name": "Close do rosto de um camelo bebericando numa caneca laranja",
+   "x": false
+  },
+  {
+   "altText": "Foto em close de um macaquinho",
+   "id": "73240",
+   "name": "Foto em close de um macaquinho",
+   "x": false
+  },
+  {
+   "altText": "Pernas saindo de uma caixa",
+   "id": "73241",
+   "name": "Pernas saindo de uma caixa",
+   "x": false
+  },
+  {
+   "altText": "Mulher de olhar vazio deitada ao lado de uma caixa de pizza com uma fatia no rosto",
+   "id": "73242",
+   "name": "Mulher de olhar vazio deitada ao lado de uma caixa de pizza com uma fatia no rosto",
+   "x": false
+  },
+  {
+   "altText": "Mulher gritando letras para um homem, que entram por um ouvido e saem pelo outro",
+   "id": "73243",
+   "name": "Mulher gritando letras para um homem, que entram por um ouvido e saem pelo outro",
+   "x": false
+  },
+  {
+   "altText": "Homem olhando um grande labirinto desenhado a giz no quadro-negro",
+   "id": "73244",
+   "name": "Homem olhando um grande labirinto desenhado a giz no quadro-negro",
+   "x": false
+  },
+  {
+   "altText": "Vaca marrom num pasto verde fazendo cara de confusa",
+   "id": "73245",
+   "name": "Vaca marrom num pasto verde fazendo cara de confusa",
+   "x": false
+  },
+  {
+   "altText": "Homem de óculos escuros tomando um gole de um canudo enfiado num pedaço de grama",
+   "id": "73246",
+   "name": "Homem de óculos escuros tomando um gole de um canudo enfiado num pedaço de grama",
+   "x": false
+  },
+  {
+   "altText": "Homem barbudo e corpulento fazendo ioga na sala usando faixa de exercício na cabeça",
+   "id": "73247",
+   "name": "Homem barbudo e corpulento fazendo ioga na sala usando faixa de exercício na cabeça",
+   "x": false
+  },
+  {
+   "altText": "Cachorro flagrado bebendo água do vaso sanitário",
+   "id": "73248",
+   "name": "Cachorro flagrado bebendo água do vaso sanitário",
+   "x": false
+  },
+  {
+   "altText": "Corujinha marrom de olhos amarelos brilhantes olhando para a câmera com a cabeça inclinada",
+   "id": "73249",
+   "name": "Corujinha marrom de olhos amarelos brilhantes olhando para a câmera com a cabeça inclinada",
+   "x": false
+  },
+  {
+   "altText": "Duas mulheres assustadas abraçadas no sofá segurando uma almofada",
+   "id": "73250",
+   "name": "Duas mulheres assustadas abraçadas no sofá segurando uma almofada",
+   "x": false
+  },
+  {
+   "altText": "Porco numa sala escura flutuando como se estivesse no meio de um pulo",
+   "id": "73251",
+   "name": "Porco numa sala escura flutuando como se estivesse no meio de um pulo",
+   "x": false
+  },
+  {
+   "altText": "Cinco executivos assustadores com máscaras brancas iguais e chapéus-coco",
+   "id": "73252",
+   "name": "Cinco executivos assustadores com máscaras brancas iguais e chapéus-coco",
+   "x": false
+  },
+  {
+   "altText": "Mulher sob luz negra com lábios e unhas laranja-vivo",
+   "id": "73253",
+   "name": "Mulher sob luz negra com lábios e unhas laranja-vivo",
+   "x": false
+  },
+  {
+   "altText": "Astronauta num corredor estreito que se enche de esferas azuis brilhantes",
+   "id": "73254",
+   "name": "Astronauta num corredor estreito que se enche de esferas azuis brilhantes",
+   "x": false
+  },
+  {
+   "altText": "Dois cachorros sentados na varanda fantasiados de fantasma com lençol",
+   "id": "73255",
+   "name": "Dois cachorros sentados na varanda fantasiados de fantasma com lençol",
+   "x": false
+  },
+  {
+   "altText": "Vovó tirando selfie na frente da família desfocada, arrumada para a foto de Natal",
+   "id": "73256",
+   "name": "Vovó tirando selfie na frente da família desfocada, arrumada para a foto de Natal",
+   "x": false
+  },
+  {
+   "altText": "Pernas despencando e balançando por um buraco no teto de uma obra",
+   "id": "73257",
+   "name": "Pernas despencando e balançando por um buraco no teto de uma obra",
+   "x": false
+  },
+  {
+   "altText": "Senhor de chapéu com uma galinha marrom no ombro",
+   "id": "73258",
+   "name": "Senhor de chapéu com uma galinha marrom no ombro",
+   "x": false
+  },
+  {
+   "altText": "Dachshund de capacete e colete de segurança",
+   "id": "73259",
+   "name": "Dachshund de capacete e colete de segurança",
+   "x": false
+  },
+  {
+   "altText": "Mulher irritada sentada no sofá segurando uma almofada grande sobre as orelhas",
+   "id": "73260",
+   "name": "Mulher irritada sentada no sofá segurando uma almofada grande sobre as orelhas",
+   "x": false
+  },
+  {
+   "altText": "Mímico de cara séria fingindo dirigir um carro",
+   "id": "73261",
+   "name": "Mímico de cara séria fingindo dirigir um carro",
+   "x": false
+  },
+  {
+   "altText": "Galo cinza correndo de asas abertas",
+   "id": "73262",
+   "name": "Galo cinza correndo de asas abertas",
+   "x": false
+  },
+  {
+   "altText": "Dois pintinhos, um deles de chapéu de cowboy rosa",
+   "id": "73263",
+   "name": "Dois pintinhos, um deles de chapéu de cowboy rosa",
+   "x": false
+  },
+  {
+   "altText": "Monstro de massinha colorido com seis olhos feito em estilo infantil",
+   "id": "73264",
+   "name": "Monstro de massinha colorido com seis olhos feito em estilo infantil",
+   "x": false
+  },
+  {
+   "altText": "Mulher usando o cabelo comprido da amiga como bigode",
+   "id": "73265",
+   "name": "Mulher usando o cabelo comprido da amiga como bigode",
+   "x": false
+  },
+  {
+   "altText": "Mulher com cara de choque erguendo um despertador",
+   "id": "73266",
+   "name": "Mulher com cara de choque erguendo um despertador",
+   "x": false
+  },
+  {
+   "altText": "Gato doméstico usando uma juba de leão de brinquedo",
+   "id": "73267",
+   "name": "Gato doméstico usando uma juba de leão de brinquedo",
+   "x": false
+  },
+  {
+   "altText": "Mulher de vestido branco num campo com neblina segurando um morango gigante que pinga suco no vestido",
+   "id": "73268",
+   "name": "Mulher de vestido branco num campo com neblina segurando um morango gigante que pinga suco no vestido",
+   "x": false
+  },
+  {
+   "altText": "Homem com cara de empolgação segurando cinco notas de cinquenta dólares",
+   "id": "73269",
+   "name": "Homem com cara de empolgação segurando cinco notas de cinquenta dólares",
+   "x": false
+  },
+  {
+   "altText": "Mulher de camisa azul espiando por cima de um arbusto com cara de exploradora sobrecarregada",
+   "id": "73270",
+   "name": "Mulher de camisa azul espiando por cima de um arbusto com cara de exploradora sobrecarregada",
+   "x": false
+  },
+  {
+   "altText": "Mulher coçando o cotovelo ralado",
+   "id": "73271",
+   "name": "Mulher coçando o cotovelo ralado",
+   "x": true
+  },
+  {
+   "altText": "Mulher de vestido de bolinhas gritando para os céus diante do espelho",
+   "id": "73272",
+   "name": "Mulher de vestido de bolinhas gritando para os céus diante do espelho",
+   "x": false
+  },
+  {
+   "altText": "Homem de máscara de gás sentado tranquilamente diante de uma pilha de bonecas de porcelana",
+   "id": "73273",
+   "name": "Homem de máscara de gás sentado tranquilamente diante de uma pilha de bonecas de porcelana",
+   "x": false
+  },
+  {
+   "altText": "Mulher exasperada enquanto uma criança de maria-chiquinha fala com ela",
+   "id": "73274",
+   "name": "Mulher exasperada enquanto uma criança de maria-chiquinha fala com ela",
+   "x": false
+  },
+  {
+   "altText": "Homem de avental e óculos de proteção com seis mãos segurando ferramentas elétricas",
+   "id": "73275",
+   "name": "Homem de avental e óculos de proteção com seis mãos segurando ferramentas elétricas",
+   "x": false
+  },
+  {
+   "altText": "Avó de óculos escuros rosa gritando animada para a neta",
+   "id": "73276",
+   "name": "Avó de óculos escuros rosa gritando animada para a neta",
+   "x": false
+  },
+  {
+   "altText": "Seis pessoas dançando numa festa de fim de ano numa chuva de confetes",
+   "id": "73277",
+   "name": "Seis pessoas dançando numa festa de fim de ano numa chuva de confetes",
+   "x": false
+  },
+  {
+   "altText": "Três pessoas em traje de gala fazendo um chá da tarde debaixo d'água",
+   "id": "73278",
+   "name": "Três pessoas em traje de gala fazendo um chá da tarde debaixo d'água",
+   "x": false
+  },
+  {
+   "altText": "Gorros de inverno para os dedos do pé",
+   "id": "73279",
+   "name": "Gorros de inverno para os dedos do pé",
+   "x": false
+  },
+  {
+   "altText": "Homem careca lutando para escapar de pilhas de papelada",
+   "id": "73280",
+   "name": "Homem careca lutando para escapar de pilhas de papelada",
+   "x": false
+  },
+  {
+   "altText": "Homem de roupa social encolhido ao lado da Morte",
+   "id": "73281",
+   "name": "Homem de roupa social encolhido ao lado da Morte",
+   "x": false
+  },
+  {
+   "altText": "Tigela de plástico virada no chão, cercada de leite e cereal derramados",
+   "id": "73282",
+   "name": "Tigela de plástico virada no chão, cercada de leite e cereal derramados",
+   "x": false
+  },
+  {
+   "altText": "Duas pessoas de roupa social com cabeças de computador coloridas mostrando emojis",
+   "id": "73283",
+   "name": "Duas pessoas de roupa social com cabeças de computador coloridas mostrando emojis",
+   "x": false
+  },
+  {
+   "altText": "Mão de boneca de plástico se estendendo para a mão de um monstro de plástico",
+   "id": "73284",
+   "name": "Mão de boneca de plástico se estendendo para a mão de um monstro de plástico",
+   "x": false
+  },
+  {
+   "altText": "Pré-adolescente de suéter natalino erguendo um presente e dando de ombros diante da decoração",
+   "id": "73285",
+   "name": "Pré-adolescente de suéter natalino erguendo um presente e dando de ombros diante da decoração",
+   "x": false
+  },
+  {
+   "altText": "Enfermeira de jaleco rosa fazendo o sinal do rock com as mãos",
+   "id": "73286",
+   "name": "Enfermeira de jaleco rosa fazendo o sinal do rock com as mãos",
+   "x": false
+  },
+  {
+   "altText": "Casal de subúrbio tomando bebidas sob o guarda-sol enquanto o mordomo corta a grama",
+   "id": "73287",
+   "name": "Casal de subúrbio tomando bebidas sob o guarda-sol enquanto o mordomo corta a grama",
+   "x": false
+  },
+  {
+   "altText": "Cachorrinho ao lado de um bolo virado no chão",
+   "id": "73623",
+   "name": "Cachorrinho ao lado de um bolo virado no chão",
+   "x": false
+  },
+  {
+   "altText": "Saco de papel pardo com a boca dobrada",
+   "id": "73624",
+   "name": "Saco de papel pardo com a boca dobrada",
+   "x": false
+  },
+  {
+   "altText": "Buldogue rolando",
+   "id": "73625",
+   "name": "Buldogue rolando",
+   "x": false
+  },
+  {
+   "altText": "Três tabletes de manteiga empilhados",
+   "id": "73626",
+   "name": "Três tabletes de manteiga empilhados",
+   "x": false
+  },
+  {
+   "altText": "Cartola",
+   "id": "73627",
+   "name": "Cartola",
+   "x": false
+  },
+  {
+   "altText": "Navio de cruzeiro perto de uma praia tropical",
+   "id": "73628",
+   "name": "Navio de cruzeiro perto de uma praia tropical",
+   "x": false
+  },
+  {
+   "altText": "Topo de bolo de casamento com a noiva arrastando o noivo",
+   "id": "73629",
+   "name": "Topo de bolo de casamento com a noiva arrastando o noivo",
+   "x": false
+  },
+  {
+   "altText": "Pétalas de rosa e uma rosa inteira numa cama branca",
+   "id": "73630",
+   "name": "Pétalas de rosa e uma rosa inteira numa cama branca",
+   "x": true
+  },
+  {
+   "altText": "Bando de avestruzes olhando para a câmera com cara emburrada",
+   "id": "73631",
+   "name": "Bando de avestruzes olhando para a câmera com cara emburrada",
+   "x": false
+  },
+  {
+   "altText": "Óculos com nariz falso do Groucho",
+   "id": "73632",
+   "name": "Óculos com nariz falso do Groucho",
+   "x": false
+  },
+  {
+   "altText": "Cabeça de sarcófago egípcio dourado",
+   "id": "73633",
+   "name": "Cabeça de sarcófago egípcio dourado",
+   "x": false
+  },
+  {
+   "altText": "Vestiário de futebol americano com uma bola em cima de um banquinho",
+   "id": "73634",
+   "name": "Vestiário de futebol americano com uma bola em cima de um banquinho",
+   "x": false
+  },
+  {
+   "altText": "Banana num pão de cachorro-quente coberta de ketchup",
+   "id": "73636",
+   "name": "Banana num pão de cachorro-quente coberta de ketchup",
+   "x": false
+  },
+  {
+   "altText": "Bola de golfe na beira do buraco",
+   "id": "73637",
+   "name": "Bola de golfe na beira do buraco",
+   "x": false
+  },
+  {
+   "altText": "Fila de suricatos virados para o mesmo lado espiando por cima de uma pedra",
+   "id": "73638",
+   "name": "Fila de suricatos virados para o mesmo lado espiando por cima de uma pedra",
+   "x": false
+  },
+  {
+   "altText": "Xícara de café com bolhas de espuma formando um rosto surpreso",
+   "id": "73639",
+   "name": "Xícara de café com bolhas de espuma formando um rosto surpreso",
+   "x": false
+  },
+  {
+   "altText": "Caixa de madeira cheia de picles",
+   "id": "73640",
+   "name": "Caixa de madeira cheia de picles",
+   "x": false
+  },
+  {
+   "altText": "Montanha-russa de cabeça para baixo",
+   "id": "73641",
+   "name": "Montanha-russa de cabeça para baixo",
+   "x": false
+  },
+  {
+   "altText": "Chihuahua e buldogue francês conversando por um telefone de lata e barbante",
+   "id": "73642",
+   "name": "Chihuahua e buldogue francês conversando por um telefone de lata e barbante",
+   "x": false
+  },
+  {
+   "altText": "Suricato relaxando",
+   "id": "73643",
+   "name": "Suricato relaxando",
+   "x": false
+  },
+  {
+   "altText": "Cachorro segurando bolinhas demais na boca",
+   "id": "73644",
+   "name": "Cachorro segurando bolinhas demais na boca",
+   "x": false
+  },
+  {
+   "altText": "Prato de carne extravagante num bufê, cercado por um anel de fogo",
+   "id": "73645",
+   "name": "Prato de carne extravagante num bufê, cercado por um anel de fogo",
+   "x": false
+  },
+  {
+   "altText": "Dois gatos de capacete vestidos de operários",
+   "id": "73647",
+   "name": "Dois gatos de capacete vestidos de operários",
+   "x": false
+  },
+  {
+   "altText": "Termômetro enfiado na neve marcando temperatura abaixo de zero",
+   "id": "73648",
+   "name": "Termômetro enfiado na neve marcando temperatura abaixo de zero",
+   "x": false
+  },
+  {
+   "altText": "Marcador de combustível quase vazio",
+   "id": "73649",
+   "name": "Marcador de combustível quase vazio",
+   "x": false
+  },
+  {
+   "altText": "Cacto num fundo azul",
+   "id": "73650",
+   "name": "Cacto num fundo azul",
+   "x": false
+  },
+  {
+   "altText": "Colher solitária projetando uma sombra melancólica em preto e branco",
+   "id": "73651",
+   "name": "Colher solitária projetando uma sombra melancólica em preto e branco",
+   "x": false
+  },
+  {
+   "altText": "Perereca de olhos vermelhos feliz grudada num galho",
+   "id": "73652",
+   "name": "Perereca de olhos vermelhos feliz grudada num galho",
+   "x": false
+  },
+  {
+   "altText": "Anéis de diamante numa superfície dourada brilhante",
+   "id": "73653",
+   "name": "Anéis de diamante numa superfície dourada brilhante",
+   "x": false
+  },
+  {
+   "altText": "Refrigerante refrescante num copo na mesa, com a praia ao fundo",
+   "id": "73654",
+   "name": "Refrigerante refrescante num copo na mesa, com a praia ao fundo",
+   "x": false
+  },
+  {
+   "altText": "Cueca esportiva presa num varal",
+   "id": "73655",
+   "name": "Cueca esportiva presa num varal",
+   "x": true
+  },
+  {
+   "altText": "Coelhinho na natureza encostado num muro de tijolos",
+   "id": "73656",
+   "name": "Coelhinho na natureza encostado num muro de tijolos",
+   "x": false
+  },
+  {
+   "altText": "Close de um controle remoto universal numa superfície de madeira",
+   "id": "73657",
+   "name": "Close de um controle remoto universal numa superfície de madeira",
+   "x": false
+  },
+  {
+   "altText": "Anchovas espremidas umas nas outras ao ar livre",
+   "id": "73658",
+   "name": "Anchovas espremidas umas nas outras ao ar livre",
+   "x": false
+  },
+  {
+   "altText": "Close de uma calculadora em cima de uma planilha",
+   "id": "73659",
+   "name": "Close de uma calculadora em cima de uma planilha",
+   "x": false
+  },
+  {
+   "altText": "Galhos de árvore se estendendo até uma lua cheia rosa",
+   "id": "73660",
+   "name": "Galhos de árvore se estendendo até uma lua cheia rosa",
+   "x": false
+  },
+  {
+   "altText": "Explosão de poeira verde-neon no escuro",
+   "id": "73661",
+   "name": "Explosão de poeira verde-neon no escuro",
+   "x": false
+  },
+  {
+   "altText": "Novelo de lã e agulhas de tricô de madeira",
+   "id": "73662",
+   "name": "Novelo de lã e agulhas de tricô de madeira",
+   "x": false
+  },
+  {
+   "altText": "Céu azul cercado de nuvens fofinhas",
+   "id": "73663",
+   "name": "Céu azul cercado de nuvens fofinhas",
+   "x": false
+  },
+  {
+   "altText": "Marca de batom numa caneca branca",
+   "id": "73664",
+   "name": "Marca de batom numa caneca branca",
+   "x": false
+  },
+  {
+   "altText": "Fileira de pirulitos coloridos",
+   "id": "73665",
+   "name": "Fileira de pirulitos coloridos",
+   "x": false
+  },
+  {
+   "altText": "Avião voando acima das nuvens",
+   "id": "73666",
+   "name": "Avião voando acima das nuvens",
+   "x": false
+  },
+  {
+   "altText": "Chocalho, mamadeira, chupeta e fraldas de bebê",
+   "id": "73667",
+   "name": "Chocalho, mamadeira, chupeta e fraldas de bebê",
+   "x": false
+  },
+  {
+   "altText": "Pilha de sacos de lixo",
+   "id": "73670",
+   "name": "Pilha de sacos de lixo",
+   "x": false
+  },
+  {
+   "altText": "Pregos numa fatia de pão",
+   "id": "73671",
+   "name": "Pregos numa fatia de pão",
+   "x": false
+  },
+  {
+   "altText": "Duas torradas com abacate",
+   "id": "73672",
+   "name": "Duas torradas com abacate",
+   "x": false
+  },
+  {
+   "altText": "Fitas cassete e discos com etiquetas em tons pastel",
+   "id": "73673",
+   "name": "Fitas cassete e discos com etiquetas em tons pastel",
+   "x": false
+  },
+  {
+   "altText": "Filhote de cervo num campo olhando para um coelho desfocado",
+   "id": "73679",
+   "name": "Filhote de cervo num campo olhando para um coelho desfocado",
+   "x": false
+  },
+  {
+   "altText": "Tênis esportivos rosa",
+   "id": "73680",
+   "name": "Tênis esportivos rosa",
+   "x": false
+  },
+  {
+   "altText": "Bola de sorvete de baunilha",
+   "id": "73681",
+   "name": "Bola de sorvete de baunilha",
+   "x": false
+  },
+  {
+   "altText": "Cenoura pendurada num barbante sob um holofote numa sala escura",
+   "id": "73682",
+   "name": "Cenoura pendurada num barbante sob um holofote numa sala escura",
+   "x": false
+  },
+  {
+   "altText": "Bicicleta branca pendurada na parede",
+   "id": "73683",
+   "name": "Bicicleta branca pendurada na parede",
+   "x": false
+  },
+  {
+   "altText": "Marreta",
+   "id": "73684",
+   "name": "Marreta",
+   "x": false
+  },
+  {
+   "altText": "Close de alface",
+   "id": "73685",
+   "name": "Close de alface",
+   "x": false
+  },
+  {
+   "altText": "Placa amarela de aviso dizendo Perigo: Lama Movediça",
+   "id": "73686",
+   "name": "Placa amarela de aviso dizendo Perigo: Lama Movediça",
+   "x": false
+  },
+  {
+   "altText": "Uma pilha de abóboras variadas",
+   "id": "73687",
+   "name": "Uma pilha de abóboras variadas",
+   "x": false
+  },
+  {
+   "altText": "Balde de abóbora de Halloween tombado com doces caindo para fora",
+   "id": "73688",
+   "name": "Balde de abóbora de Halloween tombado com doces caindo para fora",
+   "x": false
+  },
+  {
+   "altText": "Duas mãos se estendendo uma para a outra, ligadas por um círculo de neon roxo e azul",
+   "id": "73689",
+   "name": "Duas mãos se estendendo uma para a outra, ligadas por um círculo de neon roxo e azul",
+   "x": false
+  },
+  {
+   "altText": "Sabonete rosa",
+   "id": "73690",
+   "name": "Sabonete rosa",
+   "x": false
+  },
+  {
+   "altText": "Pilha de castanhas variadas",
+   "id": "73691",
+   "name": "Pilha de castanhas variadas",
+   "x": false
+  },
+  {
+   "altText": "Martelo de juiz de madeira diante de uma balança e uma ampulheta",
+   "id": "73692",
+   "name": "Martelo de juiz de madeira diante de uma balança e uma ampulheta",
+   "x": false
+  },
+  {
+   "altText": "Lupa",
+   "id": "73693",
+   "name": "Lupa",
+   "x": false
+  },
+  {
+   "altText": "Rato no chão diante de luzes coloridas",
+   "id": "73694",
+   "name": "Rato no chão diante de luzes coloridas",
+   "x": false
+  },
+  {
+   "altText": "Celular de tela trincada cercado de equipamentos médicos",
+   "id": "73695",
+   "name": "Celular de tela trincada cercado de equipamentos médicos",
+   "x": false
+  },
+  {
+   "altText": "Copo de água numa mesa branca",
+   "id": "73696",
+   "name": "Copo de água numa mesa branca",
+   "x": false
+  },
+  {
+   "altText": "Esquilo na floresta",
+   "id": "73697",
+   "name": "Esquilo na floresta",
+   "x": false
+  },
+  {
+   "altText": "Banheira moderna cheia ao lado de um suporte de madeira para banheiro",
+   "id": "73698",
+   "name": "Banheira moderna cheia ao lado de um suporte de madeira para banheiro",
+   "x": false
+  },
+  {
+   "altText": "Estante arrumada com os livros virados com as páginas para fora",
+   "id": "73700",
+   "name": "Estante arrumada com os livros virados com as páginas para fora",
+   "x": false
+  },
+  {
+   "altText": "Números 5 e 4 num campo de futebol americano de grama sintética",
+   "id": "73701",
+   "name": "Números 5 e 4 num campo de futebol americano de grama sintética",
+   "x": false
+  },
+  {
+   "altText": "Letreiro de neon dizendo 100% em vermelho e azul",
+   "id": "73702",
+   "name": "Letreiro de neon dizendo 100% em vermelho e azul",
+   "x": false
+  },
+  {
+   "altText": "Pipoca de cinema derramada num fundo vermelho",
+   "id": "73703",
+   "name": "Pipoca de cinema derramada num fundo vermelho",
+   "x": false
+  },
+  {
+   "altText": "Pilha de panquecas finas ao lado de um copo de leite e uma tigela de geleia",
+   "id": "73704",
+   "name": "Pilha de panquecas finas ao lado de um copo de leite e uma tigela de geleia",
+   "x": false
+  },
+  {
+   "altText": "Laranja com olhinhos móveis",
+   "id": "73705",
+   "name": "Laranja com olhinhos móveis",
+   "x": false
+  },
+  {
+   "altText": "Presente de Dia dos Namorados embrulhado em papel pardo com um coração de papel vermelho",
+   "id": "73706",
+   "name": "Presente de Dia dos Namorados embrulhado em papel pardo com um coração de papel vermelho",
+   "x": false
+  },
+  {
+   "altText": "Bota marrom erguida mostrando a sola",
+   "id": "73707",
+   "name": "Bota marrom erguida mostrando a sola",
+   "x": false
+  },
+  {
+   "altText": "Caneca com post-it escrito Pausa para o Café ao lado de óculos em cima de um caderno",
+   "id": "73708",
+   "name": "Caneca com post-it escrito Pausa para o Café ao lado de óculos em cima de um caderno",
+   "x": false
+  },
+  {
+   "altText": "Cadeira de dentista sinistra numa sala antiga",
+   "id": "73709",
+   "name": "Cadeira de dentista sinistra numa sala antiga",
+   "x": false
+  },
+  {
+   "altText": "Pranchas de surfe brancas fincadas na areia numa praia azul",
+   "id": "73710",
+   "name": "Pranchas de surfe brancas fincadas na areia numa praia azul",
+   "x": false
+  },
+  {
+   "altText": "Bússola com a agulha apontando para a palavra Futuro no mostrador",
+   "id": "73711",
+   "name": "Bússola com a agulha apontando para a palavra Futuro no mostrador",
+   "x": false
+  },
+  {
+   "altText": "Pequenos halteres roxos",
+   "id": "73712",
+   "name": "Pequenos halteres roxos",
+   "x": false
+  },
+  {
+   "altText": "Pilha de limões",
+   "id": "73713",
+   "name": "Pilha de limões",
+   "x": false
+  },
+  {
+   "altText": "Pilha de xuxinhas de cabelo coloridas",
+   "id": "73714",
+   "name": "Pilha de xuxinhas de cabelo coloridas",
+   "x": false
+  },
+  {
+   "altText": "Vários tipos de queijos finos num fundo branco",
+   "id": "73715",
+   "name": "Vários tipos de queijos finos num fundo branco",
+   "x": false
+  },
+  {
+   "altText": "Pilha de berinjelas",
+   "id": "73716",
+   "name": "Pilha de berinjelas",
+   "x": false
+  },
+  {
+   "altText": "Pedestal de microfone diante de um fundo de bar colorido e desfocado",
+   "id": "73717",
+   "name": "Pedestal de microfone diante de um fundo de bar colorido e desfocado",
+   "x": false
+  },
+  {
+   "altText": "Cesta de basquete fotografada de um ângulo extremamente de baixo",
+   "id": "73718",
+   "name": "Cesta de basquete fotografada de um ângulo extremamente de baixo",
+   "x": false
+  },
+  {
+   "altText": "Coroa sobre uma almofada vermelha sobre a bandeira britânica",
+   "id": "73719",
+   "name": "Coroa sobre uma almofada vermelha sobre a bandeira britânica",
+   "x": false
+  },
+  {
+   "altText": "Escovas de dente de madeira",
+   "id": "73720",
+   "name": "Escovas de dente de madeira",
+   "x": false
+  },
+  {
+   "altText": "Plano aberto de uma praia de areia com céu azul",
+   "id": "73721",
+   "name": "Plano aberto de uma praia de areia com céu azul",
+   "x": false
+  },
+  {
+   "altText": "Bisão-americano num campo",
+   "id": "73722",
+   "name": "Bisão-americano num campo",
+   "x": false
+  },
+  {
+   "altText": "Fatias de jalapeño com iluminação dramática",
+   "id": "73723",
+   "name": "Fatias de jalapeño com iluminação dramática",
+   "x": false
+  },
+  {
+   "altText": "Dois pássaros dividindo o mesmo mourão de cerca",
+   "id": "73724",
+   "name": "Dois pássaros dividindo o mesmo mourão de cerca",
+   "x": false
+  },
+  {
+   "altText": "Ímãs de geladeira formando a palavra \"Kids\"",
+   "id": "73725",
+   "name": "Ímãs de geladeira formando a palavra \"Kids\"",
+   "x": false
+  },
+  {
+   "altText": "Braço robótico laranja numa fábrica",
+   "id": "73726",
+   "name": "Braço robótico laranja numa fábrica",
+   "x": false
+  },
+  {
+   "altText": "Ímãs de cozinha formando a palavra \"Math\"",
+   "id": "73727",
+   "name": "Ímãs de cozinha formando a palavra \"Math\"",
+   "x": false
+  },
+  {
+   "altText": "Toalha de piquenique num campo com cesta e chapéus de palha",
+   "id": "73728",
+   "name": "Toalha de piquenique num campo com cesta e chapéus de palha",
+   "x": false
+  },
+  {
+   "altText": "Bolo de anel coberto de cobertura escorrendo",
+   "id": "73729",
+   "name": "Bolo de anel coberto de cobertura escorrendo",
+   "x": false
+  },
+  {
+   "altText": "Monotrilho de Seattle na frente de arranha-céus",
+   "id": "73730",
+   "name": "Monotrilho de Seattle na frente de arranha-céus",
+   "x": false
+  },
+  {
+   "altText": "Garrafa de leite num fundo azul",
+   "id": "73731",
+   "name": "Garrafa de leite num fundo azul",
+   "x": false
+  },
+  {
+   "altText": "Barraquinha de limonada",
+   "id": "74148",
+   "name": "Barraquinha de limonada",
+   "x": false
+  },
+  {
+   "altText": "Hipopótamo no pântano",
+   "id": "74149",
+   "name": "Hipopótamo no pântano",
+   "x": false
+  },
+  {
+   "altText": "Jujubas de cores variadas",
+   "id": "74150",
+   "name": "Jujubas de cores variadas",
+   "x": false
+  },
+  {
+   "altText": "Pessoa com máscara de cabeça de cavalo sentada a uma mesa de escritório",
+   "id": "74159",
+   "name": "Pessoa com máscara de cabeça de cavalo sentada a uma mesa de escritório",
+   "x": false
+  },
+  {
+   "altText": "Anão de jardim",
+   "id": "74160",
+   "name": "Anão de jardim",
+   "x": false
+  },
+  {
+   "altText": "Coala dormindo relaxado",
+   "id": "74161",
+   "name": "Coala dormindo relaxado",
+   "x": false
+  },
+  {
+   "altText": "Leoa rugindo",
+   "id": "74162",
+   "name": "Leoa rugindo",
+   "x": false
+  },
+  {
+   "altText": "Chihuahua de moicano e coleira de espinhos",
+   "id": "74163",
+   "name": "Chihuahua de moicano e coleira de espinhos",
+   "x": false
+  },
+  {
+   "altText": "Árvore caída na estrada",
+   "id": "74164",
+   "name": "Árvore caída na estrada",
+   "x": false
+  },
+  {
+   "altText": "Chimpanzé relaxando numa árvore",
+   "id": "74165",
+   "name": "Chimpanzé relaxando numa árvore",
+   "x": false
+  },
+  {
+   "altText": "Rato girando outro rato numa roda",
+   "id": "74166",
+   "name": "Rato girando outro rato numa roda",
+   "x": false
+  },
+  {
+   "altText": "Dinheiro indo pelo ralo",
+   "id": "74167",
+   "name": "Dinheiro indo pelo ralo",
+   "x": false
+  },
+  {
+   "altText": "Crianças jogando farinha umas nas outras, brincando, enquanto fazem bolo",
+   "id": "74168",
+   "name": "Crianças jogando farinha umas nas outras, brincando, enquanto fazem bolo",
+   "x": false
+  },
+  {
+   "altText": "Caneca de café derramada",
+   "id": "74169",
+   "name": "Caneca de café derramada",
+   "x": false
+  },
+  {
+   "altText": "Frango cru inteiro sentado e fazendo pose no forno",
+   "id": "74170",
+   "name": "Frango cru inteiro sentado e fazendo pose no forno",
+   "x": false
+  },
+  {
+   "altText": "Três guaxinins espiando de um tronco de árvore",
+   "id": "74171",
+   "name": "Três guaxinins espiando de um tronco de árvore",
+   "x": false
+  },
+  {
+   "altText": "Carro batido num poste",
+   "id": "74172",
+   "name": "Carro batido num poste",
+   "x": false
+  },
+  {
+   "altText": "Casquinha de sorvete caída na calçada",
+   "id": "74173",
+   "name": "Casquinha de sorvete caída na calçada",
+   "x": false
+  },
+  {
+   "altText": "Homem minúsculo usando uma britadeira na boca de uma pessoa",
+   "id": "74174",
+   "name": "Homem minúsculo usando uma britadeira na boca de uma pessoa",
+   "x": false
+  },
+  {
+   "altText": "Orca saltando no oceano",
+   "id": "74175",
+   "name": "Orca saltando no oceano",
+   "x": false
+  },
+  {
+   "altText": "Tecla Oops num teclado de computador",
+   "id": "74176",
+   "name": "Tecla Oops num teclado de computador",
+   "x": false
+  },
+  {
+   "altText": "Mágico embaralhando cartas no ar",
+   "id": "74177",
+   "name": "Mágico embaralhando cartas no ar",
+   "x": false
+  },
+  {
+   "altText": "Pé prestes a pisar numa casca de banana",
+   "id": "74178",
+   "name": "Pé prestes a pisar numa casca de banana",
+   "x": false
+  },
+  {
+   "altText": "Globo ocular numa embalagem de bala",
+   "id": "74179",
+   "name": "Globo ocular numa embalagem de bala",
+   "x": false
+  },
+  {
+   "altText": "Família de elefantes vista de trás",
+   "id": "74180",
+   "name": "Família de elefantes vista de trás",
+   "x": false
+  },
+  {
+   "altText": "Pessoa sob luz negra com roupas e acessórios neon",
+   "id": "74181",
+   "name": "Pessoa sob luz negra com roupas e acessórios neon",
+   "x": false
+  },
+  {
+   "altText": "Cachorro com três biscoitos finos empilhados no focinho",
+   "id": "74182",
+   "name": "Cachorro com três biscoitos finos empilhados no focinho",
+   "x": false
+  },
+  {
+   "altText": "Ovo de ouro num ninho debaixo de um guarda-chuva azul",
+   "id": "74183",
+   "name": "Ovo de ouro num ninho debaixo de um guarda-chuva azul",
+   "x": false
+  },
+  {
+   "altText": "Três garrafas plásticas de água vazias, a última amassada",
+   "id": "74184",
+   "name": "Três garrafas plásticas de água vazias, a última amassada",
+   "x": false
+  },
+  {
+   "altText": "Saleiro derramado",
+   "id": "74185",
+   "name": "Saleiro derramado",
+   "x": false
+  },
+  {
+   "altText": "Robô simpático feito de peças avulsas",
+   "id": "74186",
+   "name": "Robô simpático feito de peças avulsas",
+   "x": false
+  },
+  {
+   "altText": "Frasco de veneno com veneno verde soltando fumaça",
+   "id": "74187",
+   "name": "Frasco de veneno com veneno verde soltando fumaça",
+   "x": false
+  },
+  {
+   "altText": "Rosto de mulher dividido ao meio, metade jovem e metade velha",
+   "id": "74188",
+   "name": "Rosto de mulher dividido ao meio, metade jovem e metade velha",
+   "x": false
+  },
+  {
+   "altText": "Mão recusando uma oferta passada por cima da mesa",
+   "id": "74189",
+   "name": "Mão recusando uma oferta passada por cima da mesa",
+   "x": false
+  },
+  {
+   "altText": "Salsichas, uma com cara triste e outra contente, deitadas lado a lado no espaguete",
+   "id": "74190",
+   "name": "Salsichas, uma com cara triste e outra contente, deitadas lado a lado no espaguete",
+   "x": false
+  },
+  {
+   "altText": "Tarântula preta e branca",
+   "id": "74191",
+   "name": "Tarântula preta e branca",
+   "x": false
+  },
+  {
+   "altText": "Coruja aconchegada em outra coruja",
+   "id": "74192",
+   "name": "Coruja aconchegada em outra coruja",
+   "x": false
+  },
+  {
+   "altText": "Perus selvagens num campo",
+   "id": "74193",
+   "name": "Perus selvagens num campo",
+   "x": false
+  },
+  {
+   "altText": "Rostos e mãos sinistros e borrados pressionados contra o vidro",
+   "id": "74194",
+   "name": "Rostos e mãos sinistros e borrados pressionados contra o vidro",
+   "x": true
+  },
+  {
+   "altText": "Duas pessoas pulando no ar segurando sacolas de compras",
+   "id": "74195",
+   "name": "Duas pessoas pulando no ar segurando sacolas de compras",
+   "x": false
+  },
+  {
+   "altText": "Três mísseis sendo lançados",
+   "id": "74196",
+   "name": "Três mísseis sendo lançados",
+   "x": false
+  },
+  {
+   "altText": "Androides enfileirados de terno",
+   "id": "74197",
+   "name": "Androides enfileirados de terno",
+   "x": false
+  },
+  {
+   "altText": "Rato cheirando um cupcake minúsculo",
+   "id": "74198",
+   "name": "Rato cheirando um cupcake minúsculo",
+   "x": false
+  },
+  {
+   "altText": "Binóculos num fundo verde",
+   "id": "74199",
+   "name": "Binóculos num fundo verde",
+   "x": false
+  },
+  {
+   "altText": "Pote de moedas para emergências",
+   "id": "74200",
+   "name": "Pote de moedas para emergências",
+   "x": false
+  },
+  {
+   "altText": "Testamento ao lado de um martelo de juiz",
+   "id": "74201",
+   "name": "Testamento ao lado de um martelo de juiz",
+   "x": false
+  },
+  {
+   "altText": "Pêndulo de Newton rosa",
+   "id": "74202",
+   "name": "Pêndulo de Newton rosa",
+   "x": false
+  },
+  {
+   "altText": "Polvo vermelho",
+   "id": "74203",
+   "name": "Polvo vermelho",
+   "x": false
+  },
+  {
+   "altText": "Dinheiro queimando em chamas rodopiantes",
+   "id": "74204",
+   "name": "Dinheiro queimando em chamas rodopiantes",
+   "x": false
+  },
+  {
+   "altText": "Cisne de origami rosa",
+   "id": "74205",
+   "name": "Cisne de origami rosa",
+   "x": false
+  },
+  {
+   "altText": "Hambúrguer de fast food",
+   "id": "74206",
+   "name": "Hambúrguer de fast food",
+   "x": false
+  },
+  {
+   "altText": "Óculos escuros de lentes cor-de-rosa",
+   "id": "74207",
+   "name": "Óculos escuros de lentes cor-de-rosa",
+   "x": false
+  },
+  {
+   "altText": "Fileira de donuts coloridos",
+   "id": "74208",
+   "name": "Fileira de donuts coloridos",
+   "x": false
+  },
+  {
+   "altText": "Boneca maligna sangrando pelos olhos",
+   "id": "74209",
+   "name": "Boneca maligna sangrando pelos olhos",
+   "x": true
+  },
+  {
+   "altText": "O banheiro público mais nojento de todos",
+   "id": "74210",
+   "name": "O banheiro público mais nojento de todos",
+   "x": false
+  },
+  {
+   "altText": "Patinho de borracha numa casquinha de sorvete",
+   "id": "74211",
+   "name": "Patinho de borracha numa casquinha de sorvete",
+   "x": false
+  },
+  {
+   "altText": "Pug descolado usando chapéu de abacaxi",
+   "id": "74212",
+   "name": "Pug descolado usando chapéu de abacaxi",
+   "x": false
+  },
+  {
+   "altText": "Trilhos de trem se estendendo no crepúsculo",
+   "id": "74213",
+   "name": "Trilhos de trem se estendendo no crepúsculo",
+   "x": false
+  },
+  {
+   "altText": "Fichas de pôquer sobre um teclado",
+   "id": "74214",
+   "name": "Fichas de pôquer sobre um teclado",
+   "x": false
+  },
+  {
+   "altText": "Minhoca se contorcendo na terra",
+   "id": "74215",
+   "name": "Minhoca se contorcendo na terra",
+   "x": false
+  },
+  {
+   "altText": "Gatinha de saia tentando se misturar às bonecas",
+   "id": "74216",
+   "name": "Gatinha de saia tentando se misturar às bonecas",
+   "x": false
+  },
+  {
+   "altText": "Boneca com corte de cabelo de mãe de subúrbio acenando diante de várias bonecas",
+   "id": "74217",
+   "name": "Boneca com corte de cabelo de mãe de subúrbio acenando diante de várias bonecas",
+   "x": false
+  },
+  {
+   "altText": "Basset hound professor de matemática de óculos",
+   "id": "74218",
+   "name": "Basset hound professor de matemática de óculos",
+   "x": false
+  },
+  {
+   "altText": "Salsichas na grelha",
+   "id": "74219",
+   "name": "Salsichas na grelha",
+   "x": false
+  },
+  {
+   "altText": "Frente de carro muito danificada",
+   "id": "74220",
+   "name": "Frente de carro muito danificada",
+   "x": false
+  },
+  {
+   "altText": "Dois cachorros mostrando os dentes",
+   "id": "74221",
+   "name": "Dois cachorros mostrando os dentes",
+   "x": false
+  },
+  {
+   "altText": "Palhaço segurando um balão diante de um posto de gasolina abandonado",
+   "id": "74222",
+   "name": "Palhaço segurando um balão diante de um posto de gasolina abandonado",
+   "x": false
+  },
+  {
+   "altText": "Cérebro humano entre um garfo e uma faca",
+   "id": "74223",
+   "name": "Cérebro humano entre um garfo e uma faca",
+   "x": true
+  },
+  {
+   "altText": "Cascas de ovo quebradas e gemas escorrendo",
+   "id": "74224",
+   "name": "Cascas de ovo quebradas e gemas escorrendo",
+   "x": false
+  },
+  {
+   "altText": "Cobra verde enrolada",
+   "id": "74225",
+   "name": "Cobra verde enrolada",
+   "x": false
+  },
+  {
+   "altText": "Filtros de linha velhos lotados de tomadas e fios",
+   "id": "74226",
+   "name": "Filtros de linha velhos lotados de tomadas e fios",
+   "x": false
+  },
+  {
+   "altText": "Panda fazendo dab",
+   "id": "74227",
+   "name": "Panda fazendo dab",
+   "x": false
+  },
+  {
+   "altText": "Estatueta de unicórnio dourado",
+   "id": "74228",
+   "name": "Estatueta de unicórnio dourado",
+   "x": false
+  },
+  {
+   "altText": "Mão misteriosa segurando um facão ensanguentado",
+   "id": "74229",
+   "name": "Mão misteriosa segurando um facão ensanguentado",
+   "x": true
+  },
+  {
+   "altText": "Sala de estar alagada",
+   "id": "74230",
+   "name": "Sala de estar alagada",
+   "x": false
+  },
+  {
+   "altText": "Banheira boiando num lago",
+   "id": "74231",
+   "name": "Banheira boiando num lago",
+   "x": false
+  },
+  {
+   "altText": "Mãos segurando um violão",
+   "id": "74232",
+   "name": "Mãos segurando um violão",
+   "x": false
+  },
+  {
+   "altText": "Beagles em volta de um peru assado",
+   "id": "74233",
+   "name": "Beagles em volta de um peru assado",
+   "x": false
+  },
+  {
+   "altText": "Gatinho pondo a cabeça para fora de um saco de estopa",
+   "id": "74234",
+   "name": "Gatinho pondo a cabeça para fora de um saco de estopa",
+   "x": false
+  },
+  {
+   "altText": "Cachorro e gato boxeadores diante de um saco de pancada",
+   "id": "74235",
+   "name": "Cachorro e gato boxeadores diante de um saco de pancada",
+   "x": false
+  },
+  {
+   "altText": "Leoa e filhote bebendo água num riacho",
+   "id": "74236",
+   "name": "Leoa e filhote bebendo água num riacho",
+   "x": false
+  },
+  {
+   "altText": "Dachshund fofo numa cama de rosas",
+   "id": "74237",
+   "name": "Dachshund fofo numa cama de rosas",
+   "x": false
+  },
+  {
+   "altText": "Cara engraçada de café da manhã feita de ovos, suco e croissant",
+   "id": "74238",
+   "name": "Cara engraçada de café da manhã feita de ovos, suco e croissant",
+   "x": false
+  },
+  {
+   "altText": "Botinas de trabalho sujas em cima de uma cadeira",
+   "id": "74239",
+   "name": "Botinas de trabalho sujas em cima de uma cadeira",
+   "x": false
+  },
+  {
+   "altText": "Flamingo solitário",
+   "id": "74240",
+   "name": "Flamingo solitário",
+   "x": false
+  },
+  {
+   "altText": "Cachorro fantasiado fazendo propaganda de uma liquidação de moda",
+   "id": "74241",
+   "name": "Cachorro fantasiado fazendo propaganda de uma liquidação de moda",
+   "x": false
+  },
+  {
+   "altText": "Pico de montanha acima da linha das árvores",
+   "id": "74242",
+   "name": "Pico de montanha acima da linha das árvores",
+   "x": false
+  },
+  {
+   "altText": "Fileira de ferramentas manuais",
+   "id": "74243",
+   "name": "Fileira de ferramentas manuais",
+   "x": false
+  },
+  {
+   "altText": "Rolo de papel higiênico acabado",
+   "id": "74244",
+   "name": "Rolo de papel higiênico acabado",
+   "x": false
+  },
+  {
+   "altText": "Maçã brilhante com folha",
+   "id": "74245",
+   "name": "Maçã brilhante com folha",
+   "x": false
+  },
+  {
+   "altText": "Escova de dentes entrando numa boca aberta",
+   "id": "74246",
+   "name": "Escova de dentes entrando numa boca aberta",
+   "x": false
+  },
+  {
+   "altText": "Cadeiras de madeira abandonadas frente a frente num campo nevado",
+   "id": "74247",
+   "name": "Cadeiras de madeira abandonadas frente a frente num campo nevado",
+   "x": false
+  },
+  {
+   "altText": "Close de sushis enrolados",
+   "id": "74248",
+   "name": "Close de sushis enrolados",
+   "x": false
+  },
+  {
+   "altText": "Porta do forno aberta na cozinha",
+   "id": "74249",
+   "name": "Porta do forno aberta na cozinha",
+   "x": false
+  },
+  {
+   "altText": "Quatro pelicanos reunidos num banco de praça",
+   "id": "74250",
+   "name": "Quatro pelicanos reunidos num banco de praça",
+   "x": false
+  },
+  {
+   "altText": "Close do olho assustador de um gato",
+   "id": "74251",
+   "name": "Close do olho assustador de um gato",
+   "x": false
+  },
+  {
+   "altText": "Potinho de cotonetes de madeira",
+   "id": "74252",
+   "name": "Potinho de cotonetes de madeira",
+   "x": false
+  },
+  {
+   "altText": "Fone de telefone fixo antigo pendurado no céu",
+   "id": "74253",
+   "name": "Fone de telefone fixo antigo pendurado no céu",
+   "x": false
+  },
+  {
+   "altText": "Mão segurando uma máscara branca sinistra no escuro",
+   "id": "74254",
+   "name": "Mão segurando uma máscara branca sinistra no escuro",
+   "x": false
+  },
+  {
+   "altText": "Bolo com cobertura branca cheio de velas e confeitos de arco-íris",
+   "id": "74255",
+   "name": "Bolo com cobertura branca cheio de velas e confeitos de arco-íris",
+   "x": false
+  },
+  {
+   "altText": "Mão segurando uma tesoura de cabeleireiro",
+   "id": "74369",
+   "name": "Mão segurando uma tesoura de cabeleireiro",
+   "x": false
+  },
+  {
+   "altText": "Bicicleta acidentada na faixa de pedestres",
+   "id": "74370",
+   "name": "Bicicleta acidentada na faixa de pedestres",
+   "x": false
+  },
+  {
+   "altText": "Homem animado flutuando por um tubo de dados",
+   "id": "74371",
+   "name": "Homem animado flutuando por um tubo de dados",
+   "x": false
+  },
+  {
+   "altText": "Vaso de salsichas brotando rosas",
+   "id": "74372",
+   "name": "Vaso de salsichas brotando rosas",
+   "x": false
+  },
+  {
+   "altText": "Chuveiro de metal jorrando água",
+   "id": "74373",
+   "name": "Chuveiro de metal jorrando água",
+   "x": false
+  },
+  {
+   "altText": "Duas estrelas-do-mar românticas fincadas na beira da praia, de braços dados",
+   "id": "74374",
+   "name": "Duas estrelas-do-mar românticas fincadas na beira da praia, de braços dados",
+   "x": false
+  },
+  {
+   "altText": "Saco de batata frita derramando",
+   "id": "74375",
+   "name": "Saco de batata frita derramando",
+   "x": false
+  },
+  {
+   "altText": "Caixote de pinho misterioso com cadeados",
+   "id": "74376",
+   "name": "Caixote de pinho misterioso com cadeados",
+   "x": false
+  },
+  {
+   "altText": "Fila de bailarinas de tutu",
+   "id": "74377",
+   "name": "Fila de bailarinas de tutu",
+   "x": false
+  },
+  {
+   "altText": "Fileiras de armários escolares antigos",
+   "id": "74378",
+   "name": "Fileiras de armários escolares antigos",
+   "x": false
+  },
+  {
+   "altText": "Homem assustado com o controle remoto na mão jogando pipoca para o alto",
+   "id": "74379",
+   "name": "Homem assustado com o controle remoto na mão jogando pipoca para o alto",
+   "x": false
+  },
+  {
+   "altText": "Pasta de dente rosa escorrendo do tubo",
+   "id": "74380",
+   "name": "Pasta de dente rosa escorrendo do tubo",
+   "x": false
+  },
+  {
+   "altText": "Garras de pássaro agarrando um tronco",
+   "id": "74381",
+   "name": "Garras de pássaro agarrando um tronco",
+   "x": false
+  },
+  {
+   "altText": "Vista de trás do interior de um SUV",
+   "id": "74382",
+   "name": "Vista de trás do interior de um SUV",
+   "x": false
+  },
+  {
+   "altText": "Montanha enorme de roupa suja misturada",
+   "id": "74383",
+   "name": "Montanha enorme de roupa suja misturada",
+   "x": false
+  },
+  {
+   "altText": "Portas para lugar nenhum num gramado",
+   "id": "74384",
+   "name": "Portas para lugar nenhum num gramado",
+   "x": false
+  },
+  {
+   "altText": "Besouros pretos rastejando uns sobre os outros",
+   "id": "74385",
+   "name": "Besouros pretos rastejando uns sobre os outros",
+   "x": false
+  },
+  {
+   "altText": "Paletó, camisa e gravata num corpo sem cabeça",
+   "id": "74386",
+   "name": "Paletó, camisa e gravata num corpo sem cabeça",
+   "x": false
+  },
+  {
+   "altText": "Casinha afundando num oceano tempestuoso",
+   "id": "74439",
+   "name": "Casinha afundando num oceano tempestuoso",
+   "x": false
+  },
+  {
+   "altText": "Veículo leve sobre trilhos parado numa estação ao ar livre",
+   "id": "74440",
+   "name": "Veículo leve sobre trilhos parado numa estação ao ar livre",
+   "x": false
+  },
+  {
+   "altText": "Fita VHS",
+   "id": "74441",
+   "name": "Fita VHS",
+   "x": false
+  },
+  {
+   "altText": "Anzol debaixo d'água",
+   "id": "74442",
+   "name": "Anzol debaixo d'água",
+   "x": false
+  },
+  {
+   "altText": "Máscara de terapia de luz ligada ao lado de um controle sobre a mesa",
+   "id": "74450",
+   "name": "Máscara de terapia de luz ligada ao lado de um controle sobre a mesa",
+   "x": false
+  },
+  {
+   "altText": "Pessoa coberta por uma teia de linhas azuis brilhantes",
+   "id": "74451",
+   "name": "Pessoa coberta por uma teia de linhas azuis brilhantes",
+   "x": false
+  },
+  {
+   "altText": "Empilhadeira carregando um tomate gigantesco",
+   "id": "74452",
+   "name": "Empilhadeira carregando um tomate gigantesco",
+   "x": false
+  },
+  {
+   "altText": "Pirâmide de TVs antigas empilhadas mostrando a imagem de teste",
+   "id": "74453",
+   "name": "Pirâmide de TVs antigas empilhadas mostrando a imagem de teste",
+   "x": false
+  },
+  {
+   "altText": "Caçamba lotada com sacos de lixo voando para dentro",
+   "id": "74454",
+   "name": "Caçamba lotada com sacos de lixo voando para dentro",
+   "x": false
+  },
+  {
+   "altText": "Borboletas coloridas voando sobre um livro aberto",
+   "id": "74455",
+   "name": "Borboletas coloridas voando sobre um livro aberto",
+   "x": false
+  },
+  {
+   "altText": "Máquina de fliperama",
+   "id": "74456",
+   "name": "Máquina de fliperama",
+   "x": false
+  },
+  {
+   "altText": "Caracol com pernas de cachorro pulando rápido por cima de caracóis comuns",
+   "id": "74457",
+   "name": "Caracol com pernas de cachorro pulando rápido por cima de caracóis comuns",
+   "x": false
+  },
+  {
+   "altText": "Garrafas de vidro vazias",
+   "id": "74458",
+   "name": "Garrafas de vidro vazias",
+   "x": false
+  },
+  {
+   "altText": "Banheira suja e abandonada",
+   "id": "74459",
+   "name": "Banheira suja e abandonada",
+   "x": false
+  },
+  {
+   "altText": "Gaiola aberta com um passarinho dentro",
+   "id": "74460",
+   "name": "Gaiola aberta com um passarinho dentro",
+   "x": false
+  },
+  {
+   "altText": "Teleférico de esqui vazio sobre uma paisagem de montanha nevada",
+   "id": "74461",
+   "name": "Teleférico de esqui vazio sobre uma paisagem de montanha nevada",
+   "x": false
+  },
+  {
+   "altText": "Xícara de chá gigante sobre uma mulher minúscula arrastando um saquinho de chá",
+   "id": "74462",
+   "name": "Xícara de chá gigante sobre uma mulher minúscula arrastando um saquinho de chá",
+   "x": false
+  },
+  {
+   "altText": "Homem olhando uma bola de cristal brilhante cercada de símbolos do zodíaco",
+   "id": "74463",
+   "name": "Homem olhando uma bola de cristal brilhante cercada de símbolos do zodíaco",
+   "x": false
+  },
+  {
+   "altText": "Hambúrgueres de carne crus",
+   "id": "74464",
+   "name": "Hambúrgueres de carne crus",
+   "x": false
+  },
+  {
+   "altText": "Mulher com máscara de galo usando o caixa eletrônico",
+   "id": "74465",
+   "name": "Mulher com máscara de galo usando o caixa eletrônico",
+   "x": false
+  },
+  {
+   "altText": "Pessoa com as mãos erguidas em direção ao sol",
+   "id": "74466",
+   "name": "Pessoa com as mãos erguidas em direção ao sol",
+   "x": false
+  },
+  {
+   "altText": "Notebook cuspindo fogo pela tela",
+   "id": "74467",
+   "name": "Notebook cuspindo fogo pela tela",
+   "x": false
+  },
+  {
+   "altText": "Cama arrumada com travesseiros bem dispostos",
+   "id": "74468",
+   "name": "Cama arrumada com travesseiros bem dispostos",
+   "x": false
+  },
+  {
+   "altText": "Ovo com sinos de despertador e pés de metal",
+   "id": "74469",
+   "name": "Ovo com sinos de despertador e pés de metal",
+   "x": false
+  },
+  {
+   "altText": "Máscara de baile de máscaras cercada de confetes caindo",
+   "id": "74498",
+   "name": "Máscara de baile de máscaras cercada de confetes caindo",
+   "x": false
+  },
+  {
+   "altText": "Copo de líquido verde na mesa com pratos de comida",
+   "id": "74499",
+   "name": "Copo de líquido verde na mesa com pratos de comida",
+   "x": false
+  },
+  {
+   "altText": "Três homens cantando juntos em volta de um microfone",
+   "id": "74500",
+   "name": "Três homens cantando juntos em volta de um microfone",
+   "x": false
+  },
+  {
+   "altText": "Várias cadeiras de madeira flutuando numa sala",
+   "id": "74501",
+   "name": "Várias cadeiras de madeira flutuando numa sala",
+   "x": false
+  },
+  {
+   "altText": "Cortador de grama pequeno no gramado",
+   "id": "74502",
+   "name": "Cortador de grama pequeno no gramado",
+   "x": false
+  },
+  {
+   "altText": "Frascos de perfume e flores",
+   "id": "74503",
+   "name": "Frascos de perfume e flores",
+   "x": false
+  },
+  {
+   "altText": "Caçamba de lixo amassada com a tampa aberta",
+   "id": "74504",
+   "name": "Caçamba de lixo amassada com a tampa aberta",
+   "x": false
+  },
+  {
+   "altText": "Senhor e uma mulher mais jovem andando juntos de jet ski",
+   "id": "74505",
+   "name": "Senhor e uma mulher mais jovem andando juntos de jet ski",
+   "x": false
+  },
+  {
+   "altText": "Homem arrastando uma chave mestra gigante amarrada numa corda",
+   "id": "74506",
+   "name": "Homem arrastando uma chave mestra gigante amarrada numa corda",
+   "x": false
+  },
+  {
+   "altText": "Cacos de um rosto de boneca ao lado de uma flor rosa",
+   "id": "74507",
+   "name": "Cacos de um rosto de boneca ao lado de uma flor rosa",
+   "x": true
+  },
+  {
+   "altText": "Trilha de pedras numa floresta densa",
+   "id": "74508",
+   "name": "Trilha de pedras numa floresta densa",
+   "x": false
+  },
+  {
+   "altText": "Bruxa de hambúrguer",
+   "id": "74509",
+   "name": "Bruxa de hambúrguer",
+   "x": false
+  },
+  {
+   "altText": "Gato regando um gato-cacto",
+   "id": "74510",
+   "name": "Gato regando um gato-cacto",
+   "x": false
+  },
+  {
+   "altText": "Cachorro de coroa sentado num trono",
+   "id": "74511",
+   "name": "Cachorro de coroa sentado num trono",
+   "x": false
+  },
+  {
+   "altText": "Caminhonete azul",
+   "id": "74512",
+   "name": "Caminhonete azul",
+   "x": false
+  },
+  {
+   "altText": "Caminhão de mudança com caixas de papelão voando pela traseira",
+   "id": "74513",
+   "name": "Caminhão de mudança com caixas de papelão voando pela traseira",
+   "x": false
+  },
+  {
+   "altText": "Montoado de botões de várias cores",
+   "id": "74514",
+   "name": "Montoado de botões de várias cores",
+   "x": false
+  },
+  {
+   "altText": "Pilhas de moedas de ouro aumentando de tamanho",
+   "id": "74515",
+   "name": "Pilhas de moedas de ouro aumentando de tamanho",
+   "x": false
+  },
+  {
+   "altText": "Mola maluca de arco-íris",
+   "id": "74516",
+   "name": "Mola maluca de arco-íris",
+   "x": false
+  },
+  {
+   "altText": "Boia de flamingo flutuando na piscina",
+   "id": "74518",
+   "name": "Boia de flamingo flutuando na piscina",
+   "x": false
+  },
+  {
+   "altText": "Espreguiçadeira de piscina coberta com uma toalha de \"Reservado\"",
+   "id": "74519",
+   "name": "Espreguiçadeira de piscina coberta com uma toalha de \"Reservado\"",
+   "x": false
+  },
+  {
+   "altText": "Correndo por uma estrada de montanha",
+   "id": "74520",
+   "name": "Correndo por uma estrada de montanha",
+   "x": false
+  },
+  {
+   "altText": "Monte de areia do deserto",
+   "id": "74521",
+   "name": "Monte de areia do deserto",
+   "x": false
+  },
+  {
+   "altText": "Pão fatiado",
+   "id": "74522",
+   "name": "Pão fatiado",
+   "x": false
+  },
+  {
+   "altText": "Três cachorros esperando o dono entrar pela porta",
+   "id": "74523",
+   "name": "Três cachorros esperando o dono entrar pela porta",
+   "x": false
+  },
+  {
+   "altText": "Batata assada recheada de feijão",
+   "id": "74524",
+   "name": "Batata assada recheada de feijão",
+   "x": false
+  },
+  {
+   "altText": "Salgadinhos e vários molhos",
+   "id": "74525",
+   "name": "Salgadinhos e vários molhos",
+   "x": false
+  },
+  {
+   "altText": "Fone de ouvido sem fio sobre a orelha",
+   "id": "74526",
+   "name": "Fone de ouvido sem fio sobre a orelha",
+   "x": false
+  },
+  {
+   "altText": "Acordeão de teclado",
+   "id": "74541",
+   "name": "Acordeão de teclado",
+   "x": false
+  },
+  {
+   "altText": "Livro aberto com páginas em branco",
+   "id": "74543",
+   "name": "Livro aberto com páginas em branco",
+   "x": false
+  },
+  {
+   "altText": "Placa de \"Não pise na grama\"",
+   "id": "74544",
+   "name": "Placa de \"Não pise na grama\"",
+   "x": false
+  },
+  {
+   "altText": "Chapéu verde e gravata-borboleta de Dia de São Patrício",
+   "id": "74545",
+   "name": "Chapéu verde e gravata-borboleta de Dia de São Patrício",
+   "x": false
+  },
+  {
+   "altText": "Picolé coberto de chocolate",
+   "id": "74546",
+   "name": "Picolé coberto de chocolate",
+   "x": false
+  },
+  {
+   "altText": "Pilha de presentes embrulhados com laços",
+   "id": "74547",
+   "name": "Pilha de presentes embrulhados com laços",
+   "x": false
+  },
+  {
+   "altText": "Usina nuclear",
+   "id": "74548",
+   "name": "Usina nuclear",
+   "x": false
+  },
+  {
+   "altText": "Planta de casa",
+   "id": "74549",
+   "name": "Planta de casa",
+   "x": false
+  },
+  {
+   "altText": "Caixa de pizza vazia",
+   "id": "74550",
+   "name": "Caixa de pizza vazia",
+   "x": false
+  },
+  {
+   "altText": "Ovos cozidos fatiados polvilhados com pimenta",
+   "id": "74551",
+   "name": "Ovos cozidos fatiados polvilhados com pimenta",
+   "x": false
+  },
+  {
+   "altText": "Ovo de chocolate estourando da embalagem dourada",
+   "id": "74552",
+   "name": "Ovo de chocolate estourando da embalagem dourada",
+   "x": false
+  },
+  {
+   "altText": "Sudoku",
+   "id": "74553",
+   "name": "Sudoku",
+   "x": false
+  },
+  {
+   "altText": "Chave inglesa numa mesa enferrujada",
+   "id": "74554",
+   "name": "Chave inglesa numa mesa enferrujada",
+   "x": false
+  },
+  {
+   "altText": "Prato cheio de nuggets com molho do lado",
+   "id": "74555",
+   "name": "Prato cheio de nuggets com molho do lado",
+   "x": false
+  },
+  {
+   "altText": "Bola de tênis parada na linha de fundo",
+   "id": "74556",
+   "name": "Bola de tênis parada na linha de fundo",
+   "x": false
+  },
+  {
+   "altText": "Chapéu de palha enfeitado com flores coloridas",
+   "id": "74557",
+   "name": "Chapéu de palha enfeitado com flores coloridas",
+   "x": false
+  },
+  {
+   "altText": "Gráfico de seta para cima na parede ao lado de uma escada",
+   "id": "74558",
+   "name": "Gráfico de seta para cima na parede ao lado de uma escada",
+   "x": false
+  },
+  {
+   "altText": "Mesa de madeira simples",
+   "id": "74559",
+   "name": "Mesa de madeira simples",
+   "x": false
+  },
+  {
+   "altText": "Par de dados",
+   "id": "74560",
+   "name": "Par de dados",
+   "x": false
+  },
+  {
+   "altText": "Mensagem numa garrafa dizendo Por Favor, Socorro",
+   "id": "74561",
+   "name": "Mensagem numa garrafa dizendo Por Favor, Socorro",
+   "x": false
+  },
+  {
+   "altText": "Mulher triste segurando uma placa de papelão escrita \"FALIDA\"",
+   "id": "74562",
+   "name": "Mulher triste segurando uma placa de papelão escrita \"FALIDA\"",
+   "x": false
+  },
+  {
+   "altText": "Chaves de casa",
+   "id": "74563",
+   "name": "Chaves de casa",
+   "x": false
+  },
+  {
+   "altText": "Sanduíche gigante de almôndega",
+   "id": "74564",
+   "name": "Sanduíche gigante de almôndega",
+   "x": false
+  },
+  {
+   "altText": "Anel de noivado num porta-joias de veludo vermelho",
+   "id": "74565",
+   "name": "Anel de noivado num porta-joias de veludo vermelho",
+   "x": false
+  },
+  {
+   "altText": "Penteando cabelo embaraçado",
+   "id": "74566",
+   "name": "Penteando cabelo embaraçado",
+   "x": false
+  },
+  {
+   "altText": "Calculadora e caneta sobre uma pilha de blocos de post-it",
+   "id": "74567",
+   "name": "Calculadora e caneta sobre uma pilha de blocos de post-it",
+   "x": false
+  },
+  {
+   "altText": "Batatas fritas soltas",
+   "id": "74568",
+   "name": "Batatas fritas soltas",
+   "x": false
+  },
+  {
+   "altText": "Carne moída solta",
+   "id": "74569",
+   "name": "Carne moída solta",
+   "x": false
+  },
+  {
+   "altText": "Homem espiando com a lente da câmera pela persiana",
+   "id": "74989",
+   "name": "Homem espiando com a lente da câmera pela persiana",
+   "x": false
+  },
+  {
+   "altText": "Regadorzinho regando um brotinho",
+   "id": "74990",
+   "name": "Regadorzinho regando um brotinho",
+   "x": false
+  },
+  {
+   "altText": "Homem de tipoia apertando a mão de um advogado",
+   "id": "74991",
+   "name": "Homem de tipoia apertando a mão de um advogado",
+   "x": false
+  },
+  {
+   "altText": "Homem de tipoia fazendo joinha com a outra mão",
+   "id": "74992",
+   "name": "Homem de tipoia fazendo joinha com a outra mão",
+   "x": false
+  },
+  {
+   "altText": "Ferro de passar soltando vapor sendo erguido",
+   "id": "74993",
+   "name": "Ferro de passar soltando vapor sendo erguido",
+   "x": false
+  },
+  {
+   "altText": "Violino apoiado na estante de partitura num palco escuro",
+   "id": "74994",
+   "name": "Violino apoiado na estante de partitura num palco escuro",
+   "x": false
+  },
+  {
+   "altText": "Placa de \"Não perturbe\" colocada sobre pés dormindo",
+   "id": "74995",
+   "name": "Placa de \"Não perturbe\" colocada sobre pés dormindo",
+   "x": false
+  },
+  {
+   "altText": "Estátua da Justiça erguendo uma balança",
+   "id": "74996",
+   "name": "Estátua da Justiça erguendo uma balança",
+   "x": false
+  },
+  {
+   "altText": "Aula de ioga fazendo a postura da ponte",
+   "id": "74997",
+   "name": "Aula de ioga fazendo a postura da ponte",
+   "x": false
+  },
+  {
+   "altText": "Mulher segurando meias fedorentas e tapando o nariz",
+   "id": "74998",
+   "name": "Mulher segurando meias fedorentas e tapando o nariz",
+   "x": false
+  },
+  {
+   "altText": "Jornal enrolado no gramado",
+   "id": "74999",
+   "name": "Jornal enrolado no gramado",
+   "x": false
+  },
+  {
+   "altText": "Modelo vestida de dourado erguendo uma moldura vazia",
+   "id": "75000",
+   "name": "Modelo vestida de dourado erguendo uma moldura vazia",
+   "x": false
+  },
+  {
+   "altText": "Entregador de pizza usando máscara de palhaço",
+   "id": "75001",
+   "name": "Entregador de pizza usando máscara de palhaço",
+   "x": false
+  },
+  {
+   "altText": "Mulher devorando batata frita direto da caixinha",
+   "id": "75002",
+   "name": "Mulher devorando batata frita direto da caixinha",
+   "x": false
+  },
+  {
+   "altText": "Mulher no spa com pedras nas costas",
+   "id": "75003",
+   "name": "Mulher no spa com pedras nas costas",
+   "x": true
+  },
+  {
+   "altText": "Passageiros com bagagem esperando na estação e olhando a hora",
+   "id": "75004",
+   "name": "Passageiros com bagagem esperando na estação e olhando a hora",
+   "x": false
+  },
+  {
+   "altText": "Preparando a papelada para uma entrevista de emprego",
+   "id": "75005",
+   "name": "Preparando a papelada para uma entrevista de emprego",
+   "x": false
+  },
+  {
+   "altText": "Helicóptero preto num céu nublado",
+   "id": "75006",
+   "name": "Helicóptero preto num céu nublado",
+   "x": false
+  },
+  {
+   "altText": "Grãos de açúcar numa superfície preta formando a palavra \"Açúcar\"",
+   "id": "75007",
+   "name": "Grãos de açúcar numa superfície preta formando a palavra \"Açúcar\"",
+   "x": false
+  },
+  {
+   "altText": "Dois apresentadores de rádio conversando",
+   "id": "75008",
+   "name": "Dois apresentadores de rádio conversando",
+   "x": false
+  },
+  {
+   "altText": "Pufe largado contra uma parede de concreto",
+   "id": "75009",
+   "name": "Pufe largado contra uma parede de concreto",
+   "x": false
+  },
+  {
+   "altText": "Mão segurando um diamante grande entre os dedos",
+   "id": "75011",
+   "name": "Mão segurando um diamante grande entre os dedos",
+   "x": false
+  },
+  {
+   "altText": "Lenhador segurando um machado sentado sobre toras",
+   "id": "75012",
+   "name": "Lenhador segurando um machado sentado sobre toras",
+   "x": false
+  },
+  {
+   "altText": "Homem de avental segurando um machado de bombeiro no meio da fumaça",
+   "id": "75013",
+   "name": "Homem de avental segurando um machado de bombeiro no meio da fumaça",
+   "x": false
+  },
+  {
+   "altText": "Raquete de badminton e petecas",
+   "id": "75014",
+   "name": "Raquete de badminton e petecas",
+   "x": false
+  },
+  {
+   "altText": "Mulher sorridente com headset de chat de voz apontando para a orelha",
+   "id": "75015",
+   "name": "Mulher sorridente com headset de chat de voz apontando para a orelha",
+   "x": false
+  },
+  {
+   "altText": "Close de um líquido vermelho sendo despejado",
+   "id": "75016",
+   "name": "Close de um líquido vermelho sendo despejado",
+   "x": false
+  },
+  {
+   "altText": "Microfone de mesa com cabo",
+   "id": "75017",
+   "name": "Microfone de mesa com cabo",
+   "x": false
+  },
+  {
+   "altText": "Curvex e cílios postiços num fundo rosa",
+   "id": "75018",
+   "name": "Curvex e cílios postiços num fundo rosa",
+   "x": false
+  },
+  {
+   "altText": "Megafone no chão encostado numa parede azul",
+   "id": "75019",
+   "name": "Megafone no chão encostado numa parede azul",
+   "x": false
+  },
+  {
+   "altText": "Dentadura de luxo com tom azulado",
+   "id": "75020",
+   "name": "Dentadura de luxo com tom azulado",
+   "x": false
+  },
+  {
+   "altText": "Dois carpinteiros subindo uma escada até o céu",
+   "id": "75021",
+   "name": "Dois carpinteiros subindo uma escada até o céu",
+   "x": false
+  },
+  {
+   "altText": "Mulher sorridente segurando um aparelho dentário móvel",
+   "id": "75022",
+   "name": "Mulher sorridente segurando um aparelho dentário móvel",
+   "x": false
+  },
+  {
+   "altText": "Carteira dobrada com notas de cem dólares saindo",
+   "id": "75023",
+   "name": "Carteira dobrada com notas de cem dólares saindo",
+   "x": false
+  },
+  {
+   "altText": "Mão erguendo sacolas de compras minúsculas",
+   "id": "75024",
+   "name": "Mão erguendo sacolas de compras minúsculas",
+   "x": false
+  },
+  {
+   "altText": "Bola de beisebol ao lado de uma luva de beisebol recheada de notas de cinquenta dólares",
+   "id": "75025",
+   "name": "Bola de beisebol ao lado de uma luva de beisebol recheada de notas de cinquenta dólares",
+   "x": false
+  },
+  {
+   "altText": "Rato pondo o focinho por um buraco na parede",
+   "id": "75026",
+   "name": "Rato pondo o focinho por um buraco na parede",
+   "x": false
+  },
+  {
+   "altText": "Armadura empunhando uma espada a postos",
+   "id": "75027",
+   "name": "Armadura empunhando uma espada a postos",
+   "x": false
+  },
+  {
+   "altText": "Paleta de tinta de artesanato bagunçada",
+   "id": "75028",
+   "name": "Paleta de tinta de artesanato bagunçada",
+   "x": false
+  },
+  {
+   "altText": "Dois modelos imponentes em preto e branco encarando a câmera",
+   "id": "75029",
+   "name": "Dois modelos imponentes em preto e branco encarando a câmera",
+   "x": false
+  },
+  {
+   "altText": "Mão segurando um copo de café descartável",
+   "id": "75030",
+   "name": "Mão segurando um copo de café descartável",
+   "x": false
+  },
+  {
+   "altText": "Público do cinema irritado com um homem atendendo o celular",
+   "id": "75031",
+   "name": "Público do cinema irritado com um homem atendendo o celular",
+   "x": false
+  },
+  {
+   "altText": "Frigideira com espaguete",
+   "id": "75032",
+   "name": "Frigideira com espaguete",
+   "x": false
+  },
+  {
+   "altText": "Dois braços se estendendo um para o outro com o polegar para baixo",
+   "id": "75033",
+   "name": "Dois braços se estendendo um para o outro com o polegar para baixo",
+   "x": false
+  },
+  {
+   "altText": "Mãos tirando batatas frescas da terra",
+   "id": "75034",
+   "name": "Mãos tirando batatas frescas da terra",
+   "x": false
+  },
+  {
+   "altText": "Três ginastas formando uma pirâmide",
+   "id": "75035",
+   "name": "Três ginastas formando uma pirâmide",
+   "x": false
+  },
+  {
+   "altText": "Homem saboreando salada Caesar e vinho branco num jatinho particular",
+   "id": "75036",
+   "name": "Homem saboreando salada Caesar e vinho branco num jatinho particular",
+   "x": false
+  },
+  {
+   "altText": "Pessoa recebendo um vale-presente",
+   "id": "75037",
+   "name": "Pessoa recebendo um vale-presente",
+   "x": false
+  },
+  {
+   "altText": "Cinco pessoas estendendo o celular para formar um círculo",
+   "id": "75038",
+   "name": "Cinco pessoas estendendo o celular para formar um círculo",
+   "x": false
+  },
+  {
+   "altText": "Mão acendendo uma vela de réchaud com um palito de fósforo",
+   "id": "75039",
+   "name": "Mão acendendo uma vela de réchaud com um palito de fósforo",
+   "x": false
+  },
+  {
+   "altText": "Tesoura cortando uma mecha de cabelo loiro",
+   "id": "75040",
+   "name": "Tesoura cortando uma mecha de cabelo loiro",
+   "x": false
+  },
+  {
+   "altText": "Advogado afundando o rosto num livro de direito autoral",
+   "id": "75041",
+   "name": "Advogado afundando o rosto num livro de direito autoral",
+   "x": false
+  },
+  {
+   "altText": "Três eleitores depositando cédulas de papel numa urna",
+   "id": "75079",
+   "name": "Três eleitores depositando cédulas de papel numa urna",
+   "x": false
+  },
+  {
+   "altText": "Trena puxada até uns trinta centímetros",
+   "id": "75080",
+   "name": "Trena puxada até uns trinta centímetros",
+   "x": false
+  },
+  {
+   "altText": "Esponja de lavar louça amarela num prato",
+   "id": "75082",
+   "name": "Esponja de lavar louça amarela num prato",
+   "x": false
+  },
+  {
+   "altText": "Homem triste segurando um balão de festa com uma carinha de desenho chorando",
+   "id": "75083",
+   "name": "Homem triste segurando um balão de festa com uma carinha de desenho chorando",
+   "x": false
+  },
+  {
+   "altText": "Trapezista suspensa no ar por cabos",
+   "id": "75084",
+   "name": "Trapezista suspensa no ar por cabos",
+   "x": false
+  },
+  {
+   "altText": "Pessoa toda de preto usando um notebook",
+   "id": "75085",
+   "name": "Pessoa toda de preto usando um notebook",
+   "x": false
+  },
+  {
+   "altText": "Comissária de bordo indicando assentos livres",
+   "id": "75086",
+   "name": "Comissária de bordo indicando assentos livres",
+   "x": false
+  },
+  {
+   "altText": "Capelo de formatura com borla vermelha",
+   "id": "75087",
+   "name": "Capelo de formatura com borla vermelha",
+   "x": false
+  },
+  {
+   "altText": "Jardineiro de avental segurando uma tesoura de poda grande",
+   "id": "75088",
+   "name": "Jardineiro de avental segurando uma tesoura de poda grande",
+   "x": false
+  },
+  {
+   "altText": "Mulher examinando coleções de plantas de interior",
+   "id": "75089",
+   "name": "Mulher examinando coleções de plantas de interior",
+   "x": false
+  },
+  {
+   "altText": "Executiva e um robô humanoide numa sala de reunião",
+   "id": "75090",
+   "name": "Executiva e um robô humanoide numa sala de reunião",
+   "x": false
+  },
+  {
+   "altText": "Dois cachorros-quentes cheios de coberturas em cima de sacos de papel",
+   "id": "75091",
+   "name": "Dois cachorros-quentes cheios de coberturas em cima de sacos de papel",
+   "x": false
+  },
+  {
+   "altText": "Ursinho de pelúcia emburrado usando gravata-borboleta de bolinhas",
+   "id": "75092",
+   "name": "Ursinho de pelúcia emburrado usando gravata-borboleta de bolinhas",
+   "x": false
+  },
+  {
+   "altText": "Companhia de teatro fazendo reverência",
+   "id": "75093",
+   "name": "Companhia de teatro fazendo reverência",
+   "x": false
+  },
+  {
+   "altText": "Companhia de teatro segurando roteiros e ensaiando as falas",
+   "id": "75094",
+   "name": "Companhia de teatro segurando roteiros e ensaiando as falas",
+   "x": false
+  },
+  {
+   "altText": "Homem sarado numa cozinha cheia de verduras medindo o bíceps",
+   "id": "75095",
+   "name": "Homem sarado numa cozinha cheia de verduras medindo o bíceps",
+   "x": false
+  },
+  {
+   "altText": "Ampulheta de plástico com a areia começando a cair",
+   "id": "75096",
+   "name": "Ampulheta de plástico com a areia começando a cair",
+   "x": false
+  },
+  {
+   "altText": "Mão segurando a Terra feita de uma bola de argila",
+   "id": "75097",
+   "name": "Mão segurando a Terra feita de uma bola de argila",
+   "x": false
+  },
+  {
+   "altText": "Mulher com rolo de pintura sorrindo por um buraco na parede enquanto um homem com pincel faz joinha com as duas mãos",
+   "id": "75098",
+   "name": "Mulher com rolo de pintura sorrindo por um buraco na parede enquanto um homem com pincel faz joinha com as duas mãos",
+   "x": false
+  },
+  {
+   "altText": "Homem gesticulando para fora da tela com as mãos erguidas de surpresa e empolgação",
+   "id": "75099",
+   "name": "Homem gesticulando para fora da tela com as mãos erguidas de surpresa e empolgação",
+   "x": false
+  },
+  {
+   "altText": "Mulher segurando um jornal de economia olhando para cima em choque",
+   "id": "75100",
+   "name": "Mulher segurando um jornal de economia olhando para cima em choque",
+   "x": false
+  },
+  {
+   "altText": "Seis rolinhos de canela com cobertura",
+   "id": "75101",
+   "name": "Seis rolinhos de canela com cobertura",
+   "x": false
+  },
+  {
+   "altText": "Homem segurando um porta-joias em forma de coração sorrindo para a câmera",
+   "id": "75102",
+   "name": "Homem segurando um porta-joias em forma de coração sorrindo para a câmera",
+   "x": false
+  },
+  {
+   "altText": "Óculos de natação esquecidos na beira da piscina",
+   "id": "75103",
+   "name": "Óculos de natação esquecidos na beira da piscina",
+   "x": false
+  },
+  {
+   "altText": "Freira jovem apoiando a palma da mão na lateral do rosto",
+   "id": "75104",
+   "name": "Freira jovem apoiando a palma da mão na lateral do rosto",
+   "x": false
+  },
+  {
+   "altText": "Pote grande de vidro com picles inteiros de endro",
+   "id": "75105",
+   "name": "Pote grande de vidro com picles inteiros de endro",
+   "x": false
+  },
+  {
+   "altText": "Braço protético apertando a mão de um braço de terno",
+   "id": "75106",
+   "name": "Braço protético apertando a mão de um braço de terno",
+   "x": false
+  },
+  {
+   "altText": "Fitas cassete gravadas, a de cima com a etiqueta \"Músicas de Amor\"",
+   "id": "75107",
+   "name": "Fitas cassete gravadas, a de cima com a etiqueta \"Músicas de Amor\"",
+   "x": false
+  },
+  {
+   "altText": "Laranja cortada ao meio com casca preta por fora",
+   "id": "75108",
+   "name": "Laranja cortada ao meio com casca preta por fora",
+   "x": false
+  },
+  {
+   "altText": "Furadeira com fio erguida no ar",
+   "id": "75109",
+   "name": "Furadeira com fio erguida no ar",
+   "x": false
+  },
+  {
+   "altText": "Mulher gritando enquanto um padre usa um crucifixo e a Bíblia para fazer um exorcismo",
+   "id": "75110",
+   "name": "Mulher gritando enquanto um padre usa um crucifixo e a Bíblia para fazer um exorcismo",
+   "x": true
+  },
+  {
+   "altText": "Mulher segurando pulseiras de neon em volta do rosto",
+   "id": "75119",
+   "name": "Mulher segurando pulseiras de neon em volta do rosto",
+   "x": false
+  },
+  {
+   "altText": "Casal deitado na cama de frente um para o outro, mas olhando o celular",
+   "id": "75120",
+   "name": "Casal deitado na cama de frente um para o outro, mas olhando o celular",
+   "x": false
+  },
+  {
+   "altText": "Executivo desesperançado apoiando a cabeça num gráfico em queda",
+   "id": "75121",
+   "name": "Executivo desesperançado apoiando a cabeça num gráfico em queda",
+   "x": false
+  },
+  {
+   "altText": "Camarão grelhado temperado na ponta de um garfo",
+   "id": "75122",
+   "name": "Camarão grelhado temperado na ponta de um garfo",
+   "x": false
+  },
+  {
+   "altText": "Homem prestes a tirar óculos escuros futuristas",
+   "id": "75123",
+   "name": "Homem prestes a tirar óculos escuros futuristas",
+   "x": false
+  },
+  {
+   "altText": "Quatro bonecos de palito normais e um boneco de palito plantando bananeira",
+   "id": "75124",
+   "name": "Quatro bonecos de palito normais e um boneco de palito plantando bananeira",
+   "x": false
+  },
+  {
+   "altText": "Tesoura cortando um cartão de crédito genérico ao meio",
+   "id": "75125",
+   "name": "Tesoura cortando um cartão de crédito genérico ao meio",
+   "x": false
+  },
+  {
+   "altText": "Pimenta verde longa e fina com a ponta enrolada",
+   "id": "75126",
+   "name": "Pimenta verde longa e fina com a ponta enrolada",
+   "x": false
+  },
+  {
+   "altText": "Homem segurando um machado de guerra encolhido no canto",
+   "id": "75127",
+   "name": "Homem segurando um machado de guerra encolhido no canto",
+   "x": false
+  },
+  {
+   "altText": "Pé em cima de uma bola de futebol num estádio vazio",
+   "id": "75128",
+   "name": "Pé em cima de uma bola de futebol num estádio vazio",
+   "x": false
+  },
+  {
+   "altText": "Mão pegando uma bolsinha de estopa marcada com um cifrão",
+   "id": "75129",
+   "name": "Mão pegando uma bolsinha de estopa marcada com um cifrão",
+   "x": false
+  },
+  {
+   "altText": "Coco cortado ao meio numa mesa de madeira",
+   "id": "75130",
+   "name": "Coco cortado ao meio numa mesa de madeira",
+   "x": false
+  },
+  {
+   "altText": "Mão nua segurando uma bola de sorvete de chocolate e uma de baunilha",
+   "id": "75131",
+   "name": "Mão nua segurando uma bola de sorvete de chocolate e uma de baunilha",
+   "x": false
+  },
+  {
+   "altText": "Parceiro de esgrima em posição de guarda",
+   "id": "75132",
+   "name": "Parceiro de esgrima em posição de guarda",
+   "x": false
+  },
+  {
+   "altText": "Abacaxi inteiro fatiado e um copo de suco de abacaxi",
+   "id": "75133",
+   "name": "Abacaxi inteiro fatiado e um copo de suco de abacaxi",
+   "x": false
+  },
+  {
+   "altText": "Mão de terno alcançando uma base de beisebol",
+   "id": "75137",
+   "name": "Mão de terno alcançando uma base de beisebol",
+   "x": false
+  },
+  {
+   "altText": "Centenas de lápides brancas idênticas enfileiradas num cemitério gramado",
+   "id": "75138",
+   "name": "Centenas de lápides brancas idênticas enfileiradas num cemitério gramado",
+   "x": false
+  },
+  {
+   "altText": "Raio-X de um pé quebrado",
+   "id": "75139",
+   "name": "Raio-X de um pé quebrado",
+   "x": false
+  },
+  {
+   "altText": "Mensagem numa garrafa chegando à areia da praia",
+   "id": "75140",
+   "name": "Mensagem numa garrafa chegando à areia da praia",
+   "x": false
+  },
+  {
+   "altText": "Pétalas de flor amarela levadas pelo vento",
+   "id": "75141",
+   "name": "Pétalas de flor amarela levadas pelo vento",
+   "x": false
+  },
+  {
+   "altText": "Fiéis confusos de pé nos bancos da igreja cantando com os hinários",
+   "id": "75142",
+   "name": "Fiéis confusos de pé nos bancos da igreja cantando com os hinários",
+   "x": false
+  },
+  {
+   "altText": "Casal sentado num barco comprido de rio com um remador de pé",
+   "id": "75143",
+   "name": "Casal sentado num barco comprido de rio com um remador de pé",
+   "x": false
+  },
+  {
+   "altText": "Tamancos de madeira pintados com linhas para parecerem tênis",
+   "id": "75145",
+   "name": "Tamancos de madeira pintados com linhas para parecerem tênis",
+   "x": false
+  },
+  {
+   "altText": "Limusine preta estacionada no fim de um tapete vermelho isolado por cordas",
+   "id": "75146",
+   "name": "Limusine preta estacionada no fim de um tapete vermelho isolado por cordas",
+   "x": false
+  },
+  {
+   "altText": "Fisiculturista em 3D de bigode enrolado erguendo halteres enormes acima da cabeça",
+   "id": "75147",
+   "name": "Fisiculturista em 3D de bigode enrolado erguendo halteres enormes acima da cabeça",
+   "x": false
+  },
+  {
+   "altText": "Lampreia-marinha mostrando a boca de ventosa redonda cheia de dentes",
+   "id": "75148",
+   "name": "Lampreia-marinha mostrando a boca de ventosa redonda cheia de dentes",
+   "x": false
+  },
+  {
+   "altText": "Cegonha bem alto nas nuvens carregando um bebê",
+   "id": "75149",
+   "name": "Cegonha bem alto nas nuvens carregando um bebê",
+   "x": false
+  },
+  {
+   "altText": "Fãs apaixonados atrás da grade pedindo autógrafos",
+   "id": "75150",
+   "name": "Fãs apaixonados atrás da grade pedindo autógrafos",
+   "x": false
+  },
+  {
+   "altText": "Montanha de pimentas vermelhas",
+   "id": "75156",
+   "name": "Montanha de pimentas vermelhas",
+   "x": false
+  },
+  {
+   "altText": "Máquina de lavar transbordando espuma",
+   "id": "75158",
+   "name": "Máquina de lavar transbordando espuma",
+   "x": false
+  },
+  {
+   "altText": "Horizonte de cidade de ficção científica com naves voando em volta",
+   "id": "75159",
+   "name": "Horizonte de cidade de ficção científica com naves voando em volta",
+   "x": false
+  },
+  {
+   "altText": "Pia de banheiro simples com a torneira fechada",
+   "id": "75160",
+   "name": "Pia de banheiro simples com a torneira fechada",
+   "x": false
+  },
+  {
+   "altText": "Furão furioso na gaiola mostrando os dentes",
+   "id": "75162",
+   "name": "Furão furioso na gaiola mostrando os dentes",
+   "x": false
+  },
+  {
+   "altText": "Close extremo dos grãos de uma espiga de milho",
+   "id": "75163",
+   "name": "Close extremo dos grãos de uma espiga de milho",
+   "x": false
+  },
+  {
+   "altText": "Coleção de cabos de vídeo componente",
+   "id": "75164",
+   "name": "Coleção de cabos de vídeo componente",
+   "x": false
+  },
+  {
+   "altText": "Lagosta viva com as garras abertas",
+   "id": "75165",
+   "name": "Lagosta viva com as garras abertas",
+   "x": false
+  },
+  {
+   "altText": "Pato pensativo pondo o bico perto da câmera",
+   "id": "75166",
+   "name": "Pato pensativo pondo o bico perto da câmera",
+   "x": false
+  },
+  {
+   "altText": "SUV pequeno afundando num lago com um cabo de reboque puxando",
+   "id": "75167",
+   "name": "SUV pequeno afundando num lago com um cabo de reboque puxando",
+   "x": false
+  },
+  {
+   "altText": "Close extremo de pérolas de plástico num fio",
+   "id": "75168",
+   "name": "Close extremo de pérolas de plástico num fio",
+   "x": false
+  },
+  {
+   "altText": "Três mulheres se abraçando no escritório",
+   "id": "75169",
+   "name": "Três mulheres se abraçando no escritório",
+   "x": false
+  },
+  {
+   "altText": "Dois DJs sob luzes de festa apontando para o público",
+   "id": "75170",
+   "name": "Dois DJs sob luzes de festa apontando para o público",
+   "x": false
+  },
+  {
+   "altText": "Homem com flores escondidas nas costas batendo na porta da frente",
+   "id": "75171",
+   "name": "Homem com flores escondidas nas costas batendo na porta da frente",
+   "x": false
+  },
+  {
+   "altText": "Muro de tijolos com sinais de desgaste e envelhecimento",
+   "id": "75172",
+   "name": "Muro de tijolos com sinais de desgaste e envelhecimento",
+   "x": false
+  },
+  {
+   "altText": "Boca de um homem fechada com zíper",
+   "id": "75173",
+   "name": "Boca de um homem fechada com zíper",
+   "x": false
+  },
+  {
+   "altText": "Homem bobo pintando o rosto com espuma de barbear",
+   "id": "75174",
+   "name": "Homem bobo pintando o rosto com espuma de barbear",
+   "x": false
+  },
+  {
+   "altText": "Lata de spray rosa borrifando uma névoa",
+   "id": "75176",
+   "name": "Lata de spray rosa borrifando uma névoa",
+   "x": false
+  },
+  {
+   "altText": "Pessoa de macacão erguendo uma rocha acima da cabeça",
+   "id": "75177",
+   "name": "Pessoa de macacão erguendo uma rocha acima da cabeça",
+   "x": false
+  },
+  {
+   "altText": "Pessoa carregando uma pilha de notas de dólar gigantes por uma paisagem urbana",
+   "id": "75178",
+   "name": "Pessoa carregando uma pilha de notas de dólar gigantes por uma paisagem urbana",
+   "x": false
+  },
+  {
+   "altText": "Duas pessoas apertando as mãos enquanto passam dinheiro por baixo da mesa",
+   "id": "75185",
+   "name": "Duas pessoas apertando as mãos enquanto passam dinheiro por baixo da mesa",
+   "x": false
+  },
+  {
+   "altText": "Mini conversível saltando por cima de dois arranha-céus de vidro",
+   "id": "75186",
+   "name": "Mini conversível saltando por cima de dois arranha-céus de vidro",
+   "x": false
+  },
+  {
+   "altText": "Chef enfrentando um frango cru inteiro com vida própria armado de garfo",
+   "id": "75187",
+   "name": "Chef enfrentando um frango cru inteiro com vida própria armado de garfo",
+   "x": false
+  },
+  {
+   "altText": "Seis manequins de pé na vitrine enquanto outro está sentado num canto escuro",
+   "id": "75188",
+   "name": "Seis manequins de pé na vitrine enquanto outro está sentado num canto escuro",
+   "x": false
+  },
+  {
+   "altText": "Mulher prestes a pisar num buraco de terra escondido",
+   "id": "75189",
+   "name": "Mulher prestes a pisar num buraco de terra escondido",
+   "x": false
+  },
+  {
+   "altText": "Malas girando na esteira de bagagens do aeroporto",
+   "id": "75190",
+   "name": "Malas girando na esteira de bagagens do aeroporto",
+   "x": false
+  },
+  {
+   "altText": "Chapeuzinho Vermelho dando um sorrisinho na floresta sob a lua cheia",
+   "id": "75191",
+   "name": "Chapeuzinho Vermelho dando um sorrisinho na floresta sob a lua cheia",
+   "x": false
+  },
+  {
+   "altText": "Panela tampada no fogão a gás",
+   "id": "75192",
+   "name": "Panela tampada no fogão a gás",
+   "x": false
+  },
+  {
+   "altText": "Homem careca com suculentas na barba gritando",
+   "id": "75193",
+   "name": "Homem careca com suculentas na barba gritando",
+   "x": false
+  },
+  {
+   "altText": "Canoa de madeira boiando num lago tranquilo cercado de floresta",
+   "id": "75194",
+   "name": "Canoa de madeira boiando num lago tranquilo cercado de floresta",
+   "x": false
+  },
+  {
+   "altText": "Ratoeira novinha armada sem isca",
+   "id": "75195",
+   "name": "Ratoeira novinha armada sem isca",
+   "x": false
+  },
+  {
+   "altText": "Fumaça subindo até o detector de fumaça",
+   "id": "75197",
+   "name": "Fumaça subindo até o detector de fumaça",
+   "x": false
+  },
+  {
+   "altText": "Close extremo de um garfo e uma faca",
+   "id": "75198",
+   "name": "Close extremo de um garfo e uma faca",
+   "x": false
+  },
+  {
+   "altText": "Mão ensanguentada se aproximando de um ursinho assustado deitado na cama",
+   "id": "75199",
+   "name": "Mão ensanguentada se aproximando de um ursinho assustado deitado na cama",
+   "x": true
+  },
+  {
+   "altText": "Água de uma ilha tropical inundando por uma porta dupla aberta",
+   "id": "75200",
+   "name": "Água de uma ilha tropical inundando por uma porta dupla aberta",
+   "x": false
+  },
+  {
+   "altText": "Luvas de obra resistentes ao calor numa mesa",
+   "id": "75201",
+   "name": "Luvas de obra resistentes ao calor numa mesa",
+   "x": false
+  },
+  {
+   "altText": "Tapa-olho de pirata com uma caveira e ossos cruzados de desenho",
+   "id": "75202",
+   "name": "Tapa-olho de pirata com uma caveira e ossos cruzados de desenho",
+   "x": false
+  },
+  {
+   "altText": "Homem de terno num penhasco olhando uma paisagem surrealista de montanhas e luas enormes",
+   "id": "75204",
+   "name": "Homem de terno num penhasco olhando uma paisagem surrealista de montanhas e luas enormes",
+   "x": false
+  },
+  {
+   "altText": "Mão com dois dedos que viram pernas apoiados numa bola de futebol",
+   "id": "75205",
+   "name": "Mão com dois dedos que viram pernas apoiados numa bola de futebol",
+   "x": false
+  },
+  {
+   "altText": "Mulher possuída rastejando para fora da terra e da neblina",
+   "id": "75206",
+   "name": "Mulher possuída rastejando para fora da terra e da neblina",
+   "x": true
+  },
+  {
+   "altText": "Cabeça de manequim espantada usando peruca",
+   "id": "75207",
+   "name": "Cabeça de manequim espantada usando peruca",
+   "x": false
+  },
+  {
+   "altText": "Tronco de bordas irregulares caído na floresta",
+   "id": "75208",
+   "name": "Tronco de bordas irregulares caído na floresta",
+   "x": false
+  },
+  {
+   "altText": "Placa de Pare num cruzamento no deserto",
+   "id": "75209",
+   "name": "Placa de Pare num cruzamento no deserto",
+   "x": false
+  },
+  {
+   "altText": "Deserto com grandes formações rochosas",
+   "id": "75211",
+   "name": "Deserto com grandes formações rochosas",
+   "x": false
+  },
+  {
+   "altText": "Pessoa datilografando numa máquina de escrever numa mesa de madeira antiga",
+   "id": "75212",
+   "name": "Pessoa datilografando numa máquina de escrever numa mesa de madeira antiga",
+   "x": false
+  },
+  {
+   "altText": "Gatos com roupa de ioga e bolas de pilates",
+   "id": "75213",
+   "name": "Gatos com roupa de ioga e bolas de pilates",
+   "x": false
+  },
+  {
+   "altText": "Mão segurando um grande recorte de papel de um balão de fala vazio",
+   "id": "75214",
+   "name": "Mão segurando um grande recorte de papel de um balão de fala vazio",
+   "x": false
+  },
+  {
+   "altText": "Porquinho-da-índia dourado sentado ereto",
+   "id": "75215",
+   "name": "Porquinho-da-índia dourado sentado ereto",
+   "x": false
+  },
+  {
+   "altText": "Bola de espinafre usando óculos escuros",
+   "id": "75216",
+   "name": "Bola de espinafre usando óculos escuros",
+   "x": false
+  },
+  {
+   "altText": "Mulher com máscara de cavalo tirando selfie num pátio idílico",
+   "id": "75217",
+   "name": "Mulher com máscara de cavalo tirando selfie num pátio idílico",
+   "x": false
+  },
+  {
+   "altText": "Centauro executivo no alto de uma montanha nevada",
+   "id": "75218",
+   "name": "Centauro executivo no alto de uma montanha nevada",
+   "x": false
+  },
+  {
+   "altText": "Ciclista em alta velocidade numa estrada rural aberta",
+   "id": "75219",
+   "name": "Ciclista em alta velocidade numa estrada rural aberta",
+   "x": false
+  },
+  {
+   "altText": "Androide disparando lasers de um canhão no ombro",
+   "id": "75220",
+   "name": "Androide disparando lasers de um canhão no ombro",
+   "x": false
+  },
+  {
+   "altText": "Gato de bigode em pé sobre um chapéu cheio de dinheiro",
+   "id": "75221",
+   "name": "Gato de bigode em pé sobre um chapéu cheio de dinheiro",
+   "x": false
+  },
+  {
+   "altText": "Dálmata bocejando",
+   "id": "75222",
+   "name": "Dálmata bocejando",
+   "x": false
+  },
+  {
+   "altText": "Rosto de mulher sendo sugado para dentro do celular",
+   "id": "75223",
+   "name": "Rosto de mulher sendo sugado para dentro do celular",
+   "x": false
+  },
+  {
+   "altText": "Criança de jaqueta jeans fazendo dab",
+   "id": "75225",
+   "name": "Criança de jaqueta jeans fazendo dab",
+   "x": false
+  },
+  {
+   "altText": "Um único cogumelo na grama",
+   "id": "75226",
+   "name": "Um único cogumelo na grama",
+   "x": false
+  },
+  {
+   "altText": "Massagem nos pés no spa",
+   "id": "75227",
+   "name": "Massagem nos pés no spa",
+   "x": false
+  },
+  {
+   "altText": "Homem de óculos escuros irritando alegremente os colegas tocando violão",
+   "id": "75251",
+   "name": "Homem de óculos escuros irritando alegremente os colegas tocando violão",
+   "x": false
+  },
+  {
+   "altText": "Couve-flor grande tingida de roxo",
+   "id": "75252",
+   "name": "Couve-flor grande tingida de roxo",
+   "x": false
+  },
+  {
+   "altText": "Duas focas-comuns tomando sol numa pedra",
+   "id": "75253",
+   "name": "Duas focas-comuns tomando sol numa pedra",
+   "x": false
+  },
+  {
+   "altText": "Mulher exausta largada em cima de uma bola de pilates",
+   "id": "75254",
+   "name": "Mulher exausta largada em cima de uma bola de pilates",
+   "x": false
+  },
+  {
+   "altText": "Mão com uma boca aberta na palma",
+   "id": "75255",
+   "name": "Mão com uma boca aberta na palma",
+   "x": true
+  },
+  {
+   "altText": "Baratas do tamanho de gente marchando sinistramente em direção a uma cabana na floresta",
+   "id": "75256",
+   "name": "Baratas do tamanho de gente marchando sinistramente em direção a uma cabana na floresta",
+   "x": false
+  },
+  {
+   "altText": "Cesta de vime com abóboras de outono variadas",
+   "id": "75257",
+   "name": "Cesta de vime com abóboras de outono variadas",
+   "x": false
+  },
+  {
+   "altText": "Homem erguendo comida para um bando de aves marinhas",
+   "id": "75258",
+   "name": "Homem erguendo comida para um bando de aves marinhas",
+   "x": false
+  },
+  {
+   "altText": "Motociclista elegante num veículo circular de ficção científica",
+   "id": "75259",
+   "name": "Motociclista elegante num veículo circular de ficção científica",
+   "x": false
+  },
+  {
+   "altText": "Manada de cavalos selvagens correndo por um vale",
+   "id": "75260",
+   "name": "Manada de cavalos selvagens correndo por um vale",
+   "x": false
+  },
+  {
+   "altText": "Pug vestido de marinheiro sentado numa praia de areia",
+   "id": "75261",
+   "name": "Pug vestido de marinheiro sentado numa praia de areia",
+   "x": false
+  },
+  {
+   "altText": "Bananas de dinamite de brinquedo presas a um relógio-timer",
+   "id": "75262",
+   "name": "Bananas de dinamite de brinquedo presas a um relógio-timer",
+   "x": false
+  },
+  {
+   "altText": "Homem pensando em jogar o próprio coração na lixeira",
+   "id": "75263",
+   "name": "Homem pensando em jogar o próprio coração na lixeira",
+   "x": false
+  },
+  {
+   "altText": "Dragão voando sob a lua cheia numa floresta de pinheiros",
+   "id": "75264",
+   "name": "Dragão voando sob a lua cheia numa floresta de pinheiros",
+   "x": false
+  },
+  {
+   "altText": "Executivo determinado montado num cavalo feito de nuvens",
+   "id": "75265",
+   "name": "Executivo determinado montado num cavalo feito de nuvens",
+   "x": false
+  },
+  {
+   "altText": "Mulher laçando uma caixa de presente gigante flutuando",
+   "id": "75266",
+   "name": "Mulher laçando uma caixa de presente gigante flutuando",
+   "x": false
+  },
+  {
+   "altText": "Homem com as mãos na cintura saindo de um ovo de ouro gigante",
+   "id": "75267",
+   "name": "Homem com as mãos na cintura saindo de um ovo de ouro gigante",
+   "x": false
+  },
+  {
+   "altText": "Bola de demolição escrita \"Dívida\" destroçando um homem desesperançado",
+   "id": "75268",
+   "name": "Bola de demolição escrita \"Dívida\" destroçando um homem desesperançado",
+   "x": false
+  },
+  {
+   "altText": "Par de dioneias à espreita",
+   "id": "75269",
+   "name": "Par de dioneias à espreita",
+   "x": false
+  },
+  {
+   "altText": "Mascotes de panda, pinguim, esquilo e urso-polar dançando break",
+   "id": "75270",
+   "name": "Mascotes de panda, pinguim, esquilo e urso-polar dançando break",
+   "x": false
+  },
+  {
+   "altText": "Cabeça de metal brilhante usando óculos de realidade virtual escrito \"oi\"",
+   "id": "75271",
+   "name": "Cabeça de metal brilhante usando óculos de realidade virtual escrito \"oi\"",
+   "x": false
+  },
+  {
+   "altText": "Pererequinha dentro de casa espiando pela tela da janela",
+   "id": "75272",
+   "name": "Pererequinha dentro de casa espiando pela tela da janela",
+   "x": false
+  },
+  {
+   "altText": "Centopeia grande subindo num poste de madeira",
+   "id": "75273",
+   "name": "Centopeia grande subindo num poste de madeira",
+   "x": false
+  },
+  {
+   "altText": "Palmeiras balançando com ventos fortes",
+   "id": "75274",
+   "name": "Palmeiras balançando com ventos fortes",
+   "x": false
+  },
+  {
+   "altText": "Caixa de papelão transformada numa máquina de fazer dinheiro falso",
+   "id": "75275",
+   "name": "Caixa de papelão transformada numa máquina de fazer dinheiro falso",
+   "x": false
+  },
+  {
+   "altText": "Entregador de comida com uma mochila térmica gigante",
+   "id": "75276",
+   "name": "Entregador de comida com uma mochila térmica gigante",
+   "x": false
+  },
+  {
+   "altText": "Calça jeans desbotada dobrada em ângulos esquisitos",
+   "id": "75277",
+   "name": "Calça jeans desbotada dobrada em ângulos esquisitos",
+   "x": false
+  },
+  {
+   "altText": "Espaguetes de piscina na borda da piscina",
+   "id": "75278",
+   "name": "Espaguetes de piscina na borda da piscina",
+   "x": false
+  },
+  {
+   "altText": "Primata peludo de nariz comprido com um formato desconfortável",
+   "id": "75279",
+   "name": "Primata peludo de nariz comprido com um formato desconfortável",
+   "x": true
+  },
+  {
+   "altText": "Líquido grosso parecido com mel sendo despejado de um frasco plástico de produto químico",
+   "id": "75280",
+   "name": "Líquido grosso parecido com mel sendo despejado de um frasco plástico de produto químico",
+   "x": false
+  },
+  {
+   "altText": "Boneco de neve derretendo num gramado ensolarado sem neve",
+   "id": "75281",
+   "name": "Boneco de neve derretendo num gramado ensolarado sem neve",
+   "x": false
+  },
+  {
+   "altText": "Bonequinho de neve feliz",
+   "id": "76036",
+   "name": "Bonequinho de neve feliz",
+   "x": false
+  },
+  {
+   "altText": "Metade de um carro saindo de uma parede, bem alto acima do chão",
+   "id": "76037",
+   "name": "Metade de um carro saindo de uma parede, bem alto acima do chão",
+   "x": false
+  },
+  {
+   "altText": "Galpão de madeira equilibrado precariamente na beira de um penhasco",
+   "id": "76038",
+   "name": "Galpão de madeira equilibrado precariamente na beira de um penhasco",
+   "x": false
+  },
+  {
+   "altText": "Mulher de touca de natação dormindo na cama ao lado de um peixe",
+   "id": "76039",
+   "name": "Mulher de touca de natação dormindo na cama ao lado de um peixe",
+   "x": false
+  },
+  {
+   "altText": "Criancinha olhando para baixo com um esquilo em pé na cabeça dela",
+   "id": "76040",
+   "name": "Criancinha olhando para baixo com um esquilo em pé na cabeça dela",
+   "x": false
+  },
+  {
+   "altText": "Mãos de luva segurando um ovo sobre uma caneca, com uma marreta prestes a quebrá-lo",
+   "id": "76041",
+   "name": "Mãos de luva segurando um ovo sobre uma caneca, com uma marreta prestes a quebrá-lo",
+   "x": false
+  },
+  {
+   "altText": "Carrinho de golfe vazio tombado de lado",
+   "id": "76042",
+   "name": "Carrinho de golfe vazio tombado de lado",
+   "x": false
+  },
+  {
+   "altText": "Sala de estar clara com seis cadeiras vazias viradas umas para as outras",
+   "id": "76043",
+   "name": "Sala de estar clara com seis cadeiras vazias viradas umas para as outras",
+   "x": false
+  },
+  {
+   "altText": "Pessoa fantasiada de galinha dirigindo um ônibus à noite",
+   "id": "76044",
+   "name": "Pessoa fantasiada de galinha dirigindo um ônibus à noite",
+   "x": false
+  },
+  {
+   "altText": "Hambúrguer com mortadela, queijo e um donut no lugar do pão",
+   "id": "76045",
+   "name": "Hambúrguer com mortadela, queijo e um donut no lugar do pão",
+   "x": false
+  },
+  {
+   "altText": "Passarinho amarelo numa sala de estar do tamanho de um pássaro com móveis modernos",
+   "id": "76046",
+   "name": "Passarinho amarelo numa sala de estar do tamanho de um pássaro com móveis modernos",
+   "x": false
+  },
+  {
+   "altText": "Besouro gigantesco descansando no sofá de uma sala moderna",
+   "id": "76047",
+   "name": "Besouro gigantesco descansando no sofá de uma sala moderna",
+   "x": false
+  },
+  {
+   "altText": "Pessoa usando um smartphone comicamente enorme",
+   "id": "76048",
+   "name": "Pessoa usando um smartphone comicamente enorme",
+   "x": false
+  },
+  {
+   "altText": "Pilha de livros de chapéu, óculos e gravata diante de um mapa",
+   "id": "76049",
+   "name": "Pilha de livros de chapéu, óculos e gravata diante de um mapa",
+   "x": false
+  },
+  {
+   "altText": "Mulher tapando o nariz e espiando dentro de uma máquina de lavar com roupas",
+   "id": "76050",
+   "name": "Mulher tapando o nariz e espiando dentro de uma máquina de lavar com roupas",
+   "x": false
+  },
+  {
+   "altText": "Disco voador pairando sobre uma rodovia vazia",
+   "id": "76051",
+   "name": "Disco voador pairando sobre uma rodovia vazia",
+   "x": false
+  },
+  {
+   "altText": "Homem com o topo da cabeça cortado e o interior parecendo uma xícara cheia de café",
+   "id": "76052",
+   "name": "Homem com o topo da cabeça cortado e o interior parecendo uma xícara cheia de café",
+   "x": false
+  },
+  {
+   "altText": "Gato palhaço surpreso segurando balões e uma placa em branco",
+   "id": "76053",
+   "name": "Gato palhaço surpreso segurando balões e uma placa em branco",
+   "x": false
+  },
+  {
+   "altText": "Melancia de peruca loira e máscara preta de Zorro",
+   "id": "76054",
+   "name": "Melancia de peruca loira e máscara preta de Zorro",
+   "x": false
+  },
+  {
+   "altText": "Banana e limão com cílios postiços",
+   "id": "76055",
+   "name": "Banana e limão com cílios postiços",
+   "x": false
+  },
+  {
+   "altText": "Velho pescador de capa de chuva amarela fazendo careta",
+   "id": "76056",
+   "name": "Velho pescador de capa de chuva amarela fazendo careta",
+   "x": false
+  },
+  {
+   "altText": "Morango muito grosso e largo",
+   "id": "76057",
+   "name": "Morango muito grosso e largo",
+   "x": false
+  },
+  {
+   "altText": "Multidão de anões de jardim, um deles segurando uma placa de boas-vindas",
+   "id": "76058",
+   "name": "Multidão de anões de jardim, um deles segurando uma placa de boas-vindas",
+   "x": false
+  },
+  {
+   "altText": "Cabras empoleiradas numa árvore",
+   "id": "76059",
+   "name": "Cabras empoleiradas numa árvore",
+   "x": false
+  },
+  {
+   "altText": "Cores vivas rodopiando em volta de um rosto abstrato cinza",
+   "id": "76060",
+   "name": "Cores vivas rodopiando em volta de um rosto abstrato cinza",
+   "x": false
+  },
+  {
+   "altText": "Mulher sob luz laranja com fantasia de bruxa de Halloween",
+   "id": "76061",
+   "name": "Mulher sob luz laranja com fantasia de bruxa de Halloween",
+   "x": false
+  },
+  {
+   "altText": "Quatro batons abertos",
+   "id": "76062",
+   "name": "Quatro batons abertos",
+   "x": false
+  },
+  {
+   "altText": "Carro numa placa de travessia de cervos com um cervo gigante sinistro de olhos brilhantes e auréola",
+   "id": "76063",
+   "name": "Carro numa placa de travessia de cervos com um cervo gigante sinistro de olhos brilhantes e auréola",
+   "x": false
+  },
+  {
+   "altText": "Grupo fantasiado de mascotes de panda, esquilo, pinguim, tubarão e urso-polar",
+   "id": "76064",
+   "name": "Grupo fantasiado de mascotes de panda, esquilo, pinguim, tubarão e urso-polar",
+   "x": false
+  },
+  {
+   "altText": "Peixe rosa com um cérebro gigante em águas azul-escuras",
+   "id": "76065",
+   "name": "Peixe rosa com um cérebro gigante em águas azul-escuras",
+   "x": false
+  },
+  {
+   "altText": "Velocirraptor de brinquedo segurando um pincel diante de uma telinha em branco num cavalete",
+   "id": "76066",
+   "name": "Velocirraptor de brinquedo segurando um pincel diante de uma telinha em branco num cavalete",
+   "x": false
+  },
+  {
+   "altText": "Várias pessoas diferentes andando sobre a água sob um céu cinzento",
+   "id": "76067",
+   "name": "Várias pessoas diferentes andando sobre a água sob um céu cinzento",
+   "x": false
+  },
+  {
+   "altText": "Pizza com fatias de kiwi de cobertura",
+   "id": "76068",
+   "name": "Pizza com fatias de kiwi de cobertura",
+   "x": false
+  },
+  {
+   "altText": "Monte de paus de canela secos",
+   "id": "76069",
+   "name": "Monte de paus de canela secos",
+   "x": false
+  },
+  {
+   "altText": "Picles de óculos escuros em pé na praia com uma prancha de surfe",
+   "id": "76070",
+   "name": "Picles de óculos escuros em pé na praia com uma prancha de surfe",
+   "x": false
+  },
+  {
+   "altText": "Terrário redondo em aquário com tampa de cortiça",
+   "id": "76071",
+   "name": "Terrário redondo em aquário com tampa de cortiça",
+   "x": false
+  },
+  {
+   "altText": "Vários relógios cuco de madeira numa parede",
+   "id": "76072",
+   "name": "Vários relógios cuco de madeira numa parede",
+   "x": false
+  },
+  {
+   "altText": "Foto em preto e branco de uma boneca encaixada no oco de uma árvore",
+   "id": "76073",
+   "name": "Foto em preto e branco de uma boneca encaixada no oco de uma árvore",
+   "x": true
+  },
+  {
+   "altText": "Copo de plástico transparente com canudo completamente cheio de cubos de açúcar",
+   "id": "76074",
+   "name": "Copo de plástico transparente com canudo completamente cheio de cubos de açúcar",
+   "x": false
+  },
+  {
+   "altText": "Quatro mulheres completamente idênticas num sofá, e uma está triste",
+   "id": "76075",
+   "name": "Quatro mulheres completamente idênticas num sofá, e uma está triste",
+   "x": false
+  },
+  {
+   "altText": "Cachorro de chapéu de chef roxo com as patas na bancada apresentando dois ovos cozidos",
+   "id": "76076",
+   "name": "Cachorro de chapéu de chef roxo com as patas na bancada apresentando dois ovos cozidos",
+   "x": false
+  },
+  {
+   "altText": "Cobra branca num fundo branco",
+   "id": "76077",
+   "name": "Cobra branca num fundo branco",
+   "x": false
+  },
+  {
+   "altText": "Pessoa cavando ao lado de uma placa de rua com uma seta apontando para a direita",
+   "id": "76078",
+   "name": "Pessoa cavando ao lado de uma placa de rua com uma seta apontando para a direita",
+   "x": false
+  },
+  {
+   "altText": "Mulher de camisa social e óculos gritando e empunhando um machado",
+   "id": "76079",
+   "name": "Mulher de camisa social e óculos gritando e empunhando um machado",
+   "x": false
+  },
+  {
+   "altText": "Duas pessoas sentadas num sofá olhando o celular com baldes gigantes na cabeça",
+   "id": "76080",
+   "name": "Duas pessoas sentadas num sofá olhando o celular com baldes gigantes na cabeça",
+   "x": false
+  },
+  {
+   "altText": "Três dançarinos de hip-hop posando na ponta dos pés e inclinados para trás",
+   "id": "76081",
+   "name": "Três dançarinos de hip-hop posando na ponta dos pés e inclinados para trás",
+   "x": false
+  },
+  {
+   "altText": "Orelha humana saindo por um recorte triangular numa parede azul",
+   "id": "76082",
+   "name": "Orelha humana saindo por um recorte triangular numa parede azul",
+   "x": false
+  },
+  {
+   "altText": "Planta em vaso perto de uma janela",
+   "id": "76083",
+   "name": "Planta em vaso perto de uma janela",
+   "x": false
+  },
+  {
+   "altText": "Bolas de sinuca bem juntas com a bola oito no meio",
+   "id": "76084",
+   "name": "Bolas de sinuca bem juntas com a bola oito no meio",
+   "x": false
+  },
+  {
+   "altText": "Três mãos cobertas e pingando tinta preta, magenta e vermelha",
+   "id": "76085",
+   "name": "Três mãos cobertas e pingando tinta preta, magenta e vermelha",
+   "x": false
+  },
+  {
+   "altText": "Um dente-de-leão branco solitário num campo de trevos",
+   "id": "76086",
+   "name": "Um dente-de-leão branco solitário num campo de trevos",
+   "x": false
+  },
+  {
+   "altText": "Tela digital vazia diante de fileiras de zeros e uns",
+   "id": "76087",
+   "name": "Tela digital vazia diante de fileiras de zeros e uns",
+   "x": false
+  },
+  {
+   "altText": "Velocirraptor de jaqueta de couro com um osso enorme e carnudo num prato",
+   "id": "76088",
+   "name": "Velocirraptor de jaqueta de couro com um osso enorme e carnudo num prato",
+   "x": false
+  },
+  {
+   "altText": "Homem sem camisa plantando bananeira numa pedra no meio da água",
+   "id": "76089",
+   "name": "Homem sem camisa plantando bananeira numa pedra no meio da água",
+   "x": false
+  },
+  {
+   "altText": "Vários peixes-palhaço laranja perto de um recife",
+   "id": "76090",
+   "name": "Vários peixes-palhaço laranja perto de um recife",
+   "x": false
+  },
+  {
+   "altText": "Suricato abraçando outro suricato que está gritando",
+   "id": "76091",
+   "name": "Suricato abraçando outro suricato que está gritando",
+   "x": true
+  },
+  {
+   "altText": "Pessoa de capa de chuva amarela diante de uma vastidão selvagem",
+   "id": "76092",
+   "name": "Pessoa de capa de chuva amarela diante de uma vastidão selvagem",
+   "x": false
+  },
+  {
+   "altText": "Cinco dados rolados numa mesa",
+   "id": "76093",
+   "name": "Cinco dados rolados numa mesa",
+   "x": false
+  },
+  {
+   "altText": "Figura sinistra de olhos brilhantes numa porta aberta com luz laranja",
+   "id": "76094",
+   "name": "Figura sinistra de olhos brilhantes numa porta aberta com luz laranja",
+   "x": false
+  },
+  {
+   "altText": "Casal sentado num sofá num campo aberto com um avestruz olhando para eles",
+   "id": "76095",
+   "name": "Casal sentado num sofá num campo aberto com um avestruz olhando para eles",
+   "x": false
+  },
+  {
+   "altText": "Gráfico de barras com três barras diminuindo de altura aos poucos",
+   "id": "76103",
+   "name": "Gráfico de barras com três barras diminuindo de altura aos poucos",
+   "x": false
+  },
+  {
+   "altText": "Gráfico de barras com três barras em que a do meio é muito mais alta que as dos lados",
+   "id": "76104",
+   "name": "Gráfico de barras com três barras em que a do meio é muito mais alta que as dos lados",
+   "x": false
+  },
+  {
+   "altText": "Gráfico de barras com três barras aumentando de altura aos poucos",
+   "id": "76105",
+   "name": "Gráfico de barras com três barras aumentando de altura aos poucos",
+   "x": false
+  },
+  {
+   "altText": "Gráfico de barras com, em ordem, uma barra preta baixa, uma laranja um pouco mais alta e uma verde muito, muito mais alta marcada Muito Mesmo, e ao lado uma casinha de Lego",
+   "id": "76106",
+   "name": "Gráfico de barras com, em ordem, uma barra preta baixa, uma laranja um pouco mais alta e uma verde muito, muito mais alta marcada Muito Mesmo, e ao lado uma casinha de Lego",
+   "x": false
+  },
+  {
+   "altText": "Gráfico de barras com, em ordem, uma criança chorando, uma barra roxa baixa, uma amarela mais alta e a mais alta é uma pilha de panquecas",
+   "id": "76107",
+   "name": "Gráfico de barras com, em ordem, uma criança chorando, uma barra roxa baixa, uma amarela mais alta e a mais alta é uma pilha de panquecas",
+   "x": false
+  },
+  {
+   "altText": "Gráfico de barras com três barras: a mais baixa marcada com uma pilha de dinheiro, a do meio com uma cabra e a mais alta com uma lixeira",
+   "id": "76108",
+   "name": "Gráfico de barras com três barras: a mais baixa marcada com uma pilha de dinheiro, a do meio com uma cabra e a mais alta com uma lixeira",
+   "x": false
+  },
+  {
+   "altText": "Gráfico de barras com três barras: a mais baixa marcada com um despertador, a do meio com um morango e a mais alta com um gatinho",
+   "id": "76109",
+   "name": "Gráfico de barras com três barras: a mais baixa marcada com um despertador, a do meio com um morango e a mais alta com um gatinho",
+   "x": false
+  },
+  {
+   "altText": "Gráfico de barras com três barras aumentando de altura, a mais alta marcada 100%, e ao lado uma galinha botando um ovo",
+   "id": "76110",
+   "name": "Gráfico de barras com três barras aumentando de altura, a mais alta marcada 100%, e ao lado uma galinha botando um ovo",
+   "x": false
+  },
+  {
+   "altText": "Gráfico de barras com três barras aumentando de altura, a mais alta sendo atacada por um dinossauro",
+   "id": "76111",
+   "name": "Gráfico de barras com três barras aumentando de altura, a mais alta sendo atacada por um dinossauro",
+   "x": false
+  },
+  {
+   "altText": "Diagrama de Venn com uma cabra à esquerda e um morango à direita, e a área comum do centro marcada com um ponto de interrogação",
+   "id": "76112",
+   "name": "Diagrama de Venn com uma cabra à esquerda e um morango à direita, e a área comum do centro marcada com um ponto de interrogação",
+   "x": false
+  },
+  {
+   "altText": "Diagrama de Venn com uma cabra à esquerda e pilhas de dinheiro à direita, e a área comum do centro marcada com um ponto de interrogação",
+   "id": "76113",
+   "name": "Diagrama de Venn com uma cabra à esquerda e pilhas de dinheiro à direita, e a área comum do centro marcada com um ponto de interrogação",
+   "x": false
+  },
+  {
+   "altText": "Diagrama de Venn com um castor à esquerda e pilhas de dinheiro à direita, e a área comum do centro marcada com um ponto de interrogação",
+   "id": "76114",
+   "name": "Diagrama de Venn com um castor à esquerda e pilhas de dinheiro à direita, e a área comum do centro marcada com um ponto de interrogação",
+   "x": false
+  },
+  {
+   "altText": "Diagrama de Venn com uma baleia à esquerda e pilhas de dinheiro à direita, e a área comum do centro marcada com um ponto de interrogação",
+   "id": "76115",
+   "name": "Diagrama de Venn com uma baleia à esquerda e pilhas de dinheiro à direita, e a área comum do centro marcada com um ponto de interrogação",
+   "x": false
+  },
+  {
+   "altText": "Diagrama de Venn com um tatu à esquerda e um balão dourado de coração à direita, e a área comum do centro marcada com um ponto de interrogação",
+   "id": "76116",
+   "name": "Diagrama de Venn com um tatu à esquerda e um balão dourado de coração à direita, e a área comum do centro marcada com um ponto de interrogação",
+   "x": false
+  },
+  {
+   "altText": "Diagrama de Venn com uma isca de pesca à esquerda e um despertador à direita, e a área comum do centro é um ponto de interrogação",
+   "id": "76117",
+   "name": "Diagrama de Venn com uma isca de pesca à esquerda e um despertador à direita, e a área comum do centro é um ponto de interrogação",
+   "x": false
+  },
+  {
+   "altText": "Diagrama de Venn com uma cabra à esquerda e um despertador à direita, e a área comum do centro é um ponto de interrogação",
+   "id": "76118",
+   "name": "Diagrama de Venn com uma cabra à esquerda e um despertador à direita, e a área comum do centro é um ponto de interrogação",
+   "x": false
+  },
+  {
+   "altText": "Diagrama de Venn com um tatu à esquerda e uma casinha de Lego à direita, e a área comum do centro é um ponto de interrogação",
+   "id": "76119",
+   "name": "Diagrama de Venn com um tatu à esquerda e uma casinha de Lego à direita, e a área comum do centro é um ponto de interrogação",
+   "x": false
+  },
+  {
+   "altText": "Diagrama de Venn com um dinossauro à esquerda e uma casinha de Lego à direita, com um ponto de interrogação na área comum",
+   "id": "76120",
+   "name": "Diagrama de Venn com um dinossauro à esquerda e uma casinha de Lego à direita, com um ponto de interrogação na área comum",
+   "x": false
+  },
+  {
+   "altText": "Diagrama de Venn em que a esquerda é papel higiênico, a direita é um sapo e a área comum é um ponto de interrogação",
+   "id": "76121",
+   "name": "Diagrama de Venn em que a esquerda é papel higiênico, a direita é um sapo e a área comum é um ponto de interrogação",
+   "x": false
+  },
+  {
+   "altText": "Diagrama de Venn com uma baleia à esquerda e uma pilha de panquecas à direita, e um ponto de interrogação na área comum",
+   "id": "76122",
+   "name": "Diagrama de Venn com uma baleia à esquerda e uma pilha de panquecas à direita, e um ponto de interrogação na área comum",
+   "x": false
+  },
+  {
+   "altText": "Gráfico de linha em que o eixo vertical tem um cifrão, o horizontal um rato, e a linha se curva para cima",
+   "id": "76123",
+   "name": "Gráfico de linha em que o eixo vertical tem um cifrão, o horizontal um rato, e a linha se curva para cima",
+   "x": false
+  },
+  {
+   "altText": "Gráfico de linha em que o eixo horizontal está marcado Progresso e a linha é um emaranhado de rabiscos",
+   "id": "76124",
+   "name": "Gráfico de linha em que o eixo horizontal está marcado Progresso e a linha é um emaranhado de rabiscos",
+   "x": false
+  },
+  {
+   "altText": "Gráfico de linha em que o eixo vertical tem um gatinho, o horizontal um rato, e a linha é uma curva de sino",
+   "id": "76125",
+   "name": "Gráfico de linha em que o eixo vertical tem um gatinho, o horizontal um rato, e a linha é uma curva de sino",
+   "x": false
+  },
+  {
+   "altText": "Gráfico de linha em que o eixo vertical tem um cacho de bananas, o horizontal está marcado Tempo, e a linha cai",
+   "id": "76126",
+   "name": "Gráfico de linha em que o eixo vertical tem um cacho de bananas, o horizontal está marcado Tempo, e a linha cai",
+   "x": false
+  },
+  {
+   "altText": "Gráfico de linha ondulada marcado com o símbolo pi ao lado de uma cabeça de cabra",
+   "id": "76127",
+   "name": "Gráfico de linha ondulada marcado com o símbolo pi ao lado de uma cabeça de cabra",
+   "x": false
+  },
+  {
+   "altText": "Gráfico de linha em que o eixo vertical é um ponto de interrogação e a linha horizontal é um rabisco que termina no traseiro de uma galinha",
+   "id": "76128",
+   "name": "Gráfico de linha em que o eixo vertical é um ponto de interrogação e a linha horizontal é um rabisco que termina no traseiro de uma galinha",
+   "x": false
+  },
+  {
+   "altText": "Gráfico de linha em que um castor está comendo a linha",
+   "id": "76129",
+   "name": "Gráfico de linha em que um castor está comendo a linha",
+   "x": false
+  },
+  {
+   "altText": "Gráfico de linha em que o eixo vertical está marcado NÃO e a linha horizontal vai direto até um despertador",
+   "id": "76130",
+   "name": "Gráfico de linha em que o eixo vertical está marcado NÃO e a linha horizontal vai direto até um despertador",
+   "x": false
+  },
+  {
+   "altText": "Gráfico de pizza ao lado da foto de uma cabra, com a fatia menor marcada com um ponto de interrogação",
+   "id": "76131",
+   "name": "Gráfico de pizza ao lado da foto de uma cabra, com a fatia menor marcada com um ponto de interrogação",
+   "x": false
+  },
+  {
+   "altText": "Gráfico de pizza dividido meio a meio pairando sobre uma pilha de dinheiro",
+   "id": "76132",
+   "name": "Gráfico de pizza dividido meio a meio pairando sobre uma pilha de dinheiro",
+   "x": false
+  },
+  {
+   "altText": "Gatinho ao lado de um gráfico de pizza quase todo verde marcado com cifrões e uma fatia preta marcada com um ponto de interrogação",
+   "id": "76133",
+   "name": "Gatinho ao lado de um gráfico de pizza quase todo verde marcado com cifrões e uma fatia preta marcada com um ponto de interrogação",
+   "x": false
+  },
+  {
+   "altText": "Gráfico de pizza com a parte maior marcada com uma lixeira",
+   "id": "76134",
+   "name": "Gráfico de pizza com a parte maior marcada com uma lixeira",
+   "x": false
+  },
+  {
+   "altText": "Gráfico de pizza com a parte maior marcada com uma isca de pesca",
+   "id": "76135",
+   "name": "Gráfico de pizza com a parte maior marcada com uma isca de pesca",
+   "x": false
+  },
+  {
+   "altText": "Gráfico de pizza com a maior parte marcada com uma isca de pesca e uma criança chorando",
+   "id": "76136",
+   "name": "Gráfico de pizza com a maior parte marcada com uma isca de pesca e uma criança chorando",
+   "x": false
+  },
+  {
+   "altText": "Gráfico de pizza com a área maior marcada com um rolo de papel higiênico e uma fatia pequena marcada com um ponto de interrogação",
+   "id": "76137",
+   "name": "Gráfico de pizza com a área maior marcada com um rolo de papel higiênico e uma fatia pequena marcada com um ponto de interrogação",
+   "x": false
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+MAIN(Neighbor): Posso levar alguma coisa?
+-MAC-> Macarrão com queijo e amizade
+-BEAN-> Salada de nove feijões
+-KEG-> Um barril de mostarda
+-HUNGRY-> Só amigos famintos!
+
+MAC(Neighbor): Tenho dois de três!
+-SUCCESS-> Tudo está se encaixando.
+
+BEAN(Neighbor): Tenho feijão suficiente!
+-SUCCESS-> Tudo está se encaixando.
+
+KEG(Neighbor): Apimentado ou com mel?
+-SUCCESS> Os dois! Vamos a noite toda!
+
+HUNGRY(Neighbor): Ótimo! O meu coral de 30 membros está visitando!
+-SUCCESS-> Ih.

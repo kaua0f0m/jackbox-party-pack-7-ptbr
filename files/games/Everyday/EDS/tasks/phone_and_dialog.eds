@@ -1,0 +1,647 @@
+REM : Dialog Neighbor
+CLONE DEED "DialogBase" "NeighborDialog"
+    SET INSTRUCTIONS "Atender o visitante"
+    SET CATEGORY "NEIGHBOR"        
+END
+
+DEF TASK "NeighborAtDoor"
+    SET DURATION <5H>
+    REM : TALKING TIMEOUT
+    SET NAME "Tem alguém na porta"
+    SET THEME "TALKING"
+    SET CATEGORY "MEDIUM"
+    
+    STEP "First" "NeighborDialog"
+    
+    NEXT "First" SUCCESS FAILURE
+END
+
+REM : Ice Cream Man
+CLONE DEED "DialogBase" "IceCreamDialog"
+    SET INSTRUCTIONS "Comprar sorvete"
+    SET CONTENT_ID "ICE_CREAM_VAN"
+END
+
+DEF TASK "IceCreamMan"
+    SET DURATION <5H>
+    REM : TALKING TIMEOUT
+    SET NAME "Carrinho de sorvete! Carrinho de sorvete!"
+    SET THEME "TALKING"
+    SET CATEGORY "MEDIUM"
+
+    STEP "First" "IceCreamDialog"
+    
+    NEXT "First" SUCCESS FAILURE
+END
+
+
+REM : Vegan Pizza
+CLONE DEED "DialogBase" "VeganPizzaDialog"
+    SET INSTRUCTIONS "Pedir pizza"
+    SET CONTENT_ID "PIZZA_ORDER"
+END
+
+CLONE DEED "PhoneBase" "PhoneVeganPizza"
+    SET INSTRUCTIONS "Ligar para a Pizzaria Vegana Pimentões Fingidos"
+    SET CONTENT_ID "PEPPER-VEGAN"
+END
+
+DEF TASK "PizzaOrder"
+    SET DURATION <5H>
+    REM : TALKING TIMEOUT
+    SET NAME "Pedir pizza"
+    SET THEME "TALKING"
+    SET CATEGORY "HIGH"
+    
+    STEP "1" "PhoneVeganPizza"
+    STEP "2" "VeganPizzaDialog"
+    
+    NEXT "1" "2" FAILURE
+    NEXT "2" SUCCESS FAILURE
+END
+
+REM : Fridge Repair
+CLONE DEED "DialogBase" "FixFridgeDialog"
+    SET INSTRUCTIONS "Falar com a assistência técnica"
+    SET CONTENT_ID "FRIDGE_REPAIR"
+END
+
+CLONE DEED "PhoneBase" "PhoneRepairShop"
+    SET INSTRUCTIONS "Ligar para o Conserto Bem Razoável"
+    SET CONTENT_ID "QUITE-A-REPA"
+END
+
+DEF TASK "FridgeRepair"
+    SET DURATION <5H>
+    REM : TALKING TIMEOUT
+    SET NAME "Ligar para a assistência técnica sobre a geladeira"
+    SET THEME "TALKING"
+    SET CATEGORY "HIGH"
+    SET CAPTAIN "MATURE"
+  
+    STEP "1" "PhoneRepairShop"
+    STEP "2" "FixFridgeDialog"
+    
+    NEXT "1" "2" FAILURE
+    NEXT "2" SUCCESS FAILURE
+END
+
+
+
+REM : Fix the Wifi
+CLONE DEED "PhoneBase" "PhoneISP"
+    SET INSTRUCTIONS "Ligar para o Provedor de Internet BigBand"
+    SET CONTENT_ID "BIGBAND_INTE"
+END
+
+CLONE DEED "Nothing5" "Wait"
+    SET INSTRUCTIONS "Você está em espera..."
+END
+
+CLONE DEED "SwipeLeft" "Unplug"
+    SET INSTRUCTIONS "Hmmm... talvez desligar o roteador da tomada?"
+END
+
+CLONE DEED "SwipeRight" "PlugIn"
+    SET INSTRUCTIONS "Agora ligue de volta"
+END
+
+CLONE DEED "SwipeDown" "Works"
+    SET INSTRUCTIONS "Funcionou. Desligue o telefone."
+END
+
+DEF TASK "FixWifi"
+    SET NAME "Consertar o wi-fi"
+    SET THEME "TALKING"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "HIGH"
+    SET DURATION <5H>
+    REM : TALKING TIMEOUT
+
+    STEP "1" "PhoneISP"
+    STEP "2" "Wait"
+    STEP "3" "Unplug"
+    STEP "4" "PlugIn"
+    STEP "5" "Works"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" "5" FAILURE
+    NEXT "5" SUCCESS FAILURE
+END
+
+REM : Fix Car
+CLONE DEED "SwipeUp" "OpenHood"
+    SET INSTRUCTIONS "Abrir o capô"
+END
+
+CLONE DEED "Hold3" "Look"
+    SET INSTRUCTIONS "Olhar ao redor pensativo"
+END
+
+CLONE DEED "Tap5" "Hit"
+    SET INSTRUCTIONS "Bater no motor aleatoriamente com o martelo"
+END
+
+CLONE DEED "Nothing3" "Realize"
+    SET INSTRUCTIONS "Perceber que você só piorou"
+END
+
+CLONE DEED "PhoneCategory" "Call"
+    SET INSTRUCTIONS "Ligar para o mecânico"
+    SET CATEGORY "CAR"
+END
+
+DEF TASK "CarSound"
+    SET NAME "O carro está fazendo um barulho estranho"
+    SET THEME "TALKING"
+    SET CAPTAIN "MATURE"
+    SET CATEGORY "HIGH"
+    SET DURATION <1H>
+
+    STEP "1" "OpenHood"
+    STEP "2" "Look"
+    STEP "3" "Hit"
+    STEP "4" "Realize"
+    STEP "5" "Call"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" "5" FAILURE
+    NEXT "5" SUCCESS FAILURE
+END
+
+REM Oh No Ants v1
+CLONE DEED "Hold3" "LookClose"
+    SET INSTRUCTIONS "Olhar de perto para ver de que tipo são"
+END
+
+CLONE DEED "Nothing2" "Remember"
+    SET INSTRUCTIONS "Lembrar que você não sabe nada de formigas"
+END
+
+CLONE DEED "PhoneCategory" "Exterminator"
+    SET INSTRUCTIONS "Ligar para o dedetizador"
+    SET CATEGORY "EXTERMINATOR"
+END
+
+DEF TASK "OhNoAnts1"
+    SET NAME "Ai, não! Formigas!"
+    SET THEME "MISC"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "HIGH"
+    SET DURATION <5H>
+    REM : TALKING TIMEOUT
+
+    STEP "1" "LookClose"
+    STEP "2" "Remember"
+    STEP "3" "Exterminator"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" SUCCESS FAILURE
+END
+
+
+REM : Food Prank
+
+CLONE DEED "PhoneCategory" "FoodPrank1"
+    SET INSTRUCTIONS "Fazer um pedido de comida de trote para os vizinhos"
+    SET CATEGORY "FOOD"
+END
+
+CLONE DEED "Nothing3" "ThinkPrank1"
+    SET INSTRUCTIONS "Provavelmente não deveria fazer de novo..."
+END
+
+CLONE DEED "PhoneCategory" "FoodPrank2"
+    SET INSTRUCTIONS "Fazer um pedido de comida de trote para os vizinhos"
+    SET CATEGORY "FOOD"
+END
+
+CLONE DEED "Nothing3" "ThinkPrank2"
+    SET INSTRUCTIONS "Só mais uma..."
+END
+
+CLONE DEED "PhoneCategory" "FoodPrank3"
+    SET INSTRUCTIONS "Fazer um pedido de comida de trote para os vizinhos"
+    SET CATEGORY "FOOD"
+END
+
+DEF TASK "Prank1"
+    SET NAME "Aplicar o clássico trote do pedido de comida"
+    SET THEME "TALKING"
+    SET CAPTAIN "YOUNG"
+    SET CATEGORY "ULTRA"
+    SET DURATION <5H>
+    REM : TALKING TIMEOUT
+
+    STEP "1" "FoodPrank1"
+    STEP "2" "ThinkPrank1"
+    STEP "3" "FoodPrank2"
+    STEP "4" "ThinkPrank2"
+    STEP "5" "FoodPrank3"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" "5" FAILURE
+    NEXT "5" SUCCESS FAILURE
+END
+
+
+REM : Sleepover call
+
+CLONE DEED "PhoneCategory" "SleepoverPickupCall"
+    SET INSTRUCTIONS "Ligar para o pai ou a mãe para te buscar da festa do pijama"
+    SET CONTENT_ID "DEVILS_FAMIL"
+END
+
+DEF TASK "SleepoverPickup"
+    SET NAME "Ligar para o pai ou a mãe te buscar da festa do pijama"
+    SET THEME "TALKING"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "HIGH"
+    SET DURATION <1H>
+
+    STEP "1" "SleepoverPickupCall"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+
+REM : Call Roofer
+CLONE DEED "PhoneCategory" "CallRooferTask"
+    SET INSTRUCTIONS "Ligar para o telhadista consertar a goteira"
+    SET CATEGORY "CONTRACTOR"
+END
+
+DEF TASK "CallRoofer"
+    SET NAME "Ligar para o telhadista consertar a goteira"
+    SET THEME "TALKING"
+    SET CAPTAIN "MATURE"
+    SET CATEGORY "HIGH"
+    SET DURATION <5H>
+    REM : TALKING TIMEOUT
+
+    STEP "1" "CallRooferTask"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Order a cake
+
+CLONE DEED "PhoneBase" "OrderCake1"
+    SET INSTRUCTIONS "Ligar para o Bolo e Carregado"
+    SET CONTENT_ID "CAKED_N_LOAD"
+END
+
+CLONE DEED "Tap1" "OrderCake2"
+    SET INSTRUCTIONS "Pedir um bolo Sem Dedicatória"
+END
+
+CLONE DEED "Tap1" "OrderCake3"
+    SET INSTRUCTIONS "Esclarecer que deve estar escrito “Sem Dedicatória”"
+END
+
+CLONE DEED "Nothing4" "OrderCake4"
+    SET INSTRUCTIONS "Porque é uma piada interna"
+END
+
+DEF TASK "OrderCake"
+    SET NAME "Encomendar um bolo"
+    SET CAPTAIN "MATURE"
+    SET CATEGORY "HIGH"
+    SET THEME "TALKING"
+    SET DURATION <5H>
+    REM : TALKING TIMEOUT
+
+    STEP "1" "OrderCake1"
+    STEP "2" "OrderCake2"
+    STEP "3" "OrderCake3"
+    STEP "4" "OrderCake4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : Negotiate Cable Bundle
+
+CLONE DEED "PhoneBase" "CableBundle1"
+    SET INSTRUCTIONS "Ligar para o Provedor de Internet BigBand"
+    SET CONTENT_ID "BIGBAND_INTE"
+END
+
+CLONE DEED "Nothing3" "CableBundle2"
+    SET INSTRUCTIONS "Você é o 1º da fila"
+END
+
+CLONE DEED "Nothing3" "CableBundle3"
+    SET INSTRUCTIONS "Você é o 3º da fila"
+END
+
+CLONE DEED "Nothing3" "CableBundle4"
+    SET INSTRUCTIONS "Você mal está na fila"
+END
+
+CLONE DEED "Tap1" "CableBundle5"
+    SET INSTRUCTIONS "Escolher o pacote premium"
+END
+
+DEF TASK "CableBundle"
+    SET NAME "Negociar o pacote de TV a cabo"
+    SET CAPTAIN "ADULTS"
+    SET CATEGORY "HIGH"
+    SET THEME "RECREATION"
+    SET DURATION <5H>
+    REM : TALKING TIMEOUT
+
+    STEP "1" "CableBundle1"
+    STEP "2" "CableBundle2"
+    STEP "3" "CableBundle3"
+    STEP "4" "CableBundle4"
+    STEP "5" "CableBundle5"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" "5" FAILURE
+    NEXT "5" SUCCESS FAILURE
+END
+
+REM : Cancel dinner plans
+
+CLONE DEED "SwipeUp" "CancelDinner1"
+    SET INSTRUCTIONS "Ih, é hoje à noite? Confira o seu calendário"
+END
+
+CLONE DEED "Nothing4" "CancelDinner2"
+    SET INSTRUCTIONS "Considerar seriamente cancelar a interação social..."
+END
+
+CLONE DEED "PhoneCategory" "CancelDinner3"
+    SET INSTRUCTIONS "Ligar para os vizinhos para cancelar os planos de última hora"
+    SET CATEGORY "RESIDENCE"
+END
+
+DEF TASK "CancelDinner"
+    SET NAME "Cancelar os planos de jantar"
+    SET CAPTAIN "MATURE"
+    SET CATEGORY "HIGH"
+    SET THEME "GUESTS"
+    SET DURATION <5H>
+    REM : TALKING TIMEOUT
+
+    STEP "1" "CancelDinner1"
+    STEP "2" "CancelDinner2"
+    STEP "3" "CancelDinner3"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" SUCCESS FAILURE
+END
+
+REM : Angry opossum in the backyard! Call animal control!
+
+CLONE DEED "Hold2" "AnimalControl1"
+    SET INSTRUCTIONS "Investigar aquele rosnado estranho"
+END
+
+CLONE DEED "SwipeDown" "AnimalControl2"
+    SET INSTRUCTIONS "Aah! Entre!"
+END
+
+CLONE DEED "SwipeLeft" "AnimalControl3"
+    SET INSTRUCTIONS "Feche a porta!"
+END
+
+CLONE DEED "PhoneBase" "AnimalControl4"
+    SET INSTRUCTIONS "Chame o Controle de Animais, JÁ!!!"
+    SET CATEGORY "ANIMALCONTROL"
+END
+
+DEF TASK "AnimalControl"
+    SET NAME "Gambá bravo! Chame o controle de animais!"
+    SET CAPTAIN "MATURE"
+    SET CATEGORY "HIGH"
+    SET THEME "YARD_WORK"
+    SET DURATION <5H>
+    REM : TALKING TIMEOUT
+
+    STEP "1" "AnimalControl1"
+    STEP "2" "AnimalControl2"
+    STEP "3" "AnimalControl3"
+    STEP "4" "AnimalControl4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : Cancel magazine subscriptions
+
+CLONE DEED "SwipeDown" "CancelMagazine1"
+    SET INSTRUCTIONS "Jogar fora pilhas de revistas"
+END
+
+CLONE DEED "SwipeDown" "CancelMagazine2"
+    SET INSTRUCTIONS "Por que somos assinantes de todas elas?"
+END
+
+CLONE DEED "PhoneCategory" "CancelMagazine3"
+    SET INSTRUCTIONS "Ligar para cancelar as assinaturas de revista"
+    SET CATEGORY "MAGAZINE"
+END
+
+DEF TASK "CancelMagazine"
+    SET NAME "Cancelar as assinaturas de revista"
+    SET CAPTAIN "MATURE"
+    SET CATEGORY "HIGH"
+    SET THEME "PAPERWORK"
+    SET DURATION <5H>
+    REM : TALKING TIMEOUT
+
+    STEP "1" "CancelMagazine1"
+    STEP "2" "CancelMagazine2"
+    STEP "3" "CancelMagazine3"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" SUCCESS FAILURE
+END
+
+REM : Make restaurant reservation
+
+CLONE DEED "Hold2" "RestaurantReservation1"
+    SET INSTRUCTIONS "Hm, onde vamos comer?"
+END
+
+CLONE DEED "PhoneCategory" "RestaurantReservation2"
+    SET INSTRUCTIONS "Ligar para o restaurante para reservar mesa"
+    SET CATEGORY "FOOD"
+END
+
+CLONE DEED "Hold2" "RestaurantReservation3"
+    SET INSTRUCTIONS "Acontece que eles não aceitam reservas"
+END
+
+DEF TASK "RestaurantReservation"
+    SET NAME "Fazer reserva no restaurante"
+    SET CAPTAIN "ADULTS"
+    SET CATEGORY "HIGH"
+    SET THEME "TALKING"
+    SET DURATION <5H>
+    REM : TALKING TIMEOUT
+
+    STEP "1" "RestaurantReservation1"
+    STEP "2" "RestaurantReservation2"
+    STEP "3" "RestaurantReservation3"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" SUCCESS FAILURE
+END
+
+REM : Answer the phone
+
+CLONE DEED "DialogBase" "AnswerPhone"
+    SET INSTRUCTIONS "Falar com quem ligou"
+    SET CATEGORY "ANSWERPHONE"
+END
+
+DEF TASK "AnswerPhone"
+    SET NAME "O telefone está tocando"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "HIGH"
+    SET THEME "TALKING"
+    SET DURATION <3H>
+
+    STEP "1" "AnswerPhone"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Make dentist appointment
+CLONE DEED "DialogID" "DentistAppt"
+    SET INSTRUCTIONS "Marcar um horário"
+    SET CONTENT_ID "DENTIST"
+END
+
+DEF TASK "DentistAppt"
+    SET NAME "Marcar consulta no dentista"
+    SET CAPTAIN "MATURE"
+    SET CATEGORY "MEDIUM"
+    SET THEME "TALKING"
+    SET DURATION <3H>
+
+    STEP "1" "DentistAppt"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Call cable company to add a channel
+CLONE DEED "DialogID" "AddCableChannel"
+    SET INSTRUCTIONS "Falar com o atendente da TV a cabo"
+    SET CONTENT_ID "CABLECO"
+END
+
+DEF TASK "AddCableChannel"
+    SET NAME "Ligar para a empresa de TV a cabo para adicionar um canal"
+    SET CAPTAIN "MATURE"
+    SET CATEGORY "MEDIUM"
+    SET THEME "TALKING"
+    SET DURATION <3H>
+
+    STEP "1" "AddCableChannel"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Pretend action figures are talking
+CLONE DEED "DialogID" "ActionFigures"
+    SET INSTRUCTIONS "Fingir que os bonecos de ação estão conversando"
+    SET CONTENT_ID "ACTION_FIGURES"
+END
+
+DEF TASK "ActionFigures"
+    SET NAME "Fingir que os seus bonecos de ação estão conversando"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "MEDIUM"
+    SET THEME "TALKING"
+    SET DURATION <3H>
+
+    STEP "1" "ActionFigures"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Get invited to classmate's birthday
+CLONE DEED "DialogID" "BirthdayInvite"
+    SET INSTRUCTIONS "Agir com naturalidade"
+    SET CONTENT_ID "BIRTHDAY_INVITE"
+END
+
+DEF TASK "BirthdayInvite"
+    SET NAME "Conseguir um convite para o aniversário do colega de classe"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "MEDIUM"
+    SET THEME "TALKING"
+    SET DURATION <3H>
+
+    STEP "1" "BirthdayInvite"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Compliment neighbor's petunias
+CLONE DEED "DialogID" "Petunias"
+    SET INSTRUCTIONS "Elogiar as petúnias do vizinho"
+    SET CONTENT_ID "COMPLIMENT_PETUNIAS"
+END
+
+DEF TASK "Petunias"
+    SET NAME "Elogiar as petúnias do vizinho"
+    SET CAPTAIN "ADULTS"
+    SET CATEGORY "MEDIUM"
+    SET THEME "TALKING"
+    SET DURATION <3H>
+
+    STEP "1" "Petunias"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+
+REM : ------------------------------------------------
+REM : Define Task Set
+
+DEF TASKSET "PhoneDialog"
+    SET MAX_SPAWNS 5
+
+    ADDTASK "NeighborAtDoor"
+    ADDTASK "IceCreamMan"
+    ADDTASK "PizzaOrder"
+    ADDTASK "FridgeRepair"
+    ADDTASK "FixWifi"
+    ADDTASK "CarSound"
+    ADDTASK "OhNoAnts1"
+    ADDTASK "Prank1"
+    ADDTASK "CallRoofer"
+    ADDTASK "OrderCake"
+    ADDTASK "CableBundle"
+    ADDTASK "CancelDinner"
+    ADDTASK "AnimalControl"
+    ADDTASK "CancelMagazine"
+    ADDTASK "RestaurantReservation"
+    ADDTASK "AnswerPhone"
+    ADDTASK "DentistAppt"
+    ADDTASK "AddCableChannel"
+    ADDTASK "ActionFigures"
+    ADDTASK "BirthdayInvite"
+    ADDTASK "Petunias"
+END

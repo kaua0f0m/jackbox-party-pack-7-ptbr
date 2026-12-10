@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "boneco troll",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "thing",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "toy",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "medium",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "boneca|troll",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "troll doll|trolls|Troll|a troll doll|a troll|trollz|troll dolls",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

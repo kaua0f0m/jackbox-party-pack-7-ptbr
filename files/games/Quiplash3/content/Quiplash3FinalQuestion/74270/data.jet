@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Três verdades simples sobre a humanidade",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "nós fedemos|nós bebemos|nós gostamos de cachorros|estamos fazendo o nosso melhor|o nosso melhor não é suficiente|estamos condenados|vivemos|amamos|somos maldosos no Twitter",
+   "n": "SafetyQuips"
+  }
+ ]
+}

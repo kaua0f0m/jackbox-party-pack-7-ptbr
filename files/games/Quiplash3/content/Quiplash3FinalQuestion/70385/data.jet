@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Três coberturas que a Baskin-Robbins nunca vai oferecer",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "croutons|cenoura ralada|azeitona preta|calda quenti|churrinhos|granulados|óleo de motor|velas de ignição|um motor V8 funcionando",
+   "n": "SafetyQuips"
+  }
+ ]
+}

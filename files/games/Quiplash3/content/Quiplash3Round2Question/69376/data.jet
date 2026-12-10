@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "A grande ação de participação do público nas sessões da madrugada de <i>O Mágico de Oz</i>",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "todo mundo joga palha|o pessoal grita “Fora do Kansas?”|a plateia grita “covarde!”",
+   "n": "SafetyQuips"
+  }
+ ]
+}

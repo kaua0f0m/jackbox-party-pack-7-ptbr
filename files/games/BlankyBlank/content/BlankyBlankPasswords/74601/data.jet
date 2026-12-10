@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "Como Treinar o seu Dragão",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "story",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "animation",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "medium",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "soluço|banguela",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "Como Treinar o seu Dragao|How To Train Your Dragon|HTTYD|How To Train Your Dragon 2|How To Train Your Dragon 3|Dreamworks Dragons|Dragons|How To Train A Dragon|Train Your Dragon|How To Train Your Dragon: The Hidden World",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

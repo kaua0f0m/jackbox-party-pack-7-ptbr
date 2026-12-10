@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "Diário de um Banana",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "story",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "book",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "hard",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "Diario de um Banana|Diary of a Wimpy Kid|Wimpy Kid|Dairy of a Wimpy Kid|Diary of the Wimpy Kid|Diary of a Whimpy Kid|Whimpy Kid",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

@@ -1,0 +1,445 @@
+DEF EPISODE "BeachDay"
+    SET CHOOSABLE TRUE
+    SET EMERGENCY "EmergencyTasks"
+    SET NAME "Toalha de Praia Belzebu"
+    SET DESCRIPTION "O ar-condicionado quebrou e a família está a 6.000 quilômetros do litoral mais próximo. Então eles decidem fazer um <font color='#AF0000'>dia de praia em casa</font>. Será que conseguem manter o ritmo de ilha e ainda dar conta das tarefas?"
+    SET SUCCESS_MESSAGE "Barbatanas para cima, Diabos! Ouvimos o boato de que vocês passaram o dia com bronzeado parelho e vibes tranquilas. Vocês até inspiraram os vizinhos a criarem os próprios ecossistemas em casa. Não deixem de conhecer a floresta decídua na cozinha da Margarete!"
+    SET FAILURE_MESSAGE "Más notícias: algumas pessoas simplesmente não estão prontas para a responsabilidade de “encontrar a sua praia”. Hora de passar babosa nas queimaduras de sol e lidar com essa infestação de ratos-caranguejo."
+
+
+    REM : ------------------------------
+
+    REM : SCORE TARGETS
+    INCLUDE "../templates/oneday/score_target.eds"
+    
+    REM : TASK SCHEDULE
+    INCLUDE "../templates/oneday/schedule.eds"
+    
+    REM : MEALS
+    INCLUDE "../templates/oneday/meals.eds"
+
+    REM : ------------------------------
+     
+    REM : ROUND 1 STORY TASKS
+    SCHEDULE TASK "BeachThermo" <1 8:00>
+    SCHEDULE TASK "BeachCallAC" <1 8:30>
+    SCHEDULE TASK "BeachSupplies" <1 9:00>
+    SCHEDULE TASK "BeachRadio" <1 9:30>
+    SCHEDULE TASK "PourSand" <1 10:00>
+         
+    REM : ROUND 2 STORY TASKS
+    SCHEDULE TASK "BeachBalls" <2 13:01>
+    SCHEDULE TASK "TropicalBeverage" <2 13:00>
+    SCHEDULE TASK "BeachLifeguardRecruit" <2 15:00>
+    SCHEDULE TASK "BeachOcean" <2 16:00>
+
+    REM : ROUND 3 STORY TASKS
+    SCHEDULE TASK "BeachFlirt" <3 19:01>
+    SCHEDULE TASK "BeachLimbo" <3 19:30>
+    SCHEDULE TASK "BeachShells" <3 20:00>
+    SCHEDULE TASK "FamilyTan" <3 20:30>
+    SCHEDULE TASK "BeachACParty" <3 20:45>
+END
+
+
+REM : ------------------------------
+
+REM : Define this episode's story tasks below
+
+REM : Attempt to fix the thermostat
+CLONE DEED "Gizmos3" "BeachThermo"
+    SET INSTRUCTIONS "Tentar consertar o termostato"
+    SET NAME "Sistemas TermoTron"
+END
+
+DEF TASK "BeachThermo"
+    SET NAME "Tentar consertar o termostato"
+    SET ASKER_NAME "Pedir ajuda para tentar consertar o termostato"
+    SET HELPER_NAME "Ajudar <ASKER> a tentar consertar o termostato"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "BeachThermo"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Call the A/C Ccompany
+CLONE DEED "PhoneID" "BeachCallAC1"
+    SET INSTRUCTIONS "Ligar para a empresa de ar-condicionado"
+    SET CONTENT_ID "QUITE-A-REPA"
+END
+
+CLONE DEED "DialogID" "BeachCallAC2"
+    SET INSTRUCTIONS "Falar com a assistência técnica do ar-condicionado"
+    SET CONTENT_ID "BEACHDAY_AC"
+END
+
+DEF TASK "BeachCallAC"
+    SET NAME "Ligar para a empresa de ar-condicionado"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "BeachCallAC1"
+    STEP "2" "BeachCallAC2"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" SUCCESS FAILURE
+END
+
+REM : Drive to pick up beach supplies
+CLONE DEED "TravelCategory" "BeachSupplies"
+    SET INSTRUCTIONS "Dirigir para buscar os suprimentos de praia"
+    SET CATEGORY "PARTY"
+END
+
+DEF TASK "BeachSupplies"
+    SET NAME "Dirigir para buscar os suprimentos de praia"
+    SET ASKER_NAME "Arranjar carona para buscar os suprimentos de praia"
+    SET HELPER_NAME "Levar <ASKER> de carro para buscar os suprimentos de praia"
+    SET CAPTAIN "MATURE"
+    SET PARTICIPANT "YOUNG"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "BeachSupplies"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Scan the radio for chill beach vibes
+CLONE DEED "Rotate180" "BeachRadio1"
+    SET INSTRUCTIONS "Sintonizar"
+END
+
+CLONE DEED "Rotate360Counter" "BeachRadio2"
+    SET INSTRUCTIONS "Sintonizar com mais força"
+END
+
+CLONE DEED "Tap2" "BeachRadio3"
+    SET INSTRUCTIONS "Tentar o rádio AM"
+END
+
+CLONE DEED "Hold2" "BeachRadio4"
+    SET INSTRUCTIONS "Desistir e usar a internet"
+END
+
+DEF TASK "BeachRadio"
+    SET NAME "Varrer o rádio atrás de vibes de praia tranquila"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "BeachRadio1"
+    STEP "2" "BeachRadio2"
+    STEP "3" "BeachRadio3"
+    STEP "4" "BeachRadio4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : Fill the family room with sand
+CLONE DEED "Nothing4" "PourSand"
+    SET INSTRUCTIONS "Despeje! Despeje! Despeje!"
+    SET PARTICIPATION "ALL"
+END
+
+DEF TASK "PourSand"
+    SET NAME "Encher a sala de estar inteira de areia"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "PourSand"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : -------------------------------------------
+
+REM : Blow up beach balls
+CLONE DEED "Tap3" "BeachBalls1"
+    SET INSTRUCTIONS "Remendar as velhas bolas de praia"
+END
+
+CLONE DEED "Hold2" "BeachBalls2"
+    SET INSTRUCTIONS "Sopre!"
+END
+
+CLONE DEED "Hold3" "BeachBalls3"
+    SET INSTRUCTIONS "Sooopre!"
+END
+
+CLONE DEED "Hold4" "BeachBalls4"
+    SET INSTRUCTIONS "Quase lá!"
+END
+
+CLONE DEED "Nothing2" "BeachBalls5"
+    SET INSTRUCTIONS "Desmaiar só um pouquinho"
+END
+
+DEF TASK "BeachBalls"
+    SET NAME "Encher as bolas de praia"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "BeachBalls1"
+    STEP "2" "BeachBalls2"
+    STEP "3" "BeachBalls3"
+    STEP "4" "BeachBalls4"
+    STEP "5" "BeachBalls5"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" "5" FAILURE
+    NEXT "5" SUCCESS FAILURE
+END
+
+REM : Make tropical beverages
+CLONE DEED "Tap3" "TropicalBeverage1"
+    SET INSTRUCTIONS "Colocar frutas congeladas no liquidificador"
+END
+
+CLONE DEED "Hold3" "TropicalBeverage2"
+    SET INSTRUCTIONS "Bater!"
+END
+
+CLONE DEED "QuickTap5" "TropicalBeverage3"
+    SET INSTRUCTIONS "Fazer mais algumas dúzias, por precaução"
+END
+
+DEF TASK "TropicalBeverage"
+    SET NAME "Preparar bebidas tropicais"
+    SET CAPTAIN "ADULTS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "TropicalBeverage1"
+    STEP "2" "TropicalBeverage2"
+    STEP "3" "TropicalBeverage3"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" SUCCESS FAILURE
+END
+
+REM : Ask neighbor kid to be the lifeguard
+CLONE DEED "DialogID" "BeachLifeguardRecruit"
+    SET INSTRUCTIONS "Pedir para o filho do vizinho ser o salva-vidas"
+    SET CONTENT_ID "BEACHDAY_LIFEGUARD"
+END
+
+DEF TASK "BeachLifeguardRecruit"
+    SET NAME "Pedir para o filho do vizinho ser o salva-vidas"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "BeachLifeguardRecruit"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Fill the backyard with water
+CLONE DEED "Rotate180Counter" "BeachOcean1"
+    SET INSTRUCTIONS "Ligar a mangueira"
+END
+
+CLONE DEED "Nothing2" "BeachOcean2"
+    SET INSTRUCTIONS "Deixar correr..."
+END
+
+CLONE DEED "Nothing3" "BeachOcean3"
+    SET INSTRUCTIONS "Ainda correndo..."
+END
+
+CLONE DEED "QuickTap3" "BeachOcean4"
+    SET INSTRUCTIONS "Nadar no seu novo “oceano”!"
+END
+
+DEF TASK "BeachOcean"
+    SET NAME "Encher o quintal de água"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "BeachOcean1"
+    STEP "2" "BeachOcean2"
+    STEP "3" "BeachOcean3"
+    STEP "4" "BeachOcean4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : --------------------------------------------------
+
+REM : Flirt with lifeguard 
+CLONE DEED "Rotate1080" "BeachFlirt1"
+    SET INSTRUCTIONS "Dar um mergulho impressionante"
+END
+
+CLONE DEED "Hold2" "BeachFlirt2"
+    SET INSTRUCTIONS "Puxar assunto"
+END
+
+CLONE DEED "Nothing2" "BeachFlirt3"
+    SET INSTRUCTIONS "Levar um fora"
+END
+
+CLONE DEED "QuickTap3" "BeachFlirt4"
+    SET INSTRUCTIONS "Sair pisando duro"
+END
+
+DEF TASK "BeachFlirt"
+    SET NAME "Paquerar o salva-vidas"
+    SET CAPTAIN "TEENS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "BeachFlirt1"
+    STEP "2" "BeachFlirt2"
+    STEP "3" "BeachFlirt3"
+    STEP "4" "BeachFlirt4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : Enter the limbo contest
+CLONE DEED "SwipeDown" "BeachLimbo1"
+    SET INSTRUCTIONS "Abaixe!"
+END
+
+CLONE DEED "SwipeDown" "BeachLimbo2"
+    SET INSTRUCTIONS "Mais baixo..."
+END
+
+CLONE DEED "SwipeBase" "BeachLimbo3"
+    SET INSTRUCTIONS "Passar por baixo da barra"
+    SET DIRECTION "RIGHT,RIGHT,RIGHT"
+END
+
+CLONE DEED "Hold2" "BeachLimbo4"
+    SET INSTRUCTIONS "Jogar para trás em comemoração"
+END
+
+DEF TASK "BeachLimbo"
+    SET NAME "Entrar no concurso de limbo"
+    SET CAPTAIN "TEENS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "BeachLimbo1"
+    STEP "2" "BeachLimbo2"
+    STEP "3" "BeachLimbo3"
+    STEP "4" "BeachLimbo4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : Collect 'shells'
+CLONE DEED "Tap1" "BeachShells1"
+    SET INSTRUCTIONS "Pegue este aqui"
+END
+
+CLONE DEED "QuickTap3" "BeachShells2"
+    SET INSTRUCTIONS "Pegue estes aqui"
+END
+
+CLONE DEED "Hold3" "BeachShells3"
+    SET INSTRUCTIONS "Olhe dentro deste"
+END
+
+CLONE DEED "QuickTap3" "BeachShells4"
+    SET INSTRUCTIONS "Ahh! Uma criatura marinha! Tire isso de mim!"
+END
+
+DEF TASK "BeachShells"
+    SET NAME "Coletar “conchas”"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "BeachShells1"
+    STEP "2" "BeachShells2"
+    STEP "3" "BeachShells3"
+    STEP "4" "BeachShells4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : Family tan
+CLONE DEED "Nothing3" "FamilyTan"
+    SET INSTRUCTIONS "Pegar uns raios de sol"
+    SET PARTICIPATION "ALL"
+END
+
+DEF TASK "FamilyTan"
+    SET NAME "Se bronzear em família"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "FamilyTan"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Party with the A/C guy
+CLONE DEED "Instructions4" "BeachACParty"
+    SET INSTRUCTIONS "Fazer festa com o cara do ar-condicionado"
+
+    SET MECHANIC_0 "TAP_HOLD"
+    SET INSTRUCTIONS_0 "Receber o cara do ar-condicionado"
+    SET MECHANIC_1 "TAP_HOLD"
+    SET INSTRUCTIONS_1 "Ficar triste com o fim do dia de praia"
+    SET MECHANIC_2 "TAP_3"
+    SET INSTRUCTIONS_2 "Oferecer a ele uma bebida frutada, ou três"
+    SET MECHANIC_3 "ROTATE_CLOCK"
+    SET INSTRUCTIONS_3 "Festejar a noite toda!"
+END
+
+DEF TASK "BeachACParty"
+    SET NAME "Fazer festa com o cara do ar-condicionado"
+    SET ASKER_NAME "Arranjar alguém para festejar com o cara do ar-condicionado"
+    SET HELPER_NAME "Festejar com <ASKER> e o cara do ar-condicionado"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "BeachACParty"
+
+    NEXT "1" SUCCESS FAILURE
+END

@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "Times Square",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "place",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "cultural",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "medium",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "quadrado|retângulo",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "Time Square|Time's Square|timessquare|timesquare|Timed Square",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

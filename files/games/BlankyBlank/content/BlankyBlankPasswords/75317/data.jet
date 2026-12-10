@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "Coelho do Trix",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "person",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "mascot",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "medium",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "Trix Rabbit|Tricks Rabbit|The Trix Rabbit|Tricks the Rabbit|Trix the Rabbit|The Tricks Rabbit|Silly Rabbit",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

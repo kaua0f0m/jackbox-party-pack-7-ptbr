@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "O maior motivo pelo qual o mundo será melhor daqui a cem anos",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "Acabaram os podcasts|Finalmente fazem aquele reboot de Firefly|carros voadores. Quer dizer, até lá, né?",
+   "n": "SafetyQuips"
+  }
+ ]
+}

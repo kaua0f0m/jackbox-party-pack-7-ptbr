@@ -1,0 +1,17 @@
+MAIN(Neighbor): Posso pegar uma xícara de açúcar emprestada?
+-SURE-> Claro
+-NOPE-> Nada
+-ONE-> Só uma?
+-BORROW-> Emprestar?
+
+SURE(Neighbor): Você é um doce!
+-SUCCESS-> Este açúcar também é!
+
+NOPE(Neighbor): ...desculpa
+-FAILURE-> O meu estoque de açúcar me custou tantos amigos.
+
+ONE(Neighbor): Vou querer dois litros se puder me dar?
+-SUCCESS-> Claro que sim!
+
+BORROW(Neighbor): Eu devolvo
+-SUCCESS-> Ah, certo, ele só está fazendo a caminhada semanal do açúcar. 

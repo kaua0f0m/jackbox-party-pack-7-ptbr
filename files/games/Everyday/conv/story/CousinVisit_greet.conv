@@ -1,0 +1,13 @@
+MAIN(Cousin Rompo): Onde eu ponho a minha bolsa?
+-TOSS-> Joga em qualquer lugar
+-DOOR-> Deixa na porta
+-NEVER-> Nunca tire. 
+
+TOSS(Cousin Rompo): *Joga numa vitrine de vidro*
+-SUCCESS-> Eu disse qualquer lugar
+
+DOOR(Cousin Rompo): Melhor eu alimentar primeiro, então.
+-SUCCESS-> Alimentar o quê agora?
+
+NEVER(Cousin Rompo): Certo, então preciso evitar chamas.
+-SUCCESS-> ...o que tem aí dentro?

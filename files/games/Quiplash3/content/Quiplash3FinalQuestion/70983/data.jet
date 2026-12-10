@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "As três coisas mais satisfatórias para gritar do alto de uma montanha",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "Sou o rei do mundo|Yippie-Ki-Yay|Estou grávida|Sou livre|Eu te amo|Perdi a lente de contato|Sarah!|A verdade está lá fora|Riiiiiiicola!",
+   "n": "SafetyQuips"
+  }
+ ]
+}

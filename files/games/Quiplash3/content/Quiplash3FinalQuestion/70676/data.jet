@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Três nomes de exercícios de CrossFit, provavelmente",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "estoura-joelho|o fazedor de suor|geleia de perna|elevações de montanha|os esforcinhos|as experiências de quase morte|a cobrança no cartão|a empurrada de merchandising|o constrangedor de amigos",
+   "n": "SafetyQuips"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "As três coisas que todos nós precisamos fazer para salvar o planeta Terra",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "comer menos carne|gastar menos gasolina|desistir depois de uns dias|plantar mais árvores|deixar crescerem|ver se elas têm ideias|fazer um grande show|arrecadar muito dinheiro|comprar um planeta novo",
+   "n": "SafetyQuips"
+  }
+ ]
+}

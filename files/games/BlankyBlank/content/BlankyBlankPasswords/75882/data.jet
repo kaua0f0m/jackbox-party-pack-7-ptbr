@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "Nova Jersey",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "place",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "state",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "hard",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "novo|camisa",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "New Jersey|Jersey|New Jersy|NJ|Jersy|The Garden State",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

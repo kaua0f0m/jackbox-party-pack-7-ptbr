@@ -1,0 +1,314 @@
+DEF EPISODE "FirstDate"
+    SET CHOOSABLE TRUE
+    SET EMERGENCY "EmergencyTasks"
+    SET NAME "O 4º Círculo do Compromisso"
+    SET DESCRIPTION "O amor está no ar! O filho adolescente favorito do inferno está levando para casa o seu <font color='#AF0000'>primeiro namorado</font>. E é humano! Cabe à família garantir que o encontro corra sem contratempos."
+    SET SUCCESS_MESSAGE "Segundo nossas fontes, a sua família não foi MUITO constrangedora e o Riley disse que vocês são “Belze-bonitos!”. Uma paixão que é fofa e sabe fazer trocadilho?! Na mosca!"
+    SET FAILURE_MESSAGE "Prevemos que você continuará saindo com o Riley por um tempo, mas jamais falará desta noite constrangedora, constrangedora. Quando você mencionar o conceito de pais, os olhos dele vão ficar vidrados, encarando o nada."
+
+
+    REM : ------------------------------
+
+    REM : SCORE TARGETS
+    INCLUDE "../templates/longweekend/score_target.eds"
+    
+    REM : TASK SCHEDULE
+    INCLUDE "../templates/longweekend/schedule.eds"
+    
+    REM : MEALS
+    INCLUDE "../templates/longweekend/meals.eds"
+
+    REM : ------------------------------
+     
+    REM : ROUND 1 STORY TASKS
+    SCHEDULE TASK "TeenDiary" <1 8:00>
+    SCHEDULE TASK "InviteRiley" <1 10:00>
+    SCHEDULE TASK "RemovePhotos" <1 13:00>
+    SCHEDULE TASK "ThermostatForHumans" <1 16:00>
+         
+    REM : ROUND 2 STORY TASKS
+    SCHEDULE TASK "CleanRiley" <2 8:00>
+    SCHEDULE TASK "RileyDoor" <2 10:00>
+    SCHEDULE TASK "RileyAwkwardStory" <2 12:00>
+    SCHEDULE TASK "CouplePhoto" <2 14:00>
+    
+    REM : ROUND 3 STORY TASKS
+    SCHEDULE TASK "GoOutRiley" <3 18:01>
+    SCHEDULE TASK "WaitUp" <3 20:00>
+    SCHEDULE TASK "GetDroppedOff" <3 21:00>
+    SCHEDULE TASK "SneakOutRiley" <3 22:00>
+        
+END
+
+
+REM : ------------------------------
+
+
+REM : Read teens diary
+CLONE DEED "Tap1" "LookLeft"
+    SET INSTRUCTIONS "Olhe para a esquerda"
+END
+
+CLONE DEED "Tap2" "LookRight"
+    SET INSTRUCTIONS "Olhe para a direita"
+END
+
+CLONE DEED "SwipeUp" "OpenDiary"
+    SET INSTRUCTIONS "Tudo limpo. Abra."
+END
+
+CLONE DEED "Nothing4" "DiscoverBoo"
+    SET INSTRUCTIONS "Acontece que ele tem um xodó secreto!"
+END
+
+DEF TASK "TeenDiary"
+    SET NAME "Ler o diário do irmão mais velho"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "LookLeft"
+    STEP "2" "LookRight"
+    STEP "3" "OpenDiary"
+    STEP "4" "DiscoverBoo"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : Phone teen's dating friend
+CLONE DEED "PhoneID" "PhoneRiley"
+    SET INSTRUCTIONS "Ligar para o amigo do adolescente que namora"
+    SET CONTENT_ID "RILEY"
+END
+
+CLONE DEED "DialogID" "InviteRileyDialog"
+    SET INSTRUCTIONS "Convidá-los para vir"
+    SET CONTENT_ID "FIRSTDATE_INVITE"
+END
+
+DEF TASK "InviteRiley"
+    SET NAME "Ligar para o amigo do adolescente que namora"
+    SET CAPTAIN "ADULTS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "PhoneRiley"
+    STEP "2" "InviteRileyDialog"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" SUCCESS FAILURE
+END
+
+REM : Remove embarrassing photos
+CLONE DEED "Tap5" "RemovePhotos"
+    SET INSTRUCTIONS "Esconda isto rápido!"
+END
+
+DEF TASK "RemovePhotos"
+    SET NAME "Remover as fotos constrangedoras espalhadas pela casa"
+    SET CAPTAIN "TEENS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "RemovePhotos"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Program thermostat for humans
+CLONE DEED "Gizmos3" "ThermostatForHumans"
+    SET INSTRUCTIONS "Deixar a casa confortável para humanos"
+    SET NAME "Termo-Tron 9X"
+END
+
+DEF TASK "ThermostatForHumans"
+    SET NAME "Programar o termostato numa temperatura agradável para humanos"
+    SET ASKER_NAME "Pedir ajuda para programar o termostato numa temperatura agradável para humanos"
+    SET HELPER_NAME "Ajudar <ASKER> a programar o termostato numa temperatura agradável para humanos"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "ThermostatForHumans"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : ---------------------------------
+
+REM : Clean the house for Riley
+CLONE TASK "CleanHouse" "CleanRiley"
+    SET NAME "Limpar a casa para a visita do Riley"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+END
+
+REM : Greet Riley
+CLONE DEED "DialogID" "RileyDoor"
+    SET INSTRUCTIONS "Receber o Riley na porta"
+    SET CONTENT_ID "FIRSTDATE_GREET"
+END
+
+DEF TASK "RileyDoor"
+    SET NAME "Receber o Riley na porta"
+    SET CAPTAIN "ADULTS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "RileyDoor"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Tell awkward story
+CLONE DEED "DialogID" "RileyAwkwardStory"
+    SET INSTRUCTIONS "Contar uma história constrangedora sobre o seu irmão"
+    SET CONTENT_ID "FIRSTDATE_AKWARD"
+END
+
+DEF TASK "RileyAwkwardStory"
+    SET NAME "Contar uma história constrangedora sobre o seu irmão"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "RileyAwkwardStory"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Take photo of couple
+CLONE DEED "SwipeUp" "ReadyCam"
+    SET INSTRUCTIONS "Preparar a câmera"
+END
+
+CLONE DEED "Hold3" "WaitSmile1"
+    SET INSTRUCTIONS "Esperar eles sorrirem..."
+END
+
+CLONE DEED "Hold5" "WaitSmile2"
+    SET INSTRUCTIONS "Espere por isso..."
+END
+
+CLONE DEED "Tap1" "TakeWhatYouGet"
+    SET INSTRUCTIONS "Aceitar o que der"
+END
+
+DEF TASK "CouplePhoto"
+    SET NAME "Tirar a foto do casal"
+    SET CAPTAIN "ADULTS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "ReadyCam"
+    STEP "2" "WaitSmile1"
+    STEP "3" "WaitSmile2"
+    STEP "4" "TakeWhatYouGet"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : ----------------------------
+
+REM : Go out with Riley
+CLONE DEED "QuickTap4" "QuickRun"
+    SET INSTRUCTIONS "Sair correndo de casa rapidamente"
+END
+
+CLONE DEED "Tap1" "JumpCar"
+    SET INSTRUCTIONS "Pular a porta do carro conversível"
+END
+
+CLONE DEED "Hold3" "BangShin"
+    SET INSTRUCTIONS "Fingir que não bateu a canela"
+END
+
+DEF TASK "GoOutRiley"
+    SET NAME "Sair com o Riley"
+    SET CAPTAIN "TEENS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "QuickRun"
+    STEP "2" "JumpCar"
+    STEP "3" "BangShin"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" SUCCESS FAILURE
+END
+
+REM : Wait up for teen
+CLONE DEED "Nothing5" "WaitUp"
+    SET INSTRUCTIONS "Não é que eu não confie neles. É que este livro é TÃO bom!"
+END
+
+DEF TASK "WaitUp"
+    SET NAME "Esperar o adolescente acordado"
+    SET CAPTAIN "ADULTS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "WaitUp"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Get dropped off at home
+CLONE DEED "Tap1" "CloseCarDoor"
+    SET INSTRUCTIONS "Fechar a porta do carro"
+END
+
+CLONE DEED "Rotate180" "Turn1"
+    SET INSTRUCTIONS "Virar-se para o beijo"
+END
+
+CLONE DEED "Rotate180Counter" "Turn2"
+    SET INSTRUCTIONS "Ficar nervoso e virar de volta"
+END
+
+CLONE DEED "Tap3" "SkipDoor"
+    SET INSTRUCTIONS "Ir saltitando até a porta da frente"
+END
+
+DEF TASK "GetDroppedOff"
+    SET NAME "Ser deixado em casa"
+    SET CAPTAIN "TEENS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "CloseCarDoor"
+    STEP "2" "Turn1"
+    STEP "3" "Turn2"
+    STEP "4" "SkipDoor"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : Sneak out
+CLONE TASK "SneakOutBase" "SneakOutRiley"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET CAPTAIN "TEENS"
+    SET DURATION <8H>
+END

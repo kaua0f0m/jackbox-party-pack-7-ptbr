@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Os três passos para remover o próprio apêndice cirurgicamente",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "Achar a sua faca de churrasco mais afiada|Virar uma garrafa de uísque|Murmurar “lá vamos nós”|Futucar as suas entranhas|Arrancar o apêndice|Perceber que era o baço|Ler o livro|Amarelar|Torcer para dar tudo certo",
+   "n": "SafetyQuips"
+  }
+ ]
+}

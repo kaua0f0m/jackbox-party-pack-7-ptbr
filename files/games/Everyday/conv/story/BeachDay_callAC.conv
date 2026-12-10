@@ -1,0 +1,17 @@
+MAIN(AC): Quão grave é o seu problema?
+-SMOKE-> O ar-condicionado está soltando fumaça
+-COUCH-> O meu sofá está derretendo
+-FLAME-> O nosso gato está em chamas
+-COOL-> Estamos de boa
+
+SMOKE(AC): Pode esperar até amanhã
+-SUCCESS-> *tosse* *tosse*
+
+COUCH(AC): Pode esperar até amanhã
+-SUCCESS-> Lá se vai o pufe
+
+FLAME(AC): Só um gato? Pode esperar
+-SUCCESS-> Vou pegar a mangueira.
+
+COOL(AC): Ótimo! Te vejo nunca!
+-SUCCESS-> Sou péssimo no telefone.

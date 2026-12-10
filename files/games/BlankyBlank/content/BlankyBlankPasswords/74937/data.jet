@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "Torre de Pisa",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "place",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "cultural",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "medium",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "torre",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "Leaning Tower Of Pisa|Tower of Pisa|Leaning Tower|Leaning Tower of Pizza|The Leaning Tower of Pisa|The Leaning Tower|the leaning tower of pizza",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

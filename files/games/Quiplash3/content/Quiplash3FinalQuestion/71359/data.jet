@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Três sinais de que o seu vizinho está chateado com você",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "Cerca alta|olhares atravessados|ensaio de gaita de foles de madrugada|cocô de cachorro no jardim|cocô de cachorro na escada|cocô de cachorro na caixa de correio|se muda|mas continua passando de carro|e diz “você fede”",
+   "n": "SafetyQuips"
+  }
+ ]
+}

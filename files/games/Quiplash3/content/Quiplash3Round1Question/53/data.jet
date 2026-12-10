@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "“Se você me enganar uma vez, a culpa é sua. Se me enganar duas, <BLANK>”",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "nossa, eu não estou bem, né|a gente se vê no FÓRUM|eu adoro ser enganado! Eba!",
+   "n": "SafetyQuips"
+  }
+ ]
+}

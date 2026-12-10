@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Primeiro veio o abraço de parceiro. Agora os parceiros fazem <BLANK>",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "o toque no joelho|a esfregada na cabeça|o aperto no bumbum",
+   "n": "SafetyQuips"
+  }
+ ]
+}

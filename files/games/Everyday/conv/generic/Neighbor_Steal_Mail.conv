@@ -1,0 +1,17 @@
+MAIN(Neighbor): Oi, não recebi o meu jornal hoje de manhã. Você viu?
+-YES-> Sim. Toma!
+-NO-> Não. Odeio notícias
+-PAPERBOY-> Maldito Jornaleiro!
+-STOLEPAPER-> VOCÊ roubou o MEU jornal!
+
+YES(Neighbor): Ah, valeu!
+-SUCCESS-> Bom. Eles não desconfiaram de nada...
+
+NO(Neighbor): Então o que é isso?
+-SUCCESS-> O meu chapéu de jornal dobrado me entregou
+
+PAPERBOY(Neighbor): Eu também odeio eles!
+-SUCCESS-> Fiz um novo aliado na minha guerra contra o jornaleiro
+
+STOLEPAPER(Neighbor): Você tem razão. Toma. 
+-SUCCESS-> Ganhei um jornal, mas perdi um vizinho.

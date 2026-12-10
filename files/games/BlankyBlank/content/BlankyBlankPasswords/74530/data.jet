@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "A Princesa e o Sapo",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "story",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "animation",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "medium",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "sapo|princesa",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "The Princess and the Frog|Princess and the Frog|The Princess and Frog|Princess and Frog|The Princess & the Frog|Princess & the Frog|The Princess & Frog|Princess & Frog",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

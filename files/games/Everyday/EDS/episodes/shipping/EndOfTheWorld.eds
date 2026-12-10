@@ -1,0 +1,358 @@
+DEF EPISODE "EndOfTheWorld"
+    SET CHOOSABLE TRUE
+    SET EMERGENCY "EmergencyTasks"
+    SET NAME "O Estrondo Maior"
+    SET DESCRIPTION "Enquanto estuda astronomia, o caçula da casa descobre um <font color='#AF0000'>asteroide gigante</font> em rota de colisão com a Terra. A família consegue detê-lo a tempo e ainda dar conta das tarefas diárias?"
+    SET SUCCESS_MESSAGE "Ficamos levemente satisfeitos em saber que o reino humano não foi destruído por um asteroide. A cidade tem uma grande dívida com vocês, que certamente será paga com um livrinho de cupons de desconto do comércio local."
+    SET FAILURE_MESSAGE "Bem, a Terra foi destruída. Esperamos que vocês não tenham se apegado demais!"
+
+
+    REM : ------------------------------
+
+    REM : SCORE TARGETS
+    INCLUDE "../templates/default/score_target.eds"
+    
+    REM : TASK SCHEDULE
+    INCLUDE "../templates/default/schedule.eds"
+    
+    REM : MEALS
+    INCLUDE "../templates/default/meals.eds"
+
+    REM : ------------------------------
+     
+    REM : ROUND 1 STORY TASKS
+    SCHEDULE TASK "Telescope" <1 8:00>
+    SCHEDULE TASK "AstronomyFindBook" <1 10:00>
+    SCHEDULE TASK "AsteroidTrajectory" <1 13:00>
+    SCHEDULE TASK "WarnFamily" <1 15:00>
+
+    REM : ROUND 2 STORY TASKS    
+    SCHEDULE TASK "WarnNASA" <2 8:00>
+    SCHEDULE TASK "DriveObservatory" <2 10:00>
+    SCHEDULE TASK "NoticeAsteroid" <2 13:00>
+    SCHEDULE TASK "AsteroidNews" <2 15:00>
+
+    REM : ROUND 3 STORY TASKS    
+    SCHEDULE TASK "SearchLaserPart" <3 8:00>
+    SCHEDULE TASK "AskForRecords" <3 10:00>
+    SCHEDULE TASK "AskForDayOff" <3 13:00>
+    SCHEDULE TASK "ProgramLaser" <3 15:00>
+    SCHEDULE TASK "AsteroidFIRE" <3 18:00>
+        
+END
+
+
+REM : ------------------------------
+
+REM : Define this episode's story tasks below
+
+REM : Play with shiny new telescope
+CLONE DEED "SwipeUp" "Telescope1"
+    SET INSTRUCTIONS "Aponte esse bebê para o céu"
+END
+
+CLONE DEED "Rotate720Counter" "Telescope2"
+    SET INSTRUCTIONS "Girar de um lado para o outro, procurando coisas"
+END
+
+CLONE DEED "Nothing3" "Telescope3"
+    SET INSTRUCTIONS "Perceber um asteroide gigante se precipitando em direção à Terra"
+END
+
+CLONE DEED "Hold3" "Telescope4"
+    SET INSTRUCTIONS "Ajustar a lente só para ter certeza..."
+END
+
+CLONE DEED "Nothing3" "Telescope5"
+    SET INSTRUCTIONS "É. É um asteroide destruidor de mundos!"
+END
+
+DEF TASK "Telescope"
+    SET NAME "Brincar com o telescópio novinho"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "Telescope1"
+    STEP "2" "Telescope2"
+    STEP "3" "Telescope3"
+    STEP "4" "Telescope4"
+    STEP "5" "Telescope5"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" "5" FAILURE
+    NEXT "5" SUCCESS FAILURE
+END
+
+REM : Find astronomy book
+CLONE DEED "FindID" "AstronomyFindBook"
+    SET INSTRUCTIONS "Achar o livro de astronomia"
+    SET CATEGORY "BOOK"
+END
+
+DEF TASK "AstronomyFindBook"
+    SET NAME "Achar o livro de astronomia"
+    SET ASKER_NAME "Pedir ajuda para achar o livro de astronomia"
+    SET HELPER_NAME "Ajudar <ASKER> a achar o livro de astronomia"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "AstronomyFindBook"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+
+REM : Calculate asteroid's trajectory
+CLONE DEED "Gizmos6" "AsteroidTrajectory"
+    SET INSTRUCTIONS "Calcular a trajetória do asteroide"
+    SET NAME "CALCULADORA DE TRAJETÓRIA"
+    SET TEXT_GIZMO_CHANCE_RATIO 0
+END
+
+DEF TASK "AsteroidTrajectory"
+    SET NAME "Calcular a trajetória do asteroide"
+    SET CAPTAIN "CHILDREN"
+    SET PARTICIPANT "MATURE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "AsteroidTrajectory"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Warn family about asteroid
+CLONE DEED "Hold3" "WarnFamily1"
+    SET INSTRUCTIONS "Explicar calmamente que um asteroide está chegando"
+END
+
+CLONE DEED "Nothing2" "WarnFamily2"
+    SET INSTRUCTIONS "Examinar as expressões vazias da família"
+END
+
+CLONE DEED "QuickTap5" "WarnFamily3"
+    SET INSTRUCTIONS "Correr gritando “VAMOS TODOS MORRER!”"
+END
+
+CLONE DEED "QuickTap5" "WarnFamily4"
+    SET INSTRUCTIONS "Continuar gritando enquanto a família dá de ombros e sai da sala"
+END
+
+DEF TASK "WarnFamily"
+    SET NAME "Avisar a família sobre o asteroide"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "WarnFamily1"
+    STEP "2" "WarnFamily2"
+    STEP "3" "WarnFamily3"
+    STEP "4" "WarnFamily4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : -----------------------------------------------------
+
+REM : Warn NASA about impending doom
+CLONE DEED "PhoneID" "WarnNASA1"
+    SET INSTRUCTIONS "Ligar para a NASA"
+    SET CONTENT_ID "NASA"
+END
+
+CLONE DEED "DialogID" "WarnNASA2"
+    SET INSTRUCTIONS "Avisar a NASA sobre o asteroide"
+    SET CONTENT_ID "ENDOFTHEWORLD_NASA"
+END
+
+DEF TASK "WarnNASA"
+    SET NAME "Avisar a NASA sobre a catástrofe iminente"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "WarnNASA1"
+    STEP "2" "WarnNASA2"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" SUCCESS FAILURE
+END
+
+REM : Drive to local observatory to get closer look at asteroid
+CLONE DEED "TravelID" "DriveObservatory"
+    SET INSTRUCTIONS "Dirigir até o observatório"
+    SET CONTENT_ID "BIGROCK"
+END
+
+DEF TASK "DriveObservatory"
+    SET NAME "Dirigir até o observatório local para ver o asteroide mais de perto"
+    SET ASKER_NAME "Arranjar carona até o observatório local para ver o asteroide mais de perto"
+    SET HELPER_NAME "Levar <ASKER> de carro ao observatório local para ver o asteroide mais de perto"
+    SET CAPTAIN "MATURE"
+    SET PARTICIPANT "CHILDREN"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "DriveObservatory"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Notice weird astroid-like object in sky
+CLONE DEED "Nothing3" "NoticeAsteroid1"
+    SET INSTRUCTIONS "Aproveitar o dia lindo"
+END
+
+CLONE DEED "SwipeUp" "NoticeAsteroid2"
+    SET INSTRUCTIONS "Dar uma olhada para cima"
+END
+
+CLONE DEED "Hold3" "NoticeAsteroid3"
+    SET INSTRUCTIONS "Notar uma grande pedra no céu"
+END
+
+CLONE DEED "Nothing3" "NoticeAsteroid4"
+    SET INSTRUCTIONS "Está... ficando maior..."
+END
+
+DEF TASK "NoticeAsteroid"
+    SET NAME "Notar um objeto estranho parecido com um asteroide no céu"
+    SET CAPTAIN "MATURE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "NoticeAsteroid1"
+    STEP "2" "NoticeAsteroid2"
+    STEP "3" "NoticeAsteroid3"
+    STEP "4" "NoticeAsteroid4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : Watch news report about imminent destruction of earth
+CLONE DEED "Nothing3" "AsteroidNews"
+    SET INSTRUCTIONS "PÂNICO!!"
+    SET PARTICIPATION "ALL"
+END
+
+DEF TASK "AsteroidNews"
+    SET NAME "Assistir à reportagem sobre a destruição iminente da Terra"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "AsteroidNews"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : --------------------------------------
+
+REM : Look for crucial component for asteroid-destroying laser
+CLONE DEED "SearchID" "SearchLaserPart"
+    SET INSTRUCTIONS "Procurar a peça fundamental do laser destruidor de asteroides"
+    SET CONTENT_ID "ASTEROIDLASER"
+END
+
+DEF TASK "SearchLaserPart"
+    SET NAME "Procurar a peça fundamental do laser destruidor de asteroides"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "SearchLaserPart"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Text significant other to get records back before end of world
+CLONE DEED "DialogID" "AskForRecords"
+    SET INSTRUCTIONS "Pedir os discos de volta... antes do mundo acabar"
+    SET CONTENT_ID "ENDOFTHEWORLD_TEEN"
+END
+
+DEF TASK "AskForRecords"
+    SET NAME "Mandar mensagem para o ex pedindo os discos de volta antes do mundo acabar"
+    SET CAPTAIN "TEENS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "AskForRecords"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Ask boss for day off due to end world
+CLONE DEED "DialogID" "AskForDayOff"
+    SET INSTRUCTIONS "Pedir folga por causa do fim do mundo"
+    SET CONTENT_ID "ENDOFTHEWORLD_PARENT"
+END
+
+DEF TASK "AskForDayOff"
+    SET NAME "Pedir ao chefe folga por causa do fim do mundo"
+    SET CAPTAIN "TEENS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "AskForDayOff"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Program asteroid-destroying laser
+CLONE DEED "Gizmos12" "ProgramLaser"
+    SET INSTRUCTIONS "Programar o laser"
+    SET NAME "LASER ANTIASTEROIDE"
+    SET TEXT_GIZMO_CHANCE_RATIO 0
+END
+
+DEF TASK "ProgramLaser"
+    SET NAME "Programar o laser destruidor de asteroides"
+    SET CAPTAIN "MATURE"
+    SET PARTICIPANT "CHILDREN"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "ProgramLaser"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Fire the laser at the asteroid
+CLONE DEED "TapAll" "AsteroidFIRE"
+    SET INSTRUCTIONS "Disparar o laser!"
+END
+
+DEF TASK "AsteroidFIRE"
+    SET NAME "Disparar o laser contra o asteroide"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "AsteroidFIRE"
+
+    NEXT "1" SUCCESS FAILURE
+END

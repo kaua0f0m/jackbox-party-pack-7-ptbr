@@ -1,0 +1,17 @@
+MAIN(Cat): Miau?
+-TWO-> Não! Gato mau!
+-TWO-> Aquela cadeira era da Vovó Pazuzu!
+-SCRATCH-> Você ia gostar se eu arranhasse as suas coisas?!
+
+TWO(Cat): *encara sem expressão*
+-END-> Eu comprei tanta coisa para você arranhar!
+-SPRITZ-> Chega! Vou te borrifar com água!
+
+SCRATCH(Cat): Mrrw.
+-END-> Eu vou fazer! Vou arranhar o seu brinquedo favorito!
+
+SPRIZ(Cat): FSSSSSS!
+-END-> Agora me sinto um babaca.
+
+END(Cat): *se lambe*
+-SUCCESS-> Ah, não consigo ficar bravo com você!

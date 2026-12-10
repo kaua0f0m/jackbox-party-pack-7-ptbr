@@ -1,0 +1,18 @@
+MAIN(Cable Rep): Qual canal você mais tem interesse em adicionar
+-SNACK-> Rede do Lanchinho
+-VOYEUR-> TV Xereta
+-BIRD-> Canal das Aves Legais
+-SPORT-> Esportes do Barulhão
+
+
+SNACK(Cable Rep): Bem a tempo da semana da pipoca!
+-SUCCESS-> Pode "manteiga" que é verdade!
+
+VOYEUR(Cable Rep): Esse canal não existe. 
+-FAILURE-> Acho que estou captando a câmera de segurança do vizinho.
+
+BIRD(Cable Rep): Bem a tempo da semana do papagaio-do-mar!
+-SUCCESS-> Não me canso de baforada!
+
+SPORT(Cable Rep): Bem a tempo da semana do tobogã de gelo!
+-SUCCESS-> Sim! Sou um grande tobogã... digo, esportista de tobogã!

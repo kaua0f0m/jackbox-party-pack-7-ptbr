@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "Grécia Antiga",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "place",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "country",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "medium",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "antigo",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "Grecia Antiga|Ancient Greece|Greece",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

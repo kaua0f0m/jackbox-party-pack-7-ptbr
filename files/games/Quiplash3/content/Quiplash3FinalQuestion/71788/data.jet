@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Três motivos pelos quais você não vai entrar no céu",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "pecar|todo|dia|roubou protetor labial|roubou uma caneta|assassinato|multas de estacionamento|multas de velocidade|causou a mudança climática",
+   "n": "SafetyQuips"
+  }
+ ]
+}

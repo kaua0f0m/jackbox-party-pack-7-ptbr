@@ -1,0 +1,10 @@
+MAIN(Producer): Alô?
+-NORMAL-> Gostaria de solicitar respeitosamente uma segunda audição.
+-CRAZY-> Hã, aqui é o diretor. Acho que devíamos reconsiderar aquele demônio atraente para o ‘Policial nº 2’!
+-CRAZY-> EU SOU O ‘POLICIAL Nº 2’! EU VIVO E RESPIRO O ‘POLICIAL Nº 2’!
+
+NORMAL(Producer): Não faço ideia de quem seja. Tchau.
+-SUCCESS-> Se ela não se lembra de mim, ainda tenho uma chance!
+
+CRAZY(Producer): Apague este número.
+-SUCCESS-> Eu não ouvi um ‘não’!

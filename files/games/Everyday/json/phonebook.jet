@@ -1,0 +1,1866 @@
+{
+ "payload": {
+  "listings": [
+   {
+    "id": "ABRAM_VORMAN",
+    "category": "RESIDENCE",
+    "name": "Abram Vorman",
+    "number": "7919666"
+   },
+   {
+    "id": "ACTLIKE",
+    "category": "ACTIVITY",
+    "name": "Escola de Teatro Aja Como Se Já Estivesse Lá",
+    "number": "9795678"
+   },
+   {
+    "id": "ADRIAN_GOOF",
+    "category": "RESIDENCE",
+    "name": "Adrian Goof",
+    "number": "2222288"
+   },
+   {
+    "id": "AGATHA_COFFI",
+    "category": "RESIDENCE",
+    "name": "Agatha Coffin",
+    "number": "7186543"
+   },
+   {
+    "id": "AGNES_LONGBO",
+    "category": "RESIDENCE",
+    "name": "Agnes Longbottom",
+    "number": "6669898"
+   },
+   {
+    "id": "AILEEN_TWADD",
+    "category": "RESIDENCE",
+    "name": "Aileen Twaddle",
+    "number": "4319426"
+   },
+   {
+    "id": "DOCAJAY",
+    "category": "DOCTOR",
+    "name": "Ajay Gilderoy, MD",
+    "number": "5376976"
+   },
+   {
+    "id": "ALEJANDRA_RA",
+    "category": "RESIDENCE",
+    "name": "Alejandra Raisinette",
+    "number": "9291066"
+   },
+   {
+    "id": "ALFRED_J._CH",
+    "category": "POSTOFFICE",
+    "name": "Agência dos Correios Alfredo J. Caronte",
+    "number": "6423217"
+   },
+   {
+    "id": "ALL-IS-FROST",
+    "category": "DESSERT",
+    "name": "Sorvetes Tudo-É-Gelo",
+    "number": "4564567"
+   },
+   {
+    "id": "AMELIA_SMELT",
+    "category": "RESIDENCE",
+    "name": "Amelia Smelting-Foxery",
+    "number": "6065678"
+   },
+   {
+    "id": "ANGRY_GEESE_",
+    "category": "PARK",
+    "name": "Parque dos Gansos Bravos",
+    "number": "3737322"
+   },
+   {
+    "id": "ANIMAL_CONTR",
+    "category": "ANIMALCONTROL",
+    "name": "Controle de Animais",
+    "number": "8856663"
+   },
+   {
+    "id": "ANNEK",
+    "category": "SHOPPING",
+    "name": "Casa das Chaves da Ana",
+    "number": "9812681"
+   },
+   {
+    "id": "ANTENNA_RIPP",
+    "category": "ERRAND",
+    "name": "Lava-Rápido Arranca-Antenas",
+    "number": "8227788"
+   },
+   {
+    "id": "ARMANDO_QUIX",
+    "category": "RESIDENCE",
+    "name": "Armando Quixote",
+    "number": "5433421"
+   },
+   {
+    "id": "ARTIE_CLICKM",
+    "category": "RESIDENCE",
+    "name": "Artie Clickman",
+    "number": "2666789"
+   },
+   {
+    "id": "ASHOK_KUMARV",
+    "category": "RESIDENCE",
+    "name": "Ashok Kumarvelous",
+    "number": "3101983"
+   },
+   {
+    "id": "ASPEN_FANTIS",
+    "category": "RESIDENCE",
+    "name": "Aspen Fantismo",
+    "number": "2102223"
+   },
+   {
+    "id": "ASTERTRAIN",
+    "category": "TRAIN",
+    "name": "Estação de Trem Aster Roth",
+    "number": "9873000"
+   },
+   {
+    "id": "FLEMM",
+    "category": "STORY",
+    "name": "Aunt Flemm",
+    "number": "8815432"
+   },
+   {
+    "id": "HECUBA",
+    "category": "STORY",
+    "name": "Aunt Hecuba",
+    "number": "2105999"
+   },
+   {
+    "id": "THE_BACON_BA",
+    "category": "FOOD",
+    "name": "O Celeiro do Bacon",
+    "number": "5676789"
+   },
+   {
+    "id": "BASKETS_OF_R",
+    "category": "FOOD",
+    "name": "Cestas de Pintarroxos",
+    "number": "9693587"
+   },
+   {
+    "id": "BASS_INSTINC",
+    "category": "ACTIVITY",
+    "name": "Aulas de Violão Instinto Baixo",
+    "number": "4566229"
+   },
+   {
+    "id": "BEN_JACOBS",
+    "category": "RESIDENCE",
+    "name": "Ben Jacobs",
+    "number": "2107822"
+   },
+   {
+    "id": "BERDIE_FABBL",
+    "category": "RESIDENCE",
+    "name": "Berdie Fabble",
+    "number": "9735040"
+   },
+   {
+    "id": "BESHAVE_YOUR",
+    "category": "BARBER",
+    "name": "Barbeie-se",
+    "number": "9812681"
+   },
+   {
+    "id": "BIGBAND_INTE",
+    "category": "UTILITIES",
+    "name": "Provedor de Internet BigBand",
+    "number": "8498765"
+   },
+   {
+    "id": "BIGROCK",
+    "category": "MUSEUM",
+    "name": "Observatório Astronômico Pedra Grande",
+    "number": "2225577"
+   },
+   {
+    "id": "BIG_SNAKE_PO",
+    "category": "PARK",
+    "name": "Lagoa da Cobra Grande",
+    "number": "2522345"
+   },
+   {
+    "id": "BIKE_MILDER",
+    "category": "RESIDENCE",
+    "name": "Bike Milder",
+    "number": "4648769"
+   },
+   {
+    "id": "BILLS_BANKRU",
+    "category": "THEATER",
+    "name": "Teatro Independente Falido do Bill",
+    "number": "9556665"
+   },
+   {
+    "id": "BOBO’S:_HOME",
+    "category": "FOOD",
+    "name": "Bobo's: A Casa do Kebab Arremessado",
+    "number": "9878484"
+   },
+   {
+    "id": "BOB_ROBSON’S",
+    "category": "CAR",
+    "name": "Autos Descartáveis do Bob Robson",
+    "number": "7895432"
+   },
+   {
+    "id": "BONIFACE_CHE",
+    "category": "RESIDENCE",
+    "name": "Boniface Cheebles",
+    "number": "7384666"
+   },
+   {
+    "id": "BONK_CROCKLE",
+    "category": "RESIDENCE",
+    "name": "Bonk Crockley",
+    "number": "4950123"
+   },
+   {
+    "id": "BRASSY_BREND",
+    "category": "ACTIVITY",
+    "name": "Aulas de Trompete da Brenda Metaleira",
+    "number": "3635678"
+   },
+   {
+    "id": "YANLUO",
+    "category": "TEACHER",
+    "name": "Brenda Yanluo",
+    "number": "5715550"
+   },
+   {
+    "id": "BROKEN_SEAT_",
+    "category": "THEATER",
+    "name": "Cinemas Poltrona Quebrada",
+    "number": "5678888"
+   },
+   {
+    "id": "BUD_NEEDLETO",
+    "category": "RESIDENCE",
+    "name": "Bud Needletoes",
+    "number": "4320666"
+   },
+   {
+    "id": "BUG-B-BYE-BY",
+    "category": "EXTERMINATOR",
+    "name": "Dedetizadora Tchau-Tchau, Bichinhos",
+    "number": "5024242"
+   },
+   {
+    "id": "BUILD-A-BRA-",
+    "category": "SHOPPING",
+    "name": "Oficina de Montar Sutiã",
+    "number": "8580099"
+   },
+   {
+    "id": "BURPIE_HALE",
+    "category": "RESIDENCE",
+    "name": "Burpie Hale",
+    "number": "3668934"
+   },
+   {
+    "id": "THE_BUTTER_T",
+    "category": "FOOD",
+    "name": "O Cocho de Manteiga",
+    "number": "9650000"
+   },
+   {
+    "id": "BUYNFOOD",
+    "category": "GROCERY",
+    "name": "Compre e Coma",
+    "number": "8631010"
+   },
+   {
+    "id": "BY-THE-POUND",
+    "category": "FOOD",
+    "name": "Buffet a Quilo",
+    "number": "6784444"
+   },
+   {
+    "id": "CABBAGE_THOM",
+    "category": "RESIDENCE",
+    "name": "Cabbage Thompson Jr.",
+    "number": "4146555"
+   },
+   {
+    "id": "CAKED_N_LOAD",
+    "category": "DESSERT",
+    "name": "Bolo e Carregado",
+    "number": "6662345"
+   },
+   {
+    "id": "CALGARY_CHUM",
+    "category": "RESIDENCE",
+    "name": "Calgary Chumprints",
+    "number": "4441234"
+   },
+   {
+    "id": "CANDOKENDU",
+    "category": "ACTIVITY",
+    "name": "Kendô Eu Consigo",
+    "number": "8762220"
+   },
+   {
+    "id": "CARMELLA_WHO",
+    "category": "RESIDENCE",
+    "name": "Carmella Whoopingcough",
+    "number": "3285184"
+   },
+   {
+    "id": "CARNIVAL_WIL",
+    "category": "RESIDENCE",
+    "name": "Carnival Wilson",
+    "number": "5039666"
+   },
+   {
+    "id": "THE_CAR_SIDE",
+    "category": "CAR",
+    "name": "O Lado do Carro",
+    "number": "3203339"
+   },
+   {
+    "id": "CASH_4_GOLD_",
+    "category": "ERRAND",
+    "name": "Compro Ouro e Sementes por Menos",
+    "number": "4443894"
+   },
+   {
+    "id": "CASSIEL",
+    "category": "RESIDENCE",
+    "name": "Cassiel Seraph",
+    "number": "7063456"
+   },
+   {
+    "id": "CAVE_O’_SAVI",
+    "category": "SHOPPING",
+    "name": "Caverna das Economias",
+    "number": "4321554"
+   },
+   {
+    "id": "CECELIA_BAGG",
+    "category": "RESIDENCE",
+    "name": "Cecelia Baggage",
+    "number": "2342130"
+   },
+   {
+    "id": "CERAMIC",
+    "category": "ACTIVITY",
+    "name": "Pânico de Cerâmica",
+    "number": "9312929"
+   },
+   {
+    "id": "CHAP_PIER",
+    "category": "ERRAND",
+    "name": "Pier Um Capa",
+    "number": "5432220"
+   },
+   {
+    "id": "CHASE_MCCLUR",
+    "category": "RESIDENCE",
+    "name": "Chase McClure",
+    "number": "9395552"
+   },
+   {
+    "id": "CHATTY_CARL",
+    "category": "RESIDENCE",
+    "name": "Chatty Carl",
+    "number": "9388765"
+   },
+   {
+    "id": "CHIB_SPITTLE",
+    "category": "RESIDENCE",
+    "name": "Chib Spittleton",
+    "number": "2222226"
+   },
+   {
+    "id": "CHIKN_4_U",
+    "category": "FOOD",
+    "name": "Frango 4 Vc",
+    "number": "6788881"
+   },
+   {
+    "id": "THE_CHILI_FO",
+    "category": "FOOD",
+    "name": "A Fonte de Chili",
+    "number": "7890001"
+   },
+   {
+    "id": "CHOIRBEWARE",
+    "category": "ACTIVITY",
+    "name": "Aulas de Canto Cuidado, Coral",
+    "number": "3764440"
+   },
+   {
+    "id": "CIRQUE_DU_SQ",
+    "category": "ENTERTAINMENT",
+    "name": "Circo da Esquilo",
+    "number": "5954554"
+   },
+   {
+    "id": "CITYHALL",
+    "category": "GOV",
+    "name": "Prefeitura",
+    "number": "9876543"
+   },
+   {
+    "id": "C.J._O’BALLY",
+    "category": "FOOD",
+    "name": "Restaurante Americano do C.J. O'Ballyhoo",
+    "number": "5357777"
+   },
+   {
+    "id": "CLEARANCE-ME",
+    "category": "TELEMARKETING",
+    "name": "Clube do Charque de Carne em Promoção",
+    "number": "7877740"
+   },
+   {
+    "id": "CLIFF_CHOLER",
+    "category": "RESIDENCE",
+    "name": "Cliff Cholera",
+    "number": "3196057"
+   },
+   {
+    "id": "CLORA_HEAD",
+    "category": "RESIDENCE",
+    "name": "Clora Head",
+    "number": "9820222"
+   },
+   {
+    "id": "CLOVERTONS_R",
+    "category": "ACTIVITY",
+    "name": "Centro Recreativo Cloverton",
+    "number": "3218666"
+   },
+   {
+    "id": "CONTAINER",
+    "category": "SHOPPING",
+    "name": "Contentamento em Recipientes",
+    "number": "7652222"
+   },
+   {
+    "id": "CONTEMPORARY",
+    "category": "MUSEUM",
+    "name": "Museu de Arte Contemporânea para Pais",
+    "number": "9841234"
+   },
+   {
+    "id": "CORAL’S_JR._",
+    "category": "FOOD",
+    "name": "Frutos do Mar Coral Jr.",
+    "number": "7121234"
+   },
+   {
+    "id": "CORDUROY_P._",
+    "category": "RESIDENCE",
+    "name": "Corduroy P. Munke",
+    "number": "3218593"
+   },
+   {
+    "id": "DOCCORKY",
+    "category": "DOCTOR",
+    "name": "Corky Zigzag, MD",
+    "number": "9870123"
+   },
+   {
+    "id": "CORNCOB_MCBI",
+    "category": "RESIDENCE",
+    "name": "Corncob McBilge",
+    "number": "9174751"
+   },
+   {
+    "id": "CORNWALLACE_",
+    "category": "RESIDENCE",
+    "name": "Cornwallace Stickle",
+    "number": "7501234"
+   },
+   {
+    "id": "COWARD_APPLE",
+    "category": "RESIDENCE",
+    "name": "Coward Appleton",
+    "number": "4464949"
+   },
+   {
+    "id": "COYO",
+    "category": "RESIDENCE",
+    "name": "Coyo Kaleido",
+    "number": "6726868"
+   },
+   {
+    "id": "CRAIGJACOBS",
+    "category": "RESIDENCE",
+    "name": "Craig Jacobs",
+    "number": "7190044"
+   },
+   {
+    "id": "CRIMP_BEARDB",
+    "category": "RESIDENCE",
+    "name": "Crimp Beardbody",
+    "number": "4068068"
+   },
+   {
+    "id": "CYRUS_MCNABB",
+    "category": "RESIDENCE",
+    "name": "Cyrus McNabbers",
+    "number": "7808436"
+   },
+   {
+    "id": "DAPHNE_ORNER",
+    "category": "RESIDENCE",
+    "name": "Daphne Ornery",
+    "number": "4092876"
+   },
+   {
+    "id": "DAREDARE",
+    "category": "RESIDENCE",
+    "name": "Daredare Si",
+    "number": "8459876"
+   },
+   {
+    "id": "KITTY_CARE",
+    "category": "VET",
+    "name": "Cuidados Decentes para Gatinhos",
+    "number": "9374999"
+   },
+   {
+    "id": "DELILAH_HUCK",
+    "category": "RESIDENCE",
+    "name": "Delilah Hucksuckle",
+    "number": "7658451"
+   },
+   {
+    "id": "DELLBERT_MIN",
+    "category": "RESIDENCE",
+    "name": "Dellbert Mints",
+    "number": "9995552"
+   },
+   {
+    "id": "DEVILS_FAMIL",
+    "category": "HOME",
+    "name": "Família Diabo",
+    "number": "5529481"
+   },
+   {
+    "id": "DIRT_PILE_PA",
+    "category": "PARK",
+    "name": "Parque do Monte de Terra",
+    "number": "5433939"
+   },
+   {
+    "id": "DJ_MIXMASTER",
+    "category": "ENTERTAINMENT",
+    "name": "DJ Mixmaster Max Mustermann",
+    "number": "7501116"
+   },
+   {
+    "id": "DOG_CAT",
+    "category": "VET",
+    "name": "Conserto de Cães e Gatos",
+    "number": "4390000"
+   },
+   {
+    "id": "DONNA_CHAFFI",
+    "category": "ACTIVITY",
+    "name": "Estúdio de Dança da Donna Chaffington",
+    "number": "7379876"
+   },
+   {
+    "id": "DOUG’S_YOGA_",
+    "category": "SHOPPING",
+    "name": "Ioga e Isca do Dudu",
+    "number": "4328222"
+   },
+   {
+    "id": "DRAWING-A-BL",
+    "category": "SHOPPING",
+    "name": "Materiais de Arte Branco Total",
+    "number": "3727799"
+   },
+   {
+    "id": "MEOWSKI",
+    "category": "VET",
+    "name": "Dr. Miauski, Veterinário",
+    "number": "4327069"
+   },
+   {
+    "id": "DUMPY’S_DISC",
+    "category": "SHOPPING",
+    "name": "Calças Cargo em Conta do Dumpy",
+    "number": "5671356"
+   },
+   {
+    "id": "EDITH_WICKER",
+    "category": "RESIDENCE",
+    "name": "Edith Wickerbasket",
+    "number": "8982525"
+   },
+   {
+    "id": "EERIEACRES",
+    "category": "NURSINGHOME",
+    "name": "Asilo Acres Sinistros",
+    "number": "5275550"
+   },
+   {
+    "id": "ELFRIEDA_MUL",
+    "category": "RESIDENCE",
+    "name": "Elfrieda Mulberry",
+    "number": "6796870"
+   },
+   {
+    "id": "EMILY",
+    "category": "SHOPPING",
+    "name": "Gemas Levemente Corrompidas da Emily",
+    "number": "7770999"
+   },
+   {
+    "id": "EMMALINE",
+    "category": "RESIDENCE",
+    "name": "Emmaline Morris",
+    "number": "8762220"
+   },
+   {
+    "id": "E.ROY_FINLEY",
+    "category": "DENTIST",
+    "name": "E.Roy Finley, DDS",
+    "number": "9658104"
+   },
+   {
+    "id": "EZEKIEL_HORS",
+    "category": "RESIDENCE",
+    "name": "Ezekiel Horsefeather",
+    "number": "5434040"
+   },
+   {
+    "id": "FANCIFUL_AUN",
+    "category": "SHOPPING",
+    "name": "Decoração da Tia Cheia de Frescura",
+    "number": "3457018"
+   },
+   {
+    "id": "FANCY_PANTS_",
+    "category": "THEATER",
+    "name": "Cinemas Calça Chique",
+    "number": "3891450"
+   },
+   {
+    "id": "FEDORA_JENKI",
+    "category": "RESIDENCE",
+    "name": "Fedora Jenkins",
+    "number": "3179933"
+   },
+   {
+    "id": "FERD_PARKING",
+    "category": "RESIDENCE",
+    "name": "Ferd Parkington",
+    "number": "4243076"
+   },
+   {
+    "id": "FERGUSONS_DI",
+    "category": "ACTIVITY",
+    "name": "Aulas de Piano em Conta do Fergunson",
+    "number": "4440123"
+   },
+   {
+    "id": "FINEAID",
+    "category": "PHARMACY",
+    "name": "Farmácia Ajuda Boa",
+    "number": "7955678"
+   },
+   {
+    "id": "FIXISIN",
+    "category": "CONTRACTOR",
+    "name": "Construtora Já Está Resolvido",
+    "number": "8768765"
+   },
+   {
+    "id": "FLINT_PEMPLE",
+    "category": "RESIDENCE",
+    "name": "Flint Pemples",
+    "number": "5456543"
+   },
+   {
+    "id": "FLORENCE_BUT",
+    "category": "RESIDENCE",
+    "name": "Florence Butt",
+    "number": "3213737"
+   },
+   {
+    "id": "FOGGY_LAGOON",
+    "category": "PARK",
+    "name": "Parque da Lagoa Enevoada",
+    "number": "4341234"
+   },
+   {
+    "id": "FORREST_SMAL",
+    "category": "RESIDENCE",
+    "name": "Forrest Smallmouth",
+    "number": "5434321"
+   },
+   {
+    "id": "FRAGRANTPHIL",
+    "category": "TAXI",
+    "name": "Táxi do Fragrante Fil",
+    "number": "9872224"
+   },
+   {
+    "id": "DOCFRANK",
+    "category": "DOCTOR",
+    "name": "Frank Spongeman, MD",
+    "number": "9230001"
+   },
+   {
+    "id": "FULANO_DE_TA",
+    "category": "RESIDENCE",
+    "name": "Fulano de Tallgrass",
+    "number": "6786666"
+   },
+   {
+    "id": "THE_GABERDIN",
+    "category": "SHOPPING",
+    "name": "Moda Infantil O Canguru de Gabardine",
+    "number": "7896271"
+   },
+   {
+    "id": "GABRIEL_TOOT",
+    "category": "RESIDENCE",
+    "name": "Gabriel Tootlebloom",
+    "number": "3754539"
+   },
+   {
+    "id": "GALE_TIDDLYW",
+    "category": "RESIDENCE",
+    "name": "Gale Tiddlywinks",
+    "number": "3109876"
+   },
+   {
+    "id": "GARLAND_MCRA",
+    "category": "RESIDENCE",
+    "name": "Garland McRae",
+    "number": "6964449"
+   },
+   {
+    "id": "GARYTENG",
+    "category": "RESIDENCE",
+    "name": "Gary Tengu",
+    "number": "4564444"
+   },
+   {
+    "id": "GAS_N_SUSHI",
+    "category": "FOOD",
+    "name": "Posto e Sushi",
+    "number": "5654443"
+   },
+   {
+    "id": "GEARS_N_BEER",
+    "category": "CAR",
+    "name": "Oficina e Cervejaria Engrenagens e Cervejas",
+    "number": "6782512"
+   },
+   {
+    "id": "GENTLYUSED",
+    "category": "GROCERY",
+    "name": "Hortifrúti Levemente Usado",
+    "number": "7433535"
+   },
+   {
+    "id": "GERTRUDE_DIX",
+    "category": "RESIDENCE",
+    "name": "Gertrude Dixie",
+    "number": "7657744"
+   },
+   {
+    "id": "UNAS",
+    "category": "RESIDENCE",
+    "name": "Gijs F Unas III",
+    "number": "7305749"
+   },
+   {
+    "id": "GINNY_ST._PO",
+    "category": "BOSS",
+    "name": "Ginny St. Porridge",
+    "number": "7770999"
+   },
+   {
+    "id": "GNUTE_IPSWIT",
+    "category": "RESIDENCE",
+    "name": "Gnute Ipswitch",
+    "number": "2109292"
+   },
+   {
+    "id": "GORTNOY_CORN",
+    "category": "RESIDENCE",
+    "name": "Gortnoy Cornmedley",
+    "number": "4863788"
+   },
+   {
+    "id": "THE_GREASY_F",
+    "category": "FOOD",
+    "name": "O Garfo Gorduroso",
+    "number": "2625757"
+   },
+   {
+    "id": "GRETTA_GRISS",
+    "category": "BOSS",
+    "name": "Gretta Grisspiddler",
+    "number": "3230444"
+   },
+   {
+    "id": "THE_GRISTLE_",
+    "category": "FOOD",
+    "name": "O Ponto da Cartilagem",
+    "number": "9391234"
+   },
+   {
+    "id": "HALLEY",
+    "category": "RESIDENCE",
+    "name": "Halley Jacobs",
+    "number": "5980404"
+   },
+   {
+    "id": "HAM_BY_THE_F",
+    "category": "FOOD",
+    "name": "Presunto por Metro",
+    "number": "2471082"
+   },
+   {
+    "id": "HAND_TURKEY_",
+    "category": "MUSEUM",
+    "name": "Museu de Arte Peru de Mão",
+    "number": "9347654"
+   },
+   {
+    "id": "THE_HAPPY_BO",
+    "category": "FOOD",
+    "name": "Buffet Vegano Intestino Feliz",
+    "number": "7655049"
+   },
+   {
+    "id": "HAPPY_HAMSMA",
+    "category": "RESIDENCE",
+    "name": "Happy Hamsmanning",
+    "number": "5041333"
+   },
+   {
+    "id": "HAPPY_SCALES",
+    "category": "ERRAND",
+    "name": "Salão de Lagartos Escamas Felizes",
+    "number": "7653210"
+   },
+   {
+    "id": "HARVEY_NUTTS",
+    "category": "RESIDENCE",
+    "name": "Harvey Nutts",
+    "number": "6279238"
+   },
+   {
+    "id": "HEAPIN’_HEAP",
+    "category": "CAR",
+    "name": "Montes e Montes de Calhambeques",
+    "number": "4185000"
+   },
+   {
+    "id": "HECK_PANCAKE",
+    "category": "RESIDENCE",
+    "name": "Heck Pancake",
+    "number": "2379000"
+   },
+   {
+    "id": "MODHOLLY",
+    "category": "RESIDENCE",
+    "name": "Holly T. Small",
+    "number": "9312929"
+   },
+   {
+    "id": "HORACE_OAF",
+    "category": "RESIDENCE",
+    "name": "Horace Oaf",
+    "number": "2136363"
+   },
+   {
+    "id": "IGNACIO_FIRE",
+    "category": "RESIDENCE",
+    "name": "Ignacio Firestarter",
+    "number": "5256008"
+   },
+   {
+    "id": "IMP_FANCY",
+    "category": "MAGAZINE",
+    "name": "Diabrete Chique",
+    "number": "4447722"
+   },
+   {
+    "id": "INFERNAL_AFF",
+    "category": "MAGAZINE",
+    "name": "Assuntos Infernais",
+    "number": "7221333"
+   },
+   {
+    "id": "INSECT_RELOC",
+    "category": "EXTERMINATOR",
+    "name": "Serviços de Realocação de Insetos",
+    "number": "5676999"
+   },
+   {
+    "id": "THE_INTERNAT",
+    "category": "MUSEUM",
+    "name": "Museu Internacional do Cachorro-Quente Empanado",
+    "number": "4237676"
+   },
+   {
+    "id": "INVESTINAL_F",
+    "category": "ERRAND",
+    "name": "Financeira Fortaleza Investinal",
+    "number": "3339988"
+   },
+   {
+    "id": "ISAAC_JEPHCO",
+    "category": "RESIDENCE",
+    "name": "Isaac Jephcots",
+    "number": "6363333"
+   },
+   {
+    "id": "IVY_TRICKLE",
+    "category": "RESIDENCE",
+    "name": "Ivy Trickle",
+    "number": "5652226"
+   },
+   {
+    "id": "JANET_BORGLE",
+    "category": "DENTIST",
+    "name": "Janet Borgleman, DDS",
+    "number": "3218765"
+   },
+   {
+    "id": "JEAN_DUPONTE",
+    "category": "RESIDENCE",
+    "name": "Jean Duponte Cristo",
+    "number": "2229876"
+   },
+   {
+    "id": "JEFF_“GEOFF”",
+    "category": "RESIDENCE",
+    "name": "Jeff “Geoff” Jefferstein",
+    "number": "7101111"
+   },
+   {
+    "id": "JEFF_HANSEN",
+    "category": "RESIDENCE",
+    "name": "Jeff Hansen",
+    "number": "7649999"
+   },
+   {
+    "id": "JEN’S_VEGAN_",
+    "category": "SHOPPING",
+    "name": "Tapetes de Banheiro Veganos da Jen",
+    "number": "4695599"
+   },
+   {
+    "id": "JIM_JAMES_JO",
+    "category": "DENTIST",
+    "name": "Jim James Jonatheux, DDS",
+    "number": "6788281"
+   },
+   {
+    "id": "JIMMINY_MYRO",
+    "category": "RESIDENCE",
+    "name": "Jimminy Myron Crankenfitz",
+    "number": "9487779"
+   },
+   {
+    "id": "JIMMY_DURANT",
+    "category": "RESIDENCE",
+    "name": "Jimmy Duranto",
+    "number": "3434567"
+   },
+   {
+    "id": "JOANNA_CUSTA",
+    "category": "RESIDENCE",
+    "name": "Joanna Custardio",
+    "number": "8884321"
+   },
+   {
+    "id": "JOHN_BORING",
+    "category": "RESIDENCE",
+    "name": "John Boring",
+    "number": "2621010"
+   },
+   {
+    "id": "JOHN_KANGARO",
+    "category": "RESIDENCE",
+    "name": "John Kangaroo",
+    "number": "2348270"
+   },
+   {
+    "id": "JOHNNY_GUMLA",
+    "category": "RESIDENCE",
+    "name": "Johnny Gumlately",
+    "number": "8769999"
+   },
+   {
+    "id": "JOHN’S_IRREG",
+    "category": "SHOPPING",
+    "name": "Loja de Caixões Irregulares do João",
+    "number": "5551747"
+   },
+   {
+    "id": "“ONION”_CROT",
+    "category": "RESIDENCE",
+    "name": "J. “Onion” Crotchswaddle",
+    "number": "9092214"
+   },
+   {
+    "id": "JOS_JOSKENS_",
+    "category": "SHOPPING",
+    "name": "Ioiôs do Jos Joskens",
+    "number": "9871111"
+   },
+   {
+    "id": "JUST_OLD_CAL",
+    "category": "SHOPPING",
+    "name": "Só Calendários Antigos",
+    "number": "2423636"
+   },
+   {
+    "id": "KAREN’S_NON-",
+    "category": "SHOPPING",
+    "name": "Loja de Bonecas Não Possuídas da Karen",
+    "number": "6638880"
+   },
+   {
+    "id": "KATESTARK",
+    "category": "RESIDENCE",
+    "name": "Kate Stark",
+    "number": "3764440"
+   },
+   {
+    "id": "KAY",
+    "category": "RESIDENCE",
+    "name": "Kayla Swift",
+    "number": "2102222"
+   },
+   {
+    "id": "KELLYP",
+    "category": "RESIDENCE",
+    "name": "Kelly Paleczny",
+    "number": "3218666"
+   },
+   {
+    "id": "KEVIN_PULLMA",
+    "category": "DENTIST",
+    "name": "Kevin Pullman, DDS",
+    "number": "9797575"
+   },
+   {
+    "id": "KIP_ORTIZ",
+    "category": "RESIDENCE",
+    "name": "Kip Ortiz",
+    "number": "6786789"
+   },
+   {
+    "id": "KISS_PISTAS_",
+    "category": "SHOPPING",
+    "name": "Beijos de Pistache do Kiss Pista",
+    "number": "9593456"
+   },
+   {
+    "id": "KURTIMUK",
+    "category": "RESIDENCE",
+    "name": "Kurt I. Mukha",
+    "number": "7714441"
+   },
+   {
+    "id": "LACEY’S_TABL",
+    "category": "SHOPPING",
+    "name": "Toalhas de Mesa e Vestidos da Lacey",
+    "number": "7657222"
+   },
+   {
+    "id": "LEFTY’S_UNPA",
+    "category": "SHOPPING",
+    "name": "Luvas Desparelhadas do Canhoto",
+    "number": "5674445"
+   },
+   {
+    "id": "MODLEMON",
+    "category": "RESIDENCE",
+    "name": "Lem N. Forlolz",
+    "number": "7379876"
+   },
+   {
+    "id": "LEON_FISHBUC",
+    "category": "RESIDENCE",
+    "name": "Leon Fishbucket",
+    "number": "4443335"
+   },
+   {
+    "id": "LEROY_BOWDIT",
+    "category": "RESIDENCE",
+    "name": "Leroy Bowditch",
+    "number": "3137333"
+   },
+   {
+    "id": "LIGHTLY_STOL",
+    "category": "CAR",
+    "name": "Carros Levemente Roubados",
+    "number": "9920005"
+   },
+   {
+    "id": "LIKUMARI",
+    "category": "RESIDENCE",
+    "name": "Li Kumari",
+    "number": "4544321"
+   },
+   {
+    "id": "LIL_“LI’L_GO",
+    "category": "RESIDENCE",
+    "name": "Lil “Li’l Goober” Goober",
+    "number": "2884444"
+   },
+   {
+    "id": "LITTLE_LORD_",
+    "category": "ACTIVITY",
+    "name": "Campos da Liga Mirim Pequeno Lorde",
+    "number": "2343333"
+   },
+   {
+    "id": "LOGAN_LEE",
+    "category": "RESIDENCE",
+    "name": "Logan Lee",
+    "number": "2046660"
+   },
+   {
+    "id": "LUELLA_BEDWE",
+    "category": "RESIDENCE",
+    "name": "Luella Bedwetter",
+    "number": "4964567"
+   },
+   {
+    "id": "LUKE_POODTOO",
+    "category": "RESIDENCE",
+    "name": "Luke Poodtootle",
+    "number": "6608888"
+   },
+   {
+    "id": "LULABELLE_GE",
+    "category": "RESIDENCE",
+    "name": "Lulabelle Gertz-Smalley",
+    "number": "4329819"
+   },
+   {
+    "id": "MABEL_RUSTBU",
+    "category": "RESIDENCE",
+    "name": "Mabel Rustbucket",
+    "number": "9198789"
+   },
+   {
+    "id": "MADAM_HARRIE",
+    "category": "PSYCHIC",
+    "name": "Disque-Vidente da Madame Henriqueta",
+    "number": "9486565"
+   },
+   {
+    "id": "MANNYMAN",
+    "category": "RESIDENCE",
+    "name": "Manny Manananggal",
+    "number": "4843344"
+   },
+   {
+    "id": "MAN_VANDERSL",
+    "category": "RESIDENCE",
+    "name": "Man Vanderslice",
+    "number": "9658866"
+   },
+   {
+    "id": "MARJORIE_HUM",
+    "category": "BOSS",
+    "name": "Marjorie Humid",
+    "number": "7347111"
+   },
+   {
+    "id": "RADIO_SHOW2",
+    "category": "RADIO",
+    "name": "Rádio Hora do Rush do Marty e a Felpa",
+    "number": "4837654"
+   },
+   {
+    "id": "MATILDA_LAMP",
+    "category": "RESIDENCE",
+    "name": "Matilda Lampfoot",
+    "number": "7657779"
+   },
+   {
+    "id": "MELON_BALLER",
+    "category": "SHOPPING",
+    "name": "Bolinhas de Melão",
+    "number": "6820000"
+   },
+   {
+    "id": "MENGANOWU",
+    "category": "RESIDENCE",
+    "name": "Mengano Wu",
+    "number": "7658882"
+   },
+   {
+    "id": "MID-LIFE_CRI",
+    "category": "CAR",
+    "name": "Esportivos da Crise de Meia-Idade",
+    "number": "3330777"
+   },
+   {
+    "id": "MILESAISLES",
+    "category": "GROCERY",
+    "name": "Mercado de Descontos Quilômetros de Corredores",
+    "number": "7541152"
+   },
+   {
+    "id": "MIND_YOUR_OW",
+    "category": "ENTERTAINMENT",
+    "name": "Ateliê de Velas Cuide da Sua Cera",
+    "number": "7128889"
+   },
+   {
+    "id": "MISC._RIB_SH",
+    "category": "FOOD",
+    "name": "Churrascaria Costela Qualquer",
+    "number": "2591112"
+   },
+   {
+    "id": "MOM_FATHERMA",
+    "category": "RESIDENCE",
+    "name": "Mom Fatherman",
+    "number": "7576867"
+   },
+   {
+    "id": "MORDECHAI_H.",
+    "category": "RESIDENCE",
+    "name": "Mordechai H. Sizzle",
+    "number": "2616543"
+   },
+   {
+    "id": "MORTEN_MENIG",
+    "category": "RESIDENCE",
+    "name": "Morten Menigmandible",
+    "number": "6315555"
+   },
+   {
+    "id": "MOSTLY_NO-KI",
+    "category": "EXTERMINATOR",
+    "name": "Controle de Pragas Quase Sem Mortes",
+    "number": "5402288"
+   },
+   {
+    "id": "MURRY_BRUIN",
+    "category": "RESIDENCE",
+    "name": "Murry Bruin",
+    "number": "8863331"
+   },
+   {
+    "id": "MUSEUM_ART",
+    "category": "MUSEUM",
+    "name": "O Museu da “Arte”",
+    "number": "9105959"
+   },
+   {
+    "id": "MUSEUM_BENCHES",
+    "category": "MUSEUM",
+    "name": "O Museu dos Bancos de Praça",
+    "number": "2288909"
+   },
+   {
+    "id": "MUSEUM_OF_CL",
+    "category": "MUSEUM",
+    "name": "Museu de Adesivos de Para-Choque Espertos",
+    "number": "3459999"
+   },
+   {
+    "id": "MUSEUM_OF_PO",
+    "category": "MUSEUM",
+    "name": "Museu de Batatas Chips Que Parecem Coisas",
+    "number": "8803300"
+   },
+   {
+    "id": "MUSEUM_OF_SC",
+    "category": "MUSEUM",
+    "name": "Museu de Ciência e Disse-Me-Disse",
+    "number": "3063333"
+   },
+   {
+    "id": "MYSTERIOUS_C",
+    "category": "PARK",
+    "name": "Parque da Fenda Misteriosa",
+    "number": "2724237"
+   },
+   {
+    "id": "MYSTIC_PHILI",
+    "category": "PSYCHIC",
+    "name": "Serviço de Médium de Alta Qualidade do Místico Filipe",
+    "number": "7307774"
+   },
+   {
+    "id": "NANDBEAR",
+    "category": "RESIDENCE",
+    "name": "Nan D. Bear",
+    "number": "9662222"
+   },
+   {
+    "id": "NASA",
+    "category": "NASA",
+    "name": "Administração Nacional da Aeronáutica e do Espaço",
+    "number": "5675642"
+   },
+   {
+    "id": "NINE_CIRCLES",
+    "category": "MAGAZINE",
+    "name": "Folheto dos Nove Círculos",
+    "number": "6366688"
+   },
+   {
+    "id": "NOTHING_BUT_",
+    "category": "SHOPPING",
+    "name": "Só Assentos Sanitários",
+    "number": "6197878"
+   },
+   {
+    "id": "OLD_BONES_CR",
+    "category": "DESSERT",
+    "name": "Sorveteria Ossos Velhos",
+    "number": "9877079"
+   },
+   {
+    "id": "OLD_RAISIN_W",
+    "category": "FOOD",
+    "name": "Vinícola Uva Passa Velha",
+    "number": "2343444"
+   },
+   {
+    "id": "OL’_HAMBONE’",
+    "category": "MUSEUM",
+    "name": "Zoológico de Carinho em Porcos do Velho Presunto",
+    "number": "5393555"
+   },
+   {
+    "id": "OMNI",
+    "category": "FILMSTUDIO",
+    "name": "Estúdios Onipresentes",
+    "number": "3791444"
+   },
+   {
+    "id": "PARTYTOWNSHIP",
+    "category": "PARTY",
+    "name": "Município da Festa",
+    "number": "2089494"
+   },
+   {
+    "id": "PAY-BY-THE-M",
+    "category": "ENTERTAINMENT",
+    "name": "Montanhas-Russas Pague Por Minuto",
+    "number": "3457711"
+   },
+   {
+    "id": "PENNY_PLINKS",
+    "category": "RESIDENCE",
+    "name": "Penny Plinkstein",
+    "number": "9373331"
+   },
+   {
+    "id": "PENSCRAFTERS",
+    "category": "ERRAND",
+    "name": "Canetas em 1 Hora PensCrafters",
+    "number": "9495454"
+   },
+   {
+    "id": "PEPA_Z._DEPA",
+    "category": "RESIDENCE",
+    "name": "Pepa Z. Depa",
+    "number": "5791177"
+   },
+   {
+    "id": "PEPPER-VEGAN",
+    "category": "FOOD",
+    "name": "Pizzaria Vegana Pimentões Fingidos",
+    "number": "6465555"
+   },
+   {
+    "id": "PET_VET",
+    "category": "VET",
+    "name": "O Pet Vet",
+    "number": "6545555"
+   },
+   {
+    "id": "PHO-GETTA_BO",
+    "category": "FOOD",
+    "name": "Pho-ra de Mim!",
+    "number": "9435432"
+   },
+   {
+    "id": "PINCO_PALLIN",
+    "category": "SHOPPING",
+    "name": "Palácio de Doces do Pinco Pallino",
+    "number": "6564321"
+   },
+   {
+    "id": "PIZZA_FUN_TI",
+    "category": "FOOD",
+    "name": "Pizza Hora da Diversão",
+    "number": "6788883"
+   },
+   {
+    "id": "PLANETARIUM_",
+    "category": "MUSEUM",
+    "name": "Planetário dos Macacos",
+    "number": "5677000"
+   },
+   {
+    "id": "POOPSIE_GUMB",
+    "category": "RESIDENCE",
+    "name": "Poopsie Gumball",
+    "number": "3459933"
+   },
+   {
+    "id": "POORLY_LABEL",
+    "category": "ERRAND",
+    "name": "Estoque de Sal e/ou Açúcar Mal Etiquetado",
+    "number": "8384422"
+   },
+   {
+    "id": "POPSICLE_STI",
+    "category": "MUSEUM",
+    "name": "Louvre de Palitos de Picolé",
+    "number": "6266818"
+   },
+   {
+    "id": "PORCH_DEBRIS",
+    "category": "SHOPPING",
+    "name": "Armazém de Entulho de Varanda",
+    "number": "4445389"
+   },
+   {
+    "id": "PRETENTIOUS_",
+    "category": "MAGAZINE",
+    "name": "Casa & Jardim Pretensiosos",
+    "number": "3500123"
+   },
+   {
+    "id": "PRIYAGIL",
+    "category": "RESIDENCE",
+    "name": "Priya Gildong",
+    "number": "7784466"
+   },
+   {
+    "id": "PSYCHIC_ENEM",
+    "category": "PSYCHIC",
+    "name": "Rede de Inimigos Psíquicos",
+    "number": "6783131"
+   },
+   {
+    "id": "FIX_A_VAC",
+    "category": "UTILITIES",
+    "name": "Conserto Rápido de Aspiradores",
+    "number": "4713210"
+   },
+   {
+    "id": "QUITE-A-REPA",
+    "category": "UTILITIES",
+    "name": "Conserto Bem Razoável",
+    "number": "4652222"
+   },
+   {
+    "id": "IMPUNDULU",
+    "category": "RESIDENCE",
+    "name": "Rebecca Impundulu",
+    "number": "2526694"
+   },
+   {
+    "id": "RIDEDONT",
+    "category": "TAXI",
+    "name": "Táxi Vai ou Não Vai",
+    "number": "3077555"
+   },
+   {
+    "id": "RILEY",
+    "category": "RESIDENCE",
+    "name": "Riley Phoenix",
+    "number": "6542555"
+   },
+   {
+    "id": "RIVERS_BANK",
+    "category": "ERRAND",
+    "name": "Banco das Margens",
+    "number": "2747722"
+   },
+   {
+    "id": "ROB_CAMITTI’",
+    "category": "CAR",
+    "name": "Carros Supérfluos do Rob Camitti",
+    "number": "3677154"
+   },
+   {
+    "id": "RODENT_RAP",
+    "category": "EXTERMINATOR",
+    "name": "Captura e Arrebatamento de Roedores",
+    "number": "9048444"
+   },
+   {
+    "id": "RONALD_STOOL",
+    "category": "RESIDENCE",
+    "name": "Ronald Stoolback",
+    "number": "4561923"
+   },
+   {
+    "id": "RYAN_D",
+    "category": "RESIDENCE",
+    "name": "Ryan DiGiorgi",
+    "number": "4440123"
+   },
+   {
+    "id": "RYDASH",
+    "category": "SHOPPING",
+    "name": "Pão Ligeirinho: O Pão Mais Rápido da Cidade",
+    "number": "3230444"
+   },
+   {
+    "id": "SALON_AND_HA",
+    "category": "BARBER",
+    "name": "Salão E Cabelo-Bem",
+    "number": "4321554"
+   },
+   {
+    "id": "SAMUEL_RAINT",
+    "category": "RESIDENCE",
+    "name": "Samuel Raintoot",
+    "number": "2223335"
+   },
+   {
+    "id": "SANTIAGO_LEM",
+    "category": "RESIDENCE",
+    "name": "Santiago Lemontoe",
+    "number": "2108898"
+   },
+   {
+    "id": "SCENIC_UNDER",
+    "category": "PARK",
+    "name": "Mirante Panorâmico para Baixo",
+    "number": "6343355"
+   },
+   {
+    "id": "SHELBY_HODDL",
+    "category": "RESIDENCE",
+    "name": "Shelby Hoddle",
+    "number": "7908811"
+   },
+   {
+    "id": "SHERMAN_LYNE",
+    "category": "RESIDENCE",
+    "name": "Sherman Lyness",
+    "number": "8385559"
+   },
+   {
+    "id": "SHIRT-OUTTA-",
+    "category": "ERRAND",
+    "name": "Lavanderia Sem Camisa Que Salve",
+    "number": "3450006"
+   },
+   {
+    "id": "SIDNEY_HAMMO",
+    "category": "RESIDENCE",
+    "name": "Sidney Hammockman",
+    "number": "3455111"
+   },
+   {
+    "id": "SLOW_AND_STE",
+    "category": "ERRAND",
+    "name": "Serviço Lento e Constante de Pombos-Correio",
+    "number": "9760001"
+   },
+   {
+    "id": "SMARMTABLE",
+    "category": "GROCERY",
+    "name": "Mercearia Sarcástica Do Prato ao Desdém",
+    "number": "7381234"
+   },
+   {
+    "id": "SNARF_&_HURL",
+    "category": "FOOD",
+    "name": "Rosna & Vomita",
+    "number": "5775432"
+   },
+   {
+    "id": "SPECIAL_AGEN",
+    "category": "RESIDENCE",
+    "name": "Special Agent Normal Neighborman",
+    "number": "2724422"
+   },
+   {
+    "id": "SPEEDYGET",
+    "category": "TRAVELAGENT",
+    "name": "Agência de Viagens Fuga Rápida",
+    "number": "6933399"
+   },
+   {
+    "id": "SPOONS_‘R_WE",
+    "category": "SHOPPING",
+    "name": "Colheres Somos Nós",
+    "number": "3453355"
+   },
+   {
+    "id": "SREDNESTATIS",
+    "category": "CAR",
+    "name": "Sedãs Srednestatisticheskiy",
+    "number": "2104444"
+   },
+   {
+    "id": "MODSTAD",
+    "category": "SHOPPING",
+    "name": "Bacalhau Já Descongelado e Desossado do Stad",
+    "number": "2772227"
+   },
+   {
+    "id": "STEVE_PHLANS",
+    "category": "RESIDENCE",
+    "name": "Steve Phlansby",
+    "number": "3865013"
+   },
+   {
+    "id": "SYLVESTER_BR",
+    "category": "RESIDENCE",
+    "name": "Sylvester Brunch",
+    "number": "2825222"
+   },
+   {
+    "id": "TAD_THOODLE",
+    "category": "RESIDENCE",
+    "name": "Tad Thoodle",
+    "number": "2529974"
+   },
+   {
+    "id": "TAKEMERIDE",
+    "category": "TAXI",
+    "name": "Cooperativa de Táxi Me Leve para Passear",
+    "number": "5651333"
+   },
+   {
+    "id": "TEEDS_WYVERN",
+    "category": "RESIDENCE",
+    "name": "Teeds Wyvern",
+    "number": "8791234"
+   },
+   {
+    "id": "TEENAGE_WAIS",
+    "category": "SHOPPING",
+    "name": "Cintura Adolescente",
+    "number": "6545063"
+   },
+   {
+    "id": "TGIH_YEAR-RO",
+    "category": "SHOPPING",
+    "name": "Depósito de Halloween o Ano Todo",
+    "number": "3266190"
+   },
+   {
+    "id": "THREE_MINUTE",
+    "category": "ENTERTAINMENT",
+    "name": "Salas de Fuga de Três Minutos",
+    "number": "6549876"
+   },
+   {
+    "id": "THURMAN_NOGO",
+    "category": "RESIDENCE",
+    "name": "Thurman Nogood",
+    "number": "9395656"
+   },
+   {
+    "id": "TIM_SIMIAN_C",
+    "category": "ERRAND",
+    "name": "Tim Símio, Mecânico Chimpanzé",
+    "number": "6034000"
+   },
+   {
+    "id": "TIPSYTUNE",
+    "category": "CAR",
+    "name": "Autos Cambaleantes do Tipsy Tune",
+    "number": "4566229"
+   },
+   {
+    "id": "MODTOAD",
+    "category": "SHOPPING",
+    "name": "Répteis Levemente Usados do Menino Sapo",
+    "number": "6782512"
+   },
+   {
+    "id": "TOM_PUDDING",
+    "category": "RESIDENCE",
+    "name": "Tom Pudding",
+    "number": "4246737"
+   },
+   {
+    "id": "TOOT_POOTLAD",
+    "category": "RESIDENCE",
+    "name": "Toot Pootladder",
+    "number": "6781717"
+   },
+   {
+    "id": "TRENT",
+    "category": "RESIDENCE",
+    "name": "Trent Jormbo",
+    "number": "3458886"
+   },
+   {
+    "id": "TV_ADDICTS_G",
+    "category": "MAGAZINE",
+    "name": "Guia do Viciado em TV",
+    "number": "3385544"
+   },
+   {
+    "id": "UNDERCOUNTER",
+    "category": "PHARMACY",
+    "name": "Farmácia Por Debaixo do Balcão",
+    "number": "6373210"
+   },
+   {
+    "id": "MODUXIE",
+    "category": "RESIDENCE",
+    "name": "U. Xie",
+    "number": "2343333"
+   },
+   {
+    "id": "VANCE_VANVAN",
+    "category": "CAR",
+    "name": "Pátio de Vans do Vance VanVan",
+    "number": "2935971"
+   },
+   {
+    "id": "VARDENIS_PAV",
+    "category": "RESIDENCE",
+    "name": "Vardenis Pavardenis",
+    "number": "3458333"
+   },
+   {
+    "id": "VESTWORLD",
+    "category": "SHOPPING",
+    "name": "Mundo dos Coletes",
+    "number": "7871111"
+   },
+   {
+    "id": "VINCENT_PRIC",
+    "category": "RESIDENCE",
+    "name": "Vincent Pricecheck",
+    "number": "5550003"
+   },
+   {
+    "id": "VIVIAN_STICK",
+    "category": "DENTIST",
+    "name": "Vivian Stickler, DDS",
+    "number": "2102555"
+   },
+   {
+    "id": "THE_WALKEN_C",
+    "category": "MUSEUM",
+    "name": "Clínica Walken",
+    "number": "5670007"
+   },
+   {
+    "id": "WANGZ",
+    "category": "RESIDENCE",
+    "name": "Wang Zutano",
+    "number": "2424678"
+   },
+   {
+    "id": "WATERDANCE",
+    "category": "RESIDENCE",
+    "name": "Waterdance",
+    "number": "9151508"
+   },
+   {
+    "id": "WELCOME_TO_Y",
+    "category": "ERRAND",
+    "name": "Bem-vindo a Lanlândia",
+    "number": "9355511"
+   },
+   {
+    "id": "WE_R_TOYS",
+    "category": "SHOPPING",
+    "name": "Brinquedos Somos Nós",
+    "number": "5025678"
+   },
+   {
+    "id": "WILFORD_O’HI",
+    "category": "RESIDENCE",
+    "name": "Wilford O’Hicks",
+    "number": "8853434"
+   },
+   {
+    "id": "WOK_THIS_WAY",
+    "category": "FOOD",
+    "name": "Wok Por Aqui",
+    "number": "6960666"
+   },
+   {
+    "id": "WRECKIN_CREW",
+    "category": "THEATER",
+    "name": "Teatro Trupe Destruidora",
+    "number": "3996444"
+   },
+   {
+    "id": "WYLIE_SKIDD",
+    "category": "RESIDENCE",
+    "name": "Wylie Skidd",
+    "number": "5261947"
+   },
+   {
+    "id": "RADIO_SHOW1",
+    "category": "RADIO",
+    "name": "Programa de Rádio AM do Zeca Tagarela",
+    "number": "3834222"
+   },
+   {
+    "id": "YAKKITY",
+    "category": "ACTIVITY",
+    "name": "Rafting Corredeira Tagarela",
+    "number": "9491112"
+   },
+   {
+    "id": "YAMADA_HONEY",
+    "category": "BOSS",
+    "name": "Yamada Honeycomb",
+    "number": "2772227"
+   },
+   {
+    "id": "MODYOSUP",
+    "category": "SHOPPING",
+    "name": "Copos Para Viagem do Yosup",
+    "number": "3330777"
+   },
+   {
+    "id": "MODZAK",
+    "category": "RESIDENCE",
+    "name": "Zak Zakaryas",
+    "number": "9491112"
+   },
+   {
+    "id": "DOCZHANG",
+    "category": "DOCTOR",
+    "name": "Zhang Pérez, MD",
+    "number": "8416804"
+   },
+   {
+    "id": "ZIPPY",
+    "category": "POSTOFFICE",
+    "name": "Agência dos Correios em Memória de Zippy Zip",
+    "number": "9876551"
+   },
+   {
+    "id": "ZUZU’S_KETTL",
+    "category": "SHOPPING",
+    "name": "Chaleiras da Zuzu",
+    "number": "2484949"
+   }
+  ]
+ }
+}

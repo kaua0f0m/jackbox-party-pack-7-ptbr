@@ -1,0 +1,33 @@
+MAIN(Pollster): Olá, você tem um momento para falar das suas preferências de refrigerante?
+-HAPPY-> Sim, eu amo refrigerante e ficaria empolgado em falar sobre ele.
+-ANGRY-> Estou furioso com refrigerante, e você vai ouvir as minhas queixas.
+
+HAPPY(Pollster): Maravilha! Do que você mais gosta no refrigerante?
+-THANKS-> As bolhas.
+-THANKS-> A doçura.
+-THANKS-> Que qualquer hora é hora de refrigerante.
+
+ANGRY(Pollster):Hã, tá, do que você menos gosta no refrigerante?
+-THANKS-> Quero um refrigerante com gosto de presunto.
+-THANKS-> Fico tonto quando olho para as bolhas.
+-THANKS-> Prefiro ficar com sede.
+
+THANKS(Pollster): Obrigado por compartilhar a sua opinião sobre refrigerante.
+-SUCCESS-> De nada. Agora preciso voltar às tarefas e aumentar a pontuação da minha família.
+-MOREOPINIONS-> Não tão rápido, tenho muito mais opiniões sobre refrigerante.
+
+MOREOPINIONS(Pollster): Tem certeza? Não tem nada melhor para fazer?
+-SUCCESS-> Você tem razão, ficar nesta ligação só está me custando pontos. Tchau.
+-SODAHOT-> Refrigerante deveria ser quente. Escaldante.
+
+SODAHOT(Pollster): Tenho todas as informações de que preciso. Por favor, me deixe ir.
+-SUCCESS-> Que bom que pude ajudar a guiar o futuro do refrigerante. Tchau.
+-DONOTDARE-> Nem ouse desligar na minha cara. Tenho muito mais a dizer sobre refrigerante. 
+
+DONOTDARE(Pollster): ...
+-MORESODA-> Refrigerante é barulhento demais! O chiado machuca os meus ouvidos!
+-MORESODA-> Refrigerante é o meu terceiro líquido favorito, logo abaixo de gasolina e ketchup.
+-MORESODA-> Só jogando uma ideia, mas e se desse para usar refrigerante como desodorante?
+
+MORESODA(Pollster): *desliga*
+-SUCCESS-> Alô? Alô? Alô?!

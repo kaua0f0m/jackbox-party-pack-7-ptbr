@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Três sinais de que você mora ao lado de um chefão da máfia",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "balas pelo gramado todo|barulho constante de pancadas|faz ofertas que você não pode recusar|vive te subornando|lata de lixo cheia de intimações|tem pijama de “Chefão da Máfia”|gasta uma fortuna em tapetes enrolados|sempre cavando buracos|seca a testa com notas de R$ 100",
+   "n": "SafetyQuips"
+  }
+ ]
+}

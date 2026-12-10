@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "<PRONOUN> poo | poo|<PRONOUN> poop | poop|<PRONOUN> turd | turd|<PRONOUN> feces | feces|<PRONOUN> excrement | excrement|<ARTICLE> poo | poo|<ARTICLE> poop | poop|<ARTICLE> turd | turd|<ARTICLE> piece of poo | piece of poo | piece of poop | piece of doodoo|<ARTICLE> doodoo| doodoo",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "So don’t get me wrong, I’m no lawyer, but I believe that already is illegal.",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Deveria ser proibido colocar <BLANK> num bufê",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "minicenouras cozidas|um cadáver|muito cuidado e esforço",
+   "n": "SafetyQuips"
+  }
+ ]
+}

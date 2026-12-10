@@ -1,0 +1,408 @@
+DEF EPISODE "NewSchool"
+    SET CHOOSABLE TRUE
+    SET EMERGENCY "EmergencyTasks"
+    SET NAME "Descolado o Bastante para a Escola"
+    SET DESCRIPTION "Os Diabos matriculam as crianças na <font color='#AF0000'>nova escola</font> chique da cidade. Será que eles conseguem transformar esta Montessori numa MONSTERSSORI?"
+    SET SUCCESS_MESSAGE "Segundo a associação de pais e mestres, vocês sobreviveram ao dia e agora sabem identificar alegorias na literatura. Olha só, uma habilidade valorizada no mercado!"
+    SET FAILURE_MESSAGE "Todo mundo passou vergonha e ninguém nesta escola inteira vai esquecer isso. Nunca!"
+
+
+    REM : ------------------------------
+
+    REM : SCORE TARGETS
+    INCLUDE "../templates/default/score_target.eds"
+    
+    REM : TASK SCHEDULE
+    INCLUDE "../templates/default/schedule.eds"
+    
+    REM : MEALS
+    REM : SCHEDULE TASK "GatherBreakfast" <1 7:01>
+    SCHEDULE TASK "GatherLunch" <2 13:01>
+    SCHEDULE TASK "GatherDinner" <3 17:01>
+
+    REM : ------------------------------
+     
+    REM : ROUND 1 STORY TASKS
+    SCHEDULE TASK "PackLunchBoxes" <1 7:00>
+    SCHEDULE TASK "FindShirtNewSchool" <1 11:00>
+    SCHEDULE TASK "BackpackBugs" <1 13:00>
+    SCHEDULE TASK "DriveSchoolSupplies" <1 15:00>
+         
+    REM : ROUND 2 STORY TASKS
+    SCHEDULE TASK "GiveApple" <2 8:00>
+    SCHEDULE TASK "DoubleDutch" <2 10:00>
+    SCHEDULE TASK "FindHatNewSchool" <2 11:00>
+    SCHEDULE TASK "CoolKidPose" <2 13:00>
+    SCHEDULE TASK "ShamePE" <2 15:00>
+
+    REM : ROUND 3 STORY TASKS
+    SCHEDULE TASK "ScarletLetter" <3 8:00>
+    SCHEDULE TASK "TalkToPTA" <3 10:00>
+    SCHEDULE TASK "EmbarrassKids" <3 13:00>
+    SCHEDULE TASK "ReminisceSchool" <3 15:00>
+    SCHEDULE TASK "NewSchoolGeographyHomework" <3 18:00>
+        
+END
+
+
+REM : ------------------------------
+
+REM : Define this episode's story tasks below
+
+REM : Pack lunch boxes
+CLONE DEED "GatherID" "PackLunchBoxes"
+    SET INSTRUCTIONS "Arrumar as lancheiras"
+    SET CONTENT_ID "TUNA_SALAD_SANDWICHES"
+END
+
+DEF TASK "PackLunchBoxes"
+    SET NAME "Arrumar as lancheiras"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "PackLunchBoxes"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Pick out cool first day outfit
+CLONE TASK "FindShirt" "FindShirtNewSchool"
+    SET NAME "Escolher uma roupa descolada para o primeiro dia de aula"
+    SET ASKER_NAME "Pedir ajuda para escolher uma roupa descolada para o primeiro dia de aula"
+    SET HELPER_NAME "Ajudar <ASKER> a escolher uma roupa descolada para o primeiro dia de aula"
+    SET CAPTAIN "CHILDREN"
+    SET PARTICIPANT "MATURE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H> 
+END
+
+REM : Stuff your backpack full of cool bugs to show everyone
+CLONE DEED "ScrubMedium" "BackpackBugs1"
+    SET INSTRUCTIONS "Procurar insetos no quintal"
+END
+
+CLONE DEED "SwipeUp" "BackpackBugs2"
+    SET INSTRUCTIONS "Pegar uma minhoca"
+END
+
+CLONE DEED "Tap3" "BackpackBugs3"
+    SET INSTRUCTIONS "Coletar formigas"
+END
+
+CLONE DEED "Rotate90" "BackpackBugs4"
+    SET INSTRUCTIONS "Pegar uma tatuzinho-de-jardim"
+END
+
+CLONE DEED "SwipeDown" "BackpackBugs5"
+    SET INSTRUCTIONS "Colocar na sacola. Os professores vão adorar!"
+END
+
+DEF TASK "BackpackBugs"
+    SET NAME "Encher a mochila de insetos legais para exibir"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "BackpackBugs1"
+    STEP "2" "BackpackBugs2"
+    STEP "3" "BackpackBugs3"
+    STEP "4" "BackpackBugs4"
+    STEP "5" "BackpackBugs5"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" "5" FAILURE
+    NEXT "5" SUCCESS FAILURE
+END
+
+REM : Drive into town for school supplies
+CLONE DEED "TravelCategory" "DriveSchoolSupplies"
+    SET INSTRUCTIONS "Ir à cidade comprar material escolar"
+    SET CATEGORY "SHOPPING"
+END
+
+DEF TASK "DriveSchoolSupplies"
+    SET NAME "Ir à cidade comprar material escolar novo"
+    SET ASKER_NAME "Arranjar carona até a cidade para comprar material escolar"
+    SET HELPER_NAME "Levar <ASKER> de carro à cidade comprar material escolar"
+    SET CAPTAIN "ADULTS"
+    SET PARTICIPANT "YOUNG"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "DriveSchoolSupplies"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : ------------------------------------------------------
+
+REM : Give an apple to your teacher
+CLONE DEED "Rotate270" "GiveApple1"
+    SET INSTRUCTIONS "Despejar a maçã da sacola"
+END
+
+CLONE DEED "SwipeUp" "GiveApple2"
+    SET INSTRUCTIONS "Pegar a maçã do chão"
+END
+
+CLONE DEED "ScrubShort" "GiveApple3"
+    SET INSTRUCTIONS "Polir a maçã na camisa"
+END
+
+CLONE DEED "Tap2" "GiveApple4"
+    SET INSTRUCTIONS "Espirrar na maçã sem querer"
+END
+
+CLONE DEED "SwipeRight" "GiveApple5"
+    SET INSTRUCTIONS "Dar a maçã para a professora"
+END
+
+DEF TASK "GiveApple"
+    SET NAME "Dar uma maçã para a professora"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "GiveApple1"
+    STEP "2" "GiveApple2"
+    STEP "3" "GiveApple3"
+    STEP "4" "GiveApple4"
+    STEP "5" "GiveApple5"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" "5" FAILURE
+    NEXT "5" SUCCESS FAILURE
+END
+
+REM : Dominate at Double Dutch on the playground
+CLONE DEED "Tap3" "DoubleDutch1"
+    SET INSTRUCTIONS "Pular corda"
+END
+
+CLONE DEED "QuickTap5" "DoubleDutch2"
+    SET INSTRUCTIONS "A corda está ficando mais rápida!"
+END
+
+CLONE DEED "Rotate180" "DoubleDutch3"
+    SET INSTRUCTIONS "Plantar bananeira"
+END
+
+CLONE DEED "QuickTap5" "DoubleDutch4"
+    SET INSTRUCTIONS "Pular corda ENQUANTO planta bananeira"
+END
+
+CLONE DEED "Nothing3" "DoubleDutch5"
+    SET INSTRUCTIONS "Você é uma lenda do pátio! Aproveite a glória."
+END
+
+DEF TASK "DoubleDutch"
+    SET NAME "Dominar o pula-corda duplo no pátio"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "DoubleDutch1"
+    STEP "2" "DoubleDutch2"
+    STEP "3" "DoubleDutch3"
+    STEP "4" "DoubleDutch4"
+    STEP "5" "DoubleDutch5"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" "5" FAILURE
+    NEXT "5" SUCCESS FAILURE
+END
+
+REM : Find cool hat for new year new you look
+CLONE TASK "FindHat" "FindHatNewSchool"
+    SET NAME "Achar um chapéu descolado para o visual “ano novo, eu novo”"
+    SET ASKER_NAME "Pedir ajuda para achar um chapéu descolado para o visual “ano novo, eu novo”"
+    SET HELPER_NAME "Ajudar <ASKER> a achar um chapéu descolado para o visual “ano novo, eu novo”"
+    SET CAPTAIN "TEENS"
+    SET PARTICIPANT "CHILDREN"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H> 
+END
+
+REM : Perfect your cool kid pose
+CLONE TASK "ExudeCool" "CoolKidPose"
+    SET NAME "Aperfeiçoar a sua pose de criança descolada"
+    SET CAPTAIN "TEENS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H> 
+END
+
+REM : Experience the shame of P.E.
+CLONE DEED "ScrubShort" "ShamePE1"
+    SET INSTRUCTIONS "Trocar para a roupa de ginástica debaixo de uma toalha"
+END
+
+CLONE DEED "Rotate360" "ShamePE2"
+    SET INSTRUCTIONS "Correr voltas"
+END
+
+CLONE DEED "SwipeUp" "ShamePE3"
+    SET INSTRUCTIONS "Tentar subir na corda"
+END
+
+CLONE DEED "SwipeUp" "ShamePE4"
+    SET INSTRUCTIONS "Tentar muito subir na corda"
+END
+
+CLONE DEED "SwipeDown" "ShamePE5"
+    SET INSTRUCTIONS "Escorregar para baixo em fracasso e ficar com queimadura de corda"
+END
+
+DEF TASK "ShamePE"
+    SET NAME "Sentir a vergonha da educação física"
+    SET CAPTAIN "TEENS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "ShamePE1"
+    STEP "2" "ShamePE2"
+    STEP "3" "ShamePE3"
+    STEP "4" "ShamePE4"
+    STEP "5" "ShamePE5"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" "5" FAILURE
+    NEXT "5" SUCCESS FAILURE
+END
+
+REM : ---------------------------------------------
+
+REM : Search for the most dominate theme in The Scarlet Letter
+CLONE DEED "SearchID" "ScarletLetter"
+    SET INSTRUCTIONS "Procurar o tema mais dominante de “A Letra Escarlate”"
+    SET CONTENT_ID "SCARLETLETTER"
+END
+
+DEF TASK "ScarletLetter"
+    SET NAME "Procurar o tema mais dominante de “A Letra Escarlate”"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "MEDIUM"
+    SET THEME "SEARCH_FIND"
+    SET DURATION <8H>
+
+    STEP "1" "ScarletLetter"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Talk with the head of the PTA
+CLONE DEED "DialogID" "TalkToPTA"
+    SET INSTRUCTIONS "Conversar com o presidente da associação de pais e mestres"
+    SET CONTENT_ID "NEWSCHOOL_PTA"
+END
+
+DEF TASK "TalkToPTA"
+    SET NAME "Conversar com o presidente da associação de pais e mestres"
+    SET CAPTAIN "ADULTS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "TalkToPTA"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Embarrass your kids while dropping them off
+CLONE DEED "Instructions4" "EmbarrassKids"
+    SET INSTRUCTIONS "Envergonhar seus filhos ao deixá-los na escola"
+
+    SET MECHANIC_0 "SWIPE_UP"
+    SET INSTRUCTIONS_0 "Parar em frente à Escola Pública Dante Alighieri"
+    SET MECHANIC_1 "SWIPE_DOWN"
+    SET INSTRUCTIONS_1 "Implorar para o pai ou a mãe não parar bem na entrada"
+    SET MECHANIC_2 "TAP_3"
+    SET INSTRUCTIONS_2 "Implorar para o pai ou a mãe não gritar “Beijos e abraços, filhão!”"
+END
+
+DEF TASK "EmbarrassKids"
+    SET NAME "Envergonhar as crianças ao deixá-las na escola"
+    SET ASKER_NAME "Implorar para o pai ou a mãe não te envergonhar"
+    SET HELPER_NAME "Envergonhar <ASKER> em frente à escola"
+    SET CAPTAIN "ADULTS"
+    SET PARTICIPANT "YOUNG"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "EmbarrassKids"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Reminisce on your school years
+CLONE DEED "Rotate180Counter" "ReminisceSchool1"
+    SET INSTRUCTIONS "Lembrar dos seus tempos de glória"
+END
+
+CLONE DEED "SwipeLeft" "ReminisceSchool2"
+    SET INSTRUCTIONS "Folhear o seu anuário"
+END
+
+CLONE DEED "Tap3" "ReminisceSchool3"
+    SET INSTRUCTIONS "Ver que você foi eleito o Mais Provável de Ter Sucesso"
+END
+
+CLONE DEED "Hold3" "ReminisceSchool4"
+    SET INSTRUCTIONS "Encarar o nada"
+END
+
+DEF TASK "ReminisceSchool"
+    SET NAME "Relembrar os seus tempos de escola"
+    SET CAPTAIN "ADULTS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "ReminisceSchool1"
+    STEP "2" "ReminisceSchool2"
+    STEP "3" "ReminisceSchool3"
+    STEP "4" "ReminisceSchool4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : Help kid with geography homework
+CLONE DEED "TextBase" "NewSchoolGeographyHomework"
+    SET CATEGORY "GEOGRAPHY"
+END
+
+DEF TASK "NewSchoolGeographyHomework"
+    SET NAME "Fazer o dever de geografia"
+    SET ASKER_NAME "Pedir ajuda ao pai ou à mãe com o dever de geografia"
+    SET HELPER_NAME "Ajudar <ASKER> com o dever de geografia"
+    SET CAPTAIN "ADULTS"
+    SET PARTICIPANT "TEENS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "NewSchoolGeographyHomework"
+
+    NEXT "1" SUCCESS FAILURE
+END

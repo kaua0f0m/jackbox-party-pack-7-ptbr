@@ -1,0 +1,17 @@
+MAIN(Interviewer): O que você acha de ser a primeira família no espaço?
+-STELLAR-> Estelar!
+-WORLD-> Fora deste mundo!
+-BLAST-> Vamos decolar!
+-DARK-> O espaço é um esquecimento frio e escuro. 
+
+STELLAR(Interviewer): Vamos falar com alguém mais interessante.
+-SUCCESS-> Eu devia ter feito um “super”
+
+WORLD(Interviewer): Eu amo trocadilhos!
+-SUCCESS-> Nem planetei isso!
+
+BLAST(Interviewer): Adoro o entusiasmo!
+-SUCCESS-> Estou escondendo o meu medo!
+
+DARK(Interviewer): Preciso
+-SUCCESS-> Vamos apreciar a “gravidade” da situação

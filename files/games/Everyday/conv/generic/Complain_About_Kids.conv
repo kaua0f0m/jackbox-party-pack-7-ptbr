@@ -1,0 +1,23 @@
+MAIN(Neighbor): Ei, amigão, como vai?
+-NORESPECT-> Crianças não têm respeito hoje em dia!
+-PLENTYRESPECT> Crianças têm muito respeito hoje em dia!
+
+NORESPECT(Neighbor): Te entendo, parceiro.
+-NOTHINGHANDED-> Hmm, mas acho que os nossos filhos se esforçam bastante.
+-EVERYTHINGHANDED-> Essas crianças ingratas recebem tudo de mão beijada!
+
+EVERYTHINGHANDED(Neighbor): Nossa, você parece bem estressado!
+-ANDONEMORETHING-> E mais uma coisa: os meus filhos são mimados demais!
+-THATSIT-> E mais uma coisa, hã... ahn...
+
+PLENTYRESPECT(Neighbor): Que bom saber?
+-FAILURE-> Acho que não tenho queixas dos meus filhos.
+
+NOTHINGHANDED(Neighbor): Você os criou bem, pelo visto!
+-SUCCESS-> Não tenho muitas queixas dos meus filhos, tudo considerado.
+
+THATSIT(Neighbor): Não quer dizer mais nada?
+-SUCCESS-> Acho que só tive duas queixas dos meus filhos.
+
+ANDONEMORETHING(Neighbor): Nossa, é melhor você procurar um terapeuta de família!
+-SUCCESS-> Eu não pedi o seu conselho.

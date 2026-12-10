@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "Supergatas",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "story",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "tv",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "medium",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "ouro|dourado|garota",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "The Golden Girls|Golden Girls|Golden Girl|The Golden Girl|Goldengirls|The Goldengirls",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

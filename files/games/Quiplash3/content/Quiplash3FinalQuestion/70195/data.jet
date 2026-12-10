@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "As três coisas que você precisa fazer para sobreviver a um apocalipse zumbi",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "achar um lugar seguro|ajudar desconhecidos|descobrir que o verdadeiro monstro é a humanidade|se esconder|jogar videogame|torcer para tudo isso passar|se vestir de zumbi sexy|chamar a atenção do zumbi|bater com uma marreta de desenho animado",
+   "n": "SafetyQuips"
+  }
+ ]
+}

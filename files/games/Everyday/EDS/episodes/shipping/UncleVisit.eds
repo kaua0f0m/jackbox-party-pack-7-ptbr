@@ -1,0 +1,379 @@
+DEF EPISODE "UncleVisit"
+    SET CHOOSABLE TRUE
+    SET EMERGENCY "EmergencyTasks"
+    SET NAME "Pedir Arrego"
+    SET DESCRIPTION "O querido <font color='#AF0000'>Tio Gorbo</font> está na cidade! O único problema é que ele é conhecido por abusar da hospitalidade e irritar todo mundo. Será que a família consegue entreter o convidado sem perder a paciência?"
+    SET SUCCESS_MESSAGE "Se as avaliações online do Tio Gorbo servirem de indício, ele teve uma visita maravilhosa à sua bela cidade. E como vocês conseguiram aguentá-lo, ele certamente aparecerá de novo no ano que vem. Que sorte a sua."
+    SET FAILURE_MESSAGE "É difícil dizer quem se divertiu menos, vocês ou o Tio Gorbo. Ele não vai ficar com vocês de novo tão cedo. E, embora isso pareça ótimo, vocês podem dar adeus às famosas tortas de amora-sangue da Tia Flemm."
+
+
+    REM : ------------------------------
+
+    REM : SCORE TARGETS
+    INCLUDE "../templates/default/score_target.eds"
+    
+    REM : TASK SCHEDULE
+    INCLUDE "../templates/default/schedule.eds"
+    
+    REM : MEALS
+    INCLUDE "../templates/default/meals.eds"
+
+    REM : ------------------------------
+     
+    REM : ROUND 1 STORY TASKS
+    SCHEDULE TASK "PickUpGorbo" <1 8:00>
+    SCHEDULE TASK "GorboMuseum1" <1 10:00>
+    SCHEDULE TASK "GorboMeal" <1 13:00>
+    SCHEDULE TASK "GorboMoveDen" <1 18:00>
+    
+    REM : ROUND 2 STORY TASKS
+    SCHEDULE TASK "GorboStory" <2 8:00>
+    SCHEDULE TASK "SearchGorbo" <2 11:00>
+    SCHEDULE TASK "GorboDoc" <2 15:00>
+    SCHEDULE TASK "SleepDen" <2 20:00>
+    
+    REM : ROUND 3 STORY TASKS
+    SCHEDULE TASK "GorboOoze" <3 8:00>
+    SCHEDULE TASK "GorboMuseum2" <3 10:00>
+    SCHEDULE TASK "GorboLeave" <3 13:00>
+    SCHEDULE TASK "UnclogToiletGorbo" <3 15:00>
+    SCHEDULE TASK "CallFlemm" <3 18:00>
+        
+END
+
+
+REM : ------------------------------
+
+REM : Define this episode's story tasks below
+
+REM : Pick up Uncle Gorbo from the airport
+CLONE DEED "TravelID" "PickUpGorbo"
+    SET INSTRUCTIONS "Buscar o Tio Gorbo"
+    SET CONTENT_ID "ASTERROTH"
+END
+
+DEF TASK "PickUpGorbo"
+    SET NAME "Buscar o Tio Gorbo no aeroporto"
+    SET CAPTAIN "ADULTS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "PickUpGorbo"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Take Uncle Gorbo to museum
+CLONE DEED "Instructions4" "GorboMuseum1"
+    SET INSTRUCTIONS "Levar o Tio Gorbo para ver o museu"
+
+    SET MECHANIC_0 "SWIPE_UP"
+    SET INSTRUCTIONS_0 "Pegar o ônibus para o Museu do Cachorro-Quente"
+    SET MECHANIC_1 "TAP_3"
+    SET INSTRUCTIONS_1 "Comprar ingressos para a exposição História da Salsicha"
+    SET MECHANIC_2 "ROTATE_COUNTER"
+    SET INSTRUCTIONS_2 "Perder o Tio Gorbo no Salão dos Porcos"
+    SET MECHANIC_3 "TAP_HOLD"
+    SET INSTRUCTIONS_3 "Avistar a camisa do Tio Gorbo na multidão"
+END
+
+DEF TASK "GorboMuseum1"
+    SET NAME "Levar o Tio Gorbo para ver o museu"
+    SET CAPTAIN "MATURE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "GorboMuseum1"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Cook Uncle Gorbo's favorite dinner
+CLONE DEED "GatherID" "GorboMeal"
+    SET INSTRUCTIONS "Fazer o jantar favorito do Tio Gorbo"
+    SET CONTENT_ID "GORBO_CASSEROLE"
+END
+
+DEF TASK "GorboMeal"
+    SET NAME "Fazer o jantar favorito do Tio Gorbo"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "GorboMeal"
+
+    NEXT "1" SUCCESS FAILURE
+
+    CONSEQUENCE SUCCESS "CookDinner"
+END
+
+REM : Move your stuff into den for Uncle Gorbo
+CLONE DEED "SwipeRight" "GorboMoveDen1"
+    SET INSTRUCTIONS "Mover o seu travesseiro"
+END
+
+CLONE DEED "SwipeLeft" "GorboMoveDen2"
+    SET INSTRUCTIONS "Mover o seu cobertor"
+END
+
+CLONE DEED "Tap4" "GorboMoveDen3"
+    SET INSTRUCTIONS "Esvaziar a sua cômoda"
+END
+
+CLONE DEED "SwipeUp" "GorboMoveDen4"
+    SET INSTRUCTIONS "Pendurar um aromatizante para disfarçar o cheiro do Tio Gorbo"
+END
+
+CLONE DEED "SwipeUp" "GorboMoveDen5"
+    SET INSTRUCTIONS "Pendurar um segundo aromatizante, por garantia"
+END
+
+DEF TASK "GorboMoveDen"
+    SET NAME "Levar as suas coisas para o escritório para o Tio Gorbo usar o seu quarto"
+    SET CAPTAIN "YOUNG"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "GorboMoveDen1"
+    STEP "2" "GorboMoveDen2"
+    STEP "3" "GorboMoveDen3"
+    STEP "4" "GorboMoveDen4"
+    STEP "5" "GorboMoveDen5"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" "5" FAILURE
+    NEXT "5" SUCCESS FAILURE
+END
+
+REM : ---------------------------------------------
+
+REM : Listen to Uncel Gorbo's boring stories
+CLONE DEED "Nothing3" "GorboStory1"
+    SET INSTRUCTIONS "Ouvir uma longa história sobre o joanete do Gorbo"
+END
+
+CLONE DEED "Nothing3" "GorboStory2"
+    SET INSTRUCTIONS "Ouvir um conto tedioso sobre devolver meias usadas"
+END
+
+CLONE DEED "Nothing2" "GorboStory3"
+    SET INSTRUCTIONS "Ouvir uma saga enfadonha sobre tirar pólipos do cólon"
+END
+
+CLONE DEED "Hold1" "GorboStory4"
+    SET INSTRUCTIONS "Viajar na maionese..."
+END
+
+CLONE DEED "SwipeDown" "GorboStory5"
+    SET INSTRUCTIONS "Cochilar..."
+END
+
+DEF TASK "GorboStory"
+    SET NAME "Ouvir as histórias chatas do Tio Gorbo"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "GorboStory1"
+    STEP "2" "GorboStory2"
+    STEP "3" "GorboStory3"
+    STEP "4" "GorboStory4"
+    STEP "5" "GorboStory5"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" "5" FAILURE
+    NEXT "5" SUCCESS FAILURE
+END
+
+REM : Search for important papers in the mess Gorbo made
+CLONE DEED "SearchID" "SearchGorbo"
+    SET INSTRUCTIONS "Procurar papéis importantes"
+    SET CONTENT_ID "GORBO"
+END
+
+DEF TASK "SearchGorbo"
+    SET NAME "Procurar papéis importantes na bagunça que o Tio Gorbo fez"
+    SET CAPTAIN "MATURE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "SearchGorbo"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM :Watch boring documentary Uncle Gorbo wants to watch
+CLONE DEED "Rotate360" "GorboDoc1"
+    SET INSTRUCTIONS "Mudar de canal e sair do seu programa favorito"
+END
+
+CLONE DEED "Rotate720" "GorboDoc2"
+    SET INSTRUCTIONS "Colocar “Antiácidos: A Maravilha da Medicina”"
+END
+
+CLONE DEED "Nothing2" "GorboDoc3"
+    SET INSTRUCTIONS "Aprender fatos sobre refluxo ácido"
+END
+
+DEF TASK "GorboDoc"
+    SET NAME "Aguentar o documentário chato que o Tio Gorbo quer ver"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "GorboDoc1"
+    STEP "2" "GorboDoc2"
+    STEP "3" "GorboDoc3"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" SUCCESS FAILURE
+END
+
+REM : Try to find comfortable sleeping position on den couch
+CLONE DEED "SwipeRight" "SleepDen1"
+    SET INSTRUCTIONS "Virar"
+END
+
+CLONE DEED "SwipeLeft" "SleepDen2"
+    SET INSTRUCTIONS "Revirar"
+END
+
+CLONE DEED "SwipeDown" "SleepDen3"
+    SET INSTRUCTIONS "Finalmente achar uma posição confortável"
+END
+
+CLONE DEED "Hold2" "SleepDen4"
+    SET INSTRUCTIONS "Ser mantido acordado pelo ronco alto do Tio Gorbo"
+END
+
+DEF TASK "SleepDen"
+    SET NAME "Tentar achar uma posição confortável para dormir no sofá do escritório"
+    SET CAPTAIN "YOUNG"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "SleepDen1"
+    STEP "2" "SleepDen2"
+    STEP "3" "SleepDen3"
+    STEP "4" "SleepDen4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : -----------------------------------------------------------
+
+REM : Clean up ooze
+CLONE DEED "SwipeUp" "GorboOoze1"
+    SET INSTRUCTIONS "Pegar o esfregão"
+END
+
+CLONE DEED "SwipeDown" "GorboOoze2"
+    SET INSTRUCTIONS "Mergulhar no balde"
+END
+
+CLONE DEED "ScrubMedium" "GorboOoze3"
+    SET INSTRUCTIONS "Limpar a poça de gosma nojenta"
+END
+
+DEF TASK "GorboOoze"
+    SET NAME "Limpar o rastro de lodo do Tio Gorbo"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "GorboOoze1"
+    STEP "2" "GorboOoze2"
+    STEP "3" "GorboOoze3"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" SUCCESS FAILURE
+END
+
+CLONE DEED "TravelCategory" "GorboMuseum2"
+    SET INSTRUCTIONS "Levar o Tio Gorbo a outro museu chato"
+    SET CATEGORY "MUSEUM"
+END
+
+DEF TASK "GorboMuseum2"
+    SET NAME "Levar o Tio Gorbo a outro museu chato"
+    SET ASKER_NAME "Enganar alguém para ir a outro museu chato com você e o Tio Gorbo"
+    SET HELPER_NAME "Concordar, relutante, em ir a outro museu chato com <ASKER> e o Tio Gorbo"
+    SET CAPTAIN "MATURE"
+    SET PARTICIPANT "YOUNG"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "GorboMuseum2"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Politely encourage Uncle Gorbo to leave
+CLONE DEED "DialogID" "GorboLeave"
+    SET INSTRUCTIONS "Incentivar educadamente o Tio Gorbo a ir embora"
+    SET CONTENT_ID "UNCLEVISIT_LEAVE"
+END
+
+DEF TASK "GorboLeave"
+    SET NAME "Incentivar educadamente o Tio Gorbo a ir embora"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "GorboLeave"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Uncle Gorbo clogged toilet
+CLONE TASK "UnclogToilet" "UnclogToiletGorbo"
+    SET NAME "O Tio Gorbo entupiu o vaso sanitário de novo"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+END
+
+REM : Call Aunt Flemm
+CLONE DEED "PhoneID" "CallFlemm1"
+    SET INSTRUCTIONS "Ligar para a Tia Flemm"
+    SET CONTENT_ID "FLEMM"
+END
+
+CLONE DEED "DialogID" "CallFlemm2"
+    SET INSTRUCTIONS "Implorar para a Tia Flemm levar o Tio Gorbo de volta"
+    SET CONTENT_ID "UNCLEVISIT_AUNT"
+END
+
+DEF TASK "CallFlemm"
+    SET NAME "Ligar para a Tia Flemm e implorar para ela levar o Tio Gorbo de volta"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "CallFlemm1"
+    STEP "2" "CallFlemm2"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" SUCCESS FAILURE
+END

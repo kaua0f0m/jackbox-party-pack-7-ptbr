@@ -1,0 +1,17 @@
+MAIN(Manager): Por que você perdeu o seu turno?
+-CAR-> Problema no carro....?
+-TIME-> Horário de verão...?
+-WOLF-> Fugindo de lobos selvagens...?
+-LIKE-> Não gosto de trabalhar....?
+
+CAR(Manager): Respeito a sua honestidade, mas você está demitido.
+-SUCCESS-> ...justo.
+
+TIME(Manager): Respeito a sua honestidade, mas você está demitido.
+-SUCCESS-> ... justo.
+
+WOLF(Kids): Você está claramente mentindo... está demitido!
+-SUCCESS-> Tá bom! Que os lobos vençam!
+
+LIKE(Kids): Boas notícias! Você nunca mais precisa fazer isso!
+-SUCCESS-> ...será que continuam me pagando?

@@ -1,0 +1,451 @@
+DEF EPISODE "SchoolPlay"
+    SET CHOOSABLE TRUE
+    SET EMERGENCY "EmergencyTasks"
+    SET NAME "Entrando no Papel"
+    SET DESCRIPTION "A escola primária vai encenar “Um Bonde Chamado Bonde nº 124B”. A família será a <font color='#AF0000'>estrela do espetáculo</font> ou será forçada a “apagar a escuridão”?"
+    SET SUCCESS_MESSAGE "Soubemos que cabem uns “Bravas” e “Bravíssimas”! O espetáculo foi uma obra transcendente do teatro moderno. Obrigado por trazer ao entretenimento humano uma classe muito necessária."
+    SET FAILURE_MESSAGE "Parece que as dezenas de críticos de teatro que enviamos NÃO gostaram da sua “produção”. Por causa da sua artimanha, o grupo de teatro foi obrigado a se desfazer completamente. Está feliz? Agora é uma escola de FUTEBOL!"
+
+
+    REM : ------------------------------
+
+    REM : SCORE TARGETS
+    INCLUDE "../templates/default/score_target.eds"
+    
+    REM : TASK SCHEDULE
+    INCLUDE "../templates/default/schedule.eds"
+    
+    REM : MEALS
+    INCLUDE "../templates/default/meals.eds"
+
+    REM : ------------------------------
+     
+    REM : ROUND 1 STORY TASKS
+    SCHEDULE TASK "PlayAudition" <1 9:00>
+    SCHEDULE TASK "SignUpStageManage" <1 11:00>
+    SCHEDULE TASK "CastSheet" <1 13:00>
+    SCHEDULE TASK "LongLostStar" <1 15:00>
+         
+    REM : ROUND 2 STORY TASKS
+    SCHEDULE TASK "TextPlayLines" <2 8:00>
+    SCHEDULE TASK "SewKidCostume" <2 13:00>
+    SCHEDULE TASK "Choreography" <2 18:00>
+
+    REM : ROUND 3 STORY TASKS
+    SCHEDULE TASK "SchoolPlayTravel" <3 10:00>
+    SCHEDULE TASK "ImpressTheater" <3 13:00>
+    SCHEDULE TASK "Camcorder" <3 15:00>
+    SCHEDULE TASK "SitActI" <3 17:00>
+    SCHEDULE TASK "Hecklers" <3 18:00>
+    SCHEDULE TASK "SaveShow" <3 20:00>
+        
+END
+
+
+REM : ------------------------------
+
+REM : Define this episode's story tasks below
+
+CLONE DEED "DialogID" "PlayAudition"
+    SET INSTRUCTIONS "Fazer teste para a peça da escola"
+    SET CONTENT_ID "SCHOOLPLAY_AUDITION"
+END
+
+DEF TASK "PlayAudition"
+    SET NAME "Fazer teste para a peça da escola"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "PlayAudition"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Sign up to stage manage
+CLONE DEED "Hold3" "SignUpStageManage1"
+    SET INSTRUCTIONS "Rejeitar o teatro como bobagem"
+END
+
+CLONE DEED "Nothing2" "SignUpStageManage2"
+    SET INSTRUCTIONS "Notar os mais velhos descolados se inscrevendo"
+END
+
+CLONE DEED "ScrubShort" "SignUpStageManage3"
+    SET INSTRUCTIONS "Se voluntariar rapidinho para ser o diretor de palco"
+END
+
+CLONE DEED "SwipeDown" "SignUpStageManage4"
+    SET INSTRUCTIONS "Colocar o headset chique"
+END
+
+DEF TASK "SignUpStageManage"
+    SET NAME "Se inscrever como diretor de palco da peça da escola"
+    SET CAPTAIN "TEENS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "SignUpStageManage1"
+    STEP "2" "SignUpStageManage2"
+    STEP "3" "SignUpStageManage3"
+    STEP "4" "SignUpStageManage4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : Eagerly await cast sheet
+CLONE DEED "Nothing2" "CastSheet1"
+    SET INSTRUCTIONS "Espere..."
+END
+
+CLONE DEED "Nothing3" "CastSheet2"
+    SET INSTRUCTIONS "Espere..."
+END
+
+CLONE DEED "Hold2" "CastSheet3"
+    SET INSTRUCTIONS "Segurar os gritos de ansiedade"
+END
+
+CLONE DEED "QuickTap3" "CastSheet4"
+    SET INSTRUCTIONS "Correr para a frente da fila!"
+END
+
+DEF TASK "CastSheet"
+    SET NAME "Aguardar ansiosamente a lista do elenco"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "CastSheet1"
+    STEP "2" "CastSheet2"
+    STEP "3" "CastSheet3"
+    STEP "4" "CastSheet4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : Long for lost days of stardom
+CLONE DEED "Hold3" "LongLostStar1"
+    SET INSTRUCTIONS "Soprar a poeira da foto de divulgação antiga"
+END
+
+CLONE DEED "SwipeBase" "LongLostStar2"
+    SET INSTRUCTIONS "Folhear programas antigos"
+    SET DIRECTION "LEFT,LEFT,LEFT"
+END
+
+CLONE DEED "Nothing2" "LongLostStar3"
+    SET INSTRUCTIONS "Relembrar o que poderia ter sido"
+END
+
+CLONE DEED "Tap3" "LongLostStar4"
+    SET INSTRUCTIONS "Viver por meio dos filhos"
+END
+
+DEF TASK "LongLostStar"
+    SET NAME "Ter saudade dos tempos de estrelato perdidos"
+    SET CAPTAIN "ADULTS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "LongLostStar1"
+    STEP "2" "LongLostStar2"
+    STEP "3" "LongLostStar3"
+    STEP "4" "LongLostStar4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : ----------------------------
+
+REM : Help kid memorize lines
+CLONE DEED "TextBase" "TextPlayLines"
+    SET CATEGORY "PLAYLINES"
+END
+
+DEF TASK "TextPlayLines"
+    SET DURATION <8H>
+    SET NAME "Decorar as falas da peça"
+    SET ASKER_NAME "Pedir ajuda para decorar as suas falas da peça"
+    SET HELPER_NAME "Ajudar <ASKER> a decorar as falas da peça"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET CAPTAIN "CHILDREN"
+    SET PARTICIPANT "ADULTS"
+    
+    STEP "1" "TextPlayLines"
+    
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Sew kid's costume
+CLONE DEED "SwipeLeft" "SewKidCostume1"
+    SET INSTRUCTIONS "Cortar um buraco para o braço"
+END
+
+CLONE DEED "QuickTap5" "SewKidCostume2"
+    SET INSTRUCTIONS "Colar umas folhas"
+END
+
+CLONE DEED "Nothing2" "SewKidCostume3"
+    SET INSTRUCTIONS "Relembrar o que poderia ter sido. De novo."
+END
+
+CLONE DEED "Hold2" "SewKidCostume4"
+    SET INSTRUCTIONS "Adicionar um chapéu divertido"
+END
+
+DEF TASK "SewKidCostume"
+    SET NAME "Costurar a fantasia da criança"
+    SET CAPTAIN "ADULTS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "SewKidCostume1"
+    STEP "2" "SewKidCostume2"
+    STEP "3" "SewKidCostume3"
+    STEP "4" "SewKidCostume4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+
+    CONSEQUENCE SUCCESS "SewOtherCostumes"
+END
+
+REM : Sew 40 other costumes
+CLONE DEED "SwipeBase" "SewOtherCostumes1"
+    SET INSTRUCTIONS "Costurar uma barra"
+    SET DIRECTION "UP,DOWN,UP,DOWN"
+END
+
+CLONE DEED "SwipeBase" "SewOtherCostumes2"
+    SET INSTRUCTIONS "Droga, vamos tentar de novo"
+    SET DIRECTION "UP,DOWN,UP,DOWN"
+END
+
+CLONE DEED "QuickTap5" "SewOtherCostumes3"
+    SET INSTRUCTIONS "Esquece. Grampeie o resto."
+END
+
+DEF TASK "SewOtherCostumes"
+    SET NAME "Costurar as fantasias das outras crianças também"
+    SET CAPTAIN "ADULTS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "SewOtherCostumes1"
+    STEP "2" "SewOtherCostumes2"
+    STEP "3" "SewOtherCostumes3"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" SUCCESS FAILURE
+END
+
+REM : Learn choreography
+CLONE DEED "Instructions4" "Choreography"
+    SET INSTRUCTIONS "Coreografar o grande final"
+
+    SET MECHANIC_0 "SWIPE_RIGHT"
+    SET INSTRUCTIONS_0 "Começar com um rebolado"
+    SET MECHANIC_1 "ROTATE_CLOCK"
+    SET INSTRUCTIONS_1 "Adicionar uma estrela"
+    SET MECHANIC_2 "SWIPE_UP"
+    SET INSTRUCTIONS_2 "Passo lateral! Passo lateral! Passo lateral"
+    SET MECHANIC_3 "SWIPE_DOWN"
+    SET INSTRUCTIONS_3 "Fazer o gran finale"
+END
+
+DEF TASK "Choreography"
+    SET NAME "Aprender a coreografia da peça"
+    SET ASKER_NAME "Pedir ajuda para aprender a coreografia da peça"
+    SET HELPER_NAME "Ajudar <ASKER> a aprender a coreografia da peça"
+    SET CAPTAIN "TEENS"
+    SET PARTICIPANT "CHILDREN"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "Choreography"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : ------------------------------------------------
+
+REM : Drive to opening night
+CLONE DEED "TravelCategory" "SchoolPlayTravel"
+    SET INSTRUCTIONS "Dirigir para a noite de estreia!"
+    SET CATEGORY "THEATER"
+END
+
+DEF TASK "SchoolPlayTravel"
+    SET NAME "Dirigir para a noite de estreia!"
+    SET CAPTAIN "ADULTS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "SchoolPlayTravel"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Impress cool theater kids
+CLONE DEED "Tap1" "ImpressTheater1"
+    SET INSTRUCTIONS "Falar sobre Nova York"
+END
+
+CLONE DEED "SwipeUp" "ImpressTheater2"
+    SET INSTRUCTIONS "Exibir o headset"
+END
+
+CLONE DEED "Hold2" "ImpressTheater3"
+    SET INSTRUCTIONS "Fazer uma pose encostado descolada"
+END
+
+CLONE DEED "Nothing2" "ImpressTheater4"
+    SET INSTRUCTIONS "Fingir que nada aconteceu"
+END
+
+DEF TASK "ImpressTheater"
+    SET NAME "Impressionar a turma descolada do teatro"
+    SET CAPTAIN "TEENS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "ImpressTheater1"
+    STEP "2" "ImpressTheater2"
+    STEP "3" "ImpressTheater3"
+    STEP "4" "ImpressTheater4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : Set up camcorder
+CLONE DEED "Gizmos3" "Camcorder"
+    SET INSTRUCTIONS "Montar a filmadora"
+    SET NAME "CÂMERA CASEIRA HD"
+END
+
+DEF TASK "Camcorder"
+    SET NAME "Montar a filmadora para gravar a peça"
+    SET CAPTAIN "TEENS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "Camcorder"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Ignore hecklers
+CLONE DEED "Nothing2" "Hecklers1"
+    SET INSTRUCTIONS "Ignorar uma vaia"
+END
+
+CLONE DEED "SwipeRight" "Hecklers2"
+    SET INSTRUCTIONS "Desviar do tomate"
+END
+
+CLONE DEED "Hold4" "Hecklers3"
+    SET INSTRUCTIONS "Procurar o culpado"
+END
+
+CLONE DEED "Nothing2" "Hecklers4"
+    SET INSTRUCTIONS "Tia Curupira??"
+END
+
+DEF TASK "Hecklers"
+    SET NAME "Ignorar os provocadores"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "Hecklers1"
+    STEP "2" "Hecklers2"
+    STEP "3" "Hecklers3"
+    STEP "4" "Hecklers4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : Sit through Act I
+CLONE DEED "Nothing5" "SitActI"
+    SET INSTRUCTIONS "Aguentar o Ato I"
+    SET PARTICIPATION "ALL"
+END
+
+DEF TASK "SitActI"
+    SET NAME "Aguentar o Ato I"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "SitActI"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Save the show
+CLONE DEED "Hold3" "SaveShow1"
+    SET INSTRUCTIONS "Ver a peça desmoronar"
+END
+
+CLONE DEED "Nothing5" "SaveShow2"
+    SET INSTRUCTIONS "Relembrar mais uma vez o que poderia ter sido"
+END
+
+CLONE DEED "QuickTap5" "SaveShow3"
+    SET INSTRUCTIONS "Aproveitar o momento!"
+END
+
+CLONE DEED "SwipeBase" "SaveShow4"
+    SET INSTRUCTIONS "Pisar nos palcos!"
+    SET DIRECTION "LEFT,RIGHT"
+END
+
+DEF TASK "SaveShow"
+    SET NAME "Salvar o espetáculo!"
+    SET CAPTAIN "ADULTS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <9H>
+
+    STEP "1" "SaveShow1"
+    STEP "2" "SaveShow2"
+    STEP "3" "SaveShow3"
+    STEP "4" "SaveShow4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END

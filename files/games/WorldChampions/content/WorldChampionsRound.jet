@@ -1,0 +1,2032 @@
+{
+ "content": [
+  {
+   "contest": "O Campeão de Crise de Meia-Idade",
+   "gameText": "Crise de Meia-Idade",
+   "id": "68683",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Ferramentas",
+   "gameText": "Ferramentas",
+   "id": "68687",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Ser Preso",
+   "gameText": "Ser Preso",
+   "id": "68690",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Ser Péssimo",
+   "gameText": "Ser Péssimo",
+   "id": "68691",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Descolado",
+   "gameText": "Descolado",
+   "id": "68692",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Partir Corações",
+   "gameText": "Partir Corações",
+   "id": "68695",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Marra",
+   "gameText": "Marra",
+   "id": "68697",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Interior",
+   "gameText": "Interior",
+   "id": "68699",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": true,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Tios",
+   "gameText": "Tios",
+   "id": "68701",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Bobões",
+   "gameText": "Bobões",
+   "id": "68703",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Palhaços",
+   "gameText": "Palhaços",
+   "id": "68704",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Timidez",
+   "gameText": "Timidez",
+   "id": "68706",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Curtidas no Instagram",
+   "gameText": "Curtidas no Instagram",
+   "id": "68707",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Lixo",
+   "gameText": "Lixo",
+   "id": "68721",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Dar Escândalo",
+   "gameText": "Dar Escândalo",
+   "id": "68723",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Subúrbio",
+   "gameText": "Subúrbio",
+   "id": "68726",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Ser Superestimado",
+   "gameText": "Ser Superestimado",
+   "id": "68729",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Gatices",
+   "gameText": "Gatices",
+   "id": "68730",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Colégio",
+   "gameText": "Colégio",
+   "id": "68735",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": true,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Millennials",
+   "gameText": "Millennials",
+   "id": "68749",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Fracasso",
+   "gameText": "Fracasso",
+   "id": "68751",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Fazer Gente Vomitar",
+   "gameText": "Fazer Gente Vomitar",
+   "id": "68770",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Ser Sujo",
+   "gameText": "Ser Sujo",
+   "id": "68771",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Capitalismo",
+   "gameText": "Capitalismo",
+   "id": "68774",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Férias",
+   "gameText": "Férias",
+   "id": "68775",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Despedidas de Solteira",
+   "gameText": "Despedidas de Solteira",
+   "id": "68776",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": true,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Duas da Manhã",
+   "gameText": "Duas da Manhã",
+   "id": "68779",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Sexta à Noite",
+   "gameText": "Sexta à Noite",
+   "id": "68780",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Emojis Rejeitados",
+   "gameText": "Emojis Rejeitados",
+   "id": "68781",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Solidão",
+   "gameText": "Solidão",
+   "id": "68782",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Diversão Saudável",
+   "gameText": "Diversão Saudável",
+   "id": "68792",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Patriotismo",
+   "gameText": "Patriotismo",
+   "id": "68871",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Covardes",
+   "gameText": "Covardes",
+   "id": "69045",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de “Na Verdade...”",
+   "gameText": "“Na Verdade...”",
+   "id": "69051",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Ser Escolhido por Último",
+   "gameText": "Ser Escolhido por Último",
+   "id": "69066",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Illuminati",
+   "gameText": "Illuminati",
+   "id": "69069",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Pista de Dança",
+   "gameText": "Pista de Dança",
+   "id": "69208",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Gatões",
+   "gameText": "Gatões",
+   "id": "69260",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Barraco",
+   "gameText": "Barraco",
+   "id": "69263",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Estar Pouco se Lixando",
+   "gameText": "Estar Pouco se Lixando",
+   "id": "69278",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Parceiros",
+   "gameText": "Parceiros",
+   "id": "69279",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Decepção",
+   "gameText": "Decepção",
+   "id": "69289",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Música Sertaneja",
+   "gameText": "Música Sertaneja",
+   "id": "69294",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": true,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Cheiros",
+   "gameText": "Cheiros",
+   "id": "69299",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Dívida",
+   "gameText": "Dívida",
+   "id": "69316",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Fantoches",
+   "gameText": "Fantoches",
+   "id": "69344",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Rodar a Baiana",
+   "gameText": "Rodar a Baiana",
+   "id": "69348",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Vizinhos",
+   "gameText": "Vizinhos",
+   "id": "69351",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Ser Único",
+   "gameText": "Ser Único",
+   "id": "69369",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Arrependimento",
+   "gameText": "Arrependimento",
+   "id": "69414",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Perder",
+   "gameText": "Perder",
+   "id": "69482",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Esconde-Esconde",
+   "gameText": "Esconde-Esconde",
+   "id": "69510",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Casa da Vovó",
+   "gameText": "Casa da Vovó",
+   "id": "69514",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Ser a Vela",
+   "gameText": "Ser a Vela",
+   "id": "69518",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Desastres Ambulantes",
+   "gameText": "Desastres Ambulantes",
+   "id": "69522",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Dar Carinho",
+   "gameText": "Dar Carinho",
+   "id": "69531",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Sonhos Surreais",
+   "gameText": "Sonhos Surreais",
+   "id": "69780",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Parrudo",
+   "gameText": "Parrudo",
+   "id": "69938",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Estar Podre",
+   "gameText": "Estar Podre",
+   "id": "69946",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Sótão",
+   "gameText": "Sótão",
+   "id": "69953",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Fantasmas",
+   "gameText": "Fantasmas",
+   "id": "69959",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Curtir e Relaxar",
+   "gameText": "Curtir e Relaxar",
+   "id": "69961",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Ansiedade",
+   "gameText": "Ansiedade",
+   "id": "69986",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Hidromassagem",
+   "gameText": "Hidromassagem",
+   "id": "69990",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Ser Travesso",
+   "gameText": "Ser Travesso",
+   "id": "70042",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Flerte Brincalhão",
+   "gameText": "Flerte Brincalhão",
+   "id": "70054",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Fazer. Dar. Certo.",
+   "gameText": "Fazer. Dar. Certo.",
+   "id": "70095",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Popularidade",
+   "gameText": "Popularidade",
+   "id": "70098",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Hidratação",
+   "gameText": "Hidratação",
+   "id": "70100",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Bons Momentos",
+   "gameText": "Bons Momentos",
+   "id": "70101",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Beleza Atemporal",
+   "gameText": "Beleza Atemporal",
+   "id": "70110",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Segundas-Feiras",
+   "gameText": "Segundas-Feiras",
+   "id": "70114",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Ser Demais",
+   "gameText": "Ser Demais",
+   "id": "70116",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Quem Manda Aqui",
+   "gameText": "Quem Manda Aqui",
+   "id": "70126",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Viver no Limite",
+   "gameText": "Viver no Limite",
+   "id": "70130",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Opa, Escorreguei",
+   "gameText": "Opa, Escorreguei",
+   "id": "70135",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Além-Vida",
+   "gameText": "Além-Vida",
+   "id": "70175",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Modo Fera",
+   "gameText": "Modo Fera",
+   "id": "70181",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Confiança Imerecida",
+   "gameText": "Confiança Imerecida",
+   "id": "70198",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Fundo do Mar",
+   "gameText": "Fundo do Mar",
+   "id": "70225",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Charme",
+   "gameText": "Charme",
+   "id": "70259",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Ser Descartável",
+   "gameText": "Ser Descartável",
+   "id": "70266",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Terra da Imaginação",
+   "gameText": "Terra da Imaginação",
+   "id": "70267",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Pecado",
+   "gameText": "Pecado",
+   "id": "70269",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Milagres",
+   "gameText": "Milagres",
+   "id": "70278",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Decepcionar os Pais",
+   "gameText": "Decepcionar os Pais",
+   "id": "70279",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Maus Presságios",
+   "gameText": "Maus Presságios",
+   "id": "70280",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Desistir",
+   "gameText": "Desistir",
+   "id": "70290",
+   "includesPlayerName": false,
+   "linkedPrompts": [
+    null,
+    null
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Ser uma Afronta a Deus",
+   "gameText": "Ser uma Afronta a Deus",
+   "id": "70291",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Caos",
+   "gameText": "Caos",
+   "id": "70294",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Ser Solteiro",
+   "gameText": "Ser Solteiro",
+   "id": "70295",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Origens Misteriosas",
+   "gameText": "Origens Misteriosas",
+   "id": "70298",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Ser Fedorentinho",
+   "gameText": "Ser Fedorentinho",
+   "id": "70304",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Verdadeira Sabedoria",
+   "gameText": "Verdadeira Sabedoria",
+   "id": "70305",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Intimidação",
+   "gameText": "Intimidação",
+   "id": "70307",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Ser Vazio por Dentro",
+   "gameText": "Ser Vazio por Dentro",
+   "id": "70317",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Péssimos Colegas de Quarto",
+   "gameText": "Péssimos Colegas de Quarto",
+   "id": "70323",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Heavy Metal",
+   "gameText": "Heavy Metal",
+   "id": "70372",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Coragem",
+   "gameText": "Coragem",
+   "id": "70397",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de “Não Vim Aqui Para Fazer Amigos”",
+   "gameText": "“Não Vim Aqui Para Fazer Amigos”",
+   "id": "70450",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Estar Passando por Algo Agora",
+   "gameText": "Estar Passando por Algo Agora",
+   "id": "70458",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Conteúdo Adulto",
+   "gameText": "Conteúdo Adulto",
+   "id": "70480",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Promoção de Saldão",
+   "gameText": "Promoção de Saldão",
+   "id": "70483",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Radicalismo",
+   "gameText": "Radicalismo",
+   "id": "70488",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Motéis Baratos",
+   "gameText": "Motéis Baratos",
+   "id": "70498",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Fertilidade",
+   "gameText": "Fertilidade",
+   "id": "70499",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Chefes",
+   "gameText": "Chefes",
+   "id": "70506",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Pragas Irritantes",
+   "gameText": "Pragas Irritantes",
+   "id": "70512",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Metáforas Oportunas",
+   "gameText": "Metáforas Oportunas",
+   "id": "70513",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Violação de Direitos Autorais",
+   "gameText": "Violação de Direitos Autorais",
+   "id": "70514",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Perfeição",
+   "gameText": "Perfeição",
+   "id": "70517",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Olha para Mim",
+   "gameText": "Olha para Mim",
+   "id": "70563",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Brilho e Purpurina",
+   "gameText": "Brilho e Purpurina",
+   "id": "70566",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Explosão de Sabor",
+   "gameText": "Explosão de Sabor",
+   "id": "70570",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Grudento",
+   "gameText": "Grudento",
+   "id": "70581",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Futuro",
+   "gameText": "Futuro",
+   "id": "70638",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Funk",
+   "gameText": "Funk",
+   "id": "70641",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Estilo",
+   "gameText": "Estilo",
+   "id": "70667",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Vergonha Alheia",
+   "gameText": "Vergonha Alheia",
+   "id": "70693",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Porão",
+   "gameText": "Porão",
+   "id": "70701",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Caubói Raiz",
+   "gameText": "Caubói Raiz",
+   "id": "70833",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Góticos",
+   "gameText": "Góticos",
+   "id": "70838",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Conforto",
+   "gameText": "Conforto",
+   "id": "70844",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Escolhas Duvidosas",
+   "gameText": "Escolhas Duvidosas",
+   "id": "70845",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Estar Fora da Realidade",
+   "gameText": "Estar Fora da Realidade",
+   "id": "70846",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Mundo Corporativo",
+   "gameText": "Mundo Corporativo",
+   "id": "70855",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Chamar Atenção",
+   "gameText": "Chamar Atenção",
+   "id": "70859",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Baixas Expectativas",
+   "gameText": "Baixas Expectativas",
+   "id": "70863",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Ser Inútil",
+   "gameText": "Ser Inútil",
+   "id": "70891",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Primeiras Impressões Ruins",
+   "gameText": "Primeiras Impressões Ruins",
+   "id": "70965",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Sádicos",
+   "gameText": "Sádicos",
+   "id": "71023",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Filhinhos de Papai",
+   "gameText": "Filhinhos de Papai",
+   "id": "71029",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Economia",
+   "gameText": "Economia",
+   "id": "71069",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Terror",
+   "gameText": "Terror",
+   "id": "71071",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Precisar de um Castigo",
+   "gameText": "Precisar de um Castigo",
+   "id": "71072",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Tempos Antigos",
+   "gameText": "Tempos Antigos",
+   "id": "71096",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Orlando",
+   "gameText": "Orlando",
+   "id": "71097",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": true,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Terra Devastada",
+   "gameText": "Terra Devastada",
+   "id": "71103",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Piscina do Clube",
+   "gameText": "Piscina do Clube",
+   "id": "71104",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Debaixo da Cama",
+   "gameText": "Debaixo da Cama",
+   "id": "71112",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Más Decisões",
+   "gameText": "Más Decisões",
+   "id": "71150",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Gerência Intermediária",
+   "gameText": "Gerência Intermediária",
+   "id": "71155",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Universo Paralelo",
+   "gameText": "Universo Paralelo",
+   "id": "71162",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Vestiário da Academia",
+   "gameText": "Vestiário da Academia",
+   "id": "71171",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Ser Cansativo",
+   "gameText": "Ser Cansativo",
+   "id": "71190",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Ser Impecável",
+   "gameText": "Ser Impecável",
+   "id": "71198",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Calmaria",
+   "gameText": "Calmaria",
+   "id": "71199",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Deep Web",
+   "gameText": "Deep Web",
+   "id": "71200",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Adrenalina",
+   "gameText": "Adrenalina",
+   "id": "71202",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Fazer Dormir",
+   "gameText": "Fazer Dormir",
+   "id": "71204",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Já Passaram do Auge",
+   "gameText": "Já Passaram do Auge",
+   "id": "71209",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Hedonismo",
+   "gameText": "Hedonismo",
+   "id": "71212",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Fotos Provocantes",
+   "gameText": "Fotos Provocantes",
+   "id": "71213",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Ex-Famosos",
+   "gameText": "Ex-Famosos",
+   "id": "71218",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Roça",
+   "gameText": "Roça",
+   "id": "71219",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Reclamações de Barulho",
+   "gameText": "Reclamações de Barulho",
+   "id": "71222",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Viver Isolado da Rede",
+   "gameText": "Viver Isolado da Rede",
+   "id": "71260",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Abandonar a Família",
+   "gameText": "Abandonar a Família",
+   "id": "71262",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Descobrir que Sempre Foram Lindos",
+   "gameText": "Descobrir que Sempre Foram Lindos",
+   "id": "71264",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Ser Banido do Shopping",
+   "gameText": "Ser Banido do Shopping",
+   "id": "71266",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Sempre Chegar 5 Minutos Atrasado",
+   "gameText": "Sempre Chegar 5 Minutos Atrasado",
+   "id": "71273",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Problemas com a Mãe",
+   "gameText": "Problemas com a Mãe",
+   "id": "71274",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Prisão de Ventre",
+   "gameText": "Prisão de Ventre",
+   "id": "71278",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Contravenções",
+   "gameText": "Contravenções",
+   "id": "71286",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": true,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Bons Samaritanos",
+   "gameText": "Bons Samaritanos",
+   "id": "71296",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Gente de Cachorro",
+   "gameText": "Gente de Cachorro",
+   "id": "71297",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Duplo Sentido",
+   "gameText": "Duplo Sentido",
+   "id": "71335",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Salgado",
+   "gameText": "Salgado",
+   "id": "71474",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Amor Bom",
+   "gameText": "Amor Bom",
+   "id": "71476",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Ser Abençoado",
+   "gameText": "Ser Abençoado",
+   "id": "71511",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Moradores do Esgoto",
+   "gameText": "Moradores do Esgoto",
+   "id": "71512",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Baixaria",
+   "gameText": "Baixaria",
+   "id": "71514",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Travessuras",
+   "gameText": "Travessuras",
+   "id": "71521",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Vida Saudável",
+   "gameText": "Vida Saudável",
+   "id": "71577",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Festas de Escritório",
+   "gameText": "Festas de Escritório",
+   "id": "71592",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Causar Confusão",
+   "gameText": "Causar Confusão",
+   "id": "71596",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Parecer Suspeito",
+   "gameText": "Parecer Suspeito",
+   "id": "71602",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Esticar a Corda",
+   "gameText": "Esticar a Corda",
+   "id": "71625",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Dinheiro Vivo",
+   "gameText": "Dinheiro Vivo",
+   "id": "71626",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Eita!",
+   "gameText": "Eita!",
+   "id": "71627",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Dar Resultado",
+   "gameText": "Dar Resultado",
+   "id": "71647",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Curtir um Som",
+   "gameText": "Curtir um Som",
+   "id": "71655",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Margaritaville",
+   "gameText": "Margaritaville",
+   "id": "71724",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": true,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Proprietários",
+   "gameText": "Proprietários",
+   "id": "71728",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Viajar na Maionese",
+   "gameText": "Viajar na Maionese",
+   "id": "71731",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Líderes de Seita",
+   "gameText": "Líderes de Seita",
+   "id": "71738",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Etsy",
+   "gameText": "Etsy",
+   "id": "71759",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Pena",
+   "gameText": "Pena",
+   "id": "71761",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Alfas Burros",
+   "gameText": "Alfas Burros",
+   "id": "71762",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Ser Ignorado por Colegas em Público",
+   "gameText": "Ser Ignorado por Colegas em Público",
+   "id": "71792",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Esquisitões",
+   "gameText": "Esquisitões",
+   "id": "74364",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Canadá",
+   "gameText": "Canadá",
+   "id": "74745",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Pokémon Rejeitados",
+   "gameText": "Pokémon Rejeitados",
+   "id": "74769",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Galáxia Distante",
+   "gameText": "Galáxia Distante",
+   "id": "74770",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Malandros Adoráveis",
+   "gameText": "Malandros Adoráveis",
+   "id": "74771",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Pacifismo",
+   "gameText": "Pacifismo",
+   "id": "74772",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Soft Rock",
+   "gameText": "Soft Rock",
+   "id": "74774",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Mesa das Crianças",
+   "gameText": "Mesa das Crianças",
+   "id": "74776",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Crush Secreto de <ANYPLAYER>",
+   "gameText": "Crush Secreto de <ANYPLAYER>",
+   "id": "74792",
+   "includesPlayerName": true,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Maior Inimigo de <ANYPLAYER>",
+   "gameText": "Maior Inimigo de <ANYPLAYER>",
+   "id": "74793",
+   "includesPlayerName": true,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Filho Secreto de <ANYPLAYER>",
+   "gameText": "Filho Secreto de <ANYPLAYER>",
+   "id": "74794",
+   "includesPlayerName": true,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Clube Secreto de <ANYPLAYER>",
+   "gameText": "Clube Secreto de <ANYPLAYER>",
+   "id": "74795",
+   "includesPlayerName": true,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de <ANYPLAYER> em um Universo Paralelo",
+   "gameText": "<ANYPLAYER> em um Universo Paralelo",
+   "id": "74797",
+   "includesPlayerName": true,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Estragar o Dia de <ANYPLAYER>",
+   "gameText": "Estragar o Dia de <ANYPLAYER>",
+   "id": "74799",
+   "includesPlayerName": true,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de <ANYPLAYER> Daqui a Vinte Anos",
+   "gameText": "<ANYPLAYER> Daqui a Vinte Anos",
+   "id": "74803",
+   "includesPlayerName": true,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Obsessão Esquisita de <ANYPLAYER>",
+   "gameText": "Obsessão Esquisita de <ANYPLAYER>",
+   "id": "74804",
+   "includesPlayerName": true,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Alter Ego de <ANYPLAYER>",
+   "gameText": "Alter Ego de <ANYPLAYER>",
+   "id": "74808",
+   "includesPlayerName": true,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Fã-Clube de <ANYPLAYER>",
+   "gameText": "Fã-Clube de <ANYPLAYER>",
+   "id": "74814",
+   "includesPlayerName": true,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de <ANYPLAYER> Aterrorizante",
+   "gameText": "<ANYPLAYER> Aterrorizante",
+   "id": "74817",
+   "includesPlayerName": true,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Ser o Contato de Emergência de <ANYPLAYER>",
+   "gameText": "Ser o Contato de Emergência de <ANYPLAYER>",
+   "id": "74830",
+   "includesPlayerName": true,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Personagens de Videogame Rejeitados",
+   "gameText": "Personagens de Videogame Rejeitados",
+   "id": "74842",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Maneiríssimo",
+   "gameText": "Maneiríssimo",
+   "id": "74844",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Azedinho",
+   "gameText": "Azedinho",
+   "id": "74847",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Armário de <ANYPLAYER>",
+   "gameText": "Armário de <ANYPLAYER>",
+   "id": "74868",
+   "includesPlayerName": true,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Fazer <ANYPLAYER> Vomitar",
+   "gameText": "Fazer <ANYPLAYER> Vomitar",
+   "id": "74870",
+   "includesPlayerName": true,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Ser Irmão Perdido de <ANYPLAYER>",
+   "gameText": "Ser Irmão Perdido de <ANYPLAYER>",
+   "id": "74872",
+   "includesPlayerName": true,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Seduzir <ANYPLAYER>",
+   "gameText": "Seduzir <ANYPLAYER>",
+   "id": "74874",
+   "includesPlayerName": true,
+   "linkedPrompts": [],
+   "us": false,
+   "x": true
+  },
+  {
+   "contest": "O Campeão de Quadro de Sonhos de <ANYPLAYER>",
+   "gameText": "Quadro de Sonhos de <ANYPLAYER>",
+   "id": "74879",
+   "includesPlayerName": true,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Ocupar Espaço Demais na Cabeça de <ANYPLAYER>",
+   "gameText": "Ocupar Espaço Demais na Cabeça de <ANYPLAYER>",
+   "id": "74881",
+   "includesPlayerName": true,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Anjo da Guarda de <ANYPLAYER>",
+   "gameText": "Anjo da Guarda de <ANYPLAYER>",
+   "id": "74900",
+   "includesPlayerName": true,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Sonho Recorrente de <ANYPLAYER>",
+   "gameText": "Sonho Recorrente de <ANYPLAYER>",
+   "id": "74901",
+   "includesPlayerName": true,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Futuro Chefe de <ANYPLAYER>",
+   "gameText": "Futuro Chefe de <ANYPLAYER>",
+   "id": "74942",
+   "includesPlayerName": true,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Fanfic de <ANYPLAYER>",
+   "gameText": "Fanfic de <ANYPLAYER>",
+   "id": "74943",
+   "includesPlayerName": true,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Pesquisas de <ANYPLAYER> no Google",
+   "gameText": "Pesquisas de <ANYPLAYER> no Google",
+   "id": "74944",
+   "includesPlayerName": true,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  },
+  {
+   "contest": "O Campeão de Enterradas",
+   "gameText": "Enterradas",
+   "id": "74966",
+   "includesPlayerName": false,
+   "linkedPrompts": [],
+   "us": false,
+   "x": false
+  }
+ ]
+}

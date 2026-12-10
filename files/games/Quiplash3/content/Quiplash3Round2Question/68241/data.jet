@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Você acordou coberto de calda de chocolate, ao lado de um porco vivo. Onde você estava ontem à noite?",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "na Disney proibida|em uma festa de aniversário solitária",
+   "n": "SafetyQuips"
+  }
+ ]
+}

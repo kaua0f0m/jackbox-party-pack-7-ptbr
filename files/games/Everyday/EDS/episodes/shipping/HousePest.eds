@@ -1,0 +1,365 @@
+DEF EPISODE "HousePest"
+    SET CHOOSABLE TRUE
+    SET EMERGENCY "EmergencyTasks"
+    SET NAME "Vai Pra Cima do Taco"
+    SET DESCRIPTION "Más Notícias! A família está com um probleminha de pequenos roedores. E por pequeno roedor queremos dizer <font color='#AF0000'>morcego demoníaco</font>. Parece que o bichinho escapou do submundo e está escondido em algum lugar da casa. Boa sorte!"
+    SET SUCCESS_MESSAGE "Saiu do Hades feito um morcego... e o morcego volta ao Hades! Perdoamos vocês por usarem um pouquinho de magia para banir esse bichinho amaldiçoado. De agora em diante, porém, incentivamos lidar com pragas do jeito humano normal: soltando uma bigorna enorme em cima delas."
+    SET FAILURE_MESSAGE "Parece que esta vil praga alada agora mora com vocês. Ela vai se entocar fundo nas paredes, reduzindo o valor de revenda da casa, assombrando os seus pesadelos e sussurrando insultos bem pessoais sempre que você estiver sozinho."
+
+
+    REM : ------------------------------
+
+    REM : SCORE TARGETS
+    INCLUDE "../templates/default/score_target.eds"
+    
+    REM : TASK SCHEDULE
+    INCLUDE "../templates/default/schedule.eds"
+    
+    REM : MEALS
+    INCLUDE "../templates/default/meals.eds"
+
+    REM : ------------------------------
+     
+    REM : ROUND 1 STORY TASKS
+    SCHEDULE TASK "BatSnack" <1 8:00>
+    SCHEDULE TASK "BatVacuum" <1 10:00>
+    SCHEDULE TASK "SearchBat" <1 13:00>
+         
+    REM : ROUND 2 STORY TASKS    
+    SCHEDULE TASK "LayBatTrap" <2 8:00>
+    SCHEDULE TASK "DriveBuyBatTraps" <2 13:00>
+
+    REM : ROUND 3 STORY TASKS
+    SCHEDULE TASK "WatchBatTrap" <3 8:00>
+    SCHEDULE TASK "CallBatExterminator" <3 10:00>
+    SCHEDULE TASK "TalkBatExterminator" <3 13:00>
+    SCHEDULE TASK "GatherBat" <3 15:00>
+    SCHEDULE TASK "ChantSpell" <3 18:00>
+        
+END
+
+
+REM : ------------------------------
+
+REM : Define this episode's story tasks below
+
+REM : Get a morning snack
+CLONE DEED "SwipeUp" "BatSnack1"
+    SET INSTRUCTIONS "Pegar uns chips de banana-da-terra frita"
+END
+
+CLONE DEED "Nothing3" "BatSnack2"
+    SET INSTRUCTIONS "Tem pequenas mordidas em TODOS os chips"
+END
+
+CLONE DEED "SwipeDown" "BatSnack3"
+    SET INSTRUCTIONS "Segurar a vontade de vomitar"
+END
+
+DEF TASK "BatSnack"
+    SET NAME "Pegar um lanche da manhã"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "BatSnack1"
+    STEP "2" "BatSnack2"
+    STEP "3" "BatSnack3"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" SUCCESS FAILURE
+END
+
+REM : Try to vacuum
+CLONE DEED "Tap1" "BatVacuum1"
+    SET INSTRUCTIONS "Ligar o aspirador"
+END
+
+CLONE DEED "QuickTap5" "BatVacuum2"
+    SET INSTRUCTIONS "O MORCEGO ODEIA O ASPIRADOR! O MORCEGO ODEIA O ASPIRADOR!"
+END
+
+CLONE DEED "Tap1" "BatVacuum3"
+    SET INSTRUCTIONS "Desligar o aspirador"
+END
+
+DEF TASK "BatVacuum"
+    SET NAME "Tentar aspirar"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "BatVacuum1"
+    STEP "2" "BatVacuum2"
+    STEP "3" "BatVacuum3"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" SUCCESS FAILURE
+END
+
+REM : Search house for bat
+CLONE DEED "QuickTap4" "SearchBat1"
+    SET INSTRUCTIONS "Andar na ponta dos pés pela casa"
+END
+
+CLONE DEED "Rotate180" "SearchBat2"
+    SET INSTRUCTIONS "Dar uma olhada ao redor..."
+END
+
+CLONE DEED "Nothing3" "SearchBat3"
+    SET INSTRUCTIONS "...está bem atrás de você"
+END
+
+CLONE DEED "QuickTap5" "SearchBat4"
+    SET INSTRUCTIONS "CORRA!!!"
+END
+
+DEF TASK "SearchBat"
+    SET NAME "Procurar o morcego pela casa"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "SearchBat1"
+    STEP "2" "SearchBat2"
+    STEP "3" "SearchBat3"
+    STEP "4" "SearchBat4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : ------------------------------------
+
+REM : Lay out bait for bat
+CLONE DEED "Tap3" "LayBatTrap1"
+    SET INSTRUCTIONS "Espalhar banana-da-terra frita fresquinha"
+END
+
+CLONE DEED "Rotate90" "LayBatTrap2"
+    SET INSTRUCTIONS "Pegar o cobertor"
+END
+
+CLONE DEED "Hold5" "LayBatTrap3"
+    SET INSTRUCTIONS "Jogar o jogo da espera"
+END
+
+DEF TASK "LayBatTrap"
+    SET NAME "Espalhar isca para o morcego"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "LayBatTrap1"
+    STEP "2" "LayBatTrap2"
+    STEP "3" "LayBatTrap3"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" SUCCESS FAILURE
+    
+    CONSEQUENCE SUCCESS "CatchBatBlanket"
+END
+
+REM : Try to catch bat in blanket
+CLONE DEED "Nothing5" "CatchBatBlanket1"
+    SET INSTRUCTIONS "Esperar o morcego morder a isca"
+END
+
+CLONE DEED "SwipeUp" "CatchBatBlanket2"
+    SET INSTRUCTIONS "Pule em cima!"
+END
+
+CLONE DEED "ScrubMedium" "CatchBatBlanket3"
+    SET INSTRUCTIONS "Segure-os no cobertor!"
+END
+
+CLONE DEED "Nothing3" "CatchBatBlanket4"
+    SET INSTRUCTIONS "O morcego SOLTA FOGO pelo visto! Ele sumiu."
+END
+
+DEF TASK "CatchBatBlanket"
+    SET NAME "Tentar pegar o morcego com o cobertor"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "CatchBatBlanket1"
+    STEP "2" "CatchBatBlanket2"
+    STEP "3" "CatchBatBlanket3"
+    STEP "4" "CatchBatBlanket4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : Buy real bat traps
+CLONE DEED "TravelID" "DriveBuyBatTraps"
+    SET INSTRUCTIONS "Comprar armadilhas profissionais para morcego"
+    SET CONTENT_ID "CAVE_O’_SAVI"
+END
+
+DEF TASK "DriveBuyBatTraps"
+    SET NAME "Comprar armadilhas profissionais para morcego"
+    SET ASKER_NAME "Arranjar carona para comprar armadilhas profissionais para morcego"
+    SET HELPER_NAME "Levar <ASKER> de carro para comprar armadilhas profissionais para morcego"
+    SET CAPTAIN "MATURE"
+    SET PARTICIPANT "YOUNG"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "DriveBuyBatTraps"
+
+    NEXT "1" SUCCESS FAILURE
+
+    CONSEQUENCE SUCCESS "AssembleBatTrap"
+END
+
+REM : Assemble complicated bat trap
+CLONE DEED "Instructions4" "AssembleBatTrap"
+    SET INSTRUCTIONS "Montar a complicada armadilha de morcego"
+
+    SET MECHANIC_0 "ROTATE_CLOCK"
+    SET INSTRUCTIONS_0 "Despejar as peças da caixa"
+    SET MECHANIC_1 "TAP_3"
+    SET INSTRUCTIONS_1 "Montar as hastes A, B e C"
+    SET MECHANIC_2 "ROTATE_CLOCK"
+    SET INSTRUCTIONS_2 "Dar corda"
+    SET MECHANIC_3 "SWIPE_DOWN"
+    SET INSTRUCTIONS_3 "Colocar a armadilha na posição"
+END
+
+DEF TASK "AssembleBatTrap"
+    SET NAME "Montar a complicada armadilha de morcego"
+    SET ASKER_NAME "Pedir ajuda para montar a complicada armadilha de morcego"
+    SET HELPER_NAME "Ajudar <ASKER> a montar a complicada armadilha de morcego"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "AssembleBatTrap"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : -------------------------------------------------------------
+
+REM : Watch bat trap in action
+CLONE DEED "Hold3" "WatchBatTrap1"
+    SET INSTRUCTIONS "Ver o morcego pousar na armadilha"
+END
+
+CLONE DEED "Tap1" "WatchBatTrap2"
+    SET INSTRUCTIONS "Apertar o botão"
+END
+
+CLONE DEED "Nothing3" "WatchBatTrap3"
+    SET INSTRUCTIONS "Ver o morcego VIRAR NÉVOA e escapar"
+END
+
+CLONE DEED "ScrubShort" "WatchBatTrap4"
+    SET INSTRUCTIONS "Esmagar a armadilha inútil com o pé"
+END
+
+DEF TASK "WatchBatTrap"
+    SET NAME "Assistir à armadilha chique de morcego em ação"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "WatchBatTrap1"
+    STEP "2" "WatchBatTrap2"
+    STEP "3" "WatchBatTrap3"
+    STEP "4" "WatchBatTrap4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : Call exterminator/exorcist
+CLONE DEED "PhoneID" "CallBatExterminator"
+    SET INSTRUCTIONS "Ligar para a Captura e Arrebatamento de Roedores"
+    SET CONTENT_ID "RODENT_RAP"
+END
+
+DEF TASK "CallBatExterminator"
+    SET NAME "Ligar para o dedetizador/exorcista"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "CallBatExterminator"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Explain 'bat' problem to paranormal exterminator
+CLONE DEED "DialogID" "TalkBatExterminator"
+    SET INSTRUCTIONS "Explicar o problema do “morcego”"
+    SET CONTENT_ID "HOUSEPEST_BAT"
+END
+
+DEF TASK "TalkBatExterminator"
+    SET NAME "Explicar o problema do “morcego” ao dedetizador paranormal"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "TalkBatExterminator"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Create anti-bat potion
+CLONE DEED "GatherID" "GatherBat"
+    SET INSTRUCTIONS "Reunir ingredientes para o amuleto anti-morcego-demônio"
+    SET CONTENT_ID "BAT_WARD"
+END
+
+DEF TASK "GatherBat"
+    SET NAME "Conseguir ingredientes para o amuleto anti-morcego-demônio"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "GatherBat"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Chant anti-demon-bat spell
+CLONE DEED "Nothing4" "ChantSpell"
+    SET INSTRUCTIONS "Todo mundo entoa “SAI DAQUI, MORCEGO DEMÔNIO!”"
+    SET PARTICIPATION "ALL"
+END
+
+DEF TASK "ChantSpell"
+    SET NAME "Entoar o feitiço anti-morcego-demônio"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "ChantSpell"
+
+    NEXT "1" SUCCESS FAILURE
+END

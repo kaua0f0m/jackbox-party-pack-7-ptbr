@@ -1,0 +1,351 @@
+DEF EPISODE "Money"
+    SET CHOOSABLE TRUE
+    SET EMERGENCY "EmergencyTasks"
+    SET NAME "Emprego Doloroso"
+    SET DESCRIPTION "O <font color='#AF0000'>dinheiro</font> move o mundo e a família quer mais dele. Esta semana, todo mundo faz o que pode para arranjar emprego, conseguir aumento ou cair de paraquedas em alguma grana."
+    SET SUCCESS_MESSAGE "Ficamos satisfeitos em saber que vocês subiram de faixa no imposto de renda. A segurança financeira é fundamental para sobreviver no mundo humano. Mas lembrem-se: dinheiro não compra felicidade. Brincadeira. Compra, sim!"
+    SET FAILURE_MESSAGE "Existe mais na vida do que dinheiro, mas você precisa de dinheiro para alcançar. Se você não consegue trazer o pão para casa, vai ter que contar com o conceito abstrato do amor da família para se realizar. E todos sabemos como isso é decepcionante."
+
+
+    REM : ------------------------------
+
+    REM : SCORE TARGETS
+    INCLUDE "../templates/default/score_target.eds"
+    
+    REM : TASK SCHEDULE
+    INCLUDE "../templates/default/schedule.eds"
+    
+    REM : MEALS
+    INCLUDE "../templates/default/meals.eds"
+
+    REM : ------------------------------
+     
+    REM : ROUND 1 STORY TASKS
+    SCHEDULE TASK "RaiseTips" <1 8:00>
+    SCHEDULE TASK "FoodDelivery1" <1 10:00>
+    SCHEDULE TASK "SearchLooseChange" <1 11:00>
+    SCHEDULE TASK "MakePresentationRaise" <1 13:00>
+         
+    REM : ROUND 2 STORY TASKS
+    SCHEDULE TASK "SetUpLemonade" <2 8:00>
+    SCHEDULE TASK "FoodDelivery2" <2 10:00>
+    SCHEDULE TASK "BlowOffWork" <2 13:00>
+    SCHEDULE TASK "GetFiredTeen" <2 20:00>
+
+    REM : ROUND 3 STORY TASKS
+    SCHEDULE TASK "AskForRaise" <3 8:00>
+    SCHEDULE TASK "TeenHideFired" <3 10:00>
+    SCHEDULE TASK "LemonadeCustomer" <3 13:00>
+    SCHEDULE TASK "OgleCars" <3 15:00>
+        
+END
+
+
+REM : ------------------------------
+
+REM : Define this episode's story tasks below
+
+REM : Seaerch for tips on asking for a raise
+CLONE DEED "Tap5" "RaiseTips1"
+    SET INSTRUCTIONS "Digitar um termo de busca cuidadosamente elaborado"
+END
+
+CLONE DEED "Tap3" "RaiseTips2"
+    SET INSTRUCTIONS "Fechar os anúncios pop-up"
+END
+
+CLONE DEED "Nothing3" "RaiseTips3"
+    SET INSTRUCTIONS "Se distrair com um vídeo de esquilo"
+END
+
+CLONE DEED "SwipeBase" "RaiseTips4"
+    SET INSTRUCTIONS "Desistir e ficar vendo fotos fofas de esquilos"
+    SET DIRECTION "LEFT,LEFT,LEFT"
+END
+
+DEF TASK "RaiseTips"
+    SET NAME "Buscar dicas para pedir aumento"
+    SET CAPTAIN "ADULTS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "RaiseTips1"
+    STEP "2" "RaiseTips2"
+    STEP "3" "RaiseTips3"
+    STEP "4" "RaiseTips4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : Go on food delivery
+CLONE DEED "TravelCategory" "FoodDelivery1"
+    SET INSTRUCTIONS "Entregar o pedido de comida"
+    SET CATEGORY "RESIDENCE"
+END
+
+DEF TASK "FoodDelivery1"
+    SET NAME "Sair para fazer entregas de comida"
+    SET ASKER_NAME "Ir com o adolescente no trabalho de entregas de comida"
+    SET HELPER_NAME "Levar <ASKER> junto no seu trabalho de entregas de comida"
+    SET CAPTAIN "TEENS"
+    SET PARTICIPANT "CHILDREN"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "FoodDelivery1"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Search hosue for loose change
+CLONE DEED "SearchID" "SearchLooseChange"
+    SET INSTRUCTIONS "Procurar trocados soltos"
+    SET CONTENT_ID "LOOSECHANGE"
+END
+
+DEF TASK "SearchLooseChange"
+    SET NAME "Procurar trocados soltos pela casa"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "SearchLooseChange"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Make a little presentation on why you deserve a raise
+CLONE DEED "Instructions4" "MakePresentationRaise"
+    SET INSTRUCTIONS "Fazer uma apresentação sobre por que você merece um aumento"
+
+    SET MECHANIC_0 "TAP_3"
+    SET INSTRUCTIONS_0 "Adicionar um slide destacando suas conquistas passadas"
+    SET MECHANIC_1 "TAP_HOLD"
+    SET INSTRUCTIONS_1 "Gerar um gráfico de pizza com as suas qualidades mais valiosas"
+    SET MECHANIC_2 "ROTATE_CLOCK"
+    SET INSTRUCTIONS_2 "Entrar música inspiradora"
+    SET MECHANIC_3 "TAP_3"
+    SET INSTRUCTIONS_3 "Jogar um monte de animações malucas"
+END
+
+DEF TASK "MakePresentationRaise"
+    SET NAME "Fazer uma pequena apresentação sobre por que você merece um aumento"
+    SET CAPTAIN "ADULTS"
+    SET PARTICIPANT "YOUNG"
+    SET ASKER_NAME "Ajudar o pai ou a mãe a fazer uma pequena apresentação sobre por que merece um aumento"
+    SET HELPER_NAME "Fazer uma pequena apresentação sobre por que você merece um aumento com a ajuda de <ASKER>"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "MakePresentationRaise"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : ----------------------------------------------------
+
+REM : Go on another food delivery
+CLONE DEED "TravelCategory" "FoodDelivery2"
+    SET INSTRUCTIONS "Entregar o pedido de comida"
+    SET CATEGORY "RESIDENCE"
+END
+
+DEF TASK "FoodDelivery2"
+    SET NAME "Sair para mais uma entrega de comida"
+    SET ASKER_NAME "Ir com o adolescente em mais uma entrega de comida"
+    SET HELPER_NAME "Levar <ASKER> junto em mais uma entrega de comida"
+    SET CAPTAIN "TEENS"
+    SET PARTICIPANT "CHILDREN"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "FoodDelivery2"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Blow off work to go to the movies
+CLONE DEED "TravelCategory" "BlowOffWork"
+    SET INSTRUCTIONS "Vamos ao cinema!"
+    SET CATEGORY "THEATER"
+END
+
+DEF TASK "BlowOffWork"
+    SET NAME "Matar o trabalho para ir ao cinema"
+    SET ASKER_NAME "Ir junto enquanto o adolescente mata o trabalho para ir ao cinema"
+    SET HELPER_NAME "Matar o trabalho e levar <ASKER> ao cinema"
+    SET CAPTAIN "TEENS"
+    SET PARTICIPANT "CHILDREN"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "BlowOffWork"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Set up a lemonade stand
+CLONE DEED "Tap3" "SetUpLemonade1"
+    SET INSTRUCTIONS "Martelar pregos"
+END
+
+CLONE DEED "SwipeBase" "SetUpLemonade2"
+    SET INSTRUCTIONS "Pendurar a placa"
+    SET DIRECTION "LEFT,RIGHT"
+END
+
+CLONE DEED "Hold3" "SetUpLemonade3"
+    SET INSTRUCTIONS "Servir limonada"
+END
+
+CLONE DEED "Nothing3" "SetUpLemonade4"
+    SET INSTRUCTIONS "Isso sempre funciona na TV"
+END
+
+DEF TASK "SetUpLemonade"
+    SET NAME "Montar uma barraquinha de limonada"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "SetUpLemonade1"
+    STEP "2" "SetUpLemonade2"
+    STEP "3" "SetUpLemonade3"
+    STEP "4" "SetUpLemonade4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : Get fired for blowing off work
+CLONE DEED "DialogID" "GetFiredTeen"
+    SET INSTRUCTIONS "Falar com o seu chefe"
+    SET CONTENT_ID "MONEY_FIRED"
+END
+
+DEF TASK "GetFiredTeen"
+    SET NAME "O chefe está no telefone..."
+    SET CAPTAIN "TEENS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "GetFiredTeen"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : ---------------------------------------------------
+
+REM : Ask the boss for a raise
+CLONE DEED "DialogID" "AskForRaise"
+    SET INSTRUCTIONS "Este é o seu momento!"
+    SET CONTENT_ID "MONEY_RAISE"
+END
+
+DEF TASK "AskForRaise"
+    SET NAME "Pedir aquele aumento ao chefe"
+    SET CAPTAIN "ADULTS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "AskForRaise"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Go driving anyway so family does't know you got fired
+CLONE DEED "TravelCategory" "TeenHideFired"
+    SET INSTRUCTIONS "Vamos fazer compras"
+    SET CATEGORY "SHOPPING"
+END
+
+DEF TASK "TeenHideFired"
+    SET NAME "Sair de carro mesmo assim para a família não saber que você foi demitido"
+    SET ASKER_NAME "Sair de carro com o adolescente para a família não saber que ele foi demitido"
+    SET HELPER_NAME "Sair de carro com <ASKER> para a família não saber que você foi demitido"
+    SET CAPTAIN "TEENS"
+    SET PARTICIPANT "CHILDREN"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "TeenHideFired"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Drive to car dealership and ogle car you'll buy with raise money
+CLONE DEED "TravelCategory" "OgleCars"
+    SET INSTRUCTIONS "Ir babar no carro novo"
+    SET CATEGORY "CAR"
+END
+
+DEF TASK "OgleCars"
+    SET NAME "Ir babar no carro novo que você vai comprar com o dinheiro do aumento"
+    SET ASKER_NAME "Ir com o adulto babar no carro na concessionária"
+    SET HELPER_NAME "Levar <ASKER> para babar no carro que você vai comprar com o dinheiro do aumento"
+    SET CAPTAIN "ADULTS"
+    SET PARTICIPANT "YOUNG"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "OgleCars"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Serve your first lemonade customer
+CLONE DEED "Tap1" "LemonadeCustomer1"
+    SET INSTRUCTIONS "Começar com um cumprimento simpático"
+END
+
+CLONE DEED "Hold5" "LemonadeCustomer2"
+    SET INSTRUCTIONS "Servir um copão de limonada"
+END
+
+CLONE DEED "SwipeUp" "LemonadeCustomer3"
+    SET INSTRUCTIONS "Estender a mão para o pagamento"
+END
+
+CLONE DEED "Hold3" "LemonadeCustomer4"
+    SET INSTRUCTIONS "Peraí... examine essa moeda..."
+END
+
+CLONE DEED "Nothing3" "LemonadeCustomer5"
+    SET INSTRUCTIONS "É uma rara moeda do búfalo! Você está rico!"
+END
+
+DEF TASK "LemonadeCustomer"
+    SET NAME "Atender o seu primeiro cliente de limonada"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "LemonadeCustomer1"
+    STEP "2" "LemonadeCustomer2"
+    STEP "3" "LemonadeCustomer3"
+    STEP "4" "LemonadeCustomer4"
+    STEP "5" "LemonadeCustomer5"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" "5" FAILURE
+    NEXT "5" SUCCESS FAILURE
+END

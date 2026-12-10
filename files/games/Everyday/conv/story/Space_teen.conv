@@ -1,0 +1,17 @@
+MAIN(Interviewer): O que você acha de ser a primeira família no espaço?
+-COOL-> Bem legal
+-OVER-> Superado
+-GROOVY-> Bacana
+-KEEN-> Beleza Pura
+
+COOL(Interviewer): O espaço É legal
+-SUCCESS-> A família também!
+
+OVER(Interviewer): Vamos falar com alguém mais interessante
+-SUCCESS-> Eu pareci tão legal e desinteressado!
+
+GROOVY(Interviewer): Você está sendo sarcástico?
+-SUCCESS-> Quase sempre
+
+KEEN(Interviewer): Você está sendo sarcástico?
+-SUCCESS-> Quase sempre

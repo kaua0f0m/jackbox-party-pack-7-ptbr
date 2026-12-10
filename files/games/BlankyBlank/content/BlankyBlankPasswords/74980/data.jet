@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "Adoráveis Mulheres",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "story",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "boovie",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "hard",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "pequeno",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "Adoraveis Mulheres|Little Women|Little Woman|Littel Women|Littel Woman",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

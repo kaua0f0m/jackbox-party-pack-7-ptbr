@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "Diabo da Tasmânia",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "person",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "fictional",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "hard",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "Diabo da Tasmania|Tasmanian Devil|Taz|The Tasmanian Devil|Taz Devil|The Taz Devil|Tazmanian Devil|The Tazmanian Devil",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

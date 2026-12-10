@@ -1,0 +1,30 @@
+MAIN(Unsuspecting Victim): Alô? Quem fala? 
+-UNDERSELL-> Você tem um lugar para manter a comida gelada?
+-CLASSIC-> A sua geladeira está funcionando? 
+-OVERSHOOT-> Ei, o que há com a sua geladeira?
+-LOSTIT-> Hã... deixa pra lá. 
+
+
+UNDERSELL(Unsuspecting Victim): Sim! E, na verdade, ela não está funcionando, você pode vir consertar? 
+-SUCCESS-> Você aprendeu um ofício, mas perdeu a guerra de trotes.
+
+
+CLASSIC(Unsuspecting Victim): Mas é claro que sim! Obrigado por perguntar! 
+-SUCCESS-> Houve uma conversa! 
+
+
+OVERSHOOT(Unsuspecting Victim): Ela criou pernas e saiu correndo! Estou arruinado! 
+-SUCCESS-> Falência de pequena empresa... o trote supremo. 
+
+
+LOSTIT(Unsuspecting Victim): Tem certeza de que não quer fazer o seu trotezinho?
+-FORGOT-> Que trote?? Eu sou cliente com certeza. Dois de cada, por favor!
+-TRYAGAIN-> Ah, tá! Deixa eu tomar coragem...
+
+FORGOT (Unsuspecting Victim): Pleasure doing business with you!
+-FAILURE-> Você esqueceu de passar um trote.
+
+TRYAGAIN(Unsuspecting Victim): Ahem... “Alô?”
+-UNDERSELL-> Você tem um lugar para manter a comida gelada?
+-CLASSIC-> A sua geladeira está funcionando? 
+-OVERSHOOT-> Ei, o que há com a sua geladeira?

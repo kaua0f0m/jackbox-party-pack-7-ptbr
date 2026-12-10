@@ -1,0 +1,18 @@
+MAIN(Aunt Flemm): O que posso fazer por você, querido?
+-POLITE-> Só querendo saber se está na hora de o Tio Gorbo voltar para casa...
+-ROUNDABOUT-> Como estão as coisas por aí, Tia Flemm?
+-HELP-> O TIO GORBO ESTÁ NOS ENLOUQUECENDO.
+
+POLITE(Aunt Flemm): Ele já abusou da hospitalidade, né?
+-LIE-> Não, não! Na verdade, adoraríamos que ele ficasse mais tempo!
+-HELP-> Por favor, nos ajude.
+
+LIE(Aunt Flemm): Por mim, tudo bem! Diga que o vejo daqui a um mês!
+-SUCCESS-> A minha educação foi a minha ruína.
+
+HELP(Aunt Flemm): Diga que estou reorganizando a coleção de hipopótamos de porcelana dele. Ele volta aqui num piscar de olhos.
+-SUCCESS-> A Tia Flemm é a melhor.
+
+ROUNDABOUT(Aunt Flemm): Ah, tudo bem, tudo bem. Só me preparando para as tempestades de fogo da estação.
+-POLITE-> Parece que vocês precisam de ajuda! Talvez devêssemos mandar o Tio Gorbo para casa?
+-LIE-> O clima aqui está perfeito! O Tio Gorbo quer ficar ainda mais tempo!

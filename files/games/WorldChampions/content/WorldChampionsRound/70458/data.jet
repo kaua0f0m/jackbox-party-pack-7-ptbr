@@ -1,0 +1,39 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio"
+  },
+  {
+   "t": "S",
+   "v": "O Campeão de Estar Passando por Algo Agora",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "Estar Passando por Algo Agora",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "Sabe de uma coisa? Vamos deixar eles em paz.",
+   "n": "ResponseText"
+  }
+ ]
+}

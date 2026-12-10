@@ -1,0 +1,29 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "Detran",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "place",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "easy",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "veículo",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "DMV|Department of Motor Vehicles|the dmv|d.m.v.",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

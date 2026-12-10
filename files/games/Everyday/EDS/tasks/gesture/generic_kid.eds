@@ -1,0 +1,1250 @@
+REM : Catch Bugs
+
+CLONE DEED "SwipeUp" "BugsStep1"
+    SET INSTRUCTIONS "Abrir o pote"
+END
+
+CLONE DEED "Tap1" "BugsStep2"
+    SET INSTRUCTIONS "Tem uma formiga! Pegue!"
+END
+
+CLONE DEED "Tap1" "BugsStep3"
+    SET INSTRUCTIONS "Tem uma joaninha!"
+END
+
+CLONE DEED "Nothing4" "BugsStep4"
+    SET INSTRUCTIONS "Isso é uma uva-passa... deixe em paz"
+    SET PARTICIPATION "SOLO"
+END 
+
+CLONE DEED "SwipeDown" "BugsStep5"
+    SET INSTRUCTIONS "Fechar o pote"
+END
+
+DEF TASK "CatchBugs"
+    SET NAME "Pegar uns insetos"
+    SET THEME "PLAYING"
+    SET CAPTAIN "CHILDREN"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+    SET CATEGORY "LOW"
+
+    STEP "1" "BugsStep1"
+    STEP "2" "BugsStep2"
+    STEP "3" "BugsStep3"
+    STEP "4" "BugsStep4"
+    STEP "5" "BugsStep5"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" "5" FAILURE
+    NEXT "5" SUCCESS FAILURE
+END
+
+
+REM : Clean up Toys
+
+CLONE DEED "SwipeUp" "PickUpStupidToy"
+    SET INSTRUCTIONS "Brinquedos idiotas"
+END
+
+CLONE DEED "SwipeRight" "TossBear"
+    SET INSTRUCTIONS "Jogar fora aquele ursinho de pelúcia"
+END
+
+CLONE DEED "SwipeLeft" "TossMarbles"
+    SET INSTRUCTIONS "Jogar as suas bolinhas de gude"
+END
+
+CLONE DEED "TapBase" "PickUpMarbles"
+    SET INSTRUCTIONS "AI NÃO, AS BOLINHAS!"
+    SET NUM_TAPS 10
+    SET WAIT 0S
+END
+
+DEF TASK "CleanUpToys"
+    SET NAME "Arrumar os brinquedos"
+    SET THEME "CLEANING"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "LOW"
+
+    STEP "1" "PickUpStupidToy"
+    STEP "2" "TossBear"
+    STEP "3" "TossMarbles"
+    STEP "4" "PickUpMarbles"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE 
+END
+
+
+REM : Earn Merit Badge
+
+CLONE DEED "Hold5" "HelpOldLady"
+    SET INSTRUCTIONS "Ajudar a velhinha a atravessar a rua"
+END
+
+CLONE DEED "Tap2" "PickUpLitter"
+    SET INSTRUCTIONS "Recolher o lixo"
+END
+
+CLONE DEED "SwipeBase" "TieKnots"
+    SET INSTRUCTIONS "Dar nós"
+    SET DIRECTION "LEFT,UP,DOWN,RIGHT"
+END
+
+CLONE DEED "Nothing4" "WearBadge"
+    SET INSTRUCTIONS "Usar com orgulho o novo distintivo de escoteiro"
+    SET PARTICIPATION "SOLO"
+END
+
+DEF TASK "EarnMeritBadge"
+    SET NAME "Ganhar a insígnia de mérito"
+    SET THEME "PLAYING"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "LOW"
+
+    STEP "1" "HelpOldLady"
+    STEP "2" "PickUpLitter"
+    STEP "3" "TieKnots"
+    STEP "4" "WearBadge"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE 
+END
+
+
+REM : Squish Ants
+
+CLONE DEED "Tap3" "SquishAntsSlow"
+    SET INSTRUCTIONS "Esmague aquelas formigas!"
+END
+
+CLONE DEED "TapBase" "SquishAntsFast"
+    SET INSTRUCTIONS "Mais rápido! Elas estão chegando perto da torta!"
+    SET NUM_TAPS 10
+    SET WAIT 0S
+END
+
+DEF TASK "SquishAnts"
+    SET NAME "Esmagar formigas"
+    SET THEME "PLAYING"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "LOW"
+    SET LEWD TRUE
+
+    STEP "1" "SquishAntsSlow"
+    STEP "2" "SquishAntsFast"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" SUCCESS FAILURE
+END
+
+
+REM : Make Slime (and Play With It)
+
+CLONE DEED "Tap3" "SlimeSupplies"
+    SET INSTRUCTIONS "Pegar cola, bicarbonato e soro fisiológico"
+END
+
+CLONE DEED "RotateBase" "SlimeMix"
+    SET ROTATIONS_IN_DEG 540
+    SET INSTRUCTIONS "Misturar os ingredientes"
+END
+
+CLONE DEED "SwipeBase" "SlimePlay"
+    SET INSTRUCTIONS "Brincar com slime"
+    SET DIRECTION "LEFT,RIGHT,DOWN,DOWN"
+END
+
+DEF TASK "MakeSlimePlay"
+    SET NAME "Fazer slime"
+    SET THEME "FIXING"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "LOW"
+
+    STEP "1" "SlimeSupplies"
+    STEP "2" "SlimeMix"
+    STEP "3" "SlimePlay"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" SUCCESS FAILURE 
+END
+
+
+REM : Make Slime (and Make a Mess)
+
+CLONE DEED "Tap3" "SlimeSupplies2"
+    SET INSTRUCTIONS "Pegar cola, bicarbonato e soro fisiológico"
+END
+
+CLONE DEED "RotateBase" "SlimeMix2"
+    SET ROTATIONS_IN_DEG 540
+    SET INSTRUCTIONS "Misturar os ingredientes"
+END
+
+CLONE DEED "SwipeLeft" "SlimeFall"
+    SET INSTRUCTIONS "Caiu no carpete"
+END
+
+CLONE DEED "SwipeRight" "SlimeHide"
+    SET INSTRUCTIONS "Mover o pufe para esconder a mancha"
+END
+
+DEF TASK "MakeSlimeMess"
+    SET NAME "Fazer slime"
+    SET THEME "FIXING"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "LOW"
+
+    STEP "1" "SlimeSupplies2"
+    STEP "2" "SlimeMix2"
+    STEP "3" "SlimeFall"
+    STEP "4" "SlimeHide"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE 
+END
+
+
+REM : Play in the Sprinkler (PlayInSprinkler)
+
+CLONE DEED "Rotate1080Counter" "HoseOn"
+    SET INSTRUCTIONS "Ligar a mangueira"
+END
+
+CLONE DEED "SwipeRight" "RunThroughSprinkler"
+    SET INSTRUCTIONS "Corra!"
+END
+
+CLONE DEED "SwipeBase" "SprinklerRunMore"
+    SET INSTRUCTIONS "Uhuuu!"
+    SET DIRECTION "LEFT,RIGHT,LEFT,RIGHT"
+END
+
+DEF TASK "PlayInSprinkler"
+    SET NAME "Brincar no irrigador"
+    SET THEME "PLAYING"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "LOW"
+
+    STEP "1" "HoseOn"
+    STEP "2" "RunThroughSprinkler"
+    STEP "3" "SprinklerRunMore"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" SUCCESS FAILURE 
+END
+
+
+REM : Pick up your toys! (PickUpToys)
+REM : Not to be confused with "CleanUpToys"
+
+CLONE DEED "Tap3" "PickToy1"
+    SET INSTRUCTIONS "Alguém pode quebrar o pescoço!"
+END
+
+CLONE DEED "Tap3" "PickToy2"
+    SET INSTRUCTIONS "E estes aqui..."
+END
+
+CLONE DEED "HoldBase" "ReturnToyBox"
+    SET DURATION 7S
+    SET INSTRUCTIONS "Agora leve para o seu quarto"
+END
+
+DEF TASK "PickUpToys"
+    SET NAME "Tire esses brinquedos da escada!"
+    SET THEME "CLEANING"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "LOW"
+
+    STEP "1" "PickToy1"
+    STEP "2" "PickToy2"
+    STEP "3" "ReturnToyBox"
+    
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" SUCCESS FAILURE 
+END
+
+
+REM : Take a Bath
+
+CLONE DEED "SwipeDown" "BathStep1"
+    SET INSTRUCTIONS "Pular na banheira"
+END
+
+CLONE DEED "QuickTap4" "BathStep2"
+    SET INSTRUCTIONS "Espirrar água"
+END
+
+CLONE DEED "SwipeBase" "BathStep3"
+    SET INSTRUCTIONS "Secar com a toalha"
+    SET DIRECTION "RIGHT,LEFT,RIGHT,LEFT"
+END
+
+
+DEF TASK "TakeBathKid"
+    SET NAME "Tomar um Banho"
+    SET THEME "BATHROOM"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "LOW"
+
+    STEP "Step1" "BathStep1"
+    STEP "Step2" "BathStep2"
+    STEP "Step3" "BathStep3"
+
+    NEXT "Step1" "Step2" FAILURE
+    NEXT "Step2" "Step3" FAILURE
+    NEXT "Step3" SUCCESS FAILURE
+END
+
+
+REM : Fire slingshot
+
+CLONE DEED "Tap1" "PickupMarble"
+    SET INSTRUCTIONS "Pegar a bolinha de gude"
+END
+
+CLONE DEED "SwipeLeft" "PullSling"
+    SET INSTRUCTIONS "Puxar o elástico do estilingue"
+END
+
+CLONE DEED "Tap1" "LetGo"
+    SET INSTRUCTIONS "Solte!"
+END
+
+CLONE DEED "Tap5" "VaseRun"
+    SET INSTRUCTIONS "Você quebrou um vaso! Corra!"
+END
+
+DEF TASK "FireSlingShot"
+    SET NAME "Disparar o estilingue"
+    SET THEME "PLAYING"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "MEDIUM"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+    SET CATEGORY "LOW"
+
+    STEP "1" "PickupMarble"
+    STEP "2" "PullSling"
+    STEP "3" "LetGo"
+    STEP "4" "VaseRun"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+
+    CONSEQUENCE SUCCESS "FixVase"
+
+END
+
+
+REM : Fix the vase you broke (FixVase)
+
+CLONE DEED "ScrubMedium" "VasePieces"
+    SET INSTRUCTIONS "Juntar todos os pedaços"
+END
+
+CLONE DEED "SwipeDown" "GlueVase"
+    SET INSTRUCTIONS "Espremer cola"
+END
+
+CLONE DEED "HoldBase" "HoldVase"
+    SET INSTRUCTIONS "Segurar no lugar"
+    SET DURATION 5S
+END
+
+DEF TASK "FixVase"
+    SET NAME "Consertar o vaso que você quebrou"
+    SET THEME "FIXING"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "LOW"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+
+    STEP "1" "VasePieces"
+    STEP "2" "GlueVase"
+    STEP "3" "HoldVase"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" SUCCESS FAILURE
+END        
+
+
+REM : Double Dutch Jump Rope
+
+CLONE DEED "SwipeRight" "JumpRopeStep1"
+    SET INSTRUCTIONS "Pule!"
+END
+
+CLONE DEED "Tap3" "JumpRopeStep2"
+    SET INSTRUCTIONS "Continue pulando!"
+END
+
+CLONE DEED "QuickTap6" "JumpRopeStep3"
+    SET INSTRUCTIONS "NÃO PARE DE PULAR!"
+END
+
+CLONE DEED "SwipeUp" "JumpRopeStep4"
+    SET INSTRUCTIONS "SAIA PULANDO AGORA!"
+END
+
+DEF TASK "JumpRope"
+    SET NAME "Pular corda dupla"
+    SET THEME "PLAYING"
+    SET CAPTAIN "CHILDREN"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+
+    STEP "Step1" "JumpRopeStep1"
+    STEP "Step2" "JumpRopeStep2"
+    STEP "Step3" "JumpRopeStep3"
+    STEP "Step4" "JumpRopeStep4"
+
+    NEXT "Step1" "Step2" FAILURE
+    NEXT "Step2" "Step3" FAILURE
+    NEXT "Step3" "Step4" FAILURE
+    NEXT "Step4" SUCCESS FAILURE
+END
+
+
+REM : Get Toy Out of Cereal Box
+
+CLONE DEED "SwipeDown" "ToyCereal1Step1"
+    SET INSTRUCTIONS "Enfiar a mão na caixa"
+END
+
+CLONE DEED "ScrubMedium" "ToyCereal1Step2"
+    SET INSTRUCTIONS "Fuçar lá dentro"
+END
+
+CLONE DEED "ScrubMedium" "ToyCereal1Step3"
+    SET INSTRUCTIONS "Deixa para lá, despeje tudo"
+END
+
+CLONE DEED "Tap1" "ToyCereal1Step4"
+    SET INSTRUCTIONS "Pegar o seu prêmio"
+END
+
+DEF TASK "ToyCereal1"
+    SET NAME "Tirar o brinquedo da caixa de cereal"
+    SET THEME "KITCHEN"
+    SET CAPTAIN "CHILDREN"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+
+    STEP "Step1" "ToyCereal1Step1"
+    STEP "Step2" "ToyCereal1Step2"
+    STEP "Step3" "ToyCereal1Step3"
+    STEP "Step4" "ToyCereal1Step4"
+
+    NEXT "Step1" "Step2" FAILURE
+    NEXT "Step2" "Step3" FAILURE
+    NEXT "Step3" "Step4" FAILURE
+    NEXT "Step4" SUCCESS FAILURE
+END
+
+
+REM : Get Toy Out of Cereal Box
+
+CLONE DEED "SwipeDown" "ToyCereal2Step1"
+    SET INSTRUCTIONS "Enfiar a mão na caixa"
+END
+
+CLONE DEED "ScrubMedium" "ToyCereal2Step2"
+    SET INSTRUCTIONS "Fuçar lá dentro"
+END
+
+CLONE DEED "ScrubLong" "ToyCereal2Step3"
+    SET INSTRUCTIONS "Deixa para lá, despeje tudo"
+END
+
+CLONE DEED "Nothing5" "ToyCereal2Step4"
+    SET INSTRUCTIONS "Esquece, você já tem esse"
+END
+
+DEF TASK "ToyCereal2"
+    SET NAME "Tirar o brinquedo da caixa de cereal"
+    SET THEME "KITCHEN"
+    SET CAPTAIN "MATURE"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+
+    STEP "Step1" "ToyCereal2Step1"
+    STEP "Step2" "ToyCereal2Step2"
+    STEP "Step3" "ToyCereal2Step3"
+    STEP "Step4" "ToyCereal2Step4"
+
+    NEXT "Step1" "Step2" FAILURE
+    NEXT "Step2" "Step3" FAILURE
+    NEXT "Step3" "Step4" FAILURE
+    NEXT "Step4" SUCCESS FAILURE
+END
+
+REM : Make a PB&J
+
+CLONE DEED "SwipeLeft" "MakePBJ1"
+    SET INSTRUCTIONS "Passar pasta de amendoim em uma metade"
+END
+
+CLONE DEED "Tap1" "MakePBJ2"
+    SET INSTRUCTIONS "Colocar um tanto de geleia na outra"
+END
+
+CLONE DEED "Hold3" "MakePBJ3"
+    SET INSTRUCTIONS "Juntar tudo"
+END
+
+CLONE DEED "Tap1" "MakePBJ4"
+    SET INSTRUCTIONS "Devorar esse trem!"
+END
+
+DEF TASK "MakePBJ"
+    SET NAME "Fazer um sanduíche de pasta de amendoim com geleia"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "MEDIUM"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+    SET THEME "COOKING"
+
+    STEP "1" "MakePBJ1"
+    STEP "2" "MakePBJ2"
+    STEP "3" "MakePBJ3"
+    STEP "4" "MakePBJ4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : Color in coloring book
+
+CLONE DEED "SwipeRight" "ColoringBook1"
+    SET INSTRUCTIONS "Abrir na página do foguete"
+END
+
+CLONE DEED "SwipeUp" "ColoringBook2"
+    SET INSTRUCTIONS "Pegar os giz de cera"
+END
+
+CLONE DEED "ScrubMedium" "ColoringBook3"
+    SET INSTRUCTIONS "Rabisque!"
+END
+
+DEF TASK "ColoringBook"
+    SET NAME "Colorir o livro de colorir"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "LOW"
+    SET THEME "DECORATING"
+    SET DURATION <3H>
+
+    STEP "1" "ColoringBook1"
+    STEP "2" "ColoringBook2"
+    STEP "3" "ColoringBook3"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" SUCCESS FAILURE
+END
+
+REM : Pack Backpack
+
+CLONE DEED "SwipeLeft" "PackBackpack1"
+    SET INSTRUCTIONS "Abrir a mochila"
+END
+
+CLONE DEED "Tap1" "PackBackpack2"
+    SET INSTRUCTIONS "Colocar os livros"
+END
+
+CLONE DEED "Tap2" "PackBackpack3"
+    SET INSTRUCTIONS "Colocar os lanches"
+END
+
+CLONE DEED "Tap1" "PackBackpack4"
+    SET INSTRUCTIONS "Colocar os fogos de artifício"
+END
+
+CLONE DEED "SwipeRight" "PackBackpack5"
+    SET INSTRUCTIONS "Fechar o zíper da mochila"
+END
+
+DEF TASK "PackBackpack"
+    SET NAME "Arrumar a mochila"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "LOW"
+    SET THEME "MISC"
+    SET DURATION <3H>
+
+    STEP "1" "PackBackpack1"
+    STEP "2" "PackBackpack2"
+    STEP "3" "PackBackpack3"
+    STEP "4" "PackBackpack4"
+    STEP "5" "PackBackpack5"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" "5" FAILURE
+    NEXT "5" SUCCESS FAILURE
+END
+
+REM : Run around the house in a cape
+
+CLONE DEED "Rotate360" "CapeRun1"
+    SET INSTRUCTIONS "Amarrar o lençol no pescoço"
+END
+
+CLONE DEED "SwipeRight" "CapeRun2"
+    SET INSTRUCTIONS "Uhuuu!"
+END
+
+CLONE DEED "SwipeLeft" "CapeRun3"
+    SET INSTRUCTIONS "Uhuuu!"
+END
+
+CLONE DEED "Nothing3" "CapeRun4"
+    SET INSTRUCTIONS "Dar um tempo do heroísmo"
+END
+
+CLONE DEED "SwipeRight" "CapeRun5"
+    SET INSTRUCTIONS "Uhuuu!"
+END
+
+DEF TASK "CapeRun"
+    SET NAME "Correr pela casa de capa"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "LOW"
+    SET THEME "PLAYING"
+    SET DURATION <3H>
+
+    STEP "1" "CapeRun1"
+    STEP "2" "CapeRun2"
+    STEP "3" "CapeRun3"
+    STEP "4" "CapeRun4"
+    STEP "5" "CapeRun5"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" "5" FAILURE
+    NEXT "5" SUCCESS FAILURE
+END
+
+
+REM : Make macaroni art
+
+CLONE DEED "ScrubMedium" "MacaroniArt1"
+    SET INSTRUCTIONS "Escolher macarrões inteiros"
+END
+
+CLONE DEED "Tap4" "MacaroniArt2"
+    SET INSTRUCTIONS "colocar no papel com cola"
+END
+
+CLONE DEED "Hold5" "MacaroniArt3"
+    SET INSTRUCTIONS "Apertar os olhos para parecer um gato"
+END
+
+DEF TASK "MacaroniArt"
+    SET NAME "Fazer arte de macarrão"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "LOW"
+    SET THEME "DECORATING"
+    SET DURATION <3H>
+
+    STEP "1" "MacaroniArt1"
+    STEP "2" "MacaroniArt2"
+    STEP "3" "MacaroniArt3"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" SUCCESS FAILURE
+END
+
+
+
+REM : Put on shoes
+
+CLONE DEED "Tap2" "PutOnShoes1"
+    SET INSTRUCTIONS "Colocar os sapatos nos pés"
+END
+
+CLONE DEED "Rotate360" "PutOnShoes2"
+    SET INSTRUCTIONS "Amarrar o sapato direito"
+END
+
+CLONE DEED "Rotate360Counter" "PutOnShoes3"
+    SET INSTRUCTIONS "Amarrar o sapato esquerdo"
+END
+
+DEF TASK "PutOnShoes"
+    SET NAME "Calçar os sapatos"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "LOW"
+    SET THEME "CLOTHES"
+    SET DURATION <3H>
+
+    STEP "1" "PutOnShoes1"
+    STEP "2" "PutOnShoes2"
+    STEP "3" "PutOnShoes3"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" SUCCESS FAILURE
+END
+
+
+
+REM : Swing on the swing set
+
+CLONE DEED "Tap1" "SwingSet1"
+    SET INSTRUCTIONS "Testar a velocidade máxima do balanço"
+END
+
+CLONE DEED "SwipeBase" "SwingSet2"
+    SET INSTRUCTIONS "Balance!"
+    SET DIRECTION "LEFT,RIGHT,LEFT,RIGHT"
+END
+
+CLONE DEED "SwipeBase" "SwingSet3"
+    SET INSTRUCTIONS "Balance com mais força!"
+    SET DIRECTION "LEFT,RIGHT,LEFT,RIGHT"
+END
+
+CLONE DEED "Hold3" "SwingSet4"
+    SET INSTRUCTIONS "Lançar!"
+END
+
+DEF TASK "SwingSet"
+    SET NAME "Balançar no balanço"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "LOW"
+    SET THEME "PLAYING"
+    SET DURATION <3H>
+
+    STEP "1" "SwingSet1"
+    STEP "2" "SwingSet2"
+    STEP "3" "SwingSet3"
+    STEP "4" "SwingSet4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+
+REM : Do a cartwheel
+
+CLONE DEED "SwipeRight" "Cartwheel1"
+    SET INSTRUCTIONS "Abrir um caminho"
+END
+
+CLONE DEED "Hold2" "Cartwheel2"
+    SET INSTRUCTIONS "Tomar a sua posição"
+END
+
+CLONE DEED "Rotate360" "Cartwheel3"
+    SET INSTRUCTIONS "Role!"
+END
+
+CLONE DEED "Rotate360Counter" "Cartwheel4"
+    SET INSTRUCTIONS "Role de volta!"
+END
+
+CLONE DEED "Nothing3" "Cartwheel5"
+    SET INSTRUCTIONS "Aceitar os elogios"
+END
+
+DEF TASK "Cartwheel"
+    SET NAME "Fazer uma estrela"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "LOW"
+    SET THEME "PLAYING"
+    SET DURATION <3H>
+
+    STEP "1" "Cartwheel1"
+    STEP "2" "Cartwheel2"
+    STEP "3" "Cartwheel3"
+    STEP "4" "Cartwheel4"
+    STEP "5" "Cartwheel5"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" "5" FAILURE
+    NEXT "5" SUCCESS FAILURE
+END
+
+
+REM : Make a paper lantern v1
+
+CLONE DEED "Hold5" "PaperLantern1Step1"
+    SET INSTRUCTIONS "Colar papel"
+END
+
+CLONE DEED "QuickTap4" "PaperLantern1Step2"
+    SET INSTRUCTIONS "Cortar fendas no papel"
+END
+
+CLONE DEED "Tap1" "PaperLantern1Step3"
+    SET INSTRUCTIONS "Acender o fósforo"
+END
+
+CLONE DEED "Nothing5" "PaperLantern1Step4"
+    SET INSTRUCTIONS "Apreciar a beleza"
+END
+
+DEF TASK "PaperLantern1"
+    SET NAME "Fazer uma lanterna de papel"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "MEDIUM"
+    SET THEME "DECORATING"
+    SET DURATION <3H>
+
+    STEP "1" "PaperLantern1Step1"
+    STEP "2" "PaperLantern1Step2"
+    STEP "3" "PaperLantern1Step3"
+    STEP "4" "PaperLantern1Step4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : Make a paper lantern v2
+
+CLONE DEED "Hold5" "PaperLantern2Step1"
+    SET INSTRUCTIONS "Colar papel"
+END
+
+CLONE DEED "QuickTap4" "PaperLantern2Step2"
+    SET INSTRUCTIONS "Cortar fendas no papel"
+END
+
+CLONE DEED "Tap1" "PaperLantern2Step3"
+    SET INSTRUCTIONS "Acender o fósforo"
+END
+
+CLONE DEED "ScrubMedium" "PaperLantern2Step4"
+    SET INSTRUCTIONS "Pisar para apagar o fogo"
+END
+
+DEF TASK "PaperLantern2"
+    SET NAME "Fazer uma lanterna de papel"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "MEDIUM"
+    SET THEME "DECORATING"
+    SET DURATION <3H>
+
+    STEP "1" "PaperLantern2Step1"
+    STEP "2" "PaperLantern2Step2"
+    STEP "3" "PaperLantern2Step3"
+    STEP "4" "PaperLantern2Step4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : Drink a juice box
+
+CLONE DEED "Hold3" "JuiceBox1"
+    SET INSTRUCTIONS "Decidir qual suco você quer"
+END
+
+CLONE DEED "ScrubMedium" "JuiceBox2"
+    SET INSTRUCTIONS "Agite!"
+END
+
+CLONE DEED "SwipeDown" "JuiceBox3"
+    SET INSTRUCTIONS "Enfiar o canudinho"
+END
+
+CLONE DEED "SwipeDown" "JuiceBox4"
+    SET INSTRUCTIONS "Quase lá"
+END
+
+CLONE DEED "Hold3" "JuiceBox5"
+    SET INSTRUCTIONS "Refresque-se!"
+END
+
+DEF TASK "JuiceBox"
+    SET NAME "Beber uma caixinha de suco"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "MEDIUM"
+    SET THEME "KITCHEN"
+    SET DURATION <3H>
+
+    STEP "1" "JuiceBox1"
+    STEP "2" "JuiceBox2"
+    STEP "3" "JuiceBox3"
+    STEP "4" "JuiceBox4"
+    STEP "5" "JuiceBox5"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" "5" FAILURE
+    NEXT "5" SUCCESS FAILURE
+END
+
+REM : Push little wagon around the house
+
+CLONE DEED "Rotate360" "LittleWagon1"
+    SET INSTRUCTIONS "Atrelar a carroça"
+END
+
+CLONE DEED "SwipeLeft" "LittleWagon2"
+    SET INSTRUCTIONS "Percorrer aquela trilha empoeirada"
+END
+
+CLONE DEED "SwipeLeft" "LittleWagon3"
+    SET INSTRUCTIONS "Continue cavalgando!"
+END
+
+CLONE DEED "Rotate360Counter" "LittleWagon4"
+    SET INSTRUCTIONS "Soltar o seu corcel"
+END
+
+CLONE DEED "Nothing4" "LittleWagon5"
+    SET INSTRUCTIONS "Relaxar depois de um dia duro de trabalho"
+END
+
+DEF TASK "LittleWagon"
+    SET NAME "Empurrar a carrocinha pela casa"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "MEDIUM"
+    SET THEME "PLAYING"
+    SET DURATION <3H>
+
+    STEP "1" "LittleWagon1"
+    STEP "2" "LittleWagon2"
+    STEP "3" "LittleWagon3"
+    STEP "4" "LittleWagon4"
+    STEP "5" "LittleWagon5"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" "5" FAILURE
+    NEXT "5" SUCCESS FAILURE
+END
+
+REM : Try on grownup clothes
+
+CLONE DEED "SwipeLeft" "GrownupClothes1"
+    SET INSTRUCTIONS "Abrir o armário do pai ou da mãe"
+END
+
+CLONE DEED "Tap1" "GrownupClothes2"
+    SET INSTRUCTIONS "Escolher o blazer bonito"
+END
+
+CLONE DEED "SwipeBase" "GrownupClothes3"
+    SET INSTRUCTIONS "Calçar o salto mais alto que encontrar"
+    SET DIRECTION "DOWN,DOWN"
+END
+
+CLONE DEED "Hold4" "GrownupClothes4"
+    SET INSTRUCTIONS "As pessoas usam isso todo dia??"
+END
+
+CLONE DEED "SwipeBase" "GrownupClothes5"
+    SET INSTRUCTIONS "Rejeitar as normas sociais"
+    SET DIRECTION "LEFT,RIGHT,DOWN,UP"
+END
+
+DEF TASK "GrownupClothes"
+    SET NAME "Experimentar roupas de gente grande"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "MEDIUM"
+    SET THEME "CLOTHES"
+    SET DURATION <3H>
+
+    STEP "1" "GrownupClothes1"
+    STEP "2" "GrownupClothes2"
+    STEP "3" "GrownupClothes3"
+    STEP "4" "GrownupClothes4"
+    STEP "5" "GrownupClothes5"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" "5" FAILURE
+    NEXT "5" SUCCESS FAILURE
+END
+
+REM : Feed the fish v1
+
+CLONE DEED "QuickTap4" "FeedFish1Step1"
+    SET INSTRUCTIONS "Jogar os flocos"
+END
+
+CLONE DEED "Tap3" "FeedFish1Step2"
+    SET INSTRUCTIONS "Fazer carinho no Leviatã"
+END
+
+CLONE DEED "ScrubShort" "FeedFish1Step3"
+    SET INSTRUCTIONS "Secar as mãos na toalha"
+END
+
+DEF TASK "FeedFish1"
+    SET NAME "Alimentar o peixe"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "MEDIUM"
+    SET THEME "MISC"
+    SET DURATION <3H>
+
+    STEP "1" "FeedFish1Step1"
+    STEP "2" "FeedFish1Step2"
+    STEP "3" "FeedFish1Step3"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" SUCCESS FAILURE
+END
+
+REM : Feed the fish v2
+
+CLONE DEED "QuickTap4" "FeedFish2Step1"
+    SET INSTRUCTIONS "Jogar os flocos"
+END
+
+CLONE DEED "QuickTap4" "FeedFish2Step2"
+    SET INSTRUCTIONS "Um pouco mais"
+END
+
+CLONE DEED "SwipeUp" "FeedFish2Step3"
+    SET INSTRUCTIONS "Demais. Tire com a concha"
+END
+
+DEF TASK "FeedFish2"
+    SET NAME "Alimentar o peixe"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "MEDIUM"
+    SET THEME "MISC"
+    SET DURATION <3H>
+
+    STEP "1" "FeedFish2Step1"
+    STEP "2" "FeedFish2Step2"
+    STEP "3" "FeedFish2Step3"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" SUCCESS FAILURE
+END
+
+REM : Make a finger painting
+
+CLONE DEED "Tap3" "FingerPainting1"
+    SET INSTRUCTIONS "Pegar umas folhas de papel"
+END
+
+CLONE DEED "Hold3" "FingerPainting2"
+    SET INSTRUCTIONS "Consultar as suas musas"
+END
+
+CLONE DEED "ScrubMedium" "FingerPainting3"
+    SET INSTRUCTIONS "Pinte!"
+END
+
+CLONE DEED "SwipeUp" "FingerPainting4"
+    SET INSTRUCTIONS "Pendurar na geladeira para secar"
+END
+
+DEF TASK "FingerPainting"
+    SET NAME "Fazer uma pintura com os dedos"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "MEDIUM"
+    SET THEME "DECORATING"
+    SET DURATION <3H>
+
+    STEP "1" "FingerPainting1"
+    STEP "2" "FingerPainting2"
+    STEP "3" "FingerPainting3"
+    STEP "4" "FingerPainting4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : Put on a puppet show
+
+CLONE DEED "SwipeBase" "PuppetShow1"
+    SET INSTRUCTIONS "Tirar o palco de papelão"
+    SET DIRECTION "LEFT,LEFT,LEFT"
+END
+
+CLONE DEED "Hold5" "PuppetShow2"
+    SET INSTRUCTIONS "Familiarizar os atores com o roteiro"
+END
+
+CLONE DEED "SwipeBase" "PuppetShow3"
+    SET INSTRUCTIONS "Mandar bem no primeiro ato"
+    SET DIRECTION "UP,DOWN"
+END
+
+CLONE DEED "QuickTap5" "PuppetShow4"
+    SET INSTRUCTIONS "Chegar ao clímax dramático"
+END
+
+CLONE DEED "Nothing3" "PuppetShow5"
+    SET INSTRUCTIONS "Fazer um debate com o diretor"
+END
+
+DEF TASK "PuppetShow"
+    SET NAME "Apresentar um teatro de fantoches"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "MEDIUM"
+    SET THEME "PLAYING"
+    SET DURATION <3H>
+    SET LEWD TRUE
+
+    STEP "1" "PuppetShow1"
+    STEP "2" "PuppetShow2"
+    STEP "3" "PuppetShow3"
+    STEP "4" "PuppetShow4"
+    STEP "5" "PuppetShow5"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" "5" FAILURE
+    NEXT "5" SUCCESS FAILURE
+END
+
+REM : Put dirty clothes in the hamper
+
+CLONE DEED "Tap1" "ClothesHamper1"
+    SET INSTRUCTIONS "Colocar a roupa suja no cesto"
+END
+
+CLONE DEED "Nothing5" "ClothesHamper2"
+    SET INSTRUCTIONS "Quer uma medalha?"
+END
+
+DEF TASK "ClothesHamper"
+    SET NAME "Colocar a roupa suja no cesto"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "MEDIUM"
+    SET THEME "CLOTHES"
+    SET DURATION <3H>
+
+    STEP "1" "ClothesHamper1"
+    STEP "2" "ClothesHamper2"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" SUCCESS FAILURE
+END
+
+REM : Make a collage
+
+CLONE DEED "QuickTap3" "MakeCollage1"
+    SET INSTRUCTIONS "Recortar as revistas do pai ou da mãe"
+END
+
+CLONE DEED "ScrubMedium" "MakeCollage2"
+    SET INSTRUCTIONS "Achar a posição ideal para as imagens"
+END
+
+CLONE DEED "Hold5" "MakeCollage3"
+    SET INSTRUCTIONS "Colar no painel"
+END
+
+CLONE DEED "SwipeUp" "MakeCollage4"
+    SET INSTRUCTIONS "Pendurar no banheiro"
+END
+
+DEF TASK "MakeCollage"
+    SET NAME "Fazer uma colagem"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "MEDIUM"
+    SET THEME "DECORATING"
+    SET DURATION <3H>
+
+    STEP "1" "MakeCollage1"
+    STEP "2" "MakeCollage2"
+    STEP "3" "MakeCollage3"
+    STEP "4" "MakeCollage4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+
+
+REM : ------------------------------------------------
+REM : Define Task Set
+
+DEF TASKSET "KidTasks"
+    ADDTASK "CatchBugs"
+    ADDTASK "CleanUpToys"
+    ADDTASK "EarnMeritBadge"
+    ADDTASK "SquishAnts"
+    ADDTASK "MakeSlimePlay"
+    ADDTASK "MakeSlimeMess"
+    ADDTASK "PlayInSprinkler"
+    ADDTASK "PickUpToys"
+    ADDTASK "TakeBathKid"
+    ADDTASK "FireSlingShot"
+    ADDTASK "JumpRope"
+    ADDTASK "ToyCereal1"
+    ADDTASK "ToyCereal2"
+    ADDTASK "MakePBJ"
+    ADDTASK "ColoringBook"
+    ADDTASK "PackBackpack"
+    ADDTASK "CapeRun"
+    ADDTASK "MacaroniArt"
+    ADDTASK "PutOnShoes"
+    ADDTASK "SwingSet"
+    ADDTASK "Cartwheel"
+    ADDTASK "PaperLantern1"
+    ADDTASK "PaperLantern2"
+    ADDTASK "JuiceBox"
+    ADDTASK "LittleWagon"
+    ADDTASK "GrownupClothes"
+    ADDTASK "FeedFish1"
+    ADDTASK "FeedFish2"
+    ADDTASK "FingerPainting"
+    ADDTASK "PuppetShow"
+    ADDTASK "MakeCollage"
+END

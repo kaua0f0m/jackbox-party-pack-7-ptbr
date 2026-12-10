@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "Arquivo X",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "story",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "tv",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "medium",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "The X-Files|X-Files|X Files|the Ex Files|The Xfiles|Xfiles|The X Files|The Ex-Files|Ex Files|Ex-Files|The X-File|X-File|The X File|X File|Xfile|The Xfile",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

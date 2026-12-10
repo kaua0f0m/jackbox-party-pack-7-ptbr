@@ -1,0 +1,9 @@
+MAIN(French Language Tape): La vache est incapable d'obtenir un permis de conduire.
+-RESPONSE1-> Parce qu'elle n'a pas d'identification valide.
+-RESPONSE1-> Et donc la vache doit payer le prix fort pour les livres audio.
+-RESPONSE1-> Desculpe, o quê? Eu não falo francês.
+
+RESPONSE1(French Language Tape): Trop de beurre d'arachide est mauvais pour votre teint.
+-SUCCESS-> Les choses que nous aimons causeront notre mort.
+-SUCCESS-> Je doute de l'exactitude de vos recherches.
+-FAILURE-> Será que não posso só falar português com sotaque francês?

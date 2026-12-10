@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "Palácio de Buckingham",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "place",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "cultural",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "medium",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "palácio",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "Palacio de Buckingham|Buckingham Palace|Buckingam Palace|The Palace|buckingham|buckingam|the buckingham palace",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

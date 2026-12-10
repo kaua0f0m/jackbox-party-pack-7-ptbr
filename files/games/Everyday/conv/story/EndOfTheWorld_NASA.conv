@@ -1,0 +1,17 @@
+MAIN(NASA): Como podemos ajudá-lo?
+-AST-> Tem um asteroide!
+-DIE-> Vamos morrer!
+-SPACE-> O espaço é ruim!
+-BOOM-> Céu faz bum bum!
+
+AST(NASA): Hã... sou só um estagiário
+-SUCCESS-> Como consegui este número?
+
+DIE(NASA): Aaaahhh!!!!
+-SUCCESS-> Pelo menos fiz a minha mensagem chegar.
+
+SPACE(NASA): Discordamos
+-SUCCESS-> Bom. Abri um diálogo. 
+
+BOOM(NASA): Entendo perfeitamente
+-SUCCESS-> Eu falo ciência.

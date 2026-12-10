@@ -1,0 +1,24 @@
+MAIN(Boss): Como posso ajudá-lo, jovem capitalista?
+-ADVICE-> Como posso ser um sucesso enorme como você?
+-BRATTY-> Como posso evitar os seus muitos erros óbvios?
+-SHORTCUT-> Existe algum atalho para o sucesso que não envolva tanto “esforço”?
+
+ADVICE(Boss): Sinceramente, está tudo na roupa. Arrume um bom alfaiate e você já está no meio do caminho.
+-TAILOR-> Quem é o seu cara?
+-BODYTEMP-> A minha temperatura corporal extremamente alta NÃO faz bem ao linho.
+
+TAILOR(Boss): Fale com o Vinny na Casa do Terno e diga que fui eu que mandei.
+-SUCCESS-> Fiz uma conexão!
+
+BODYTEMP(Boss): Estão fazendo coisas incríveis com roupa social de Nomex hoje em dia.
+-SUCCESS-> Bem, chega de conversa por enquanto.
+
+BRATTY(Boss): Acho que voltar a 1998 e dizer à Carolyn que não quero que ela se mude para Detroit...
+-SUCCESS-> Isso ficou real demais.
+
+SHORTCUT(Boss): Depende. Você nasceu rico?
+-NOTRICH-> Infelizmente, não.
+-NOTRICH-> Se fosse, eu estaria perdendo tempo falando com você?
+
+NOTRICH(Boss): Então não posso ajudá-lo.
+-SUCCESS-> Comentário incisivo.

@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Três coisas que você realmente achava que já teríamos inventado até agora",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "médicos robôs|mochilas a jato pessoais|papel higiênico automático|árvores de salsicha|arbustos de hambúrguer|remédio melhor para colesterol|robôs que cozinham|robôs que limpam|robôs que não me julgam",
+   "n": "SafetyQuips"
+  }
+ ]
+}

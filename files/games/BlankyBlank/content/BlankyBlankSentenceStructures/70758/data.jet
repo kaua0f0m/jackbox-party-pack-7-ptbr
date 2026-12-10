@@ -1,0 +1,14 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "story",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "É uma história sobre <article-1> <story-noun-simple> <story-adjective-simple>.|E tem <article-1> <story-noun-simple-s2> <story-adjective-simple>.|Uau! <article-1> <story-noun-complex> <story-adjective-complex>!|O herói <story-verb-simple> <article-2> <story-noun-complex>.|No fim, aparece <article-1> <story-noun-complex> <story-adjective-complex>.|Então, <article-2> <story-noun-complex> <story-verb-ending>.",
+   "n": "Structures"
+  }
+ ]
+}

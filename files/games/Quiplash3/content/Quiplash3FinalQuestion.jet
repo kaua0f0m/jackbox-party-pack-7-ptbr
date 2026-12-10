@@ -1,0 +1,2927 @@
+{
+ "content": [
+  {
+   "id": "70183",
+   "includesPlayerName": false,
+   "prompt": "As três coisas que toda boa suruba tem",
+   "safetyQuips": [
+    "óleos aromáticos|um termo de confidencialidade|político desacreditado",
+    "uma entrada secreta|máscaras ornamentadas|senso de leveza",
+    "uma fantasia de ursinho|um pote de Skittles|um Jonas Brother"
+   ],
+   "us": false,
+   "x": true
+  },
+  {
+   "id": "70195",
+   "includesPlayerName": false,
+   "prompt": "As três coisas que você precisa fazer para sobreviver a um apocalipse zumbi",
+   "safetyQuips": [
+    "achar um lugar seguro|ajudar desconhecidos|descobrir que o verdadeiro monstro é a humanidade",
+    "se esconder|jogar videogame|torcer para tudo isso passar",
+    "se vestir de zumbi sexy|chamar a atenção do zumbi|bater com uma marreta de desenho animado"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70208",
+   "includesPlayerName": false,
+   "prompt": "As únicas três coisas que trazem a verdadeira felicidade",
+   "safetyQuips": [
+    "dinheiro|dinheiro|dinheiro",
+    "amor verdadeiro|um cachorrinho|vídeos do TikTok",
+    "um macaco|macaco de patins|macaco peidando de patins"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70220",
+   "includesPlayerName": false,
+   "prompt": "As três piores fantasias de Halloween para fazer “sexy”",
+   "safetyQuips": [
+    "espinha sexy|minhoca sexy|cera de ouvido sexy",
+    "lagosta sexy|prisão de ventre sexy|leite azedo sexy",
+    "cisto sexy|unha encravada sexy|conjuntivite sexy"
+   ],
+   "us": false,
+   "x": true
+  },
+  {
+   "id": "70237",
+   "includesPlayerName": false,
+   "prompt": "As três maneiras mais dolorosas de um esquilo te machucar",
+   "safetyQuips": [
+    "morder as suas orelhas|arranhar os seus olhos|arruinar o seu crédito",
+    "roer o seu cabo de internet|roer o seu cabo de luz|fazer cocô no seu travesseiro",
+    "jogar bolotas em você|jogar lixo em você|jogar insultos em você"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70250",
+   "includesPlayerName": false,
+   "prompt": "Além da raiva ou da negação, as três fases do luto que a Kübler-Ross não mencionou",
+   "safetyQuips": [
+    "comer bolo|comer sorvete|comer bolo de sorvete",
+    "jogatina|alpinismo|gritar com videogames",
+    "culpar a si mesmo|perceber que a culpa é sua|destruir as provas"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70251",
+   "includesPlayerName": false,
+   "prompt": "As três coisas que você pode dizer para desarmar uma situação tensa com reféns",
+   "safetyQuips": [
+    "mas essa é a sua carta?|Não, sério. Olha|Estarei aqui a semana toda",
+    "toc toc|vaca interrompendo|muuu!",
+    "você gosta de Frasier?|acho que você gostaria de Frasier|mandando DVDs de Frasier"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70281",
+   "includesPlayerName": false,
+   "prompt": "As três coisas que você precisa fazer para ser um bom cachorro... um cachorro tão bom",
+   "safetyQuips": [
+    "sentar|rolar|resolver crimes",
+    "buscar o graveto|buscar a bolinha|parar de tentar fazer o “buscar” pegar",
+    "sentar|ficar|gerenciar meu fundo de aposentadoria"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70282",
+   "includesPlayerName": false,
+   "prompt": "As três coisas na lista de afazeres do Todo-Poderoso hoje",
+   "safetyQuips": [
+    "pensar em redesenhar os pássaros|parar aquele asteroide|descansar à tarde",
+    "tomar um café|ver as redes sociais|voltar a dormir",
+    "cortar a grama|fazer aula de surfe|encontrar a turma para comer tacos"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70283",
+   "includesPlayerName": false,
+   "prompt": "Os 3 Rs de uma franquia de fast food de sucesso",
+   "safetyQuips": [
+    "relish|ranch|rubro extrato de tomate",
+    "rico sabor|rápido demais no atendimento|abraços randômicos",
+    "requentar as batatas|reabastecer a piscina de bolinhas|reutilizar o óleo"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70285",
+   "includesPlayerName": false,
+   "prompt": "Três mandamentos que não passaram no corte",
+   "safetyQuips": [
+    "não odiarás|serás descolado|lavarás as mãos",
+    "chega de roupas|chega de dinheiro|muito mais nuggets de frango",
+    "a terça do taco é sagrada|não serás esquisito|te gabarás das maratonas"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70287",
+   "includesPlayerName": false,
+   "prompt": "Os três passos para um término de sucesso",
+   "safetyQuips": [
+    "encontrar em local público|olhar nos olhos|sumir numa bomba de fumaça",
+    "ser honesto|nem tão honesto|dizer só que vai se mudar",
+    "dizer que é você|e não ela|mas pode ser ela"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70289",
+   "includesPlayerName": false,
+   "prompt": "As três coisas que o Batman faz questão de fazer todo dia",
+   "safetyQuips": [
+    "chutar traseiros|anotar nomes|adotar jovens pupilos",
+    "malhar|resolver crimes|brigar com o látex",
+    "ficar sombrio|fazer cara feia|repetir"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70356",
+   "includesPlayerName": false,
+   "prompt": "Três nomes desnecessariamente explícitos para coquetéis",
+   "safetyQuips": [
+    "mamilo super amanteigado|a dama nua|o “Quero Sexo” com Tônica",
+    "bundas com soda|peitos-ol|Harvey Wallbanger parte II",
+    "sexo com soda|cerveja erótica|o salsichatini"
+   ],
+   "us": false,
+   "x": true
+  },
+  {
+   "id": "70359",
+   "includesPlayerName": false,
+   "prompt": "As três coisas que você DEVE fazer para sobreviver a um ataque de urso",
+   "safetyQuips": [
+    "parar|se jogar no chão|levantar e correr",
+    "se esconder numa caverna|perceber que é a caverna DELE|achar uma caverna nova",
+    "se vestir de urso sexy|casar com o urso|fugir no 15º aniversário"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70360",
+   "includesPlayerName": false,
+   "prompt": "As três primeiras palavras de um bebê que causariam muita preocupação",
+   "safetyQuips": [
+    "eu|me|lembro de tudo",
+    "traga|para mim|presunto",
+    "vocês|vão|pagar"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70385",
+   "includesPlayerName": false,
+   "prompt": "Três coberturas que a Baskin-Robbins nunca vai oferecer",
+   "safetyQuips": [
+    "croutons|cenoura ralada|azeitona preta",
+    "calda quenti|churrinhos|granulados",
+    "óleo de motor|velas de ignição|um motor V8 funcionando"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70388",
+   "includesPlayerName": false,
+   "prompt": "Os três hábitos mais irritantes do mundo",
+   "safetyQuips": [
+    "estalar os lábios|estalar os dedos|lamber os dedos",
+    "cantarolar|cantarolar alto|cantarolar alto enquanto opera máquinas",
+    "cuspir|catar meleca|tocar banjo"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70402",
+   "includesPlayerName": false,
+   "prompt": "Os três passos para castrar um cavalo",
+   "safetyQuips": [
+    "ler livros|consultar especialistas|tomar um café da manhã leve",
+    "cumprimentar o cavalo|pedir desculpas|cortar",
+    "calçar as luvas|raspar a área|se perguntar como veio parar aqui"
+   ],
+   "us": false,
+   "x": true
+  },
+  {
+   "id": "70403",
+   "includesPlayerName": false,
+   "prompt": "As três coisas mais difíceis de ser o Mario",
+   "safetyQuips": [
+    "pesadelos com o Bowser|assadura de lançar bolas de fogo|nome sujo",
+    "bigode sempre coçando|pular tanto faz mal aos joelhos|não consegue se concentrar no encanamento",
+    "lembra de toda vez que morre|não usa o diploma de podologia|não consegue começar a carreira de cantor"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70408",
+   "includesPlayerName": false,
+   "prompt": "Os três apelidos que todo irmão de república tenta se dar",
+   "safetyQuips": [
+    "Crosby|Stills|Nash",
+    "Cachorrão|Gato Descolado|Coelho Malvado",
+    "Osso de Presunto|Serpentina|Petúnia"
+   ],
+   "us": true,
+   "x": false
+  },
+  {
+   "id": "70411",
+   "includesPlayerName": false,
+   "prompt": "Três palavras que dariam bons títulos de filme de terror",
+   "safetyQuips": [
+    "Insetos|Cobras|Vida",
+    "Sangue|Tripas|Improviso",
+    "Facada|Grito|Casamento"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70413",
+   "includesPlayerName": false,
+   "prompt": "Três parques temáticos mais perigosos que <i>Jurassic Park</i>",
+   "safetyQuips": [
+    "Terra dos Assassinatos|Parque dos Socos|Jardim do Vidro Quebrado",
+    "Mundo Jurássico|Universo Jurássico|Realidade Jurássica",
+    "Terra da Lava|Vila dos Raios|Cânion da Batida de Carro"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70419",
+   "includesPlayerName": false,
+   "prompt": "As três coisas em que o Canadá é líder mundial",
+   "safetyQuips": [
+    "cerveja|educação|Torontos",
+    "alces|caribus|veados em geral",
+    "abetos|Ryan Reynolds|só isso?"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70421",
+   "includesPlayerName": false,
+   "prompt": "As três coisas que você faria imediatamente se herdasse um bilhão de reais",
+   "safetyQuips": [
+    "trazer os dinossauros de volta|mas bem pequenos|tipo, de bolso",
+    "eliminar as doenças|eliminar a fome|mas depois comprar uma montanha-russa",
+    "colocar o cérebro num corpo de robô|conquistar o mundo|perceber que eu era feliz antes :("
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70429",
+   "includesPlayerName": false,
+   "prompt": "As três regras para ganhar dinheiro são <BLANK>, <BLANK>, <BLANK>",
+   "safetyQuips": [
+    "sem camisa|sem sapato|sem atendimento",
+    "ensaboar|enxaguar|repetir",
+    "ter uma boa ideia|divulgar|roubar uma ideia melhor"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70435",
+   "includesPlayerName": false,
+   "prompt": "Três passos essenciais de qualquer boa rotina de exercícios são <BLANK>, <BLANK> e <BLANK>",
+   "safetyQuips": [
+    "Hidratação|Transpiração|limpar o banco, pela primeira vez",
+    "Muitas repetições|pouco peso|toneladas de barrinhas de proteína",
+    "detonar o peitoral|detonar o quadríceps|um bom quiropraxista"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70436",
+   "includesPlayerName": false,
+   "prompt": "Três serviços superluxuosos disponíveis apenas nos melhores hotéis",
+   "safetyQuips": [
+    "Água mineral|máquinas de ruído branco|conchinha",
+    "vista do terraço|avaliação de ações|caçar a presa mais perigosa",
+    "corte de impostos|lavagem de dinheiro continental|tatuagem grátis de “um por cento”"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70437",
+   "includesPlayerName": false,
+   "prompt": "Sejamos honestos: as únicas coisas de que você realmente precisa para virar advogado são <BLANK>, <BLANK> e <BLANK>",
+   "safetyQuips": [
+    "dinheiro|dinheiro|mais dinheiro",
+    "tempo|paixão|o sobrenome “Advogado”",
+    "polegares|suspensórios|sotaque carregado"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70446",
+   "includesPlayerName": false,
+   "prompt": "Permita-me apresentar os meus três capangas mais durões: <BLANK>, <BLANK> e <BLANK>",
+   "safetyQuips": [
+    "Soquinho|Socão|Comentários Maldosos",
+    "Max Machadão|Henrique Martelo|Fedorento Jr.",
+    "Esmagador|Moedor|Jazzista Suave"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70449",
+   "includesPlayerName": false,
+   "prompt": "Os três passos esquecidos do Cha-Cha Slide",
+   "safetyQuips": [
+    "deslizar para o meio|pular 20 vezes|dar um mortal para trás",
+    "requebrar|sacudir|Macarena",
+    "deitar|cochilar|acordar num futuro distante"
+   ],
+   "us": true,
+   "x": false
+  },
+  {
+   "id": "70524",
+   "includesPlayerName": false,
+   "prompt": "Os próximos três personagens que deveriam entrar em <i>Super Smash Bros.</i> são <BLANK>, <BLANK> e <BLANK>",
+   "safetyQuips": [
+    "Os|Trapalhões|Pep",
+    "Sonic|Dr. Eggman|Mario sem camisa",
+    "Godzilla|Mecha-Godzilla|Elmo"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70531",
+   "includesPlayerName": false,
+   "prompt": "Três nomes ruins para um gatinho",
+   "safetyQuips": [
+    "Seu Cachorrinho|Gripe Espanhola|cumulonimbo",
+    "Geraldo|Fedido|Raiva",
+    "Toranja|Cumulonimbo|Pé de Fungo"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70533",
+   "includesPlayerName": false,
+   "prompt": "Precisa se acalmar depois de uma discussão? É só <BLANK>, depois <BLANK> e <BLANK>",
+   "safetyQuips": [
+    "acender velas|servir chá|enterrar a raiva",
+    "inspirar|expirar|expelir",
+    "levantar|respirar fundo|sair do bufê"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70552",
+   "includesPlayerName": false,
+   "prompt": "Então você “leu a Bíblia inteira”, é? Cite TRÊS personagens dela.",
+   "safetyQuips": [
+    "Jesus|o amigo de Jesus|a mãe de Jesus",
+    "Deus|tecnicamente é|três caras",
+    "Doc|Biff|Marty"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70554",
+   "includesPlayerName": false,
+   "prompt": "Três nomes que servem tanto para cachorro quanto para brinquedo adulto",
+   "safetyQuips": [
+    "Pintado|Rex|Coelho",
+    "Turbinado|Relâmpago|Seu Alegria",
+    "Au Au|Faísca|Sir Latido"
+   ],
+   "us": false,
+   "x": true
+  },
+  {
+   "id": "70556",
+   "includesPlayerName": false,
+   "prompt": "Más notícias: agora tiram o seu “cartão de descolado” se você gostar de <BLANK>, <BLANK> ou <BLANK>",
+   "safetyQuips": [
+    "ler|escrever|aritmética",
+    "livros|filmes|os seus pais",
+    "bermuda cargo|sapatênis|carregar um “cartão de descolado”"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70561",
+   "includesPlayerName": false,
+   "prompt": "Três coisas que provavelmente não vão existir daqui a vinte anos",
+   "safetyQuips": [
+    "bananas|ursos-polares|comentários na internet, tomara",
+    "elefantes|rinocerontes|mas os T-Rex estão voltando",
+    "poluição|ansiedade|a Patrulha Canina"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70629",
+   "includesPlayerName": false,
+   "prompt": "Três coisas que o pior casal que você conhece sempre leva para jantares",
+   "safetyQuips": [
+    "garfos|votos de felicidade|os poemas deles",
+    "filhos dos outros|virose|uma oportunidade de multipropriedade",
+    "vinho sem álcool|cerveja sem álcool|Jägermeister sem álcool"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70632",
+   "includesPlayerName": false,
+   "prompt": "Três coisas que você NUNCA deveria deixar no banheiro de alguém",
+   "safetyQuips": [
+    "uma avaliação|o seu... você sabe|o seu telefone",
+    "presentes de Natal|presentes de aniversário|a não ser que ninguém nunca olhe ali",
+    "fios de cabelo soltos|pedaços de unha soltos|dentes soltos"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70676",
+   "includesPlayerName": false,
+   "prompt": "Três nomes de exercícios de CrossFit, provavelmente",
+   "safetyQuips": [
+    "estoura-joelho|o fazedor de suor|geleia de perna",
+    "elevações de montanha|os esforcinhos|as experiências de quase morte",
+    "a cobrança no cartão|a empurrada de merchandising|o constrangedor de amigos"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70682",
+   "includesPlayerName": false,
+   "prompt": "Os três grandes marcos que a Geração Z vai viver",
+   "safetyQuips": [
+    "amor|risadas|aumento do nível do mar",
+    "filhos|viagens|provavelmente um meteoro",
+    "Terceira Guerra Mundial|Mudança Climática|lobisomens mecânicos"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70686",
+   "includesPlayerName": false,
+   "prompt": "Três palavras-chave que com certeza trariam <ANYPLAYER> na primeira página dos resultados",
+   "safetyQuips": [
+    "legal|muito legal|legal demais, sinceramente",
+    "inteligente|muito inteligente|inteligente demais para elogios",
+    "banco|assalto|sério, pesquise"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70707",
+   "includesPlayerName": false,
+   "prompt": "Os três piores empregos no inferno",
+   "safetyQuips": [
+    "professor de cálculo | especialista em digitação | provador de patê de fígado",
+    "massagista do Satanás | zelador do banheiro do Satanás | advogado do diabo",
+    "leitor de Twitter|lambedor de privada|cheirador de gambá"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70717",
+   "includesPlayerName": false,
+   "prompt": "Três coisas que normalmente só acontecem depois das 3 da manhã",
+   "safetyQuips": [
+    "pedidos de lanchonete de madrugada|ovos gordurosos|azia",
+    "vampiros voltam para as criptas|lobisomens voltam ao normal|múmias fazem o que fazem",
+    "as ruas ficam quietas|os comércios fecham|os ratos fazem a fessssta"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70721",
+   "includesPlayerName": false,
+   "prompt": "Você nunca poderia namorar alguém que <BLANK>, <BLANK> ou <BLANK>",
+   "safetyQuips": [
+    "odeia karaokê|come amendoim sem sal|odeia pinguins",
+    "lambe os dedos|lambe a boca|lambe qualquer coisa. eca",
+    "fica pendurado na janela do carona|do carro do melhor amigo|tentando me cantar"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70730",
+   "includesPlayerName": false,
+   "prompt": "Os três passos necessários para assar o pior pão do mundo",
+   "safetyQuips": [
+    "pré-aquecer o forno|misturar a massa|acrescentar fio dental velho",
+    "colocar fermento|colocar urânio|brincadeira, isso é perigoso",
+    "comprar os ingredientes|misturar bem|despejar direto no vaso"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70737",
+   "includesPlayerName": false,
+   "prompt": "Três jeitos de dar uma melhorada na sua próxima reunião do clube do livro",
+   "safetyQuips": [
+    "um livro sobre lobisomens|um mapa do tesouro|uma sétima garrafa de vinho!",
+    "uma abdução alienígena|uma apendicectomia de emergência|bufê de nachos",
+    "só audiolivros|ou séries de TV|ou simplesmente cancelar"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70742",
+   "includesPlayerName": false,
+   "prompt": "Três coisas que derretem o seu coração TODA. SANTA. VEZ.",
+   "safetyQuips": [
+    "gatinhos|cachorrinhos|a festança de gatinhos e cachorrinhos",
+    "a risada de um bebê|uma dança lenta romântica|estou tão sozinho",
+    "uma comédia romântica|um drama romântico|um filme de terror romântico"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70768",
+   "includesPlayerName": false,
+   "prompt": "As três coisas únicas que você oferece ao mundo são...",
+   "safetyQuips": [
+    "senso de humor|um sorriso lindo|uns haicais incríveis",
+    "receitas de pão de banana|receitas de fermentação natural|não, o pessoal já enjoou dessas",
+    "um ombro para chorar|um ombro para se apoiar|eu só tenho dois ombros"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70770",
+   "includesPlayerName": false,
+   "prompt": "Os três passos para ficar famoso no TikTok",
+   "safetyQuips": [
+    "baixar o TikTok|ficar 20 anos mais novo|fazer coisas",
+    "achar uma música|dançar|repetir",
+    "ver o que o pessoal está fazendo|fazer igual|mas mais alto"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70781",
+   "includesPlayerName": false,
+   "prompt": "As três principais buscas na internet do país, provavelmente",
+   "safetyQuips": [
+    "solteiros na minha região|solteiros fora da minha região|um gato me deixaria feliz?",
+    "discos voadores existem|o Pé-Grande existe|eu existo",
+    "como fazer malabarismo|como fazer malabarismo com motosserras|pronto-socorro perto de mim"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70782",
+   "includesPlayerName": false,
+   "prompt": "Três coisas que só melhoram com a idade",
+   "safetyQuips": [
+    "queijo|vinho|algum tipo de vinho de queijo",
+    "velhos amigos|piadas velhas|peraí, não melhoram não",
+    "gatinhos|cachorrinhos|seja lá como se chamam os filhotes de cisne"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70786",
+   "includesPlayerName": false,
+   "prompt": "Três jeitos de dar um up na sua velha e chata água",
+   "safetyQuips": [
+    "laranjas|pepinos|pregos enferrujados",
+    "gaseificar|sacudir|afogar uma cidade com ela",
+    "beber na montanha-russa|colocar um peixe dentro|jogar um rojão dentro"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70790",
+   "includesPlayerName": false,
+   "prompt": "O mundo seria melhor se tivéssemos menos <BLANK>, <BLANK> e <BLANK>",
+   "safetyQuips": [
+    "guerra|crime|tirinhas de frango moles",
+    "pessoas|lugares|coisas",
+    "reality shows|estrelas de reality|realidade"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70796",
+   "includesPlayerName": false,
+   "prompt": "As três regras de ouro da academia de cama elástica",
+   "safetyQuips": [
+    "nada de pulo duplo|meias nos pés|quebrou, pagou",
+    "não quebre nada|sem processo|divirta-se",
+    "não pule com comida|não pule com bebida|não pule com a bexiga cheia"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70797",
+   "includesPlayerName": false,
+   "prompt": "Quais são as três coisas de que você precisa para a MELHOR. DESPEDIDA. DE SOLTEIRO. DE TODAS!!!???",
+   "safetyQuips": [
+    "bebidas|parceiros|um médico na discagem rápida",
+    "charutos|champanhe|fluidos",
+    "vinho barato|um urso pequeno|um forte instinto de sobrevivência"
+   ],
+   "us": true,
+   "x": false
+  },
+  {
+   "id": "70800",
+   "includesPlayerName": false,
+   "prompt": "Você sabe que vai ter um dia ruim no Twitter se vir estas três hashtags",
+   "safetyQuips": [
+    "#abelhasassassinas|#ataquedeabelhas|#definitivamentenãoéumaabelha",
+    "#morte|#destruição|#jazzsuave",
+    "#asteroide|#chegandomaisperto|#vendadebunker"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70829",
+   "includesPlayerName": false,
+   "prompt": "Três defeitos que deveriam desqualificar alguém de ocupar um cargo político",
+   "safetyQuips": [
+    "adora mentir|odeia os cidadãos|viciado em dinheiro",
+    "não sabe fazer conta|não lê|alérgico à ciência",
+    "parece irritante|cheira mal|tem gosto delicioso"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70831",
+   "includesPlayerName": false,
+   "prompt": "Os três principais crimes cometidos na sociedade das sereias",
+   "safetyQuips": [
+    "pirataria|naufrágio proposital|assassinato molhado",
+    "baleação|tubarão|peixe-gato falso",
+    "roubar lagostas|sequestrar lulas|falsificar atum"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70839",
+   "includesPlayerName": false,
+   "prompt": "Três jeitos de “fazer amor” sem contato físico",
+   "safetyQuips": [
+    "olhares intensos|sorrisos severos|piscadelas hardcore",
+    "escrever um poema|cantar uma música|construir um presunto",
+    "sussurrar segredos|gritar declarações|cantar palavrões"
+   ],
+   "us": false,
+   "x": true
+  },
+  {
+   "id": "70847",
+   "includesPlayerName": false,
+   "prompt": "Os três passos para trazer os dinossauros de volta",
+   "safetyQuips": [
+    "comprar um lagarto|alimentar muito|agora alimentar mais ainda",
+    "comprar bolo|fazer festa de boas-vindas|torcer para eles aparecerem",
+    "dizer às crianças que dinossauros não são legais|proibir os dinossauros|ouvir um rugido de dinossauro no porão"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70868",
+   "includesPlayerName": false,
+   "prompt": "Depois dos sete primeiros, quais são os próximos três pecados capitais?",
+   "safetyQuips": [
+    "bagunça|falta de educação|cheirar os dedos",
+    "apatia|desinteresse|ser descolado demais para a escola",
+    "se veste mal|desastrado|meio babaca"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70876",
+   "includesPlayerName": false,
+   "prompt": "Ela é incrível! ...mas quais três papéis desafiariam até a Marieta Severo?",
+   "safetyQuips": [
+    "Batman|o Zorro|uma moça chamada Sofia",
+    "uma mulher malvada|uma mulher desagradável|alguém por quem não estou apaixonado",
+    "Deadpool|Pikachu|o marido da Blake Lively"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70879",
+   "includesPlayerName": false,
+   "prompt": "Três pensamentos profundos que uma preguiça tem num dia normal",
+   "safetyQuips": [
+    "adoro este galho | poderia ficar aqui o dia todo | sim, acho que vou ficar",
+    "cobras no chão |preciso fazer cocô | eu seguro",
+    "que dia é hoje?|quarta?|ops, agora já é quinta"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70881",
+   "includesPlayerName": false,
+   "prompt": "Os três principais assuntos das músicas sertanejas tristes",
+   "safetyQuips": [
+    "minha mulher me deixou | levou o cachorro | e a minha picape Chevrolet",
+    "pinga | chuva | tomar pinga na chuva",
+    "problemas com a picape|problemas de dinheiro|problemas com a bota/o chapéu"
+   ],
+   "us": true,
+   "x": false
+  },
+  {
+   "id": "70886",
+   "includesPlayerName": false,
+   "prompt": "As três metas principais do seu primeiro mandato como Governante da Terra",
+   "safetyQuips": [
+    "arrumar um trono bem legal|mandar os inimigos para o espaço|sorvete grátis para todos",
+    "proibir os pássaros|odiar o silêncio|criar novos pássaros por engenharia genética",
+    "fazer todo dia ser terça|chamar todo mundo de Toni|Premiere grátis para todos"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70888",
+   "includesPlayerName": false,
+   "prompt": "Os três acessórios mais idiotas para obrigar o seu cachorro a usar",
+   "safetyQuips": [
+    "piercing no nariz|pulseiras de argola|relógio de mergulho",
+    "um chapéu de marinheiro|uma roupa de marinheiro|braços infláveis do Popeye",
+    "uma fantasia de gato|patins|camiseta “Estou com o Burro”"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70892",
+   "includesPlayerName": false,
+   "prompt": "Três redes de Wi-Fi nas quais você não quer se conectar",
+   "safetyQuips": [
+    "PegaMeuWiFi|HomemEWiFi|MeuWIFI!!! (com voz de Borat)",
+    "Hackers_Russos|RoubandoDados|WiFiPerfeitamenteSeguro",
+    "CasaBranca|Penta_Gone|TraiçãoRus"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70915",
+   "includesPlayerName": false,
+   "prompt": "Três pesquisas na internet que você precisa apagar IMEDIATAMENTE",
+   "safetyQuips": [
+    "drogas|dinheiro de drogas|Bob Esponja sexy",
+    "como saber se morreu?|onde esconder o corpo|nova identidade",
+    "devo cometer um crime?|melhores lugares para cometer crimes|como cometer o 2º crime"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70922",
+   "includesPlayerName": false,
+   "prompt": "Três coisas que você pode ser além de talentoso",
+   "safetyQuips": [
+    "rico|bonito|confiante",
+    "deprimido|furioso|um manequim",
+    "alto|interessante|um influenciador"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70927",
+   "includesPlayerName": false,
+   "prompt": "Os três primeiros eventos do Decatlo das Mães",
+   "safetyQuips": [
+    "Buscar as Crianças|Arremesso de Prato|Soneca Potente",
+    "Avanço da Roupa Suja|Corrida do Mercado|Salto Sobre o Patriarcado",
+    "Reunião no Zoom|Desestressar|culpar os filhos para fazerem as tarefas"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70937",
+   "includesPlayerName": false,
+   "prompt": "As três coisas mais rudes para esquentar no micro-ondas do trabalho",
+   "safetyQuips": [
+    "papel-alumínio|escondidinho de atum|Homem de Ferro",
+    "peixe|legumes fermentados|carne fedida",
+    "batatas velhas|pastel murcho|pipoca que não estoura"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70967",
+   "includesPlayerName": false,
+   "prompt": "Três coisas que um vaqueiro diria além de “E aí, parceiro”",
+   "safetyQuips": [
+    "vocês todos|prossiga|cavalo",
+    "escarradeira|bom dia, camarada|cascavel",
+    "debandada!|ladrões de gado|sou emocionalmente distante"
+   ],
+   "us": true,
+   "x": false
+  },
+  {
+   "id": "70969",
+   "includesPlayerName": false,
+   "prompt": "Os nomes de três Kardashians “perdidas há muito tempo”",
+   "safetyQuips": [
+    "Kevin|Klayton|Paulo",
+    "Kymberlin|Katie|Kale",
+    "Larry|Curly|Moe"
+   ],
+   "us": true,
+   "x": false
+  },
+  {
+   "id": "70972",
+   "includesPlayerName": false,
+   "prompt": "Os três nomes que pensaram antes de chegar a “Lojas Renner”",
+   "safetyQuips": [
+    "Curral de Blusas|Campo de Calças|Silo de Saias",
+    "O Mundo dos Babados|Rua das Pregas|O Armário da Saia",
+    "Cidade do Vestido|O Roupário|Fogo no Figurino"
+   ],
+   "us": true,
+   "x": false
+  },
+  {
+   "id": "70981",
+   "includesPlayerName": false,
+   "prompt": "As três piores mensagens de duas palavras que você poderia receber",
+   "safetyQuips": [
+    "Tá acordado?|Sinto saudade|Estou morto",
+    "Abelhas aqui|Abelhas em todo lugar|Abelhas perdidas",
+    "Te amo|Peraí, desculpa|Gosto de você"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70983",
+   "includesPlayerName": false,
+   "prompt": "As três coisas mais satisfatórias para gritar do alto de uma montanha",
+   "safetyQuips": [
+    "Sou o rei do mundo|Yippie-Ki-Yay|Estou grávida",
+    "Sou livre|Eu te amo|Perdi a lente de contato",
+    "Sarah!|A verdade está lá fora|Riiiiiiicola!"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70984",
+   "includesPlayerName": false,
+   "prompt": "Três palavras que descrevem tanto uma pessoa quanto uma calça jeans",
+   "safetyQuips": [
+    "justa|folgada|namorado",
+    "pequena|dura|lavada",
+    "boca de sino|cintura alta|desbotada"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "71011",
+   "includesPlayerName": false,
+   "prompt": "Três coisas que você nunca deveria usar para rechear um taco",
+   "safetyQuips": [
+    "arrependimento|urânio gasto|coentro",
+    "insetos mortos|insetos vivos|a não ser que você goste",
+    "ursinhos de goma|minhocas de goma|evite qualquer “goma”"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "71012",
+   "includesPlayerName": false,
+   "prompt": "Três coisas que desencorajam você de fazer no Grand Canyon",
+   "safetyQuips": [
+    "gritar “cocozinho”|levar pedras para casa|encher de cimento",
+    "chamar de “O Grande Cânion”|dizer às crianças que o Papai Noel mora aqui|jogar moedinhas",
+    "chamar o seu burro de “jegue”|fingir que não está impressionado|fingir que não está vendo"
+   ],
+   "us": true,
+   "x": false
+  },
+  {
+   "id": "71013",
+   "includesPlayerName": false,
+   "prompt": "As três coisas que todos nós precisamos fazer para salvar o planeta Terra",
+   "safetyQuips": [
+    "comer menos carne|gastar menos gasolina|desistir depois de uns dias",
+    "plantar mais árvores|deixar crescerem|ver se elas têm ideias",
+    "fazer um grande show|arrecadar muito dinheiro|comprar um planeta novo"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "71016",
+   "includesPlayerName": false,
+   "prompt": "Três coisas pelas quais todos os historiadores vão se lembrar do século 21",
+   "safetyQuips": [
+    "brigas no Twitter|água com gás aromatizada|a revolta dos robôs",
+    "a Terra sendo destruída|a colonização de Marte|Marte sendo destruído",
+    "o fim do beisebol|o fim do hóquei|o surgimento do hóquebol"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "71034",
+   "includesPlayerName": false,
+   "prompt": "Três jogos rejeitados do <i>Preço Certo</i>",
+   "safetyQuips": [
+    "Coma os Insetos!|Lute Contra o Apresentador Por Uma TV|Castrar ou Esterilizar?",
+    "Corrida das Verrugas|Provas do Banheiro|Lamba a Roda",
+    "Plinko de Quatro Horas|Pega-Cobra|Supino por Dinheiro"
+   ],
+   "us": true,
+   "x": false
+  },
+  {
+   "id": "71037",
+   "includesPlayerName": false,
+   "prompt": "Três palavras que só têm graça para vocês, aparentemente",
+   "safetyQuips": [
+    "espremer|flarp|tchauzinho",
+    "e aí|bonjour|decoro",
+    "fedido|meleca|Bélgica"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "71050",
+   "includesPlayerName": false,
+   "prompt": "As três principais coisas sobre as quais os seus pais mentiram para você",
+   "safetyQuips": [
+    "drogas|álcool|felicidade",
+    "como se conheceram|como você foi concebido|quanto custou o carro",
+    "a viagem deles ao Novo México|o disco voador|de onde você veio"
+   ],
+   "us": false,
+   "x": true
+  },
+  {
+   "id": "71060",
+   "includesPlayerName": false,
+   "prompt": "As três coisas que você exige de qualquer amante",
+   "safetyQuips": [
+    "um sorriso bonito|uma boa atitude|uma herança enorme",
+    "senso de humor|um coração gentil|disposição para enterrar provas",
+    "amor pela arte|amor pela minha arte|amor pela minha arte de palhaço"
+   ],
+   "us": false,
+   "x": true
+  },
+  {
+   "id": "71061",
+   "includesPlayerName": false,
+   "prompt": "Esqueça comida, água e abrigo. As três coisas de que você precisa para sobreviver são...",
+   "safetyQuips": [
+    "sonecas longas|fotos de cachorrinhos|nenhum julgamento",
+    "cerveja barata|carne barata|cardiologistas baratos",
+    "um amuleto mágico|uma zebra falante e atrevida|faro para a aventura"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "71062",
+   "includesPlayerName": false,
+   "prompt": "Três coisas que você provavelmente nunca vai segurar na mão",
+   "safetyQuips": [
+    "o santo graal|não, peraí, esse é o santo graal|escolhi mal",
+    "Um milhão de reais|Um ovo de dinossauro|O respeito do meu pai",
+    "Um diamante gigante|Uma fórmula de energia infinita|a fatia de pizza perfeita"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "71063",
+   "includesPlayerName": false,
+   "prompt": "Três coisas que estão agora no bolso do presidente",
+   "safetyQuips": [
+    "um relógio|chaves|códigos nucleares",
+    "um lenço|dez reais|a lista de afazeres do país",
+    "uma bala de tosse|sete moedas de cinco centavos|as chaves do Palácio da Alvorada"
+   ],
+   "us": true,
+   "x": false
+  },
+  {
+   "id": "71064",
+   "includesPlayerName": false,
+   "prompt": "Pensando bem, existem APENAS três emoções. São elas...",
+   "safetyQuips": [
+    "raiva|tristeza|uma combinação de 1 e 2",
+    "fome|sede|gases",
+    "bravo|arrependido|pronto para ficar bravo de novo"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "71065",
+   "includesPlayerName": false,
+   "prompt": "As únicas três coisas na vida pelas quais vale a pena ficar bravo",
+   "safetyQuips": [
+    "esportes|impostos|pequenas mudanças nos super-heróis",
+    "uma briga no Twitter|o governo|a semelhança entre o 1 e o 2",
+    "tempo frio|tempo quente|só ter o tempo para conversar"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "71073",
+   "includesPlayerName": false,
+   "prompt": "Três coisas com que TODO MUNDO concorda hoje em dia",
+   "safetyQuips": [
+    "as rosas são vermelhas|as violetas são azuis|feche a boca quando mastigar",
+    "fogo é quente|água é molhada|isso logo será debatido",
+    "ninguém|concorda|mais"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "71077",
+   "includesPlayerName": false,
+   "prompt": "As três coisas mais comuns que as pessoas gritam ao saltar de paraquedas",
+   "safetyQuips": [
+    "Nunca mais!|Isso foi um erro!|Estou falando do meu casamento!",
+    "Gravidade idiota!|Eu odeio ar!|Pássaros são superestimados",
+    "Come Fly with Me|Free Bird|All the Single Ladies"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "71084",
+   "includesPlayerName": false,
+   "prompt": "Três tendências esquisitas de moda que nunca vão pegar",
+   "safetyQuips": [
+    "calça sem calça|camisa sem camisa|saia-calça",
+    "chapéus inflamáveis|cachecóis de carne|bermudas cargo",
+    "gravata-borboleta de umbigo|meias de nariz|mangas extras"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "71085",
+   "includesPlayerName": false,
+   "prompt": "Três palavras de segurança muito ineficazes",
+   "safetyQuips": [
+    "bom|ótimo|adorei",
+    "Daniel|Day|Lewis",
+    "hmmmm|ok|claro"
+   ],
+   "us": false,
+   "x": true
+  },
+  {
+   "id": "71130",
+   "includesPlayerName": false,
+   "prompt": "Os três melhores presentes de aniversário para um homem muito triste",
+   "safetyQuips": [
+    "lenços de papel|lencinhos|um amigo imaginário",
+    "um celular novo|um suporte de celular|uma promessa de ligar",
+    "um cacto|um gato|um manequim para conversar"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "71140",
+   "includesPlayerName": false,
+   "prompt": "Os três piores materiais para construir a sua casa",
+   "safetyQuips": [
+    "algodão-doce|chiclete|bons votos",
+    "palha|gravetos|grampos",
+    "amor|ódio|amianto"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "71143",
+   "includesPlayerName": false,
+   "prompt": "Três nomes terríveis para uma nova marca de cereal",
+   "safetyQuips": [
+    "Flocos Comuns|Sem Estouro|Trevos Azarados",
+    "Fibra Plus|Farelástico|Aveia Demais",
+    "Amigos do Leite|Parceiros da Tigela|Colegas da Colher"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "71144",
+   "includesPlayerName": false,
+   "prompt": "Três outros lugares para gritar “Protesto!” além do tribunal",
+   "safetyQuips": [
+    "Na fila do supermercado|Na casa do padrasto|No teste do bafômetro",
+    "Num elevador lotado|Num mata-leão de valentão|Num zoológico onde é proibido fumar",
+    "No fim de um filme ruim|Num restaurante caro|Enquanto se casa"
+   ],
+   "us": true,
+   "x": false
+  },
+  {
+   "id": "71145",
+   "includesPlayerName": false,
+   "prompt": "Três modelos de carro Chevrolet recolhidos por serem “incríveis demais”",
+   "safetyQuips": [
+    "O Foguete|O Martelo|O Compensador",
+    "A Joia|O Diamante|O Super Camaro",
+    "O Carro Bom|O Carro Melhor|O Carro Ótimo"
+   ],
+   "us": true,
+   "x": false
+  },
+  {
+   "id": "71159",
+   "includesPlayerName": false,
+   "prompt": "Três coisas que você encontra no bazar de garagem da Rainha",
+   "safetyQuips": [
+    "coroa|trono|um suéter em perfeito estado",
+    "tapetes|talheres de prata|Escócia",
+    "moto|calça jeans rasgada|toca-discos de DJ"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "71161",
+   "includesPlayerName": false,
+   "prompt": "As três coisas que você precisa fazer como estagiário do Darth Vader",
+   "safetyQuips": [
+    "buscar café|limpar o capacete|esmagar a rebelião",
+    "levar a capa na lavanderia|buscar rosquinhas|lubrificar as peças mecânicas",
+    "lavar a nave|marcar compromissos|consertar a relação com os filhos"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "71164",
+   "includesPlayerName": false,
+   "prompt": "Três manobras de skate que você NUNCA deveria tentar",
+   "safetyQuips": [
+    "O Plantador de Rosto|O Explosor de Joelho|A Morte Súbita",
+    "O Amolecedor de Dentes|O Encontro com o Concreto|O Quebra-Ossos",
+    "O Armário da Dor|O Viajante do Tempo|O Gatinho Fofo"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "71236",
+   "includesPlayerName": false,
+   "prompt": "Existem três tipos de pessoas no mundo: <BLANK>, <BLANK> e <BLANK>",
+   "safetyQuips": [
+    "Solteiros|Gente em relacionamento|Caras que têm uma tarântula",
+    "Quem não acredita em conspiração|Quem acredita em conspiração|Gente-lagarto",
+    "vencedores|perdedores|lobisomens?"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "71240",
+   "includesPlayerName": false,
+   "prompt": "Os três passos para remover o próprio apêndice cirurgicamente",
+   "safetyQuips": [
+    "Achar a sua faca de churrasco mais afiada|Virar uma garrafa de uísque|Murmurar “lá vamos nós”",
+    "Futucar as suas entranhas|Arrancar o apêndice|Perceber que era o baço",
+    "Ler o livro|Amarelar|Torcer para dar tudo certo"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "71244",
+   "includesPlayerName": false,
+   "prompt": "Três formatos rejeitados de nugget de frango",
+   "safetyQuips": [
+    "cachorros-quentes|a Esfinge|uma tartaruga triste",
+    "frutas|legumes|um mapa da Terra-média",
+    "bundões|bundinhas|qualquer bunda, na real"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "71249",
+   "includesPlayerName": false,
+   "prompt": "Três coisas que um robô vai precisar dominar antes de ser “humano”",
+   "safetyQuips": [
+    "ser feliz|ser triste|chorar com comerciais aleatórios",
+    "chegar sempre atrasado|inventar desculpas esfarrapadas|se perguntar por que foi demitido",
+    "dirigir no trânsito da hora do rush|ficar com raiva de outro motorista|deixar isso estragar o dia"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "71250",
+   "includesPlayerName": false,
+   "prompt": "Três coisas para colocar na parede e mostrar como você é másculo",
+   "safetyQuips": [
+    "Latas de cerveja|cabeça de veado|dez pôsteres de Cães de Aluguel",
+    "placas de trânsito|camisas de time|whey protein solto",
+    "um banco de supino|cromossomos Y|emoções reprimidas"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "71253",
+   "includesPlayerName": false,
+   "prompt": "Ô trem bão! Quais são as três coisas que um bom rodeio tem que ter, uai?",
+   "safetyQuips": [
+    "vacas legais|chapéus grandes|perseguir palhaços",
+    "pipoca|amendoim|carne de origem desconhecida",
+    "o cheiro de fritura|o cheiro de esterco|o cheiro de fivela de cinto"
+   ],
+   "us": true,
+   "x": false
+  },
+  {
+   "id": "71255",
+   "includesPlayerName": false,
+   "prompt": "Três coisas que você encontra no banheiro da sua tia... AGORA MESMO",
+   "safetyQuips": [
+    "conchas do mar|quadro de um barco|crânio de um marinheiro afogado",
+    "vaso sanitário|papel higiênico|mas folha simples!",
+    "potpourri|sabonete de potpourri|pasta de dente de potpourri"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "71307",
+   "includesPlayerName": false,
+   "prompt": "Três coisas que estragam uma camisa na hora",
+   "safetyQuips": [
+    "chocolate|suco de uva|pegar fogo",
+    "tinta|tinta de parede|provavelmente urânio",
+    "secar na máxima|alvejante|criar ela no Tee K.O."
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "71313",
+   "includesPlayerName": false,
+   "prompt": "Três coisas que um bilhão de bilhetes te dão no balcão de prêmios do fliperama",
+   "safetyQuips": [
+    "borrachas legais|uma pulseira de estalo|a Presidência da República",
+    "o tigre de pelúcia|a camiseta do Bob Esponja|um milhão de fantoches de dedo",
+    "um carro esportivo|um apartamento de três quartos|uma apendicectomia"
+   ],
+   "us": true,
+   "x": false
+  },
+  {
+   "id": "71319",
+   "includesPlayerName": false,
+   "prompt": "Quer ganhar o Grande Prêmio Brasil? Os melhores treinadores nunca deixam os cavalos <BLANK>, <BLANK> ou <BLANK>",
+   "safetyQuips": [
+    "beber cachaça|comer X-burguer|assinar a Netflix",
+    "abrir demais nas curvas|largar atrasado|apostar nos outros cavalos",
+    "se achar|provocar|acreditar na própria propaganda"
+   ],
+   "us": true,
+   "x": false
+  },
+  {
+   "id": "71320",
+   "includesPlayerName": false,
+   "prompt": "Três roupas estranhas para um assassino de filme de terror usar",
+   "safetyQuips": [
+    "terno completo|vestido de baile|smoking alugado",
+    "só jeans|só camisa|só meias",
+    "chapéu de vaqueiro|chapéu de pirata|boina"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "71321",
+   "includesPlayerName": false,
+   "prompt": "Três itens que você sempre vê ao fundo de filmes adultos",
+   "safetyQuips": [
+    "não sei|nunca vi|eu juro",
+    "microfone boom|reflexo da câmera|dedo do câmera",
+    "dormitório falso|sala de aula falsa|formatura falsa"
+   ],
+   "us": false,
+   "x": true
+  },
+  {
+   "id": "71322",
+   "includesPlayerName": false,
+   "prompt": "Pelas suas ações, as três coisas em que você mais provavelmente vai reencarnar na próxima vida",
+   "safetyQuips": [
+    "um frigobar de cerveja | poltrona reclinável | Nintendo Switch",
+    "uma tartaruga|um caracol|talvez um unicórnio",
+    "um esquilo|um morcego|o primeiro morcego-esquilo do mundo"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "71332",
+   "includesPlayerName": false,
+   "prompt": "Os três presentes que todo pai quer em segredo no Dia dos Pais",
+   "safetyQuips": [
+    "bacon|carne|carne enrolada em bacon",
+    "um boné de time|uma camisa de time|esporte em comprimido",
+    "uma caneca de “Pai Nº 1”|uma gravata de “Pai Nº 1”|um lugar para chorar"
+   ],
+   "us": true,
+   "x": false
+  },
+  {
+   "id": "71333",
+   "includesPlayerName": false,
+   "prompt": "Os três termos que a molecada descolada usa hoje em dia para prisão de ventre",
+   "safetyQuips": [
+    "trava-bunda|não vai|tempos difíceis",
+    "antidiarreia|engarrafamento de tora|empurradinhas",
+    "aitrava|esforçadores|olho-saltado"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "71353",
+   "includesPlayerName": false,
+   "prompt": "Três atividades extracurriculares numa escola de ensino médio muito, muito, muito rica",
+   "safetyQuips": [
+    "Investimento Competitivo|Adestramento|Aquisição de Arte",
+    "Limpeza de Joias|Lavagem de Dinheiro|Propriedade de Time de Beisebol",
+    "Bronca no Mordomo|Festa de Acompanhamento da Bolsa|Mimos 101"
+   ],
+   "us": true,
+   "x": false
+  },
+  {
+   "id": "71359",
+   "includesPlayerName": false,
+   "prompt": "Três sinais de que o seu vizinho está chateado com você",
+   "safetyQuips": [
+    "Cerca alta|olhares atravessados|ensaio de gaita de foles de madrugada",
+    "cocô de cachorro no jardim|cocô de cachorro na escada|cocô de cachorro na caixa de correio",
+    "se muda|mas continua passando de carro|e diz “você fede”"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "71364",
+   "includesPlayerName": false,
+   "prompt": "Três coisas que o seu corpo faz quando você conhece o amor da sua vida",
+   "safetyQuips": [
+    "o coração dispara|a respiração acelera|todo o cabelo cai",
+    "palmas suadas|joelhos tremem|não consegue parar de gritar",
+    "o pulso acelera|as mãos dormem|isso é um infarto"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "71366",
+   "includesPlayerName": false,
+   "prompt": "Três jeitos de se animar quando o café não basta",
+   "safetyQuips": [
+    "pinças de mamilo|pinças de bumbum|pinças de globo ocular",
+    "animado jogo de Stratego|levar um chute na virilha|metanfetamina",
+    "esteroides de cavalo|sangue de tubarão|um bom café da manhã"
+   ],
+   "us": false,
+   "x": true
+  },
+  {
+   "id": "71467",
+   "includesPlayerName": false,
+   "prompt": "O meu professor de educação física me ensinou três coisas: <BLANK>, <BLANK> e <BLANK>",
+   "safetyQuips": [
+    "pular|correr|fingir lesões",
+    "olhos claros|coração cheio|às vezes a gente perde",
+    "matemática|ciências|a nossa escola não tinha verba"
+   ],
+   "us": true,
+   "x": false
+  },
+  {
+   "id": "71488",
+   "includesPlayerName": false,
+   "prompt": "As três lições que aprendemos hoje",
+   "safetyQuips": [
+    "comer direito|dormir 8 horas|respostas burras vencem",
+    "lavar o rosto|escovar os dentes|esconder o dinheiro no quintal",
+    "Piadas|recorrentes|vencem"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "71677",
+   "includesPlayerName": false,
+   "prompt": "As três palavras que melhor descrevem o seu estado mental atual",
+   "safetyQuips": [
+    "Muita|batata|frita",
+    "Triste|Bravo|Faminto",
+    "Um|pouco|gasoso"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "71710",
+   "includesPlayerName": false,
+   "prompt": "Três coisas que você encontra em qualquer pochete",
+   "safetyQuips": [
+    "protetor solar|chiclete de menta|zero dignidade",
+    "óculos escuros|bala dura|mapa do parque temático",
+    "hidratante|mais hidratante|ainda. mais. hidratante."
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "71784",
+   "includesPlayerName": false,
+   "prompt": "Três qualidades que fazem um homem “bom para casar”",
+   "safetyQuips": [
+    "vai à igreja|tem uma picape|ama a mamãe",
+    "alto|moreno|bonitão",
+    "tem que amar cachorros|tem que amar porcos|tem que usar tamancos"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "71785",
+   "includesPlayerName": false,
+   "prompt": "As três últimas palavras que você vai dizer antes de morrer",
+   "safetyQuips": [
+    "eu|amo|queijo",
+    "Estou|chegando|Abraham Lincoln",
+    "eca|nojo|não"
+   ],
+   "us": false,
+   "x": true
+  },
+  {
+   "id": "71788",
+   "includesPlayerName": false,
+   "prompt": "Três motivos pelos quais você não vai entrar no céu",
+   "safetyQuips": [
+    "pecar|todo|dia",
+    "roubou protetor labial|roubou uma caneta|assassinato",
+    "multas de estacionamento|multas de velocidade|causou a mudança climática"
+   ],
+   "us": false,
+   "x": true
+  },
+  {
+   "id": "71790",
+   "includesPlayerName": false,
+   "prompt": "Três coisas que vão acontecer no melhor dia da sua vida",
+   "safetyQuips": [
+    "andar de montanha-russa|ter um bebê|comer queijo mole",
+    "matar o meu inimigo|dançar no túmulo dele|perdoar a mim mesmo",
+    "achar dinheiro|comprar bilhete de loteria|chegar muito perto de ganhar"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "71803",
+   "includesPlayerName": false,
+   "prompt": "Os três itens que você encontra na bolsa do diabo",
+   "safetyQuips": [
+    "carteira|celular|chiclete",
+    "chamas|carvão|celular",
+    "almas|pecados|revistas indecentes"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "71805",
+   "includesPlayerName": false,
+   "prompt": "As três coisas que te preocupariam se aparecessem nos seus sonhos",
+   "safetyQuips": [
+    "um pato gigante|que sabe o meu nome|e é o meu pai?",
+    "um manequim|uma motosserra falante|um unicórnio com o meu rosto",
+    "um lobisomem|um Frankenstein|um coro de Dráculas"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "71884",
+   "includesPlayerName": false,
+   "prompt": "Três coisas que te fazem dormir na hora",
+   "safetyQuips": [
+    "leite morno|música relaxante|cinco segundos de rádio público",
+    "uma cama quentinha|um travesseiro fofinho|uma pancada na cabeça de desenho animado",
+    "um hipnotizador|um passeio de carro|um documentário de 12 partes sobre a Segunda Guerra"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "71930",
+   "includesPlayerName": false,
+   "prompt": "As três coisas que você vê pouco antes de morrer",
+   "safetyQuips": [
+    "alguém apontando|um pássaro gigantesco|filhotes de pássaro famintos",
+    "um anjo|Elvis|Deus, e Ele está bravo",
+    "a sua infância|a sua vida adulta|as pessoas que você decepcionou"
+   ],
+   "us": false,
+   "x": true
+  },
+  {
+   "id": "72045",
+   "includesPlayerName": false,
+   "prompt": "Três coisas que te fazem grunhir",
+   "safetyQuips": [
+    "levantar peso|um soco na barriga|um selim de bicicleta barato",
+    "imitação de porco|engolir uma moeda|passar essa moeda",
+    "gás ruim|gás bom|o gás de outra pessoa"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "72046",
+   "includesPlayerName": false,
+   "prompt": "Três palavras que podem descrever a sua família ou uma ida ao banheiro",
+   "safetyQuips": [
+    "insistente|tenso|grudento",
+    "trabalhador|antiquado|bem-intencionado",
+    "molengão|mal-humorado|grande"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "72047",
+   "includesPlayerName": false,
+   "prompt": "Três palavras que podem descrever o circo ou o seu pai",
+   "safetyQuips": [
+    "intenso|de pesadelo|cheio de tigres",
+    "apaixonado por lona|com cheiro de amendoim|caro demais",
+    "arcaico|cruel|cheio de órgãos"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "72048",
+   "includesPlayerName": false,
+   "prompt": "Três coisas que você pode gritar se estiver bêbado ou tiver filhos",
+   "safetyQuips": [
+    "você não me conhece|por favor não me bata|você fez xixi?",
+    "cadê o seu sapato?|por que você está chorando|a gente está indo embora do zoológico",
+    "para de chutar|Free Bird!|eu te amo"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "72051",
+   "includesPlayerName": false,
+   "prompt": "Três coisas que, depois de ver, você não consegue desver",
+   "safetyQuips": [
+    "imagens de cirurgia|um acidente de carro|aqueles filmes dos Esquilos",
+    "uma vaca dando à luz|imagens de colonoscopia|Batman vs Superman",
+    "um rato de metrô|cem ratos de metrô|ratos de metrô dentro de um sobretudo"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "72084",
+   "includesPlayerName": false,
+   "prompt": "As três piores coisas para sentir de repente no ombro",
+   "safetyQuips": [
+    "cocô de passarinho|uma lagartixa|uma espinha crescendo",
+    "um falcão|uma picada de abelha|provavelmente um fantasma",
+    "uma mão de fantasma|uma vespa brava|um bafo quente"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "72118",
+   "includesPlayerName": false,
+   "prompt": "Ao passar pela segurança do aeroporto, não se esqueça de tirar o seu <BLANK>, o seu <BLANK> e o seu <BLANK>",
+   "safetyQuips": [
+    "anéis|brincos|micoses",
+    "sapatos|chapéus|fantoches",
+    "líquidos|géis|qualquer coisa no meio"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "72123",
+   "includesPlayerName": false,
+   "prompt": "Três jeitos fáceis de parecer durão",
+   "safetyQuips": [
+    "Flexionar os músculos de forma agressiva|Gritar sem motivo|Usar um capacete de chifres",
+    "Esmagar latas de refrigerante na cabeça|Arrumar umas cicatrizes legais|Tatuar “Muito Durão”",
+    "Andar de moto|Andar de urso|Andar de urso de moto"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "72125",
+   "includesPlayerName": false,
+   "prompt": "Siga estas três dicas de sobrevivência se você se perder na selva",
+   "safetyQuips": [
+    "Entrar em pânico|Correr pela mata gritando|Chorar como um bebê",
+    "Encontrar uma matilha de lobos|Derrotar o lobo alfa|Agora você é o rei dos lobos",
+    "Acender uma fogueira|Ferver água|Abrir uma pequena cafeteria"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "72127",
+   "includesPlayerName": false,
+   "prompt": "Três nomes que uma criança pode dar ao avô além de “vovô”",
+   "safetyQuips": [
+    "vovozão|pai do papai|o velhinho",
+    "vovovô|vopai|megapai",
+    "homem bobo|dador de doces|crânio grisalho"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "72129",
+   "includesPlayerName": false,
+   "prompt": "A minha mãe não fala “bunda”. Ela fala <BLANK>, <BLANK> ou <BLANK>",
+   "safetyQuips": [
+    "popozão|traseiro|sanduíche de presunto",
+    "parte de trás|retaguarda|final trágico",
+    "beleza|perfeição|o santo graal"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "72175",
+   "includesPlayerName": false,
+   "prompt": "As três coisas do seu “lugar feliz”",
+   "safetyQuips": [
+    "pizza ilimitada|asinha de frango ilimitada|antiácido ilimitado",
+    "pré-jogo de futebol|futebol|pós-jogo de futebol",
+    "nada|além de|sorvete"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "72176",
+   "includesPlayerName": false,
+   "prompt": "Três coisas que o mundo vai enfrentar ano que vem e que ninguém previu",
+   "safetyQuips": [
+    "ataque de pássaros|invasão alienígena|a volta do Gangnam Style",
+    "tempestades de gansos|raios de queijo|zumbido global",
+    "doença do pum|hamsters inteligentes|chuva de pudim"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "72178",
+   "includesPlayerName": false,
+   "prompt": "Três coisas esquisitas para fazer de madeira",
+   "safetyQuips": [
+    "meias|um chapéu|cuecas boxer",
+    "dentes postiços|um queixo postiço|uma cabeça postiça",
+    "um notebook|um sedã familiar|colchão viscoelástico"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "72271",
+   "includesPlayerName": false,
+   "prompt": "Não é o seu PIOR pesadelo até que apareçam <BLANK>, <BLANK> e finalmente <BLANK>",
+   "safetyQuips": [
+    "um palhaço|um machadinho|um hotel abandonado",
+    "aula de educação física|uma corda no teto|centenas de pessoas esperando",
+    "uma avestruz|o meu padrasto|um esquema de enriquecimento rápido"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "72277",
+   "includesPlayerName": false,
+   "prompt": "Três novos termos para a palavra “orgasmo”",
+   "safetyQuips": [
+    "decolar|bingo|uau",
+    "jackpot|o pula-pula|horário nobre",
+    "gol|home run|hat trick?"
+   ],
+   "us": false,
+   "x": true
+  },
+  {
+   "id": "72428",
+   "includesPlayerName": false,
+   "prompt": "Os três sinais de que você pode ser o puro mal são...",
+   "safetyQuips": [
+    "você odeia crianças|você odeia cachorros|você gosta de jazz suave",
+    "água benta arde|cruzes ardem|mas enxofre tudo bem",
+    "você levita|a miséria te dá força|você está sempre pegando fogo"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "72429",
+   "includesPlayerName": false,
+   "prompt": "Três coisas que você mudaria no Superman para ele ser mais identificável",
+   "safetyQuips": [
+    "sem poderes|sem emprego|peraí, esse sou eu",
+    "dar a ele uma roupa nova|tipo de morcego|mas tipo, de um morcego rico",
+    "tem financiamento estudantil|tem um emprego sem futuro|ama água com gás aromatizada"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "72430",
+   "includesPlayerName": false,
+   "prompt": "Três segredos que este grupo, você, aí mesmo, esconde um do outro",
+   "safetyQuips": [
+    "somos alérgicos a nozes|somos alérgicos a queijo|somos alérgicos uns aos outros",
+    "nada|somos livros abertos|exceto que eu sou espião disfarçado",
+    "somos na verdade ursos|com roupas de gente|rawr"
+   ],
+   "us": false,
+   "x": true
+  },
+  {
+   "id": "72431",
+   "includesPlayerName": false,
+   "prompt": "Três cargos que parecem bons demais para ser verdade",
+   "safetyQuips": [
+    "provador de biscoitos|presidente das sonecas|gastador de dinheiro",
+    "vice-presidente das cochiladas|prefeito da Cidade do Bolo|CEO do queijo",
+    "Testador de videogame|Evitador de exercício|Piloto de montanha-russa"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "72464",
+   "includesPlayerName": false,
+   "prompt": "Qual é a história de três palavras mais triste do mundo?",
+   "safetyQuips": [
+    "Acabou|o|guaraná",
+    "Fiz|cocô|nas calças"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "72549",
+   "includesPlayerName": false,
+   "prompt": "As três tendências mais quentes do verão serão <BLANK>, <BLANK> e <BLANK>",
+   "safetyQuips": [
+    "ficar ao ar livre|deixar o cabelo crescer|virar um pé-grande",
+    "sentir falta da primavera|sentir falta do outono|não sentir falta do inverno",
+    "comprar telescópios|esquecer dos telescópios|vender telescópios"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "72550",
+   "includesPlayerName": false,
+   "prompt": "As três regras mais importantes do seu clube particular de cócegas",
+   "safetyQuips": [
+    "sem fotos|sem risadas falsas|sem nomes verdadeiros",
+    "tem que participar|tem que rir|tem que ter cócegas",
+    "sem camisa|sem sapato|só isso"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "72551",
+   "includesPlayerName": false,
+   "prompt": "As três coisas que é melhor você não levar para uma briga de facas, otário",
+   "safetyQuips": [
+    "uma colher|uma espada|atitude ruim",
+    "estômago fraco|uma faca cega|hemofilia",
+    "uma arma de fogo|a não ser que atire facas|não, isso ainda é ilegal"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "72552",
+   "includesPlayerName": false,
+   "prompt": "As três coisas que a foto do seu perfil de namoro precisa ter se você quer um pouquinho de amor",
+   "safetyQuips": [
+    "um tigre|um mullet|um contrato com a Netflix",
+    "um carro chique|uma corrente de ouro|falta de humildade",
+    "uma águia no meu ombro|uma explosão atrás de mim|alvará para fazer essas coisas"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "72553",
+   "includesPlayerName": false,
+   "prompt": "As três primeiras palavras originais da Bíblia",
+   "safetyQuips": [
+    "Nossa!|Escuridão|total",
+    "O|que|fazer?",
+    "Vamos|começar|essa festa!"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "72554",
+   "includesPlayerName": false,
+   "prompt": "As três palavras que nunca deveriam aparecer na mesma frase",
+   "safetyQuips": [
+    "passe|o|baço",
+    "caridade|compaixão|xenomorfo",
+    "me|raspe|vovó"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "72555",
+   "includesPlayerName": false,
+   "prompt": "As três coisas mais surpreendentes escondidas debaixo das almofadas do sofá",
+   "safetyQuips": [
+    "calça perdida|alma humana|sanduíche de frango",
+    "o seu último sofá | moedas escondidas no segundo sofá | sanduíche",
+    "um mafioso|um cadáver|dinheiro para esquecer o que você viu"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "72556",
+   "includesPlayerName": false,
+   "prompt": "Os três passos para uma cirurgia perfeita",
+   "safetyQuips": [
+    "cortar|copiar|colar",
+    "cumprimentar o corpo|fatiar o corpo|curar o corpo",
+    "tomar uma lata de Red Bull|ver uma reprise de Plantão Médico|só sentir"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "72557",
+   "includesPlayerName": false,
+   "prompt": "Segundo os idosos, as únicas três coisas que os jovens fazem hoje em dia",
+   "safetyQuips": [
+    "Facebook|Instagram|inventar novas formas de desrespeitar"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "72558",
+   "includesPlayerName": false,
+   "prompt": "Os três passos para uma sessão de beijos de sucesso",
+   "safetyQuips": [
+    "colocar uma música tranquila|estar emocionalmente disponível|tentar se divertir",
+    "trocar olhares do outro lado da sala|flertar muito|sair da reunião de família",
+    "acender um monte de velas|perceber que é assustador|ficar alegrinho e beijar"
+   ],
+   "us": false,
+   "x": true
+  },
+  {
+   "id": "72559",
+   "includesPlayerName": false,
+   "prompt": "As três coisas que você precisa fazer no dia do seu casamento",
+   "safetyQuips": [
+    "se divertir|tirar um tempo a dois|evitar qualquer maldição de bruxa",
+    "brigar pelo preço do open bar|dançar|arrumar uma carona para a tia Cida",
+    "cortar o bolo|esfregar na cara um do outro|guardar rancor por anos"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "72560",
+   "includesPlayerName": false,
+   "prompt": "Você sabe que pegou o frasco de xampu errado quando as instruções em três passos são <BLANK>, <BLANK>, <BLANK>",
+   "safetyQuips": [
+    "enxaguar|ensaboar|matar uma baleia",
+    "enxaguar|ensaboar|castigar os seus inimigos",
+    "enxaguar|ensaboar|se valoriza a vida não repita"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "72561",
+   "includesPlayerName": false,
+   "prompt": "As três coisas que você deve evitar comer para viver dez anos a mais",
+   "safetyQuips": [
+    "veneno|urânio|curiosamente, torrada",
+    "as suas palavras|os seus sentimentos|mas principalmente os seus sentimentos",
+    "vidro|metal|qualquer coisa “frita feito frango”"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "72562",
+   "includesPlayerName": false,
+   "prompt": "As três mentiras que você conta para si mesmo são...",
+   "safetyQuips": [
+    "o vaso não está vazando|eu conserto amanhã|não tem esgoto pra todo lado",
+    "eu não gosto de Supergatas|eu não pedi uma peruca grisalha|vocês não “precisam” me chamar de Sofia",
+    "eu fico bem de franja|eu sei cortar a minha própria franja|eu amo a minha cabeça raspada"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "72563",
+   "includesPlayerName": false,
+   "prompt": "As três coisas em que você precisa ser bom para realmente se dar bem na vida",
+   "safetyQuips": [
+    "mentir|trapacear|uma combinação de mentir e trapacear",
+    "nascer rico|fingir que trabalha duro|só isso",
+    "ser bom|ser honesto|perceber que isso é coisa de otário"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "72564",
+   "includesPlayerName": false,
+   "prompt": "Os três passos para uma manhãzinha perfeita",
+   "safetyQuips": [
+    "acordar|descobrir onde você está|roubar o lugar",
+    "fazer café|comer cereal|voltar a dormir",
+    "lutar com o vampiro|abrir a cortina|revelar o nascer do sol"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "72717",
+   "includesPlayerName": false,
+   "prompt": "As crianças são feitas de “açúcar, tempero e tudo que é bom”. Do que são feitos os adultos?",
+   "safetyQuips": [
+    "arrependimento|raiva|pizza de borda recheada",
+    "dívida|mais dívida|esquemas de enriquecimento rápido",
+    "fundos de aposentadoria|conhecimento de jardinagem|opiniões no Facebook"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "72720",
+   "includesPlayerName": false,
+   "prompt": "Três coisas que você sempre esquece quando sai de casa",
+   "safetyQuips": [
+    "chaves|carteira|calça",
+    "espada|escudo|mapa para a toca do dragão",
+    "celular|chapéu|senso de direção"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "72934",
+   "includesPlayerName": false,
+   "prompt": "Três coisas que são melhores quando são rápidas",
+   "safetyQuips": [
+    "aviões|trens|tratamentos de canal",
+    "carros de corrida|jatos|depilações de peito",
+    "recitais escolares|cortes de cabelo|cavalos de corrida"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "72935",
+   "includesPlayerName": false,
+   "prompt": "Três coisas que você pode dizer para chamar a atenção de todo mundo na hora",
+   "safetyQuips": [
+    "fogo|taco grátis|os tacos grátis estão pegando fogo",
+    "Eu|Fiz cocô|Nas calças",
+    "Ninguém entre em pânico|Está tudo bem|Mas tem uma naja solta"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "72975",
+   "includesPlayerName": false,
+   "prompt": "Os três sinais de que você agora é... um adulto",
+   "safetyQuips": [
+    "o cabelo cai|o cabelo cresce em outros lugares|vive dizendo “hã”",
+    "começa a falar de gramado|começa a falar de imposto|descobre a rádio pública",
+    "come mais fibra|na cama às 22h|de repente entende de financiamento"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "72986",
+   "includesPlayerName": false,
+   "prompt": "Se uma imagem vale mil palavras, quais três palavras a sua última selfie disse?",
+   "safetyQuips": [
+    "que|mancha|é essa",
+    "tristeza|depressão|Taco Bell",
+    "Eu|preciso|de atenção"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "73012",
+   "includesPlayerName": false,
+   "prompt": "As três fases da vida são simplesmente...",
+   "safetyQuips": [
+    "nascer|morrer|voltar como rinoceronte",
+    "nascer|crescer/perder cabelo|morrer",
+    "antes do ensino médio|ensino médio|saudade do ensino médio"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "73099",
+   "includesPlayerName": false,
+   "prompt": "As três principais doenças diagnosticadas por médicos da antiga",
+   "safetyQuips": [
+    "cérebro de abelha|cotovelo de aventureiro|dedos de monstro",
+    "língua de carvão|cocô da morte|cabelo do mal",
+    "orelha errante|baço agitado|estômago assombrado"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "73100",
+   "includesPlayerName": false,
+   "prompt": "Três coisas aterrorizantes para encontrar na floresta",
+   "safetyQuips": [
+    "um urso|um fantasma|os seus arrependimentos do passado",
+    "um disco voador|um vampiro|a sua dívida no cartão de crédito",
+    "um solitário rabugento|mas ele quer sair com você|e falar de fantasy game"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "73203",
+   "includesPlayerName": true,
+   "prompt": "Diga três coisas legais sobre <ANYPLAYER>",
+   "safetyQuips": [
+    "Eu não posso|Eu não estou|realmente aqui",
+    "pessoa legal|não tenho exemplos específicos|mas imagino que sim",
+    "jogando Quiplash 3|não ganhando|mas não desistiu"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "73204",
+   "includesPlayerName": false,
+   "prompt": "Três sinais de que você se hospedou numa casa de aluguel muito ruim",
+   "safetyQuips": [
+    "sem torradeira|sem liquidificador|sem telhado",
+    "sem ar-condicionado|sem móveis|tenho certeza de que é um posto de gasolina",
+    "carpete fedido|fotógrafos por toda parte|contorno de giz ainda visível"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "73205",
+   "includesPlayerName": false,
+   "prompt": "Três sinais de que você está lentamente virando os seus pais",
+   "safetyQuips": [
+    "recortar cupons|acordar cedo|demonstrar amor com comida",
+    "ficar passivo-agressivo|até com cachorros|e bebês",
+    "comer em bufês|gritar com o jornal|comer muito farelo de trigo"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "73206",
+   "includesPlayerName": false,
+   "prompt": "Três palavras que te levam na hora a uma raiva irracional",
+   "safetyQuips": [
+    "abóbora|tempero|qualquer coisa",
+    "compartimento|superior|lotado",
+    "ouviu|o meu|podcast?"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "73207",
+   "includesPlayerName": false,
+   "prompt": "Três coisas esquisitas para ouvir um fantasma gemer no meio da noite",
+   "safetyQuips": [
+    "Madero|costelinha|molho barbecue",
+    "quem|quer|caipirinha",
+    "estou morto?|cadê o controle remoto?|acabou a pasta de amendoim"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "73394",
+   "includesPlayerName": false,
+   "prompt": "As três melhores coisas que a internet nos deu",
+   "safetyQuips": [
+    "vídeos de cachorrinhos|notícias instantâneas|tios nervosos",
+    "dicas de investimento|banco online|orientação para falência",
+    "notícias constantes|opiniões constantes|estresse constante"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "73405",
+   "includesPlayerName": false,
+   "prompt": "As três coisas menos eficazes para escrever na areia e sinalizar para um avião de resgate",
+   "safetyQuips": [
+    "Estamos|Bem|Valeu",
+    "Saiam|Daqui|Agora",
+    "Preciso de Ingressos para o Lolla|Pergunte sobre o Meu Aluno Nota 10|Continue tendo um bom dia"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "73412",
+   "includesPlayerName": false,
+   "prompt": "Três fundos de Zoom que ninguém pediu",
+   "safetyQuips": [
+    "uma fábrica de salsicha|cirurgia no dedão do pé|uma formigueira",
+    "uma reprise de Matlock|debates de orçamento|acidentes com empilhadeira",
+    "um palhaço encarando|uma bola de sanguessugas|um close de caspa"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "73414",
+   "includesPlayerName": false,
+   "prompt": "Três coisas que você nunca deveria molhar",
+   "safetyQuips": [
+    "relógio inteligente|celular inteligente|gente inteligente",
+    "açúcar|sal|uma combinação dos dois",
+    "o meu cabelo|não, sério|finalmente consegui deixar do jeito que eu queria"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "73415",
+   "includesPlayerName": false,
+   "prompt": "Vamos ser positivos! Diga três coisas que você está ansioso para fazer!",
+   "safetyQuips": [
+    "Quiplash 4|Quiplash 5|Quiplash: A Montanha-Russa",
+    "férias na praia|uma caipirinha|tirar areia das meias",
+    "o próximo filme de super-herói|a não ser que seja idiota|provavelmente vai ser idiota"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "73417",
+   "includesPlayerName": false,
+   "prompt": "Três sinais de que você mora ao lado de um chefão da máfia",
+   "safetyQuips": [
+    "balas pelo gramado todo|barulho constante de pancadas|faz ofertas que você não pode recusar",
+    "vive te subornando|lata de lixo cheia de intimações|tem pijama de “Chefão da Máfia”",
+    "gasta uma fortuna em tapetes enrolados|sempre cavando buracos|seca a testa com notas de R$ 100"
+   ],
+   "us": false,
+   "x": true
+  },
+  {
+   "id": "73430",
+   "includesPlayerName": false,
+   "prompt": "Três das descobertas menos impressionantes de Einstein",
+   "safetyQuips": [
+    "o ciclo pesado da lava-louças|uma meia sumida|um planeta muito sexy",
+    "leite de morango|leite achocolatado|leite de banana",
+    "vários truques de mágica|a teoria da cheirosidade|Mumford and Sons"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "73431",
+   "includesPlayerName": false,
+   "prompt": "Três coisas que são os VERDADEIROS tesouros que encontramos pelo caminho",
+   "safetyQuips": [
+    "amizade|família|um rubi grande, grande",
+    "órgãos funcionando|bom crédito|bons sogros",
+    "autoestima|boa postura|piadas recorrentes"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "73433",
+   "includesPlayerName": false,
+   "prompt": "As três coisas de que você precisa para começar aquela sua nova sociedade",
+   "safetyQuips": [
+    "açougueiro|padeiro|revendedor de castiçal",
+    "Tom Hanks|o filho do Tom Hanks|Guy Fieri",
+    "dinheiro|algumas terras|reconhecimento da ONU"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "73434",
+   "includesPlayerName": false,
+   "prompt": "Três coisas neutras para escrever num cartão de aniversário de um colega de trabalho que você não conhece bem",
+   "safetyQuips": [
+    "Você nasceu|parabéns gerais|muitos desejos",
+    "Isto é um cartão|bom trabalho|belo birô",
+    "Feliz|Aniversário|Ronaldo?"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "73441",
+   "includesPlayerName": false,
+   "prompt": "Resuma o seu último encontro romântico em três palavras",
+   "safetyQuips": [
+    "montanha-russa|segurança|necessária",
+    "Dormindo|às|nove"
+   ],
+   "us": false,
+   "x": true
+  },
+  {
+   "id": "73494",
+   "includesPlayerName": false,
+   "prompt": "Três coisas que você pode vestir numa reunião de negócios para mostrar que merece respeito",
+   "safetyQuips": [
+    "uma gravata de poder|um chapéu fedora|um soco-inglês",
+    "óculos descolados|um bigodão|um chapéu de vaqueiro",
+    "um monte de anéis|um amuleto mágico|sapatos bonitos"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "73495",
+   "includesPlayerName": false,
+   "prompt": "Três coisas de que Marte precisa antes de podermos morar lá",
+   "safetyQuips": [
+    "mais oxigênio|mais água|mais food trucks de taco",
+    "agricultura|entretenimento|uma mini Las Vegas",
+    "piscinas|rios lentos|qualquer coisa com água, na real"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "73496",
+   "includesPlayerName": false,
+   "prompt": "Sinceramente, as três maiores conquistas da humanidade foram...",
+   "safetyQuips": [
+    "geometria|poesia|calzones",
+    "leite desnatado|videochamada|o Grand Canyon?",
+    "eletricidade|filosofia|drive-thrus"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "73549",
+   "includesPlayerName": false,
+   "prompt": "Três conselhos que você daria ao seu eu mais jovem",
+   "safetyQuips": [
+    "comer mais verduras|mas não fritas|ok, algumas fritas",
+    "guardar o seu dinheiro|guardar as suas fotos|não guardar unhas do pé",
+    "viajar mais|comer mais|escrever um livro previsível"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "73571",
+   "includesPlayerName": false,
+   "prompt": "Vamos nos conhecer! Descreva-se em três palavras!",
+   "safetyQuips": [
+    "descolado|suave|iludido",
+    "faminto|sonolento|repetir",
+    "feliz|além|da conta"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "73675",
+   "includesPlayerName": false,
+   "prompt": "Três coisas que você não deve fazer quando está bravo",
+   "safetyQuips": [
+    "operar uma motosserra|fazer bichinhos de bexiga|neurocirurgia",
+    "celebrar um casamento|dar aula para crianças pequenas|ficar mais bravo",
+    "experimentar cueca|depilar as pernas|falar com o público"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "73807",
+   "includesPlayerName": false,
+   "prompt": "Três palavras que você não quer ouvir alguém usar para descrever os seus genitais",
+   "safetyQuips": [
+    "rústico|e|funcional",
+    "precisando de reforma|para demolir|problemas de esgoto"
+   ],
+   "us": false,
+   "x": true
+  },
+  {
+   "id": "73810",
+   "includesPlayerName": false,
+   "prompt": "Três coisas que você colocaria numa armadilha como isca para o Ben Affleck",
+   "safetyQuips": [
+    "cigarros|ingressos do Red Sox|más decisões",
+    "café da Dunkin' Donuts|rosquinhas da Dunkin' Donuts|o CEO da Dunkin' Donuts"
+   ],
+   "us": true,
+   "x": false
+  },
+  {
+   "id": "73846",
+   "includesPlayerName": false,
+   "prompt": "Três coisas que você quer tocar AGORA MESMO",
+   "safetyQuips": [
+    "corações|mentes|uma tartaruga",
+    "slime|gak|combo slime-gak",
+    "uma nota de R$ 10|uma nota de R$ 100|sinceramente, só um salário digno"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "73865",
+   "includesPlayerName": false,
+   "prompt": "Três metas irreais para estabelecer neste ano",
+   "safetyQuips": [
+    "emagrecer|comer saudável|ensinar um cachorro a fazer malabarismo",
+    "aprender nove idiomas|escrever uma ópera|dormir mais",
+    "ler um romance|escrever um romance|comer um romance"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "73867",
+   "includesPlayerName": false,
+   "prompt": "Três itens secretos fora do cardápio que você pode pedir no McDonald's",
+   "safetyQuips": [
+    "Cubos de Frango|Quilão de 1.000 Gramas|Copo grande de ketchup",
+    "Alface-americana frita|saco de pães velhos|Sushi",
+    "bife de ancho|batata assada|um copo de uísque"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "73869",
+   "includesPlayerName": false,
+   "prompt": "Três palavras que podem descrever tanto um beijo quanto um sanduíche",
+   "safetyQuips": [
+    "desleixado|bagunçado|anti-higiênico",
+    "sensual|erótico|encorpado",
+    "um pouco seco|cheio de língua|aberto"
+   ],
+   "us": false,
+   "x": true
+  },
+  {
+   "id": "74270",
+   "includesPlayerName": false,
+   "prompt": "Três verdades simples sobre a humanidade",
+   "safetyQuips": [
+    "nós fedemos|nós bebemos|nós gostamos de cachorros",
+    "estamos fazendo o nosso melhor|o nosso melhor não é suficiente|estamos condenados",
+    "vivemos|amamos|somos maldosos no Twitter"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "74275",
+   "includesPlayerName": false,
+   "prompt": "As três coisas que separam você de virar presidente",
+   "safetyQuips": [
+    "inteligência|carisma|boa aparência",
+    "a minha mãe|o meu pai|o meu filho cruel Goiabus",
+    "dinheiro|contatos|todos aqueles crimes que eu cometi"
+   ],
+   "us": true,
+   "x": false
+  },
+  {
+   "id": "74415",
+   "includesPlayerName": false,
+   "prompt": "As três vantagens de viver num navio pirata",
+   "safetyQuips": [
+    "comida grátis|joias grátis|acesso aos canhões",
+    "ar salgado|água salgada|sal, em geral",
+    "papagaio grátis|balas de canhão grátis|maldições ocasionais"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "74416",
+   "includesPlayerName": false,
+   "prompt": "Três apelidos que você gostaria de ter",
+   "safetyQuips": [
+    "Barril de Trovão|Zona de Explosão|Rolinho de Canela",
+    "O Malabarista|O Fedorento|O Piadista",
+    "Mustang|Camaro|Hyundai HB20"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "74571",
+   "includesPlayerName": false,
+   "prompt": "Três pedidos frustrantes que um captcha de site pode fazer para provar que você não é um robô",
+   "safetyQuips": [
+    "achar todos os ônibus|achar todas as faixas de pedestre|achar o sentido da vida",
+    "achar todos os carros|achar todos os postes|achar o amor verdadeiro",
+    "ler as letras|ler os números|ler O Ladrão de Raios"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "74612",
+   "includesPlayerName": false,
+   "prompt": "Três sinais de que você está se apaixonando",
+   "safetyQuips": [
+    "palmas suadas|febre leve|vômito constante",
+    "escrevendo mais poesia|gostando de muita poesia|e usando uma pena enorme",
+    "toma mais banho|corta as unhas do pé agora|para de rondar telhados"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "74618",
+   "includesPlayerName": false,
+   "prompt": "Três coisas que você diria a um lobo disfarçado de sua avó",
+   "safetyQuips": [
+    "que patas grandes você tem|você está uivando?|o que aconteceu no tapete?",
+    "que olhos grandes você tem|que orelhas grandes você tem|isso é uma carcaça de veado?",
+    "que olhos grandes você tem|que orelhas grandes você tem|que pulgas grandes você tem"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "74619",
+   "includesPlayerName": false,
+   "prompt": "Três coisas que você realmente achava que já teríamos inventado até agora",
+   "safetyQuips": [
+    "médicos robôs|mochilas a jato pessoais|papel higiênico automático",
+    "árvores de salsicha|arbustos de hambúrguer|remédio melhor para colesterol",
+    "robôs que cozinham|robôs que limpam|robôs que não me julgam"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "74786",
+   "includesPlayerName": false,
+   "prompt": "Três coisas que um bom pai coloca na mochila do filho",
+   "safetyQuips": [
+    "uma banana|uma caneta|um fundo fiduciário",
+    "um potinho de pudim|um bilhete carinhoso|as chaves de um robô",
+    "uma revista em quadrinhos|uns giz de cera|a escritura do vinhedo da família"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "74787",
+   "includesPlayerName": false,
+   "prompt": "As três coisas que você DEVE considerar ao comprar uma aliança de casamento",
+   "safetyQuips": [
+    "é cara demais|é barata demais|como posso roubar?",
+    "é a certa|ela é a pessoa certa|isso vai unir o reino",
+    "serve|brilha em verde|vai dar superpoderes"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "74788",
+   "includesPlayerName": false,
+   "prompt": "Os três piores materiais com que os Três Porquinhos poderiam ter construído as casas",
+   "safetyQuips": [
+    "papel|folhas|bacon",
+    "sacolas plásticas|urânio|tijolos de mentira",
+    "papel machê|pudim|amor"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "74789",
+   "includesPlayerName": false,
+   "prompt": "Três coisas que distraem para gritar enquanto alguém tenta acertar uma bola de golfe",
+   "safetyQuips": [
+    "erra!|te amo!|alley-oop!",
+    "café grátis!|eu sou o seu filho!|ai, dragão!",
+    "beijinho, beijinho!|ai, robôs!|por que você não me ama?!"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "74790",
+   "includesPlayerName": false,
+   "prompt": "Três jeitos de vencer o calor neste verão",
+   "safetyQuips": [
+    "encher a calça de gelo|se mudar para o Alasca|casar com um milionário do sorvete",
+    "ficar repetindo que é um calor seco|pensar em coisas frias|desistir e derreter",
+    "tirar a roupa|sair de casa|curtir a cadeia com ar-condicionado"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "74791",
+   "includesPlayerName": false,
+   "prompt": "As três coisas que os alienígenas pensam ao nos observar de longe",
+   "safetyQuips": [
+    "eles gostam mesmo de poluição|eles gastam muito com roupa|eu sinto falta do Road Rules da MTV",
+    "eles ficam bravos demais|principalmente com o trânsito|e com tudo, na real",
+    "eles não são muito inteligentes|são muito impulsivos|por que os cachorros não mandam?"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "74858",
+   "includesPlayerName": false,
+   "prompt": "Três coisas na sua lista de afazeres se você pudesse passar o dia com Albert Einstein",
+   "safetyQuips": [
+    "ir pescar|jogar xadrez|pedir que ele construa uma nave espacial",
+    "conversar sobre a vida|conversar sobre o cosmos|tirar umas fotos legais para o Insta"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "74859",
+   "includesPlayerName": false,
+   "prompt": "Três coisas que só dá para fazer na Flórida",
+   "safetyQuips": [
+    "visitar os Everglades|visitar o EPCOT|lutar contra um mosquito gigante",
+    "ver um peixe-boi|nadar com um peixe-boi|descobrir que você odeia peixes-boi"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "74867",
+   "includesPlayerName": false,
+   "prompt": "Faça três previsões ousadas que com certeza vão se realizar no próximo ano",
+   "safetyQuips": [
+    "cachorros vão falar|gatos vão voar|hamsters não vão mudar",
+    "o céu vai ficar vermelho|os oceanos vão ferver|vamos ganhar um reboot de Cheers",
+    "carros vão voar|aviões vão dirigir|submarinos no espaço"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "74908",
+   "includesPlayerName": false,
+   "prompt": "Três coisas que aconteceram na Festa dos Monstros e que não dava para cantar",
+   "safetyQuips": [
+    "o Frankenstein fez cocô na calça|o Lobisomem roubou uns trocados|o Drácula quebrou o tornozelo",
+    "a Múmia entupiu a privada|o Drácula pegou mononucleose|acabaram os salsichinhas enrolados",
+    "foi mais uma pancadaria que uma dança|foi na Associação Cristã|todos foram muito educados"
+   ],
+   "us": true,
+   "x": false
+  },
+  {
+   "id": "74909",
+   "includesPlayerName": false,
+   "prompt": "Três perguntas que você DEVE fazer ao proprietário antes de comprar uma casa",
+   "safetyQuips": [
+    "quão assombrada ela é?|qual é o melhor lugar para chorar|eles vão visitar?",
+    "que cheiro é esse?|é à prova de Godzilla?|filmaram Operação Cupido aqui?",
+    "esse é o rodapé original?|é um bom bairro escolar?|posso comprar só metade?"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "74914",
+   "includesPlayerName": false,
+   "prompt": "As três perguntas que você precisa se fazer antes de começar um podcast",
+   "safetyQuips": [
+    "as pessoas têm interesse?|eu sou interessante?|eu vou fazer de qualquer jeito?",
+    "deve ser engraçado?|deve ser assustador?|deve se alongar por horas?"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "74915",
+   "includesPlayerName": false,
+   "prompt": "As três lesões mais comuns sofridas pelo Papai Noel",
+   "safetyQuips": [
+    "bunda de chaminé|pulmão de rena|urticária de visgo",
+    "ataque de pássaros|atingido por um raio|mordida de criança mal-agradecida"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "74917",
+   "includesPlayerName": false,
+   "prompt": "Três coisas consideradas falta de educação na academia",
+   "safetyQuips": [
+    "não limpar os aparelhos|usar o equipamento por tempo demais|lamber os halteres",
+    "jogar os pesos no chão|demorar demais no banho|fazer uma cabana com as toalhas usadas"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "74918",
+   "includesPlayerName": false,
+   "prompt": "Três coisas estranhas para um fisiculturista gritar enquanto faz agachamentos pesados",
+   "safetyQuips": [
+    "Mostarda!|Ketchup!|Molho vinagrete!",
+    "Meu Porão Está Vazando!|Preciso de Uma Empresa de Reparos!|Alguma indicação?!",
+    "Esta|Academia|É Assombrada!"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "74919",
+   "includesPlayerName": false,
+   "prompt": "Três avisos que precisam colocar na lateral das latas de cerveja",
+   "safetyQuips": [
+    "pode causar dor de cabeça|pode causar autoestima inflada|pode causar conversas intermináveis",
+    "pode causar ressaca|pode causar compras por impulso|pode causar mensagens para o ex de madrugada"
+   ],
+   "us": false,
+   "x": true
+  },
+  {
+   "id": "74920",
+   "includesPlayerName": false,
+   "prompt": "O seu plano de três passos para derrotar o King Kong",
+   "safetyQuips": [
+    "escalar o Empire State|descobrir por que ele está bravo|resolver com um abraço",
+    "se vestir de macaca sexy|ficar noivo|deixá-lo no altar, devastado"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "74921",
+   "includesPlayerName": false,
+   "prompt": "Três sinais de que você está ficando chato",
+   "safetyQuips": [
+    "as suas festas são às 8 da manhã|e você serve leite semidesnatado|todo mundo vai embora às 9",
+    "você compra uma casa|se empolga com o gramado|começa um podcast de jardinagem"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "74922",
+   "includesPlayerName": false,
+   "prompt": "Três momentos estranhos para começar a gritar “Vrum! Vrum! Vrum!”",
+   "safetyQuips": [
+    "durante os votos de casamento|num recital de escola|depois de uma grande corrida",
+    "enquanto acaricia um gato|enquanto come um taco|enquanto apresenta um programa de rádio",
+    "ao fazer compras no mercado|ao arrumar a cama|qualquer hora fora de um carro"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "74923",
+   "includesPlayerName": false,
+   "prompt": "O seu plano de três passos para criar um monstro estilo Frankenstein",
+   "safetyQuips": [
+    "dar um choque nele com um raio|dar um paletó a ele|e parafusos no pescoço?",
+    "achar um cara grandão|trazer ele de volta à vida|torcer para virar amigo dele"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "74924",
+   "includesPlayerName": false,
+   "prompt": "As três coisas mais ouvidas em locais de trabalho nudistas",
+   "safetyQuips": [
+    "você não pode pegar a minha cadeira emprestada|aumenta o aquecimento|como você roubou um grampeador?",
+    "a gente veio igual!|é sexta casual?|cadê o desinfetante?"
+   ],
+   "us": false,
+   "x": true
+  },
+  {
+   "id": "74925",
+   "includesPlayerName": false,
+   "prompt": "O seu plano de três passos para fugir da prisão que com certeza vai falhar",
+   "safetyQuips": [
+    "pegar uma colher|cavar um túnel|até aquela prisão mais bonita ao lado",
+    "juntar toda a lã que conseguir|tricotar um avião|voar para o Havaí",
+    "dizer “eu amo ficar aqui”|até acreditarem em você|te soltam como punição"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "74926",
+   "includesPlayerName": false,
+   "prompt": "Três jeitos de evitar chorar num filme da Pixar",
+   "safetyQuips": [
+    "pensar em algo horrível|tipo a minha vida|agora fiquei triste",
+    "pensar em coisas felizes|pensar em coisas mais felizes|desistir e chorar",
+    "fazer pausas frequentes|não se envolver|ser vazio por dentro"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "74927",
+   "includesPlayerName": false,
+   "prompt": "A história em três atos da sua vida, até agora",
+   "safetyQuips": [
+    "eu nasci|eu fiz faculdade|foi caro",
+    "eu era uma criança feliz|um adolescente menos feliz|aí eu lutei com um lobisomem",
+    "eu cresci numa cidade pequena|conheci o amor da minha vida|ganhei um cachorro semana passada"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "75042",
+   "includesPlayerName": false,
+   "prompt": "Uau! Cientistas acabaram de descobrir estes três fatos surpreendentes sobre pandas!",
+   "safetyQuips": [
+    "Eles voam|Eles morrem no sol|Não, isso é vampiro",
+    "Eles são fofos demais|Eles odeiam bambu|Eles são feitos de marshmallow",
+    "Eles não são ursos|Eles não são gatos|Eles são, na verdade, gambás gigantes"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "75043",
+   "includesPlayerName": false,
+   "prompt": "As três ações que te banem da Terra de Oz",
+   "safetyQuips": [
+    "roubar tijolos amarelos|criar macacos voadores|golpes por telefone",
+    "roubar o machado do Homem de Lata|xingar o Espantalho|baixar filmes"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "75044",
+   "includesPlayerName": false,
+   "prompt": "Três desculpas ruins para não dar a uma criança a bicicleta que ela queria de aniversário",
+   "safetyQuips": [
+    "estava em falta|bicicleta é muito perigosa|não é o seu aniversário",
+    "bicicletas foram proibidas hoje|o cachorro comeu|bicicletas nem existem de verdade",
+    "a loja estava fechada|eu te dei uma, não dei?|achei que você tinha dito pique"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "9",
+   "includesPlayerName": false,
+   "prompt": "Três palavras que livram você de qualquer multa de velocidade",
+   "safetyQuips": [
+    "Eu|Sou|Batman",
+    "Toma|Aqui|Ouro",
+    "Truque|Mental|Jedi!"
+   ],
+   "us": true,
+   "x": false
+  }
+ ]
+}

@@ -1,0 +1,1140 @@
+{
+ "payload": [
+  {
+   "id": "WALLET",
+   "category": "WALLET",
+   "name": "carteira do pai ou da mãe",
+   "locations": [
+    {
+     "id": "FRIDGETOP",
+     "name": "em cima da geladeira"
+    },
+    {
+     "id": "UNDERCOUCH",
+     "name": "debaixo do sofá"
+    },
+    {
+     "id": "NEXTTOTOILET",
+     "name": "ao lado do vaso sanitário"
+    },
+    {
+     "id": "YARD",
+     "name": "quintal dos fundos"
+    },
+    {
+     "id": "PANTS",
+     "name": "bolso da calça de ontem"
+    },
+    {
+     "id": "CAR",
+     "name": "dentro do carro"
+    }
+   ]
+  },
+  {
+   "id": "LIPBALM",
+   "category": "LIPBALM",
+   "name": "protetor labial",
+   "locations": [
+    {
+     "id": "CUSIONS",
+     "name": "almofadas do sofá"
+    },
+    {
+     "id": "COUCH",
+     "name": "debaixo do sofá"
+    },
+    {
+     "id": "STAIRS",
+     "name": "perto da escada"
+    },
+    {
+     "id": "CLOSET",
+     "name": "armário de serviço"
+    },
+    {
+     "id": "FRIDGE",
+     "name": "geladeira"
+    },
+    {
+     "id": "LAUNDRY",
+     "name": "cesto de roupa suja"
+    },
+    {
+     "id": "TOILET",
+     "name": "ao lado do vaso sanitário"
+    }
+   ]
+  },
+  {
+   "id": "DINNERWARE",
+   "category": "DINNERWARE",
+   "name": "a louça boa",
+   "locations": [
+    {
+     "id": "DISHWASHER",
+     "name": "na lava-louças"
+    },
+    {
+     "id": "HIGHCAB",
+     "name": "armário alto"
+    },
+    {
+     "id": "GARAGE",
+     "name": "na garagem"
+    },
+    {
+     "id": "PROMO",
+     "name": "atrás dos copos promocionais de fast food"
+    },
+    {
+     "id": "CUTTERS",
+     "name": "debaixo da pilha de forminhas de biscoito"
+    },
+    {
+     "id": "ATTIC",
+     "name": "lá no sótão"
+    }
+   ]
+  },
+  {
+   "id": "THERMOMETER",
+   "category": "THERMOMETER",
+   "name": "o termômetro",
+   "locations": [
+    {
+     "id": "CABINET",
+     "name": "armário do banheiro"
+    },
+    {
+     "id": "DRAWER",
+     "name": "gaveta de bagunça"
+    },
+    {
+     "id": "PLASTIC",
+     "name": "gavetinhas plásticas organizadoras"
+    },
+    {
+     "id": "TOILETTHERM",
+     "name": "atrás do vaso sanitário"
+    },
+    {
+     "id": "BIN",
+     "name": "caixa etiquetada “termômetros”"
+    },
+    {
+     "id": "PILE",
+     "name": "pilha de coisas da última vez que ficamos doentes"
+    }
+   ]
+  },
+  {
+   "id": "ADAPTERS",
+   "category": "ADAPTERS",
+   "name": "adaptadores de tomada internacionais",
+   "locations": [
+    {
+     "id": "ATTIC2",
+     "name": "sótão"
+    },
+    {
+     "id": "BACKCLOSET",
+     "name": "o fundão do armário"
+    },
+    {
+     "id": "SUITCASES",
+     "name": "dentro das malas velhas"
+    },
+    {
+     "id": "KID",
+     "name": "pilha de coisas com que as crianças estavam brincando"
+    },
+    {
+     "id": "UNDERWEAR",
+     "name": "gaveta de cuecas"
+    },
+    {
+     "id": "DUFFEL",
+     "name": "fundo desta mochila de viagem esquisita"
+    }
+   ]
+  },
+  {
+   "id": "GORBO",
+   "category": "GORBO",
+   "name": "o boleto do financiamento",
+   "locations": [
+    {
+     "id": "SUITCASE",
+     "name": "debaixo da mala do Gorbo"
+    },
+    {
+     "id": "CLOTHES",
+     "name": "debaixo das roupas do Gorbo"
+    },
+    {
+     "id": "CANDY",
+     "name": "debaixo das embalagens de doce do Gorbo"
+    },
+    {
+     "id": "CREAMS",
+     "name": "debaixo das pomadas para assadura do Gorbo"
+    },
+    {
+     "id": "GORBO",
+     "name": "debaixo do Gorbo"
+    }
+   ]
+  },
+  {
+   "id": "LOOSECHANGE",
+   "category": "LOOSECHANGE",
+   "name": "trocados",
+   "locations": [
+    {
+     "id": "LEFTCOUCH",
+     "name": "debaixo da almofada esquerda do sofá"
+    },
+    {
+     "id": "CENTERCOUCH",
+     "name": "debaixo da almofada do meio do sofá"
+    },
+    {
+     "id": "RIGHTCOUCH",
+     "name": "debaixo da almofada direita do sofá"
+    },
+    {
+     "id": "ARMCHAIR",
+     "name": "atrás da poltrona"
+    },
+    {
+     "id": "BLANKET",
+     "name": "dentro do cobertor grande"
+    },
+    {
+     "id": "FUND",
+     "name": "pote com a etiqueta “FUNDO DE EMERGÊNCIA NÃO MEXER”"
+    }
+   ]
+  },
+  {
+   "id": "ASTEROIDLASER",
+   "category": "ASTEROIDLASER",
+   "name": "o componente do laser",
+   "locations": [
+    {
+     "id": "ENGINE",
+     "name": "dentro do motor do carro"
+    },
+    {
+     "id": "ROBOT",
+     "name": "dentro do robô de brinquedo"
+    },
+    {
+     "id": "HVAC",
+     "name": "dentro do sistema de ar-condicionado"
+    },
+    {
+     "id": "RADIO",
+     "name": "dentro do rádio de ondas curtas"
+    },
+    {
+     "id": "GARAGELASER",
+     "name": "dentro do controle do portão da garagem"
+    }
+   ]
+  },
+  {
+   "id": "CLUES",
+   "category": "CLUES",
+   "name": "pistas importantes",
+   "locations": [
+    {
+     "id": "CULDESAC",
+     "name": "rua sem saída tranquila do subúrbio"
+    },
+    {
+     "id": "AMUSE",
+     "name": "parque de diversões abandonado"
+    },
+    {
+     "id": "BASKETBALL",
+     "name": "velha quadra de tênis que ninguém usa (construíram uma nova)"
+    },
+    {
+     "id": "OLDMAN",
+     "name": "quintal do Seu Velhote"
+    },
+    {
+     "id": "HIGHSCHOOL",
+     "name": "estacionamento do colégio"
+    }
+   ]
+  },
+  {
+   "id": "NEWCAR",
+   "category": "NEWCAR",
+   "name": "tralhas para vender",
+   "locations": [
+    {
+     "id": "OLDCLOTHES",
+     "name": "armário de roupas"
+    },
+    {
+     "id": "OLDPHONES",
+     "name": "pilha de celulares antigos"
+    },
+    {
+     "id": "ACTIONFIGURES",
+     "name": "coleção de bonecos de ação vintage"
+    },
+    {
+     "id": "UNLABELED",
+     "name": "caixa sem etiqueta na garagem"
+    },
+    {
+     "id": "APPLIANCES",
+     "name": "armário de eletrodomésticos pouco usados"
+    }
+   ]
+  },
+  {
+   "id": "DANCESNACKS",
+   "category": "DANCESNACKS",
+   "name": "os petiscos bons",
+   "locations": [
+    {
+     "id": "BLEACHERS",
+     "name": "debaixo da arquibancada"
+    },
+    {
+     "id": "DJ",
+     "name": "ao lado do DJ"
+    },
+    {
+     "id": "PHOTOBOOTH",
+     "name": "cabine de fotos"
+    },
+    {
+     "id": "JANITOR",
+     "name": "armário do zelador"
+    }
+   ]
+  },
+  {
+   "id": "SLUMBERSEARCH",
+   "category": "SLUMBERSEARCH",
+   "name": "as crianças que fugiram escondidas",
+   "locations": [
+    {
+     "id": "GARAGESLUMBER",
+     "name": "garagem"
+    },
+    {
+     "id": "NEIGHBORYARD",
+     "name": "quintal do vizinho"
+    },
+    {
+     "id": "STORMDRAIN",
+     "name": "bueiro assustador"
+    },
+    {
+     "id": "CONVENIENCE",
+     "name": "estacionamento da loja de conveniência"
+    },
+    {
+     "id": "CIRCUS",
+     "name": "circo itinerante"
+    },
+    {
+     "id": "HOUSE",
+     "name": "de volta em casa"
+    }
+   ]
+  },
+  {
+   "id": "MAKEUPWORK",
+   "category": "MAKEUPWORK",
+   "name": "a lição de casa que você perdeu",
+   "locations": [
+    {
+     "id": "ATTICKWORK",
+     "name": "sótão"
+    },
+    {
+     "id": "BACKCLOSETWORK",
+     "name": "o fundão do armário"
+    },
+    {
+     "id": "SUITCASESWORK",
+     "name": "dentro das malas velhas"
+    },
+    {
+     "id": "KIDWORK",
+     "name": "pilha de coisas com que as crianças estavam brincando"
+    },
+    {
+     "id": "UNDERWEARWORK",
+     "name": "gaveta de cuecas"
+    },
+    {
+     "id": "DUFFELWORK",
+     "name": "fundo desta mochila de viagem esquisita"
+    }
+   ]
+  },
+  {
+   "id": "GUITAR",
+   "category": "GUITAR",
+   "name": "aquele violão antigo",
+   "locations": [
+    {
+     "id": "CLOSETGUITAR",
+     "name": "armário"
+    },
+    {
+     "id": "PLAYROOM",
+     "name": "sala de brinquedos"
+    },
+    {
+     "id": "BASEMENT",
+     "name": "porão"
+    },
+    {
+     "id": "SECRETBASE",
+     "name": "porão secreto"
+    },
+    {
+     "id": "ATTICGUITAR",
+     "name": "sótão"
+    }
+   ]
+  },
+  {
+   "id": "GRONK",
+   "category": "GRONK",
+   "name": "parafernália de gronk",
+   "locations": [
+    {
+     "id": "BEDGRONK",
+     "name": "debaixo da cama"
+    },
+    {
+     "id": "DESKGRONK",
+     "name": "dentro das gavetas da escrivaninha"
+    },
+    {
+     "id": "BOOKGRONK",
+     "name": "dentro de livros ocos"
+    },
+    {
+     "id": "CANDYGRONK",
+     "name": "debaixo da pilha de embalagens de doce"
+    },
+    {
+     "id": "CLOSETGRONK",
+     "name": "fundo do armário"
+    },
+    {
+     "id": "LIZARDGRONK",
+     "name": "dentro do terrário do lagarto de estimação"
+    }
+   ]
+  },
+  {
+   "id": "DIGSITE",
+   "category": "DIGSITE",
+   "name": "um bom lugar para a cápsula do tempo",
+   "locations": [
+    {
+     "id": "OAK",
+     "name": "debaixo do carvalho sombrio"
+    },
+    {
+     "id": "ANTHILL",
+     "name": "formigueiro ameaçador"
+    },
+    {
+     "id": "CLOTHESLINE",
+     "name": "perto do varal"
+    },
+    {
+     "id": "HAMMOCK",
+     "name": "ao lado da rede"
+    },
+    {
+     "id": "CHAINLINK",
+     "name": "perto da cerca de arame"
+    },
+    {
+     "id": "GRAVEL",
+     "name": "o lugar estranho cheio de cascalho"
+    }
+   ]
+  },
+  {
+   "id": "ROMPO",
+   "category": "ROMPO",
+   "name": "o amado jogo de copo e bolinha perdido do primo Rompo",
+   "locations": [
+    {
+     "id": "VACUUM",
+     "name": "dentro do aspirador que o Rompo destruiu"
+    },
+    {
+     "id": "ROOF",
+     "name": "o telhado onde o Rompo ficou preso"
+    },
+    {
+     "id": "KITCHENWRECK",
+     "name": "os destroços queimados da cozinha"
+    },
+    {
+     "id": "HAND",
+     "name": "na mão do Rompo o tempo todo"
+    }
+   ]
+  },
+  {
+   "id": "SCARLETLETTER",
+   "category": "SCARLETLETTER",
+   "name": "o tema mais dominante de “A Letra Escarlate”",
+   "locations": [
+    {
+     "id": "MORAL",
+     "name": "moralidade e justiça"
+    },
+    {
+     "id": "REVENGE",
+     "name": "o conceito de vingança\n"
+    },
+    {
+     "id": "FEMININITY",
+     "name": "a noção de feminilidade da sociedade\n"
+    },
+    {
+     "id": "FORGIVE",
+     "name": "a ideia de perdão\n"
+    }
+   ]
+  },
+  {
+   "id": "COALS",
+   "category": "COALS",
+   "name": "as brasas escolhidas do submundo",
+   "locations": [
+    {
+     "id": "SHED",
+     "name": "galpão"
+    },
+    {
+     "id": "COALSGARAGE",
+     "name": "na garagem"
+    },
+    {
+     "id": "BOX",
+     "name": "caixa de relíquias de família"
+    },
+    {
+     "id": "TARP",
+     "name": "debaixo da lona velha"
+    },
+    {
+     "id": "DUNGEON",
+     "name": "a masmorra de casa"
+    }
+   ]
+  },
+  {
+   "id": "HOTSAUCE",
+   "category": "HOTSAUCE",
+   "name": "molho de pimenta ardido",
+   "locations": [
+    {
+     "id": "KITCHENCAB",
+     "name": "armário da cozinha"
+    },
+    {
+     "id": "GRILLDRAWER",
+     "name": "gaveta da churrasqueira"
+    },
+    {
+     "id": "CATBED",
+     "name": "caminha do gato"
+    },
+    {
+     "id": "GRAMPASTASH",
+     "name": "o estoque secreto do vovô"
+    },
+    {
+     "id": "SAUCEHOLE",
+     "name": "o Buraco do Molho"
+    }
+   ]
+  },
+  {
+   "id": "OUTSIDE",
+   "category": "OUTSIDE",
+   "name": "o gato",
+   "locations": [
+    {
+     "id": "CATROOF",
+     "name": "no telhado"
+    },
+    {
+     "id": "NEIGHBORS_HOUSE",
+     "name": "na casa do vizinho"
+    },
+    {
+     "id": "PETUNIA_PATCH",
+     "name": "no canteiro de petúnias"
+    },
+    {
+     "id": "UNDER_DECK",
+     "name": "debaixo do deque"
+    },
+    {
+     "id": "GARBAGE",
+     "name": "no lixo"
+    },
+    {
+     "id": "IN_TREE",
+     "name": "lá em cima da árvore"
+    },
+    {
+     "id": "CAR_HOOD",
+     "name": "no capô do carro"
+    }
+   ]
+  },
+  {
+   "id": "INSOLES",
+   "category": "INSOLES",
+   "name": "palmilhas ortopédicas do pai ou da mãe",
+   "locations": [
+    {
+     "id": "UNDERBED",
+     "name": "debaixo da cama"
+    },
+    {
+     "id": "CATSTUFF",
+     "name": "nas coisas do gato"
+    },
+    {
+     "id": "REMOTEBASKET",
+     "name": "cesta de controles remotos"
+    },
+    {
+     "id": "UNDERTABLE",
+     "name": "debaixo da mesa de jantar"
+    },
+    {
+     "id": "INSHOES",
+     "name": "dentro dos sapatos, onde devem ficar"
+    }
+   ]
+  },
+  {
+   "id": "PROMISERING",
+   "category": "PROMISERING",
+   "name": "anel de compromisso do adolescente",
+   "locations": [
+    {
+     "id": "ONDRESSER",
+     "name": "na cômoda"
+    },
+    {
+     "id": "CLOSET3",
+     "name": "no armário"
+    },
+    {
+     "id": "FISHBOWL",
+     "name": "no aquário"
+    },
+    {
+     "id": "JEANSHORTS",
+     "name": "bolso do short jeans"
+    },
+    {
+     "id": "JEWELRYBOX",
+     "name": "porta-joias"
+    }
+   ]
+  },
+  {
+   "id": "CANDLES",
+   "category": "CANDLES",
+   "name": "velinhas de aniversário",
+   "locations": [
+    {
+     "id": "JUNKDRAWER",
+     "name": "gaveta de bagunça"
+    },
+    {
+     "id": "PURSE",
+     "name": "bolsa"
+    },
+    {
+     "id": "PANTRY",
+     "name": "despensa"
+    },
+    {
+     "id": "CRAFTCLOSET",
+     "name": "armário de artesanato"
+    },
+    {
+     "id": "GARAGE2",
+     "name": "garagem"
+    },
+    {
+     "id": "CAKE",
+     "name": "bolo do ano passado"
+    }
+   ]
+  },
+  {
+   "id": "RABBITFOOT",
+   "category": "RABBITFOOT",
+   "name": "pé de coelho da sorte",
+   "locations": [
+    {
+     "id": "UNDERLADDER",
+     "name": "debaixo da escada"
+    },
+    {
+     "id": "BROKENMIRROR",
+     "name": "ao lado do espelho quebrado"
+    },
+    {
+     "id": "BLACKCAT",
+     "name": "no caminho de um gato preto"
+    },
+    {
+     "id": "CRACK",
+     "name": "numa rachadura da calçada"
+    },
+    {
+     "id": "OTHERFEET",
+     "name": "ao lado de outros treze pés"
+    }
+   ]
+  },
+  {
+   "id": "DRIVERSLICENSE",
+   "category": "DRIVERSLICENSE",
+   "name": "carteira de motorista",
+   "locations": [
+    {
+     "id": "WALLET",
+     "name": "carteira"
+    },
+    {
+     "id": "DESKDRAWER",
+     "name": "gaveta da escrivaninha"
+    },
+    {
+     "id": "GLOVECOMPARTMENT",
+     "name": "porta-luvas"
+    },
+    {
+     "id": "FILING",
+     "name": "arquivo"
+    },
+    {
+     "id": "MICROWAVE",
+     "name": "dentro do micro-ondas"
+    }
+   ]
+  },
+  {
+   "id": "STUDENTID",
+   "category": "STUDENTID",
+   "name": "carteirinha de estudante",
+   "locations": [
+    {
+     "id": "UNDERBED2",
+     "name": "debaixo da cama"
+    },
+    {
+     "id": "KHAKIS",
+     "name": "bolsos da calça cáqui"
+    },
+    {
+     "id": "LAVALAMP",
+     "name": "ao lado da lâmpada de lava"
+    },
+    {
+     "id": "COMICBOOK",
+     "name": "dentro da revista em quadrinhos"
+    },
+    {
+     "id": "BLACKLIGHT",
+     "name": "embaixo do pôster de luz negra"
+    }
+   ]
+  },
+  {
+   "id": "HAIRTIE",
+   "category": "HAIRTIE",
+   "name": "um elástico de cabelo",
+   "locations": [
+    {
+     "id": "CLOSET4",
+     "name": "armário"
+    },
+    {
+     "id": "BATHROOMDRAWER",
+     "name": "gaveta do banheiro"
+    },
+    {
+     "id": "VANITY",
+     "name": "a penteadeira"
+    },
+    {
+     "id": "COUCHCUSHIONS",
+     "name": "nas almofadas do sofá"
+    },
+    {
+     "id": "HIGHPILE",
+     "name": "carpete felpudo"
+    }
+   ]
+  },
+  {
+   "id": "BASEBALL",
+   "category": "BASEBALL",
+   "name": "bola de beisebol perdida",
+   "locations": [
+    {
+     "id": "NEIGHBORYARD2",
+     "name": "quintal do vizinho"
+    },
+    {
+     "id": "NEIGHBORPORCH",
+     "name": "varanda do vizinho"
+    },
+    {
+     "id": "NEIGHBORFLOWERS",
+     "name": "canteiro de flores do vizinho"
+    },
+    {
+     "id": "NEIGHBORDRIVE",
+     "name": "garagem do vizinho"
+    },
+    {
+     "id": "NEIGHBORWINDOW",
+     "name": "outro lado da janela quebrada do vizinho"
+    }
+   ]
+  },
+  {
+   "id": "DENTURES",
+   "category": "DENTURES",
+   "name": "dentadura do vovô",
+   "locations": [
+    {
+     "id": "KITCHENSINK",
+     "name": "pia da cozinha"
+    },
+    {
+     "id": "LIVINGROOMFLOOR",
+     "name": "chão da sala"
+    },
+    {
+     "id": "TOILETTANK",
+     "name": "caixa acoplada do vaso sanitário"
+    },
+    {
+     "id": "DININGROOMTABLE",
+     "name": "mesa de jantar"
+    },
+    {
+     "id": "INFRIDGE",
+     "name": "na geladeira"
+    }
+   ]
+  },
+  {
+   "id": "BEEPING",
+   "category": "BEEPING",
+   "name": "seja lá o que está fazendo esse bipe",
+   "locations": [
+    {
+     "id": "SMOKEDETECTOR",
+     "name": "detector de fumaça"
+    },
+    {
+     "id": "CO2ALARM",
+     "name": "alarme de monóxido de carbono"
+    },
+    {
+     "id": "SECURITY",
+     "name": "sistema de segurança"
+    },
+    {
+     "id": "CABLEBOX",
+     "name": "decodificador de TV a cabo"
+    },
+    {
+     "id": "COMPUTER",
+     "name": "computador"
+    },
+    {
+     "id": "METALBOX",
+     "name": "misteriosa caixa de metal que você nunca viu antes"
+    }
+   ]
+  },
+  {
+   "id": "INKCARTRIDGE",
+   "category": "INKCARTRIDGE",
+   "name": "cartucho de tinta ciano",
+   "locations": [
+    {
+     "id": "CLOSET5",
+     "name": "armário"
+    },
+    {
+     "id": "GARAGE3",
+     "name": "garagem"
+    },
+    {
+     "id": "SHED2",
+     "name": "galpão"
+    },
+    {
+     "id": "DESKDRAWER2",
+     "name": "gaveta da escrivaninha"
+    },
+    {
+     "id": "ATTIC3",
+     "name": "sótão"
+    },
+    {
+     "id": "BASEMENT2",
+     "name": "porão"
+    }
+   ]
+  },
+  {
+   "id": "GLASSEYE",
+   "category": "GLASSEYE",
+   "name": "olho de vidro da vovó",
+   "locations": [
+    {
+     "id": "UNDERBED3",
+     "name": "debaixo da cama"
+    },
+    {
+     "id": "UNDERCOUCH2",
+     "name": "debaixo do sofá"
+    },
+    {
+     "id": "UNDERTABLE2",
+     "name": "debaixo da mesa"
+    },
+    {
+     "id": "UNDERTV",
+     "name": "debaixo da TV"
+    },
+    {
+     "id": "CATSMOUTH",
+     "name": "a boca do gato"
+    }
+   ]
+  },
+  {
+   "id": "WORDJUMBLE",
+   "category": "WORDJUMBLE",
+   "name": "a palavra elefante neste caça-palavras",
+   "locations": [
+    {
+     "id": "HORIZONTAL",
+     "name": "na horizontal"
+    },
+    {
+     "id": "VERTICAL",
+     "name": "na vertical"
+    },
+    {
+     "id": "DIAGONAL",
+     "name": "na diagonal"
+    },
+    {
+     "id": "FORWARDS",
+     "name": "de frente para trás"
+    },
+    {
+     "id": "BACKWARDS",
+     "name": "de trás para frente"
+    }
+   ]
+  },
+  {
+   "id": "THUMBTACK",
+   "category": "THUMBTACK",
+   "name": "tachinha caída",
+   "locations": [
+    {
+     "id": "CARPET",
+     "name": "carpete"
+    },
+    {
+     "id": "DOORMAT",
+     "name": "capacho"
+    },
+    {
+     "id": "THROWRUG",
+     "name": "tapete"
+    },
+    {
+     "id": "BATHMAT",
+     "name": "tapete de banheiro"
+    },
+    {
+     "id": "SHOESOLE",
+     "name": "sola do sapato"
+    }
+   ]
+  },
+  {
+   "id": "QUARTERS",
+   "category": "QUARTERS",
+   "name": "coleção de moedas de estados",
+   "locations": [
+    {
+     "id": "COINDESK",
+     "name": "mesa de moedas"
+    },
+    {
+     "id": "STAMPDRAWER",
+     "name": "gaveta de selos"
+    },
+    {
+     "id": "COMICBOOKSHELF",
+     "name": "prateleira de gibis"
+    },
+    {
+     "id": "ROCKDISPLAY",
+     "name": "vitrine de pedras"
+    },
+    {
+     "id": "FIGUREINENOOK",
+     "name": "cantinho de estatuetas colecionáveis"
+    }
+   ]
+  },
+  {
+   "id": "THINGY",
+   "category": "THINGY",
+   "name": "aquela coisinha que pusemos nas chaves para não perdê-las",
+   "locations": [
+    {
+     "id": "JUNKDRAWER2",
+     "name": "gaveta de bagunça"
+    },
+    {
+     "id": "DOODADDRAWER",
+     "name": "gaveta de badulaques"
+    },
+    {
+     "id": "LOSTITEMLEDGE",
+     "name": "prateleira dos objetos perdidos"
+    },
+    {
+     "id": "ATTIC4",
+     "name": "sótão"
+    },
+    {
+     "id": "BASEMENT3",
+     "name": "porão"
+    },
+    {
+     "id": "PILEBOXES",
+     "name": "pilha de caixas de papelão"
+    }
+   ]
+  },
+  {
+   "id": "TIMEMIME",
+   "category": "TIMEMIME",
+   "name": "o 6º DVD da caixa de edição especial de “Mímico do Tempo”",
+   "locations": [
+    {
+     "id": "DEN",
+     "name": "escritório"
+    },
+    {
+     "id": "BASEMENT4",
+     "name": "porão"
+    },
+    {
+     "id": "FIREPLACE",
+     "name": "lareira"
+    },
+    {
+     "id": "TRASH",
+     "name": "lixo"
+    },
+    {
+     "id": "BEHINDSOFA",
+     "name": "atrás do sofá"
+    }
+   ]
+  },
+  {
+   "id": "MOTIVATIONALNOTE",
+   "category": "MOTIVATIONALNOTE",
+   "name": "bilhete motivacional constrangedor (é MUITO constrangedor!)",
+   "locations": [
+    {
+     "id": "TRASH2",
+     "name": "lixo"
+    },
+    {
+     "id": "BATHROOMMIRROR",
+     "name": "espelho do banheiro"
+    },
+    {
+     "id": "DESKDRAWER3",
+     "name": "gaveta da escrivaninha"
+    },
+    {
+     "id": "BACKPACK",
+     "name": "mochila"
+    },
+    {
+     "id": "FRONTPORCH",
+     "name": "varanda da frente"
+    }
+   ]
+  },
+  {
+   "id": "RUINEDSALAD",
+   "category": "RUINEDSALAD",
+   "name": "um lugar para enterrar a salada estragada",
+   "locations": [
+    {
+     "id": "HOLE1",
+     "name": "buraco no quintal dos fundos"
+    },
+    {
+     "id": "HOLE2",
+     "name": "outro buraco no quintal dos fundos"
+    },
+    {
+     "id": "HOLE3",
+     "name": "buraco no jardim da frente"
+    },
+    {
+     "id": "ATTIC5",
+     "name": "sótão"
+    },
+    {
+     "id": "SALADTREE",
+     "name": "a árvore da salada"
+    }
+   ]
+  }
+ ]
+}

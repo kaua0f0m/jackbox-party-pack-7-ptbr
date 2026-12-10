@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "O Lago dos Cisnes",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "story",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "play",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "hard",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "cisne|lago",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "Swan Lake |Swan Lakes|Swanlake|Swan Lake Ballet|Swan Ballet|Swans Lake",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

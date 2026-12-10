@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "Uma Babá Quase Perfeita",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "story",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "movie",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "medium",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "Uma Baba Quase Perfeita|Mrs. Doubtfire|Doubtfire|Mrs Doubtfire|Miss Doubtfire|Misses Doubtfire|Mrs. Dowtfire|Mrs Dowtfire|Ms Doubtfire|Ms. Doubtfire",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

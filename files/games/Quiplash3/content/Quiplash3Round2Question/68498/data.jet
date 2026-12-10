@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "O que Deus estava pensando quando projetou o bumbum",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "Quero que seja atraente, mas também fedido|Quanto pelo devo colocar nele?|Preciso fazer esse “cocô” sair de algum lugar",
+   "n": "SafetyQuips"
+  }
+ ]
+}

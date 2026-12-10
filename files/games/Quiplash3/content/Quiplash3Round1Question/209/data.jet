@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "<PRONOUN> mom | mom|<PRONOUN> moms | moms|<PRONOUN> mother | mother|<PRONOUN>mothers | mothers|<PRONOUN> parents | parents|<PRONOUN> folks | folks|<PRONOUN> dad | dad|<PRONOUN> dads | dads|<PRONOUN> father | father|<PRONOUN> fathers | fathers",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "And then all of a sudden they’re REALLY angry at themselves for not calling home more often.",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Em noite de lua cheia, um pequeno número de pessoas vira <BLANK>",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "babacas de verdade|lobisqualquercoisa|elas mesmas mais jovens",
+   "n": "SafetyQuips"
+  }
+ ]
+}

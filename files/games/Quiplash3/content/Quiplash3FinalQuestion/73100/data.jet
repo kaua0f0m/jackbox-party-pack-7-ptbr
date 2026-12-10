@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Três coisas aterrorizantes para encontrar na floresta",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "um urso|um fantasma|os seus arrependimentos do passado|um disco voador|um vampiro|a sua dívida no cartão de crédito|um solitário rabugento|mas ele quer sair com você|e falar de fantasy game",
+   "n": "SafetyQuips"
+  }
+ ]
+}

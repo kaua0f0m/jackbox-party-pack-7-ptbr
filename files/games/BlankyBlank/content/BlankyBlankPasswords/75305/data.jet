@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "Coronel Sanders",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "person",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "mascot",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "hard",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "Colonel Sanders|kernel sanders|KFC guy|Colonel Sander|Kernel Sander|The KFC Man|The KFC Guy|KFC Grandpa|Mr. Sanders",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

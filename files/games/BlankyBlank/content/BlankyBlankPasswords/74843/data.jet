@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "Chapeuzinho Vermelho",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "story",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "myth",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "easy",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "vermelho",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "Little Red Riding Hood|Red Riding Hood|Lil Red Riding Hood|Riding Hood",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

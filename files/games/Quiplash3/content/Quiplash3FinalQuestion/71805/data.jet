@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "As três coisas que te preocupariam se aparecessem nos seus sonhos",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "um pato gigante|que sabe o meu nome|e é o meu pai?|um manequim|uma motosserra falante|um unicórnio com o meu rosto|um lobisomem|um Frankenstein|um coro de Dráculas",
+   "n": "SafetyQuips"
+  }
+ ]
+}

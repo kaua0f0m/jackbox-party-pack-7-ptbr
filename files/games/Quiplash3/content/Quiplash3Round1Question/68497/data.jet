@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "A pior coisa para ver pelo telescópio vindo em direção à Terra",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "uma bola gigante de cuecas usadas|aquele jacaré que você jogou na privada quando era criança|uma castanha gigante! (Eu tenho alergia)",
+   "n": "SafetyQuips"
+  }
+ ]
+}

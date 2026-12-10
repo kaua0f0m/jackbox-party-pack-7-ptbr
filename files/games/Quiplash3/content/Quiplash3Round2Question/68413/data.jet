@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "A primeira fala do show solo de <ANYPLAYER>",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "Ah, oi! Eu não tinha visto você aí.|Você deve estar se perguntando como eu vim parar nesta situação.|Quantas galinhas CABEM num carro?",
+   "n": "SafetyQuips"
+  }
+ ]
+}

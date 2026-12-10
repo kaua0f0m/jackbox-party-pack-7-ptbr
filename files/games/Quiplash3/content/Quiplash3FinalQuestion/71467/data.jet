@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "O meu professor de educação física me ensinou três coisas: <BLANK>, <BLANK> e <BLANK>",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "pular|correr|fingir lesões|olhos claros|coração cheio|às vezes a gente perde|matemática|ciências|a nossa escola não tinha verba",
+   "n": "SafetyQuips"
+  }
+ ]
+}

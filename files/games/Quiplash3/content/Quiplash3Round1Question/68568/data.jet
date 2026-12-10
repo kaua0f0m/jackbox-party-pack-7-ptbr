@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Algo esquisito para um dentista dizer enquanto você está na cadeira",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "vamos dar uma olhada nessa pinta|Então, eu estou me divorciando. Que droga.|boca é nojenta, se você parar para pensar",
+   "n": "SafetyQuips"
+  }
+ ]
+}

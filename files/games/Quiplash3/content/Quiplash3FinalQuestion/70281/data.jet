@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "As três coisas que você precisa fazer para ser um bom cachorro... um cachorro tão bom",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "sentar|rolar|resolver crimes|buscar o graveto|buscar a bolinha|parar de tentar fazer o “buscar” pegar|sentar|ficar|gerenciar meu fundo de aposentadoria",
+   "n": "SafetyQuips"
+  }
+ ]
+}

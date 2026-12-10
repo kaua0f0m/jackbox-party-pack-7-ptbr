@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "A função mais estranha que a armadura de alta tecnologia do Homem de Ferro consegue executar",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "cafeteira expresso|massagem sueca|aparar a barba no estilo “Tony Stark”",
+   "n": "SafetyQuips"
+  }
+ ]
+}

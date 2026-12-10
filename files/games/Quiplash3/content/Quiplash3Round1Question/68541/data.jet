@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "A celebridade carente de atenção que aparece quando você fala o nome dela cinco vezes para o espelho",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "qualquer astro do hip hop|um participante do Casamento às Cegas|aquele cara do Saturday Night Live",
+   "n": "SafetyQuips"
+  }
+ ]
+}

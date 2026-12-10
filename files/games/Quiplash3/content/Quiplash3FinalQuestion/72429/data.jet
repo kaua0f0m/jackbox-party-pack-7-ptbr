@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Três coisas que você mudaria no Superman para ele ser mais identificável",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "sem poderes|sem emprego|peraí, esse sou eu|dar a ele uma roupa nova|tipo de morcego|mas tipo, de um morcego rico|tem financiamento estudantil|tem um emprego sem futuro|ama água com gás aromatizada",
+   "n": "SafetyQuips"
+  }
+ ]
+}

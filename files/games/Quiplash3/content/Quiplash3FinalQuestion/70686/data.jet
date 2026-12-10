@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Três palavras-chave que com certeza trariam <ANYPLAYER> na primeira página dos resultados",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "legal|muito legal|legal demais, sinceramente|inteligente|muito inteligente|inteligente demais para elogios|banco|assalto|sério, pesquise",
+   "n": "SafetyQuips"
+  }
+ ]
+}

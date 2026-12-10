@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "O Ônibus Mágico",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "story",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "animation",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "medium",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "mágico|escola",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "O Onibus Magico|The Magic School Bus|Magic School Bus|Magic Schoolbus|The Magic Schoolbus",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

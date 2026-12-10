@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "As três coisas que os alienígenas pensam ao nos observar de longe",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "eles gostam mesmo de poluição|eles gastam muito com roupa|eu sinto falta do Road Rules da MTV|eles ficam bravos demais|principalmente com o trânsito|e com tudo, na real|eles não são muito inteligentes|são muito impulsivos|por que os cachorros não mandam?",
+   "n": "SafetyQuips"
+  }
+ ]
+}

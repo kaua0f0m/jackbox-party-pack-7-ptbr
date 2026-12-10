@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Nem tudo é estudo da Bíblia! Nas quartas-feiras, o grupo de jovens da igreja costuma <BLANK>",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "escrever limeriques safados|aproveitar um bom rodízio",
+   "n": "SafetyQuips"
+  }
+ ]
+}

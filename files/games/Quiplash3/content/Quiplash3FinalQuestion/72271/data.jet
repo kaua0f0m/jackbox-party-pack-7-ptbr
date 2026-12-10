@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Não é o seu PIOR pesadelo até que apareçam <BLANK>, <BLANK> e finalmente <BLANK>",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "um palhaço|um machadinho|um hotel abandonado|aula de educação física|uma corda no teto|centenas de pessoas esperando|uma avestruz|o meu padrasto|um esquema de enriquecimento rápido",
+   "n": "SafetyQuips"
+  }
+ ]
+}

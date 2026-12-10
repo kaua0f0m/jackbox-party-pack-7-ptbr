@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Três atividades extracurriculares numa escola de ensino médio muito, muito, muito rica",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "Investimento Competitivo|Adestramento|Aquisição de Arte|Limpeza de Joias|Lavagem de Dinheiro|Propriedade de Time de Beisebol|Bronca no Mordomo|Festa de Acompanhamento da Bolsa|Mimos 101",
+   "n": "SafetyQuips"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "Operação Cupido",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "story",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "movie",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "hard",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "pais|armadilha",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "Operacao Cupido|The Parent Trap|Parent Trap",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

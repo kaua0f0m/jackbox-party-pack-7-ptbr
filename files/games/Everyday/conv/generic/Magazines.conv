@@ -1,0 +1,24 @@
+MAIN(Neighbor Kid): Oi, eu gostaria de te vender umas revistas. O que você gostaria?
+-GARDENS-> Jardins Duvidosos
+-CELEB-> Almoços de Celebridades
+-DOGS-> Cães & Munição
+-NONE-> A gente não é muito de ler
+
+GARDENS(Neighbor Kid): Ótimo! Assine aqui!
+-SUCCESS-> Esta revista é só para adultos chatos.
+
+CELEB(Neighbor Kid): Ótimo! Assine aqui!
+-SUCCESS-> Vou buscar uns ótimos conteúdos de sanduíche.
+
+DOGS(Neighbor Kid): Ótimo! Assine aqui!
+-SUCCESS-> Agora estou numa lista de vigilância.
+
+NONE(Neighbor Kid): Ah, é mesmo? Tem certeza?
+-SUCCESS-> Estou salvando as árvores!
+-TRYAGAIN-> Não...
+
+TRYAGAIN(Neighbor Kid):
+-GARDENS-> Jardins Duvidosos
+-CELEB-> Almoços de Celebridades
+-DOGS-> Cães & Munição
+-NONE-> O impresso morreu!

@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Três formatos rejeitados de nugget de frango",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "cachorros-quentes|a Esfinge|uma tartaruga triste|frutas|legumes|um mapa da Terra-média|bundões|bundinhas|qualquer bunda, na real",
+   "n": "SafetyQuips"
+  }
+ ]
+}

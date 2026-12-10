@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "Máquina Mortífera",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "story",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "movie",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "medium",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "Maquina Mortifera|Lethal Weapon|Lethle Weapon|Leathal Weapon|Lethel Weapon|Leathal Wepon|Lethal Wepon|Lethel Wepon|The Lethal Weapon",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

@@ -1,0 +1,371 @@
+DEF EPISODE "Treehouse"
+    SET CHOOSABLE TRUE
+    SET EMERGENCY "EmergencyTasks"
+    SET NAME "O Gerente de Filial"
+    SET DESCRIPTION "A família decidiu <font color='#AF0000'>construir uma casa na árvore</font> no quintal. Será que eles conseguem erguer uma morada arbórea sem desenraizar a rotina?"
+    SET SUCCESS_MESSAGE "Bem, parece que o mercado imobiliário está definitivamente EM ALTA! Porque vocês construíram uma casa lá no alto. Entendeu? Enfim, é um acréscimo muito bonito ao seu quintal."
+    SET FAILURE_MESSAGE "Os seus vizinhos relataram um estrondo alto no meio da noite. Parece que o seu novo projeto fez como uma árvore e tombou. No futuro, talvez seja bom usar materiais de construção mais resistentes que fita adesiva e esforço mínimo."
+
+
+    REM : ------------------------------
+
+    REM : SCORE TARGETS
+    INCLUDE "../templates/default/score_target.eds"
+    
+    REM : TASK SCHEDULE
+    INCLUDE "../templates/default/schedule.eds"
+    
+    REM : MEALS
+    INCLUDE "../templates/default/meals.eds"
+
+    REM : ------------------------------
+     
+    REM : ROUND 1 STORY TASKS
+    SCHEDULE TASK "DriveHardware" <1 8:00>
+    SCHEDULE TASK "TrimTreeBranches" <1 10:00>
+    SCHEDULE TASK "RaisePanel" <1 13:00>
+    SCHEDULE TASK "SawWood" <1 15:00>
+         
+    REM : ROUND 2 STORY TASKS
+    SCHEDULE TASK "HammerBoards" <2 8:00>
+    SCHEDULE TASK "PaintTreehouse" <2 10:00>
+    SCHEDULE TASK "SpyTree" <2 13:00>
+    SCHEDULE TASK "ZoningBoard" <2 15:00>
+
+    REM : ROUND 3 STORY TASKS
+    SCHEDULE TASK "MakeOutBooTree" <3 8:00>
+    SCHEDULE TASK "MakeOutPartnerTree" <3 9:00>
+    SCHEDULE TASK "TreeCracks" <3 13:00>
+    SCHEDULE TASK "DuctTapeTree" <3 15:00>
+        
+END
+
+
+REM : ------------------------------
+
+REM : Define this episode's story tasks below
+
+REM : Drive to hardware store
+CLONE DEED "TravelID" "DriveHardware"
+    SET INSTRUCTIONS "Ir de carro à loja de ferragens"
+    SET CONTENT_ID "WOOD_LUMBER"
+END
+
+DEF TASK "DriveHardware"
+    SET NAME "Ir de carro à loja de ferragens"
+    SET CAPTAIN "MATURE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "DriveHardware"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Trim tree branches
+CLONE DEED "Tap3" "TrimTreeBranches1"
+    SET INSTRUCTIONS "Subir na escada"
+END
+
+CLONE DEED "SwipeBase" "TrimTreeBranches2"
+    SET INSTRUCTIONS "Podar os galhos"
+    SET DIRECTION "LEFT,RIGHT,LEFT,RIGHT"
+END
+
+CLONE DEED "Hold5" "TrimTreeBranches3"
+    SET INSTRUCTIONS "Não cair da escada"
+END
+
+DEF TASK "TrimTreeBranches"
+    SET NAME "Podar os galhos da árvore"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "TrimTreeBranches1"
+    STEP "2" "TrimTreeBranches2"
+    STEP "3" "TrimTreeBranches3"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" SUCCESS FAILURE
+END
+
+REM : Raise treehouse side panel together
+CLONE DEED "TapAll" "RaisePanel"
+    SET INSTRUCTIONS "Levantem!!!"
+END
+
+DEF TASK "RaisePanel"
+    SET NAME "Levantar juntos o painel lateral da casa na árvore"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "RaisePanel"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Saw wood for treehouse
+CLONE DEED "Instructions4" "SawWood"
+    SET INSTRUCTIONS "Serrar madeira para a casa na árvore"
+
+    SET MECHANIC_0 "SWIPE_RIGHT"
+    SET INSTRUCTIONS_0 "Serrar madeira"
+    SET MECHANIC_1 "SWIPE_LEFT"
+    SET INSTRUCTIONS_1 "Puxar a serra de volta"
+    SET MECHANIC_2 "SWIPE_LEFT"
+    SET INSTRUCTIONS_2 "Está presa, puxe com força"
+    SET MECHANIC_3 "TAP"
+    SET INSTRUCTIONS_3 "Quebrar no joelho"
+END
+
+DEF TASK "SawWood"
+    SET NAME "Serrar madeira para a casa na árvore"
+    SET ASKER_NAME "Pedir ajuda para serrar madeira para a casa na árvore"
+    SET HELPER_NAME "Ajudar <ASKER> a serrar madeira para a casa na árvore"
+    SET CAPTAIN "MATURE"
+    SET PARTICIPANT "MATURE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "SawWood"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : ---------------------------------------------------
+
+REM : Hammer boards
+CLONE DEED "Tap2" "HammerBoards1"
+    SET INSTRUCTIONS "Martelar a tábua"
+END
+
+CLONE DEED "QuickTap3" "HammerBoards2"
+    SET INSTRUCTIONS "Mais rápido!"
+END
+
+CLONE DEED "Tap1" "HammerBoards3"
+    SET INSTRUCTIONS "E mais uma para crescer"
+END
+
+DEF TASK "HammerBoards"
+    SET NAME "Martelar tábuas"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "HammerBoards1"
+    STEP "2" "HammerBoards2"
+    STEP "3" "HammerBoards3"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" SUCCESS FAILURE
+END
+
+REM : Paint treehouse
+CLONE DEED "Tap3" "PaintTreehouse1"
+    SET INSTRUCTIONS "Juntar as latas de tinta"
+END
+
+CLONE DEED "SwipeUp" "PaintTreehouse2"
+    SET INSTRUCTIONS "Espalhar por todo lado"
+END
+
+CLONE DEED "ScrubMedium" "PaintTreehouse3"
+    SET INSTRUCTIONS "Mãos servem de bons pincéis"
+END
+
+DEF TASK "PaintTreehouse"
+    SET NAME "Pintar a casa na árvore"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "PaintTreehouse1"
+    STEP "2" "PaintTreehouse2"
+    STEP "3" "PaintTreehouse3"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" SUCCESS FAILURE
+END
+
+REM : Spy on neighbors from treehouse
+CLONE DEED "SwipeUp" "SpyTree1"
+    SET INSTRUCTIONS "Espiar pela janela da casa na árvore"
+END
+
+CLONE DEED "Nothing3" "SpyTree2"
+    SET INSTRUCTIONS "Ver o vizinho cantar enquanto cuida do jardim"
+END
+
+CLONE DEED "Hold5" "SpyTree3"
+    SET INSTRUCTIONS "Tentar não cantar junto"
+END
+
+DEF TASK "SpyTree"
+    SET NAME "Espionar os vizinhos da casa na árvore"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "SpyTree1"
+    STEP "2" "SpyTree2"
+    STEP "3" "SpyTree3"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" SUCCESS FAILURE
+END
+
+REM : Lie to zoning board
+CLONE DEED "DialogID" "ZoningBoard"
+    SET INSTRUCTIONS "Mentir para o conselho de zoneamento"
+    SET CONTENT_ID "TREEHOUSE_ZONING"
+END
+
+DEF TASK "ZoningBoard"
+    SET NAME "Mentir para o conselho de zoneamento"
+    SET CAPTAIN "ADULTS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "ZoningBoard"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : --------------------------------
+
+REM : Make out with boo in treehouse
+CLONE DEED "Tap4" "MakeOutBooTree1"
+    SET INSTRUCTIONS "Subir na escada"
+END
+
+CLONE DEED "Hold3" "MakeOutBooTree2"
+    SET INSTRUCTIONS "Pegar a mão dele"
+END
+
+CLONE DEED "ScrubMedium" "MakeOutBooTree3"
+    SET INSTRUCTIONS "Juntar os rostos... Isto é beijar, né?"
+END
+
+DEF TASK "MakeOutBooTree"
+    SET NAME "Se pegar com o seu amor na casa na árvore"
+    SET CAPTAIN "TEENS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "MakeOutBooTree1"
+    STEP "2" "MakeOutBooTree2"
+    STEP "3" "MakeOutBooTree3"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" SUCCESS FAILURE
+END
+
+REM : Make out with partner in treehouse
+CLONE DEED "Tap4" "MakeOutPartnerTree1"
+    SET INSTRUCTIONS "Subir na escada"
+END
+
+CLONE DEED "Hold3" "MakeOutPartnerTree2"
+    SET INSTRUCTIONS "Pegar a mão dele"
+END
+
+CLONE DEED "Nothing5" "MakeOutPartnerTree3"
+    SET INSTRUCTIONS "Perceber que precisa descansar de tanto subir escada"
+END
+
+DEF TASK "MakeOutPartnerTree"
+    SET NAME "Se pegar com o parceiro na casa na árvore"
+    SET CAPTAIN "ADULTS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "MakeOutPartnerTree1"
+    STEP "2" "MakeOutPartnerTree2"
+    STEP "3" "MakeOutPartnerTree3"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" SUCCESS FAILURE
+END
+
+REM : Inspect cracks in treehouse
+CLONE DEED "Hold5" "TreeCracks1"
+    SET INSTRUCTIONS "Examinar a tábua rachada"
+END
+
+CLONE DEED "Tap3" "TreeCracks2"
+    SET INSTRUCTIONS "Cutucar algumas vezes"
+END
+
+CLONE DEED "Nothing2" "TreeCracks3"
+    SET INSTRUCTIONS "Isso não pode ser bom..."
+END
+
+DEF TASK "TreeCracks"
+    SET NAME "Inspecionar as rachaduras da casa na árvore"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "TreeCracks1"
+    STEP "2" "TreeCracks2"
+    STEP "3" "TreeCracks3"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" SUCCESS FAILURE
+END
+
+REM : Duct tape treehouse damage
+CLONE DEED "Rotate270" "DuctTapeTree1"
+    SET INSTRUCTIONS "Desenrolar a fita adesiva"
+END
+
+CLONE DEED "Hold2" "DuctTapeTree2"
+    SET INSTRUCTIONS "Pressionar o piso que está cedendo"
+END
+
+CLONE DEED "ScrubLong" "DuctTapeTree3"
+    SET INSTRUCTIONS "Garantir que está realmente grudando"
+END
+
+CLONE DEED "Tap2" "DuctTapeTree4"
+    SET INSTRUCTIONS "Pisar com cautela no piso"
+END
+
+DEF TASK "DuctTapeTree"
+    SET NAME "Inspecionar as rachaduras da casa na árvore"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "DuctTapeTree1"
+    STEP "2" "DuctTapeTree2"
+    STEP "3" "DuctTapeTree3"
+    STEP "4" "DuctTapeTree4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END

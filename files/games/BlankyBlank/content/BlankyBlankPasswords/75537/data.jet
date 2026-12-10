@@ -1,0 +1,29 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "Sino da Liberdade",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "thing",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "medium",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "liberdade|sino",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "Liberty Bell|The Liberty Bell|The State House Bell|The Old State House Bell|Liberty Bel|The Philly Bell|The Freedom Bell|Freedom Bell|Philly Bell",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+Main(Magician): Olá, sou um mágico itinerante! Gostaria de escolher uma carta? 
+-YES-> Com certeza, eu adoro escolher coisas!
+-NO-> Não, obrigado, a minha vida já é mágica o bastante.
+-REVERSE-> Sim, mas primeiro, deixe-me passar a mão sobre esta cartola...
+-NOTSURE-> Sei lá, estou indeciso.
+
+
+YES(Magician): Fantástico! Agora é só embaralhar isto e... ESTA é a sua carta? Não? Droga. 
+-SUCCESS-> Todo mundo se divertiu na medida!
+
+
+NO(Magician): Você tem razão. Eu devia voltar ao meu emprego no banco. 
+-SUCCESS-> Uma vitória da segurança financeira!
+
+
+REVERSE(Magician): Isso foi incrível!! Você poderia me ensinar? Eu agradeceria MUITO!
+-FAILURE-> Agora estou preso dando aulas de mágica.
+
+
+NOTSURE(Magician): E se eu te desse R$ 10? Você assistiria ao truque então?
+-SUCCESS-> A minha atenção não se compra! Adeus para sempre!
+-YES-> Dez pratas?? Vamos nessa!

@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "quebra-cabeça",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "thing",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "toy",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "medium",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "quebra-cabeça|intrigante|peça",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "quebra-cabeca|Jigsaw puzzle|tiling puzzle|jigsaw|a jigsaw puzzle|a tiling puzzle|jigsaw puzzles|tiling puzzles|jigsaws|jigsaw puzzel|tiling puzzel",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

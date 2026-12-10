@@ -1,0 +1,17 @@
+MAIN(Exterminator): Que tipo de morcego é este?
+-NORMAL-> Normal
+-DEMON-> Demoníaco
+-CURSE-> Amaldiçoado
+-EXTRA-> Extra
+
+NORMAL(Exterminator): Então vou usar armadilhas normais para morcegos
+-SUCCESS-> Posso ter feito essa pessoa ser morta...
+
+DEMON(Exterminator): Minha especialidade 
+-SUCCESS-> Viva as pequenas empresas!
+
+CURSE(Exterminator): Minha especialidade
+-SUCCESS-> Viva as pequenas empresas 
+
+EXTRA(Exterminator): Bom. Eu vivo para o drama.
+-SUCCESS-> Cuidado, morcego!

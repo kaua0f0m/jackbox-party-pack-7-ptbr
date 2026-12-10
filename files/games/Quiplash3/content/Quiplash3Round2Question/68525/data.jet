@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "fart|pass gas|pass wind|cut one|toot",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "(echo-y stadium fart... polite applause)",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "É o seu grande momento no palco! Você encontra o seu holofote, encara a plateia e <BLANK>",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "vende um seguro de vida|segura um espirro|erra uma piada de toc-toc",
+   "n": "SafetyQuips"
+  }
+ ]
+}

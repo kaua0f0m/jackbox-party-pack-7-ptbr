@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "Desventuras em Série",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "story",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "boovie",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "medium",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "infeliz|evento",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "Desventuras em Serie|A Series of Unfortunate Events|Series of unfortunate events|unfortunate events",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

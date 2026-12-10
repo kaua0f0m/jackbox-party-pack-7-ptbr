@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Como o Papai Noel entra em casas sem chaminé?",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "vira membro do conselho do condomínio|se espreme pela abertura da porta|saindo pela TV, no estilo “O Chamado”",
+   "n": "SafetyQuips"
+  }
+ ]
+}

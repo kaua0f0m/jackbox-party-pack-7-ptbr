@@ -1,0 +1,17 @@
+MAIN(Vice Principal): Você vem amanhã?
+-ABS-> Com certeza!
+-SURE-> Claro, por que não?
+-WEATHER-> Se o tempo permitir
+-SERVE-> Depende... O que você vai servir?
+
+ABS(Vice Principal): Esse é o espírito!
+-SUCCESS-> Eu sinto falta de aprender?
+
+SURE(Vice Principal): Precisamos de mais entusiasmo. Fique em casa!
+-SUCCESS-> Droga! Mais um dia de folga!
+
+WEATHER(Vice Principal): É, eu também não trabalho na chuva.
+-SUCCESS-> Professores são iguaizinhos a nós. 
+
+SERVE(Vice Principal): Uma educação fumegante!
+-SUCCESS-> Nham nham nham!

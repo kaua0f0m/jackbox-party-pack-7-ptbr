@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "As três coisas que você vê pouco antes de morrer",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "alguém apontando|um pássaro gigantesco|filhotes de pássaro famintos|um anjo|Elvis|Deus, e Ele está bravo|a sua infância|a sua vida adulta|as pessoas que você decepcionou",
+   "n": "SafetyQuips"
+  }
+ ]
+}

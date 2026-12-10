@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "Schmitty|Shmitty|Smitty|the host of Quiplash|the Quiplash host|Schmittie|Shmittie|Smittie|Schmity|Smity|Smitie|shmity",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "Ah, you have drawn the Schmitty card. I see nothing but resentment and flatulence in your fut- (fart). Well, that was fast. ",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Pode esperar uma tragédia quando a taróloga virar a carta que representa <BLANK>",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "uma geladeira vazia|o Contador de Copas|alguém comprando um financiamento imobiliário podre",
+   "n": "SafetyQuips"
+  }
+ ]
+}

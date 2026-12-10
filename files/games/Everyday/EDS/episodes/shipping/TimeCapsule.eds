@@ -1,0 +1,463 @@
+DEF EPISODE "TimeCapsule"
+    SET CHOOSABLE TRUE
+    SET EMERGENCY "EmergencyTasks"
+    SET NAME "O Tempo Faz de Nós Todos Fantasmas"
+    SET DESCRIPTION "<font color='#AF0000'>Cápsulas do tempo</font> ajudam o seu eu do futuro a lembrar do passado, colocando os seus interesses antigos em um tubo para o futuro. Esta semana, a família faz para si um presente que só vai poder abrir daqui a 15 anos."
+    SET SUCCESS_MESSAGE "Não só ficamos encantados com a cápsula do tempo que vocês montaram, como a antiga que vocês desenterraram continha centenas de ações da Pear Computers! Estamos ricos! Vamos mandar uma comissão de 2% para vocês."
+    SET FAILURE_MESSAGE "Parece que vocês têm o dobro de lixo de antes, buracos pelo quintal inteiro e algo que vocês desenterraram morreu há décadas."
+
+
+    REM : ------------------------------
+
+    REM : SCORE TARGETS
+    INCLUDE "../templates/default/score_target.eds"
+    
+    REM : TASK SCHEDULE
+    INCLUDE "../templates/default/schedule.eds"
+    
+    REM : MEALS
+    INCLUDE "../templates/default/meals.eds"
+
+    REM : ------------------------------
+     
+    REM : ROUND 1 STORY TASKS
+    SCHEDULE TASK "BuyCapsule" <1 8:00>
+    SCHEDULE TASK "TCDecideCapsule" <1 10:00>
+    SCHEDULE TASK "HideTaxPapers" <1 13:00>
+    SCHEDULE TASK "ComplainTC" <1 15:00>
+         
+    REM : ROUND 2 STORY TASKS
+    SCHEDULE TASK "WriteLetterSelfKid" <2 8:00>
+    SCHEDULE TASK "WriteLetterSelfTeen" <2 10:00>
+    SCHEDULE TASK "WriteLetterSelfParent" <2 13:00>
+    SCHEDULE TASK "SearchDigSpot" <2 15:00>
+
+    REM : ROUND 3 STORY TASKS    
+    SCHEDULE TASK "DigUp90sTC" <3 8:00>
+    SCHEDULE TASK "SlapBracelet" <3 10:00>
+    SCHEDULE TASK "DenimJacket" <3 13:00>
+    SCHEDULE TASK "Chew90sGum" <3 15:00>
+    SCHEDULE TASK "Read90sComic" <3 18:00>
+        
+END
+
+
+REM : ------------------------------
+
+REM : Define this episode's story tasks below
+
+REM : Buy empty time capsule at capsule store
+CLONE DEED "TravelID" "BuyCapsule"
+    SET INSTRUCTIONS "Dirigir até a loja de cápsulas"
+    SET CONTENT_ID "CONTAINER"
+END
+
+DEF TASK "BuyCapsule"
+    SET NAME "Comprar uma cápsula do tempo vazia na loja de cápsulas"
+    SET ASKER_NAME "Arranjar carona até a loja para comprar uma cápsula do tempo vazia"
+    SET HELPER_NAME "Levar <ASKER> de carro à loja para comprar uma cápsula do tempo vazia"
+    SET CAPTAIN "MATURE"
+    SET PARTICIPANT "YOUNG"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "BuyCapsule"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Decide which comic book to put in time capsule
+CLONE DEED "Hold2" "TCDecideCapsule1"
+    SET INSTRUCTIONS "Você abriria mão da sua revista do “Supercara”?"
+END
+
+CLONE DEED "SwipeRight" "TCDecideCapsule2"
+    SET INSTRUCTIONS "Talvez abrir mão do “Capitão Faca” em vez disso..."
+END
+
+CLONE DEED "SwipeLeft" "TCDecideCapsule3"
+    SET INSTRUCTIONS "As futuras gerações gostariam de ler “Os Seis Estupendos”?"
+END
+
+CLONE DEED "Tap3" "TCDecideCapsule4"
+    SET INSTRUCTIONS "Se debater na indecisão"
+END
+
+CLONE DEED "SwipeDown" "TCDecideCapsule5"
+    SET INSTRUCTIONS "Colocar a revista “Patrulha dos Pôneis” do seu irmão"
+END
+
+DEF TASK "TCDecideCapsule"
+    SET NAME "Decidir qual gibi colocar na cápsula do tempo"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "TCDecideCapsule1"
+    STEP "2" "TCDecideCapsule2"
+    STEP "3" "TCDecideCapsule3"
+    STEP "4" "TCDecideCapsule4"
+    STEP "5" "TCDecideCapsule5"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" "5" FAILURE
+    NEXT "5" SUCCESS FAILURE
+END
+
+REM : Hide incriminating tax papers in time capsule
+CLONE DEED "Hold2" "HideTaxPapers1"
+    SET INSTRUCTIONS "Hmmm, a Receita Federal não consegue ver isto"
+END
+
+CLONE DEED "Tap3" "HideTaxPapers2"
+    SET INSTRUCTIONS "Seria uma pena se ficassem enterrados pela próxima década"
+END
+
+CLONE DEED "SwipeDown" "HideTaxPapers3"
+    SET INSTRUCTIONS "Ops! Deixei cair na cápsula do tempo"
+END
+
+CLONE DEED "SwipeDown" "HideTaxPapers4"
+    SET INSTRUCTIONS "Ops, que desastrado! Fiz de novo!"
+END
+
+DEF TASK "HideTaxPapers"
+    SET NAME "Esconder documentos fiscais incriminadores na cápsula do tempo"
+    SET CAPTAIN "ADULTS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "HideTaxPapers1"
+    STEP "2" "HideTaxPapers2"
+    STEP "3" "HideTaxPapers3"
+    STEP "4" "HideTaxPapers4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : Complain that this is stupid
+CLONE DEED "Tap4" "ComplainTC1"
+    SET INSTRUCTIONS "Argumentar que é idiotice enterrar as suas coisas num buraco"
+END
+
+CLONE DEED "Nothing2" "ComplainTC2"
+    SET INSTRUCTIONS "Ser ignorado pela família inteira"
+END
+
+CLONE DEED "SwipeDown" "ComplainTC3"
+    SET INSTRUCTIONS "Bater os pés"
+END
+
+CLONE DEED "SwipeLeft" "ComplainTC4"
+    SET INSTRUCTIONS "Sair pisando duro, irritado"
+END
+
+DEF TASK "ComplainTC"
+    SET NAME "Reclamar que cápsulas do tempo são idiotas"
+    SET CAPTAIN "TEENS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "ComplainTC1"
+    STEP "2" "ComplainTC2"
+    STEP "3" "ComplainTC3"
+    STEP "4" "ComplainTC4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : -----------------------------------------
+
+REM : Write letter to your future self KID
+CLONE DEED "SwipeUp" "WriteLetterSelfKid1"
+    SET INSTRUCTIONS "Pegar o papel"
+END
+
+CLONE DEED "Rotate270" "WriteLetterSelfKid2"
+    SET INSTRUCTIONS "Pegar o giz de cera"
+END
+
+CLONE DEED "ScrubMedium" "WriteLetterSelfKid3"
+    SET INSTRUCTIONS "Ameaçar o seu eu do futuro para cuidar bem do seu gibi"
+END
+
+CLONE DEED "SwipeDown" "WriteLetterSelfKid4"
+    SET INSTRUCTIONS "Assinado e lacrado!"
+END
+
+DEF TASK "WriteLetterSelfKid"
+    SET NAME "Escrever uma carta adorável para o seu eu do futuro"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "WriteLetterSelfKid1"
+    STEP "2" "WriteLetterSelfKid2"
+    STEP "3" "WriteLetterSelfKid3"
+    STEP "4" "WriteLetterSelfKid4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : Write letter to your future self TEEN
+CLONE DEED "SwipeUp" "WriteLetterSelfTeen1"
+    SET INSTRUCTIONS "Pegar o papel"
+END
+
+CLONE DEED "Rotate270" "WriteLetterSelfTeen2"
+    SET INSTRUCTIONS "Destampar a caneta"
+END
+
+CLONE DEED "ScrubMedium" "WriteLetterSelfTeen3"
+    SET INSTRUCTIONS "Rabiscar um desenho tosco"
+END
+
+DEF TASK "WriteLetterSelfTeen"
+    SET NAME "Escrever uma carta irreverente para o seu eu do futuro"
+    SET CAPTAIN "TEENS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "WriteLetterSelfTeen1"
+    STEP "2" "WriteLetterSelfTeen2"
+    STEP "3" "WriteLetterSelfTeen3"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" SUCCESS FAILURE
+END
+
+REM : Write letter to your future self PARENT
+CLONE DEED "ScrubMedium" "WriteLetterSelfParent1"
+    SET INSTRUCTIONS "Resumir a sua vida até agora"
+END
+
+CLONE DEED "Hold2" "WriteLetterSelfParent2"
+    SET INSTRUCTIONS "Ter uma crise existencial"
+END
+
+CLONE DEED "Tap3" "WriteLetterSelfParent3"
+    SET INSTRUCTIONS "Anotar esperanças e sonhos"
+END
+
+CLONE DEED "Hold2" "WriteLetterSelfParent4"
+    SET INSTRUCTIONS "Temer o futuro"
+END
+
+CLONE DEED "SwipeDown" "WriteLetterSelfParent5"
+    SET INSTRUCTIONS "Largar na cápsula!"
+END
+
+DEF TASK "WriteLetterSelfParent"
+    SET NAME "Escrever uma carta angustiada para o seu eu do futuro"
+    SET CAPTAIN "ADULTS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "WriteLetterSelfParent1"
+    STEP "2" "WriteLetterSelfParent2"
+    STEP "3" "WriteLetterSelfParent3"
+    STEP "4" "WriteLetterSelfParent4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : Dig holes until you find a spot that isn't full of pipes
+CLONE DEED "SearchID" "SearchDigSpot"
+    SET INSTRUCTIONS "Cavar buracos até achar um bom lugar"
+    SET CONTENT_ID "DIGSITE"
+END
+
+DEF TASK "SearchDigSpot"
+    SET NAME "Achar um lugar para enterrar a cápsula do tempo que não esteja cheio de canos"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "SearchDigSpot"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : --------------------------------------------
+
+REM : Accdientally dig up time capsule from the 90s
+CLONE DEED "Nothing3" "DigUp90sTC1"
+    SET INSTRUCTIONS "Nossa! Está cheio de tralhas legais dos anos 90!"
+    SET PARTICIPATION "ALL"
+END
+
+CLONE DEED "Nothing3" "DigUp90sTC2"
+    SET INSTRUCTIONS "Esqueça a sua cápsula, é hora dos anos 90, baby!"
+    SET PARTICIPATION "ALL"
+END
+
+DEF TASK "DigUp90sTC"
+    SET NAME "Desenterrar sem querer outra cápsula do tempo dos anos 90"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "DigUp90sTC1"
+    STEP "2" "DigUp90sTC2"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" SUCCESS FAILURE
+END
+
+REM : Slap on slap bracelet
+CLONE DEED "SwipeUp" "SlapBracelet1"
+    SET INSTRUCTIONS "Levante..."
+END
+
+CLONE DEED "SwipeDown" "SlapBracelet2"
+    SET INSTRUCTIONS "Tapa!"
+END
+
+CLONE DEED "Rotate180" "SlapBracelet3"
+    SET INSTRUCTIONS "O auge da moda"
+END
+
+DEF TASK "SlapBracelet"
+    SET NAME "Colocar a pulseira slap"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "SlapBracelet1"
+    STEP "2" "SlapBracelet2"
+    STEP "3" "SlapBracelet3"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" SUCCESS FAILURE
+END
+
+REM : Try on denim jacket
+CLONE DEED "SwipeUp" "DenimJacket1"
+    SET INSTRUCTIONS "Tão legal..."
+END
+
+CLONE DEED "Hold2" "DenimJacket2"
+    SET INSTRUCTIONS "Pose"
+END
+
+CLONE DEED "Rotate270" "DenimJacket3"
+    SET INSTRUCTIONS "Arrasando!"
+END
+
+DEF TASK "DenimJacket"
+    SET NAME "Experimentar a jaqueta jeans"
+    SET CAPTAIN "ADULTS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "DenimJacket1"
+    STEP "2" "DenimJacket2"
+    STEP "3" "DenimJacket3"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" SUCCESS FAILURE
+END
+
+REM : Chew gum from the 1990s
+CLONE DEED "Rotate270" "Chew90sGum1"
+    SET INSTRUCTIONS "Desembrulhar a embalagem empoeirada"
+END
+
+CLONE DEED "SwipeDown" "Chew90sGum2"
+    SET INSTRUCTIONS "Morder o chiclete duro feito pedra"
+END
+
+CLONE DEED "Tap4" "Chew90sGum3"
+    SET INSTRUCTIONS "Mastigar cacos secos"
+END
+
+CLONE DEED "SwipeDown" "Chew90sGum4"
+    SET INSTRUCTIONS "Engolir a gosma mofada"
+END
+
+CLONE DEED "Rotate360Counter" "Chew90sGum5"
+    SET INSTRUCTIONS "Sentir enjoo"
+END
+
+DEF TASK "Chew90sGum"
+    SET NAME "Mascar chiclete dos anos 1990"
+    SET CAPTAIN "TEENS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "Chew90sGum1"
+    STEP "2" "Chew90sGum2"
+    STEP "3" "Chew90sGum3"
+    STEP "4" "Chew90sGum4"
+    STEP "5" "Chew90sGum5"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" "5" FAILURE
+    NEXT "5" SUCCESS FAILURE
+END
+
+REM : Read vintage 1990s comic
+CLONE DEED "SwipeLeft" "Read90sComic1"
+    SET INSTRUCTIONS "Ler o “Capitão Internet” nº 1"
+END
+
+CLONE DEED "Tap5" "Read90sComic2"
+    SET INSTRUCTIONS "Testemunhar a sua batalha contra o maligno Dr. Bug do Milênio"
+END
+
+CLONE DEED "SwipeDown" "Read90sComic3"
+    SET INSTRUCTIONS "Derramar o suco no gibi"
+END
+
+CLONE DEED "Hold3" "Read90sComic4"
+    SET INSTRUCTIONS "Ver todo mundo surtar ao descobrir que valia R$ 20.000"
+END
+
+DEF TASK "Read90sComic"
+    SET NAME "Ler gibis vintage dos anos 1990"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "Read90sComic1"
+    STEP "2" "Read90sComic2"
+    STEP "3" "Read90sComic3"
+    STEP "4" "Read90sComic4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END

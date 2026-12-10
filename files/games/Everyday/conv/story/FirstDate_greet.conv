@@ -1,0 +1,21 @@
+MAIN(Riley): Oi, eu sou a Riley.
+-COMEIN-> Por favor, entre!
+-DISH-> Você trouxe um prato para dividir, né?
+-DONTSEE-> Não vejo graça.
+
+COMEIN(Riley): Que casa adorável você tem!
+-THANKS-> Obrigado, foi mobiliada por demônios!
+-THANKS-> Pega leve, Riley.
+
+THANKS(Riley): Estou extremamente nervosa.
+-SUCCESS-> É bom me sentir superior a um adolescente pela primeira vez.
+
+DISH(Riley): Ai, merda. Ai não. Ai, merda.
+-SUCCESS-> Deixei um adolescente sem jeito com sucesso.
+
+DONTSEE(Riley): Hã... bem... As pessoas dizem que tenho um sorriso bonito?
+-SUCCESS-> Vou acreditar na sua palavra.
+-SMILE-> Prove.
+
+SMILE(Riley): *Sorri sem jeito*
+-SUCCESS-> Sinceramente? Radiante.

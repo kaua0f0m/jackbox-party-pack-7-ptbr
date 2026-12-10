@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "<ARTICLE> chocolate | chocolate|a chocolate bar|chocolate candy",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "Yeah right, of course you’re getting chocolate! You’re twelve! And, ya know, maybe Skittles.",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Você tem doze anos e acabou de ganhar um cheque em branco! A primeira coisa que você vai comprar?",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "um toboágua, óbvio|pais atenciosos",
+   "n": "SafetyQuips"
+  }
+ ]
+}

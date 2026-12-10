@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "quiplash|quiplash 3|quiplash3",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "Yeah and because of this whole experience we’ve shared together, I feel like we’ve really bonded our souls in a special and unique way... (laughs) no, but seriously.",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Em relacionamentos honestos, não se chama “sexo”. Chama-se “fazer <BLANK>”",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "uma pessoa se sentir bem|o melhor uso do nosso tempo",
+   "n": "SafetyQuips"
+  }
+ ]
+}

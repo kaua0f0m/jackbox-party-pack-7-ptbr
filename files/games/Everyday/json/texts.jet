@@ -1,0 +1,812 @@
+{
+ "payload": [
+  {
+   "category": "WIFI",
+   "value": "H0RNZH0RNZH0RNZ"
+  },
+  {
+   "category": "WIFI",
+   "value": "BEELZEBUB123"
+  },
+  {
+   "category": "WIFI",
+   "value": "1SPICYP3PP3R"
+  },
+  {
+   "category": "WIFI",
+   "value": "SIX6SIX"
+  },
+  {
+   "category": "WIFI",
+   "value": "PEACELOVEHARMONY1"
+  },
+  {
+   "category": "WIFI",
+   "value": "QWERTY"
+  },
+  {
+   "category": "WIFI",
+   "value": "LETMEIN1985"
+  },
+  {
+   "category": "WIFI",
+   "value": "HARD2GUESS"
+  },
+  {
+   "category": "WIFI",
+   "value": "SHADYHADES"
+  },
+  {
+   "category": "WIFI",
+   "value": "LILSTINKER7"
+  },
+  {
+   "category": "WIFI",
+   "value": "PASSWORD"
+  },
+  {
+   "category": "WIFI",
+   "value": "PLEASECHANGETHIS"
+  },
+  {
+   "category": "NAME",
+   "value": "BART DEVLEN"
+  },
+  {
+   "category": "NAME",
+   "value": "BEN JACOBS"
+  },
+  {
+   "category": "NAME",
+   "value": "CHASE MCCLURE"
+  },
+  {
+   "category": "NAME",
+   "value": "CORNCOB MCBILGE"
+  },
+  {
+   "category": "NAME",
+   "value": "STEVE PHLANSBY"
+  },
+  {
+   "category": "NAME",
+   "value": "CHIB SPITTLETON"
+  },
+  {
+   "category": "NAME",
+   "value": "FERD PARKINGTON"
+  },
+  {
+   "category": "NAME",
+   "value": "SHELBY HODDLE"
+  },
+  {
+   "category": "NAME",
+   "value": "DAPHNE ORNERY"
+  },
+  {
+   "category": "NAME",
+   "value": "ABRAM VORMAN"
+  },
+  {
+   "category": "NAME",
+   "value": "BUD NEEDLETOES"
+  },
+  {
+   "category": "NAME",
+   "value": "COWARD APPLETON"
+  },
+  {
+   "category": "NAME",
+   "value": "GARLAND MCRAE"
+  },
+  {
+   "category": "NAME",
+   "value": "AILEEN TWADDLE"
+  },
+  {
+   "category": "NAME",
+   "value": "FLORENCE BUTT"
+  },
+  {
+   "category": "NAME",
+   "value": "ELFRIEDA MULBERRY"
+  },
+  {
+   "category": "NAME",
+   "value": "IVY TRICKLE"
+  },
+  {
+   "category": "NAME",
+   "value": "GERTRUDE DIXIE"
+  },
+  {
+   "category": "NAME",
+   "value": "CLORA HEAD"
+  },
+  {
+   "category": "NAME",
+   "value": "AGNES LONGBOTTOM"
+  },
+  {
+   "category": "NAME",
+   "value": "FORREST SMALLMOUTH"
+  },
+  {
+   "category": "NAME",
+   "value": "CLIFF CHOLERA"
+  },
+  {
+   "category": "NAME",
+   "value": "WYLIE SKIDD"
+  },
+  {
+   "category": "NAME",
+   "value": "DELLBERT MINTS"
+  },
+  {
+   "category": "NAME",
+   "value": "LEROY BOWDITCH"
+  },
+  {
+   "category": "NAME",
+   "value": "CYRUS MCNABBERS"
+  },
+  {
+   "category": "NAME",
+   "value": "HARVEY NUTTS"
+  },
+  {
+   "category": "NAME",
+   "value": "GALE TIDDLYWINKS"
+  },
+  {
+   "category": "NAME",
+   "value": "BERDIE FABBLE"
+  },
+  {
+   "category": "NAME",
+   "value": "BURPIE HALE"
+  },
+  {
+   "category": "NAME",
+   "value": "LUELLA BEDWETTER"
+  },
+  {
+   "category": "NAME",
+   "value": "CECELIA BAGGAGE"
+  },
+  {
+   "category": "NAME",
+   "value": "HORACE OAF"
+  },
+  {
+   "category": "NAME",
+   "value": "MAN VANDERSLICE"
+  },
+  {
+   "category": "NAME",
+   "value": "THURMAN NOGOOD"
+  },
+  {
+   "category": "NAME",
+   "value": "ARTIE CLICKMAN"
+  },
+  {
+   "category": "NAME",
+   "value": "BONIFACE CHEEBLES"
+  },
+  {
+   "category": "NAME",
+   "value": "KIP ORTIZ"
+  },
+  {
+   "category": "NAME",
+   "value": "FLINT PEMPLES"
+  },
+  {
+   "category": "NAME",
+   "value": "SHERMAN LYNESS"
+  },
+  {
+   "category": "NAME",
+   "value": "MATILDA LAMPFOOT"
+  },
+  {
+   "category": "NAME",
+   "value": "RONALD STOOLBACK"
+  },
+  {
+   "category": "NAME",
+   "value": "ARMANDO QUIXOTE"
+  },
+  {
+   "category": "NAME",
+   "value": "SYLVESTER BRUNCH"
+  },
+  {
+   "category": "NAME",
+   "value": "SANTIAGO LEMONTOE"
+  },
+  {
+   "category": "NAME",
+   "value": "SAMUEL RAINTOOT"
+  },
+  {
+   "category": "NAME",
+   "value": "GABRIEL TOOTLEBLOOM"
+  },
+  {
+   "category": "NAME",
+   "value": "JOHN KANGAROO"
+  },
+  {
+   "category": "NAME",
+   "value": "IGNACIO FIRESTARTER"
+  },
+  {
+   "category": "NAME",
+   "value": "VINCENT PRICECHECK"
+  },
+  {
+   "category": "NAME",
+   "value": "TAD THOODLE"
+  },
+  {
+   "category": "NAME",
+   "value": "AGATHA COFFIN"
+  },
+  {
+   "category": "NAME",
+   "value": "LUKE POODTOOTLE"
+  },
+  {
+   "category": "NAME",
+   "value": "ADRIAN GOOF"
+  },
+  {
+   "category": "NAME",
+   "value": "SIDNEY HAMMOCKMAN"
+  },
+  {
+   "category": "NAME",
+   "value": "TOM PUDDING"
+  },
+  {
+   "category": "NAME",
+   "value": "LEON FISHBUCKET"
+  },
+  {
+   "category": "NAME",
+   "value": "TOOT POOTLADDER"
+  },
+  {
+   "category": "NAME",
+   "value": "MABEL RUSTBUCKET"
+  },
+  {
+   "category": "NAME",
+   "value": "JOANNA CUSTARDIO"
+  },
+  {
+   "category": "NAME",
+   "value": "POOPSIE GUMBALL"
+  },
+  {
+   "category": "NAME",
+   "value": "LOGAN LEE"
+  },
+  {
+   "category": "NAME",
+   "value": "MURRY BRUIN"
+  },
+  {
+   "category": "NAME",
+   "value": "CALGARY CHUMPRINTS"
+  },
+  {
+   "category": "NAME",
+   "value": "GORTNOY CORNMEDLEY"
+  },
+  {
+   "category": "NAME",
+   "value": "HAPPY HAMSMANNING"
+  },
+  {
+   "category": "NAME",
+   "value": "PENNY PLINKSTEIN"
+  },
+  {
+   "category": "NAME",
+   "value": "HECK PANCAKE"
+  },
+  {
+   "category": "NAME",
+   "value": "CRIMP BEARDBODY"
+  },
+  {
+   "category": "NAME",
+   "value": "ASPEN FANTISMO"
+  },
+  {
+   "category": "NAME",
+   "value": "JOHN BORING"
+  },
+  {
+   "category": "NAME",
+   "value": "GNUTE IPSWITCH"
+  },
+  {
+   "category": "NAME",
+   "value": "BONK CROCKLEY"
+  },
+  {
+   "category": "NAME",
+   "value": "MOM FATHERMAN"
+  },
+  {
+   "category": "NAME",
+   "value": "CARNIVAL WILSON"
+  },
+  {
+   "category": "NAME",
+   "value": "JEFF HANSEN"
+  },
+  {
+   "category": "NAME",
+   "value": "BIKE MILDER"
+  },
+  {
+   "category": "NAME",
+   "value": "CHATTY CARL"
+  },
+  {
+   "category": "NAME",
+   "value": "TRENT JORMBO"
+  },
+  {
+   "category": "NAME",
+   "value": "JIMMY DURANTO"
+  },
+  {
+   "category": "NAME",
+   "value": "VARDENIS PAVARDENIS"
+  },
+  {
+   "category": "NAME",
+   "value": "GARY TENGU"
+  },
+  {
+   "category": "NAME",
+   "value": "REBECCA IMPUNDULU"
+  },
+  {
+   "category": "NAME",
+   "value": "MENGANO WU"
+  },
+  {
+   "category": "NAME",
+   "value": "WANG ZUTANO"
+  },
+  {
+   "category": "NAME",
+   "value": "LI KUMARI"
+  },
+  {
+   "category": "NAME",
+   "value": "PRIYA GILDONG"
+  },
+  {
+   "category": "NAME",
+   "value": "DAREDARE SI"
+  },
+  {
+   "category": "SPELLING",
+   "value": "ACIDENTALMENTE"
+  },
+  {
+   "category": "SPELLING",
+   "value": "APARENTE"
+  },
+  {
+   "category": "SPELLING",
+   "value": "BARROCO"
+  },
+  {
+   "category": "SPELLING",
+   "value": "BASILISCO"
+  },
+  {
+   "category": "SPELLING",
+   "value": "BIZARRO"
+  },
+  {
+   "category": "SPELLING",
+   "value": "CADAVÉRICO"
+  },
+  {
+   "category": "SPELLING",
+   "value": "CEMITÉRIO"
+  },
+  {
+   "category": "SPELLING",
+   "value": "CONSCIÊNCIA"
+  },
+  {
+   "category": "SPELLING",
+   "value": "CONSCIENCIOSO"
+  },
+  {
+   "category": "SPELLING",
+   "value": "CONSUMIDOR"
+  },
+  {
+   "category": "SPELLING",
+   "value": "BECO SEM SAÍDA"
+  },
+  {
+   "category": "SPELLING",
+   "value": "ESOTÉRICO"
+  },
+  {
+   "category": "SPELLING",
+   "value": "CONSTRANGIMENTO"
+  },
+  {
+   "category": "SPELLING",
+   "value": "ETÉREO"
+  },
+  {
+   "category": "SPELLING",
+   "value": "EXISTÊNCIA"
+  },
+  {
+   "category": "SPELLING",
+   "value": "FAMILIAR"
+  },
+  {
+   "category": "SPELLING",
+   "value": "FUNERÁRIO"
+  },
+  {
+   "category": "SPELLING",
+   "value": "CALIBRE"
+  },
+  {
+   "category": "SPELLING",
+   "value": "HORRENDO"
+  },
+  {
+   "category": "SPELLING",
+   "value": "SEPULCRAL"
+  },
+  {
+   "category": "SPELLING",
+   "value": "KITSCH"
+  },
+  {
+   "category": "SPELLING",
+   "value": "MACABRO"
+  },
+  {
+   "category": "SPELLING",
+   "value": "MAL-ESTAR"
+  },
+  {
+   "category": "SPELLING",
+   "value": "MEDIEVAL"
+  },
+  {
+   "category": "SPELLING",
+   "value": "LEMBRANÇA"
+  },
+  {
+   "category": "SPELLING",
+   "value": "MINOTAURO"
+  },
+  {
+   "category": "SPELLING",
+   "value": "NOIR"
+  },
+  {
+   "category": "SPELLING",
+   "value": "OGRO"
+  },
+  {
+   "category": "SPELLING",
+   "value": "AGOURENTO"
+  },
+  {
+   "category": "SPELLING",
+   "value": "POLTERGEIST"
+  },
+  {
+   "category": "SPELLING",
+   "value": "POSSESSÃO"
+  },
+  {
+   "category": "SPELLING",
+   "value": "FEITICEIRA"
+  },
+  {
+   "category": "SPELLING",
+   "value": "SOBRENATURAL"
+  },
+  {
+   "category": "SPELLING",
+   "value": "LIMIAR"
+  },
+  {
+   "category": "SPELLING",
+   "value": "VÁCUO"
+  },
+  {
+   "category": "SPELLING",
+   "value": "FEITICEIRO"
+  },
+  {
+   "category": "SPELLING",
+   "value": "ESPECTRO"
+  },
+  {
+   "category": "HOA CHECK NAME",
+   "value": "SERVIÇOS DE REALOCAÇÃO DE DEMÔNIOS"
+  },
+  {
+   "category": "HOA CHECK VALUE",
+   "value": "NOVECENTOS E NOVENTA E NOVE REAIS"
+  },
+  {
+   "category": "KIDMATH",
+   "value": "42,7"
+  },
+  {
+   "category": "KIDMATH",
+   "value": "RAIZ QUADRADA DE 144"
+  },
+  {
+   "category": "KIDMATH",
+   "value": "LOSANGO"
+  },
+  {
+   "category": "KIDMATH",
+   "value": "8942"
+  },
+  {
+   "category": "STUFF",
+   "value": "GRAXA DE CHIFRE"
+  },
+  {
+   "category": "STUFF",
+   "value": "PÉS DE PORCO EM CONSERVA"
+  },
+  {
+   "category": "STUFF",
+   "value": "OVOS DE AVESTRUZ"
+  },
+  {
+   "category": "STUFF",
+   "value": "MORTADELA"
+  },
+  {
+   "category": "STUFF",
+   "value": "AFIADOR DE PRESAS"
+  },
+  {
+   "category": "STUFF",
+   "value": "DARDOS DE JARDIM"
+  },
+  {
+   "category": "STUFF",
+   "value": "CHAPÉU DE TRÊS PONTAS"
+  },
+  {
+   "category": "STUFF",
+   "value": "BOMBA DE PORÃO"
+  },
+  {
+   "category": "STUFF",
+   "value": "ÓCULOS STEAMPUNK"
+  },
+  {
+   "category": "STUFF",
+   "value": "CERA DE RABO"
+  },
+  {
+   "category": "STUFF",
+   "value": "ESPETOS DE MILHO"
+  },
+  {
+   "category": "STUFF",
+   "value": "LANÇA-CHAMAS"
+  },
+  {
+   "category": "STUFF",
+   "value": "PIPOCA CARAMELIZADA"
+  },
+  {
+   "category": "OVENTEMP",
+   "value": "666,7"
+  },
+  {
+   "category": "OVENTEMP",
+   "value": "23,5 °C"
+  },
+  {
+   "category": "OVENTEMP",
+   "value": "356,722"
+  },
+  {
+   "category": "OVENTEMP",
+   "value": "12 KELVIN"
+  },
+  {
+   "category": "SERIALNUM",
+   "value": "BROKE376"
+  },
+  {
+   "category": "SERIALNUM",
+   "value": "12BAD34TV56"
+  },
+  {
+   "category": "SERIALNUM",
+   "value": "47-45-87DASH-2"
+  },
+  {
+   "category": "SERIALNUM",
+   "value": "UHOH769"
+  },
+  {
+   "category": "PLAYLINES",
+   "value": "ESCUTAI"
+  },
+  {
+   "category": "PLAYLINES",
+   "value": "NÃO-DEVERAS"
+  },
+  {
+   "category": "PLAYLINES",
+   "value": "BERGERAC"
+  },
+  {
+   "category": "PLAYLINES",
+   "value": "É'N'NÃO É"
+  },
+  {
+   "category": "PLAYLINES",
+   "value": "DEVERAS'DO"
+  },
+  {
+   "category": "BANDNAME",
+   "value": "ABELHA E AS CONSTRUÇÕES"
+  },
+  {
+   "category": "BANDNAME",
+   "value": "OKLAHOMA EQUIVALENTE"
+  },
+  {
+   "category": "BANDNAME",
+   "value": "PADRÕES MASTODONTE"
+  },
+  {
+   "category": "BANDNAME",
+   "value": "HENRIQUE 3"
+  },
+  {
+   "category": "BANDNAME",
+   "value": "HERALDO I 8 A GELEIA"
+  },
+  {
+   "category": "CAMPAIGN",
+   "value": "VOTE4DGREAT1"
+  },
+  {
+   "category": "CAMPAIGN",
+   "value": "DONTNOTVOTE"
+  },
+  {
+   "category": "CAMPAIGN",
+   "value": "DEVIL4COUNCIL"
+  },
+  {
+   "category": "KIDEXTRA",
+   "value": "MVEMJSUN"
+  },
+  {
+   "category": "BIGWORDS",
+   "value": "ABSTRUSO"
+  },
+  {
+   "category": "BIGWORDS",
+   "value": "EFUSIVO"
+  },
+  {
+   "category": "BIGWORDS",
+   "value": "INCIPIENTE"
+  },
+  {
+   "category": "BIGWORDS",
+   "value": "ESTREPITOSO"
+  },
+  {
+   "category": "BRIBE",
+   "value": "R$ 1,50"
+  },
+  {
+   "category": "BRIBE",
+   "value": "DEZ EUROS"
+  },
+  {
+   "category": "BRIBE",
+   "value": "15,78"
+  },
+  {
+   "category": "BRIBE",
+   "value": "CHEQUE EM BRANCO"
+  },
+  {
+   "category": "GEOGRAPHY",
+   "value": "ESTREITO DE GIBRALTAR"
+  },
+  {
+   "category": "GEOGRAPHY",
+   "value": "GRANDE PIRÂMIDE DE GIZÉ"
+  },
+  {
+   "category": "GEOGRAPHY",
+   "value": "GRANDE MURALHA DA CHINA"
+  },
+  {
+   "category": "GEOGRAPHY",
+   "value": "COLISEU"
+  },
+  {
+   "category": "GEOGRAPHY",
+   "value": "CHICHÉN ITZÁ"
+  },
+  {
+   "category": "GEOGRAPHY",
+   "value": "MACHU PICCHU"
+  },
+  {
+   "category": "GEOGRAPHY",
+   "value": "TAJ MAHAL"
+  },
+  {
+   "category": "SCIENCE",
+   "value": "NÊUTRON"
+  },
+  {
+   "category": "SCIENCE",
+   "value": "HIDROGÊNIO"
+  },
+  {
+   "category": "SCIENCE",
+   "value": "FLAGELO"
+  },
+  {
+   "category": "SCIENCE",
+   "value": "CLIMATOLOGISTA"
+  },
+  {
+   "category": "SCIENCE",
+   "value": "DADO"
+  },
+  {
+   "category": "SCIENCE",
+   "value": "PROVETA"
+  },
+  {
+   "category": "SCIENCE",
+   "value": "ICTIOLOGIA"
+  },
+  {
+   "category": "SCIENCE",
+   "value": "PIPETA"
+  },
+  {
+   "category": "SCIENCE",
+   "value": "BALÃO VOLUMÉTRICO"
+  }
+ ]
+}

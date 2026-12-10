@@ -1,0 +1,13 @@
+MAIN(Riley): Então, você vai fazer um churrasco?
+-EAGER-> Sim! Você devia vir mesmo!!
+-ANTI-> Ugh. Vai ser tão constrangedor
+-ALOOF-> Talvez. Não sei. Nem ligo.
+
+EAGER(Riley): Legal! Vou levar a minha família estendida que está de visita!
+-SUCCESS-> Isso deve ser... tranquilo...
+
+ANTI(Riley): Na verdade, até gosto de churrasco...
+-SUCCESS-> EU SEI, TAMBÉM, VOCÊ DEVIA VIR!!
+
+ALOOF(Riley): Aprendi com as nossas interações anteriores que isso significa que você quer que eu vá ao churrasco.
+-SUCCCESS-> A Riley é a melhor!

@@ -1,0 +1,24 @@
+﻿MAIN(Birdwatcher): Acabei de avistar um Estorninho-de-Garganta-Rubi raro no seu quintal! Será que eu poderia tirar uma foto?
+-YES-> Claro!
+-MONEY-> Claro... por vinte pratas.
+-NO-> O que é isto, o Museu dos Pássaros? Sai daqui!
+
+YES(Birdwatcher): Hmmm, ele está no alto daquela bétula bamba. Será que eu subo para pegar um ângulo melhor?
+-LADDER-> Vou pegar a escada.
+-YES2-> Fique à vontade.
+-NO2-> Isso está ficando esquisito. Rua!
+
+MONEY(Birdwatcher): Aqui está o seu dinheiro, seu Aproveitador de Pássaros.
+-SUCCESS-> Ele conseguiu a foto, mas eu não me deixei levar pela alegria da observação de pássaros.
+
+NO(Birdwatcher): A Sociedade Audubon vai ficar sabendo disso!
+-FAILURE-> O meu ódio por pássaros e seus aliados ataca de novo!
+
+LADDER(Birdwatcher): Perfeito! Olha essa plumagem! Valeu!
+-SUCCESS-> Uma vitória dos pássaros é uma vitória de todos! Eu venci!
+
+YES2(Birdwatcher): Bem, consegui a foto antes de o galho quebrar. Tenho certeza de que o meu braço vai sarar um dia.
+-SUCCESS-> Tinha esquecido como a observação de pássaros pode ser violenta.
+
+NO2(Birdwatcher): Você não passa de uma PROVOCADORA DE PÁSSAROS!
+-FAILURE-> Os meus bons modos é que são a verdadeira espécie ameaçada...

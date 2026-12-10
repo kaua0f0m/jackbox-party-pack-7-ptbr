@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Se alienígenas abduzissem <ANYPLAYER>, o que aprenderiam sobre os humanos?",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "a gente solta muito gás|a gente fala “hum” o tempo todo|a gente é viciado em Instagram",
+   "n": "SafetyQuips"
+  }
+ ]
+}

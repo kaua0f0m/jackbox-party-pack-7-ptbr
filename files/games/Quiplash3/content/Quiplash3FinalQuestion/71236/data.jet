@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Existem três tipos de pessoas no mundo: <BLANK>, <BLANK> e <BLANK>",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "Solteiros|Gente em relacionamento|Caras que têm uma tarântula|Quem não acredita em conspiração|Quem acredita em conspiração|Gente-lagarto|vencedores|perdedores|lobisomens?",
+   "n": "SafetyQuips"
+  }
+ ]
+}

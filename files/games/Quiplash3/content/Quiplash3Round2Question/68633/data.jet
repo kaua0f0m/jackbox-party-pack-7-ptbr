@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "A principal atração da pior cerimônia de abertura da história das Olimpíadas",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "fantoches de meia|reprises de shows do intervalo do Super Bowl|stand-up de microfone aberto",
+   "n": "SafetyQuips"
+  }
+ ]
+}

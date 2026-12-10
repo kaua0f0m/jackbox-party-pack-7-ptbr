@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Faça três previsões ousadas que com certeza vão se realizar no próximo ano",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "cachorros vão falar|gatos vão voar|hamsters não vão mudar|o céu vai ficar vermelho|os oceanos vão ferver|vamos ganhar um reboot de Cheers|carros vão voar|aviões vão dirigir|submarinos no espaço",
+   "n": "SafetyQuips"
+  }
+ ]
+}

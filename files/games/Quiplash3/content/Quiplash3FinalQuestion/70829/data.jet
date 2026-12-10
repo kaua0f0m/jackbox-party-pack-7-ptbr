@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Três defeitos que deveriam desqualificar alguém de ocupar um cargo político",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "adora mentir|odeia os cidadãos|viciado em dinheiro|não sabe fazer conta|não lê|alérgico à ciência|parece irritante|cheira mal|tem gosto delicioso",
+   "n": "SafetyQuips"
+  }
+ ]
+}

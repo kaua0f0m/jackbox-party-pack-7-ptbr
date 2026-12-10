@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "A Noite dos Mortos-Vivos",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "story",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "movie",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "medium",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "zumbi|morto",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "Night of the Living Dead|Living Dead|The Night of the Living Dead|Night of Living Dead",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Você sabe que o seu clone não é uma cópia perfeita quando ele <BLANK>",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "se sai melhor que você nas provas finais|consegue de verdade que as pessoas saiam com ele|termina um Sudoku pela primeira vez",
+   "n": "SafetyQuips"
+  }
+ ]
+}

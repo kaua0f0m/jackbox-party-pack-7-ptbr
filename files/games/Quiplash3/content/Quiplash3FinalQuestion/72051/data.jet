@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Três coisas que, depois de ver, você não consegue desver",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "imagens de cirurgia|um acidente de carro|aqueles filmes dos Esquilos|uma vaca dando à luz|imagens de colonoscopia|Batman vs Superman|um rato de metrô|cem ratos de metrô|ratos de metrô dentro de um sobretudo",
+   "n": "SafetyQuips"
+  }
+ ]
+}

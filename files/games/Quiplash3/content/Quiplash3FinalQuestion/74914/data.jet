@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "As três perguntas que você precisa se fazer antes de começar um podcast",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "as pessoas têm interesse?|eu sou interessante?|eu vou fazer de qualquer jeito?|deve ser engraçado?|deve ser assustador?|deve se alongar por horas?",
+   "n": "SafetyQuips"
+  }
+ ]
+}

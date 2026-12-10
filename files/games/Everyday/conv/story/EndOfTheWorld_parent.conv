@@ -1,0 +1,17 @@
+MAIN(Boss): O mundo está acabando?
+-OFF->Sim, preciso de folga amanhã.
+-RAISE-> Sim, posso ter um aumento?
+-QUIT-> Aham, eu me demito.
+-LOVE-> Sim, eu te amo.
+
+OFF(Bossing): Táááá bom
+-SUCCESS-> Legal!
+
+RAISE(Bossing): Claro, por que não?
+-SUCCESS-> Obrigado, pedra espacial assassina!
+
+QUIT(Bossing): Certo. Escrevendo isto com caneta permanente.
+-SUCCESS-> Hmmm... espero que este apocalipse seja de verdade. 
+
+LOVE(Bossing): Eu ou o escritório?
+-SUCCESS-> Sim.

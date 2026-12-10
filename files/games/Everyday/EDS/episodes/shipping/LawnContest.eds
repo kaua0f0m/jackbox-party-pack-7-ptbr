@@ -1,0 +1,328 @@
+DEF EPISODE "LawnContest"
+    SET CHOOSABLE TRUE
+    SET EMERGENCY "EmergencyTasks"
+    SET NAME "O Jardim Inteiro Bonitinho"
+    SET DESCRIPTION "É hora do <font color='#AF0000'>Gramado-Rama</font> anual do bairro. Quem vai ganhar respeito pelo seu jardim estrelado e quem será descartado com a acelga estragada?"
+    SET SUCCESS_MESSAGE "Apesar de uns hematomas residuais das trepadeiras, o gramado está lindo. Temos o prazer de anunciar que vocês ganharam o concurso e o respeito a contragosto dos seus vizinhos humanos!"
+    SET FAILURE_MESSAGE "Segundo imagens de satélite, o seu jardim malcuidado tomou conta da propriedade inteira. Impressionante para biólogos, mas não para os jurados do concurso."
+
+
+    REM : ------------------------------
+
+    REM : SCORE TARGETS
+    INCLUDE "../templates/default/score_target.eds"
+    
+    REM : TASK SCHEDULE
+    INCLUDE "../templates/default/schedule.eds"
+    
+    REM : MEALS
+    INCLUDE "../templates/default/meals.eds"
+
+    REM : ------------------------------
+     
+    REM : ROUND 1 STORY TASKS
+    SCHEDULE TASK "PickUpSticks" <1 8:00>
+    SCHEDULE TASK "SoupUpMower" <1 10:00>
+    SCHEDULE TASK "Topiary" <1 13:00>
+    SCHEDULE TASK "ContestMowLawn" <1 15:00>
+    
+    REM : ROUND 2 STORY TASKS
+    SCHEDULE TASK "PruneHedges" <2 8:00>
+    SCHEDULE TASK "LawnConvinceNeighbor" <2 10:00>
+    SCHEDULE TASK "ContestCatchBugs" <2 15:00>
+    SCHEDULE TASK "BuyMulch" <2 18:00>
+
+    REM : ROUND 3 STORY TASKS
+    SCHEDULE TASK "PlantExoticFlowers" <3 8:00>
+    SCHEDULE TASK "BuildKissingBench" <3 10:00>
+    SCHEDULE TASK "WaterLawn" <3 13:00>
+    SCHEDULE TASK "RockGarden" <3 15:00>
+    SCHEDULE TASK "MutantFlower" <3 18:00>
+        
+END
+
+
+REM : ------------------------------
+
+REM : Define this episode's story tasks below
+
+REM : Pick up loose sticks
+CLONE DEED "Tap5" "PickUpSticks"
+    SET INSTRUCTIONS "Juntar gravetos"
+END
+
+DEF TASK "PickUpSticks"
+    SET NAME "Juntar os gravetos soltos no jardim"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "PickUpSticks"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Soup up the lawn mower
+CLONE DEED "Gizmos3" "SoupUpMower"
+    SET INSTRUCTIONS "Turbinar o cortador de grama"
+    SET NAME "Cortador de Grama Zé Ninguém"
+END
+
+DEF TASK "SoupUpMower"
+    SET NAME "Turbinar o cortador de grama"
+    SET ASKER_NAME "Pedir ajuda para turbinar o cortador de grama"
+    SET HELPER_NAME "Ajudar <ASKER> a turbinar o cortador de grama"
+    SET CAPTAIN "YOUNG"
+    SET PARTICIPANT "ADULTS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "SoupUpMower"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Design complicated topiary installation
+CLONE DEED "Instructions5" "Topiary"
+    SET INSTRUCTIONS "Projetar uma instalação de topiaria"
+
+    SET MECHANIC_0 "TAP_3"
+    SET INSTRUCTIONS_0 "Desenhar o perímetro da cerca-viva"
+    SET MECHANIC_1 "SWIPE_UP"
+    SET INSTRUCTIONS_1 "Adicionar um elefante de topiaria"
+    SET MECHANIC_2 "TAP_3"
+    SET INSTRUCTIONS_2 "Incluir umas girafas"
+    SET MECHANIC_3 "TAP_HOLD"
+    SET INSTRUCTIONS_3 "Arrematar com uma estátua sua coberta de hera"
+    SET MECHANIC_4 "ROTATE_CLOCK"
+    SET INSTRUCTIONS_4 "Que irado, circule essa parte"
+END
+
+DEF TASK "Topiary"
+    SET NAME "Projetar uma complicada instalação de topiaria"
+    SET ASKER_NAME "Pedir ajuda para projetar a instalação de topiaria"
+    SET HELPER_NAME "Ajudar <ASKER> a projetar a instalação de topiaria"
+    SET CAPTAIN "TEENS"
+    SET PARTICIPANT "CHILDREN"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "Topiary"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Mow the lawn
+CLONE TASK "MowLawn" "ContestMowLawn"
+    SET NAME "Cortar a grama para o concurso"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+END
+
+REM : ----------------------------------------------
+
+REM : Prune the hedges
+CLONE DEED "TapAll" "PruneHedges"
+    SET INSTRUCTIONS "Podar feito louco!"
+END
+
+DEF TASK "PruneHedges"
+    SET NAME "Podar as cercas-vivas"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "PruneHedges"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Convince neighbor your topiaries aren't obscene
+CLONE DEED "DialogID" "LawnConvinceNeighbor"
+    SET INSTRUCTIONS "Convencer o vizinho"
+    SET CONTENT_ID "LAWN_TOPIARY"
+END
+
+DEF TASK "LawnConvinceNeighbor"
+    SET NAME "Convencer o vizinho de que as suas topiarias não são obscenas"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "LawnConvinceNeighbor"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Carefully remove bugs from the yard
+CLONE TASK "CatchBugs" "ContestCatchBugs"
+    SET NAME "Remover os insetos do jardim com cuidado"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+END
+
+REM : Drive into town for more mulch
+CLONE DEED "TravelID" "BuyMulch"
+    SET INSTRUCTIONS "Precisamos de adubo!"
+    SET CONTENT_ID "PORCH_DEBRIS"
+END
+
+DEF TASK "BuyMulch"
+    SET NAME "Ir à cidade comprar mais adubo"
+    SET CAPTAIN "ADULTS"
+    SET PARTICIPANT "YOUNG"
+    SET ASKER_NAME "Ir com o pai ou a mãe à cidade comprar mais adubo"
+    SET HELPER_NAME "Ir com <ASKER> à cidade comprar mais adubo"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "BuyMulch"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : -----------------------------------------------
+
+REM : Plant exotic flowers
+CLONE DEED "Instructions4" "PlantExoticFlowers"
+    SET INSTRUCTIONS "Plantar flores exóticas"
+
+    SET MECHANIC_0 "TAP_3"
+    SET INSTRUCTIONS_0 "Cavar buracos"
+    SET MECHANIC_1 "SWIPE_DOWN"
+    SET INSTRUCTIONS_1 "Plantar flores exóticas"
+    SET MECHANIC_2 "ROTATE_CLOCK"
+    SET INSTRUCTIONS_2 "Cobrir com terra"
+    SET MECHANIC_3 "TAP_HOLD"
+    SET INSTRUCTIONS_3 "Refletir se isto é uma espécie invasora"
+END
+
+DEF TASK "PlantExoticFlowers"
+    SET NAME "Plantar flores exóticas"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "PlantExoticFlowers"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Build a bench...for kissing
+CLONE DEED "ScrubShort" "BuildKissingBench1"
+    SET INSTRUCTIONS "Lixar tábuas de madeira"
+END
+
+CLONE DEED "Tap3" "BuildKissingBench2"
+    SET INSTRUCTIONS "Martelar os pregos"
+END
+
+CLONE DEED "Rotate1080" "BuildKissingBench3"
+    SET INSTRUCTIONS "Passar tinta"
+END
+
+CLONE DEED "Nothing2" "BuildKissingBench4"
+    SET INSTRUCTIONS "Perfeito para uns beijinhos!"
+END
+
+DEF TASK "BuildKissingBench"
+    SET NAME "Construir um banco... para beijar"
+    SET CAPTAIN "TEENS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "BuildKissingBench1"
+    STEP "2" "BuildKissingBench2"
+    STEP "3" "BuildKissingBench3"
+    STEP "4" "BuildKissingBench4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : Water the lawn
+CLONE DEED "Hold2" "WaterLawn1"
+    SET INSTRUCTIONS "Regar o gramado"
+END
+
+CLONE DEED "Nothing3" "WaterLawn2"
+    SET INSTRUCTIONS "Perceber que exagerou"
+END
+
+CLONE DEED "Tap3" "WaterLawn3"
+    SET INSTRUCTIONS "Colocar uma placa dizendo que é um lago"
+END
+
+DEF TASK "WaterLawn"
+    SET NAME "Regar o gramado"
+    SET CAPTAIN "ADULTS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "WaterLawn1"
+    STEP "2" "WaterLawn2"
+    STEP "3" "WaterLawn3"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" SUCCESS FAILURE
+END
+
+REM : Chill out in the rock garden
+CLONE DEED "Nothing2" "RockGarden1"
+    SET INSTRUCTIONS "Deitar na grama"
+END
+
+CLONE DEED "Nothing3" "RockGarden2"
+    SET INSTRUCTIONS "Deixar o sol banhar você"
+END
+
+CLONE DEED "ScrubShort" "RockGarden3"
+    SET INSTRUCTIONS "Coçar todas as picadas de inseto recentes"
+END
+
+DEF TASK "RockGarden"
+    SET NAME "Relaxar no jardim de pedras"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "RockGarden1"
+    STEP "2" "RockGarden2"
+    STEP "3" "RockGarden3"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" SUCCESS FAILURE
+END
+
+REM : One of the exotic flowers has mutated!
+CLONE DEED "TapAll" "MutantFlower"
+    SET INSTRUCTIONS "Está atacando! Afaste-o!"
+END
+
+DEF TASK "MutantFlower"
+    SET NAME "Uma das flores exóticas sofreu mutação!"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "MutantFlower"
+
+    NEXT "1" SUCCESS FAILURE
+END

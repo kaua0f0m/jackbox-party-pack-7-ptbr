@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "As únicas três coisas na vida pelas quais vale a pena ficar bravo",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "esportes|impostos|pequenas mudanças nos super-heróis|uma briga no Twitter|o governo|a semelhança entre o 1 e o 2|tempo frio|tempo quente|só ter o tempo para conversar",
+   "n": "SafetyQuips"
+  }
+ ]
+}

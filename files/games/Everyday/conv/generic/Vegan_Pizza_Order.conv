@@ -1,0 +1,17 @@
+MAIN(Pizza): Aqui é a Pizzaria Vegana Pimenta-Fantasia. Qual é o seu pedido?
+-WHEAT-> Cogumelos & Almôndegas de Trigo
+-CANADIAN-> Bacon Canadense de Mentira
+-CHEESE-> Quatro Queijos-ish
+-GROUNDBEET-> Carne de Beterraba
+
+WHEAT(Pizza): Ótimo! Fica pronto em meia hora
+-SUCCESS-> As crianças podem tirar os cogumelos.
+
+CANADIAN(Pizza): Ótimo! Fica pronto em meia hora
+-SUCCESS-> Saudável, deliciosa e cultural. 
+
+CHEESE(Pizza): Ótimo! Fica pronto em meia hora
+-SUCCESS-> Eles não acertaram nenhum dos “queijos”
+
+GROUNDBEET(Pizza): Ótimo! Fica pronto em meia hora
+-SUCCESS-> Nutrição é mais importante que sabor, né?

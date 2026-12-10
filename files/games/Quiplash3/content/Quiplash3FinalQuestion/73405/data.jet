@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "As três coisas menos eficazes para escrever na areia e sinalizar para um avião de resgate",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "Estamos|Bem|Valeu|Saiam|Daqui|Agora|Preciso de Ingressos para o Lolla|Pergunte sobre o Meu Aluno Nota 10|Continue tendo um bom dia",
+   "n": "SafetyQuips"
+  }
+ ]
+}

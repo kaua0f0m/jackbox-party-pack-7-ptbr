@@ -1,0 +1,334 @@
+DEF EPISODE "BossDinner"
+    SET CHOOSABLE TRUE
+    SET EMERGENCY "EmergencyTasks"
+    SET NAME "Estresse para Impressionar"
+    SET DESCRIPTION "O <font color='#AF0000'>chefe vem jantar</font> e uma promoção suculenta está em jogo. A família precisa se comportar muito bem para cair nas graças do figurão."
+    SET SUCCESS_MESSAGE "Todos os relatórios indicam que o chefe apreciou imensamente a noite. Pode ser que haja uma promoção a Vice-Presidente de Coisas Importantes no seu futuro."
+    SET FAILURE_MESSAGE "O boato na copa é que o chefe teve uma visita dolorosamente péssima. A comida estava ruim e a companhia, pior ainda. Comece a procurar botas de neve, porque você será transferido para a filial da Sibéria."
+
+    REM : ------------------------------
+
+    REM : SCORE TARGETS
+    INCLUDE "../templates/longweekend/score_target.eds"
+    
+    REM : TASK SCHEDULE
+    INCLUDE "../templates/longweekend/schedule.eds"
+    
+    REM : MEALS
+    INCLUDE "../templates/longweekend/meals.eds"
+
+    REM : ------------------------------
+     
+    REM : ROUND 1 STORY TASKS
+    SCHEDULE TASK "InviteBossDinner" <1 10:00>
+    SCHEDULE TASK "CleanBoss" <1 11:00>
+    SCHEDULE TASK "SearchDinnerware" <1 13:00>
+    SCHEDULE TASK "SetTableBoss" <1 15:00>
+         
+    REM : ROUND 2 STORY TASKS
+    SCHEDULE TASK "FindTieBoss" <2 10:00>
+    SCHEDULE TASK "BossBirdBook" <2 13:00>
+    SCHEDULE TASK "GatherBossMeal" <2 15:00>
+
+    
+    REM : ROUND 3 STORY TASKS
+    SCHEDULE TASK "GreetBoss" <3 18:01>
+    SCHEDULE TASK "BossDinnerConvo" <3 19:00>
+    SCHEDULE TASK "SingSongBoss" <3 20:00>
+    SCHEDULE TASK "FlatterBoss" <3 20:30>
+    SCHEDULE TASK "BrewCoffeeBoss" <3 21:00>
+        
+END
+
+
+REM : ------------------------------
+
+
+REM : Invite boss to dinner
+CLONE DEED "PhoneCategory" "PhoneBoss"
+    SET INSTRUCTIONS "Ligar para o seu chefe (*GULP*)"
+    SET CATEGORY "BOSS"
+END
+
+CLONE DEED "DialogID" "InviteBoss"
+    SET INSTRUCTIONS "Convidar o seu chefe para jantar"
+    SET CONTENT_ID "BOSS_INVITE"
+END
+
+DEF TASK "InviteBossDinner"
+    SET NAME "Convidar o chefe para jantar"
+    SET CAPTAIN "ADULTS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "PhoneBoss"
+    STEP "2" "InviteBoss"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" SUCCESS FAILURE
+END
+
+
+REM : Clean the house for boss
+CLONE TASK "CleanHouse" "CleanBoss"
+    SET NAME "Limpar a casa para a chegada do chefe"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+END
+
+
+REM : Search for china
+CLONE DEED "SearchID" "SearchDinnerware"
+    SET INSTRUCTIONS "Procurar a louça boa"
+    SET CONTENT_ID "DINNERWARE"
+END
+
+DEF TASK "SearchDinnerware"
+    SET NAME "Procurar a louça boa"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "SearchDinnerware"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+
+REM : Set the table
+CLONE TASK "SetTable" "SetTableBoss"
+    SET NAME "Pôr a mesa para o jantar chique"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+END
+
+REM : -------------------
+
+REM : Find tie
+CLONE TASK "FindTie" "FindTieBoss"
+    SET NAME "Escolher uma gravata que o chefe vai gostar"
+    SET ASKER_NAME "Pedir ajuda para achar uma gravata que o chefe vai gostar"
+    SET HELPER_NAME "Ajudar <ASKER> a achar uma gravata que o chefe vai gostar"
+    SET CAPTAIN "EVERYONE"
+    SET PARTICIPANT "TEENS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+    CONSEQUENCE SUCCESS "TieaTieBoss"
+END
+
+
+REM : Tie boss tie
+CLONE TASK "TieaTie" "TieaTieBoss"
+    SET NAME "Dar o nó na gravata"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET CAPTAIN "TEENS"
+    SET DURATION <8H>
+END
+
+
+REM : Learn birds
+CLONE DEED "SwipeUp" "DigOutBook"
+    SET INSTRUCTIONS "Desenterrar o livro de pássaros que o chefe recomendou ano passado"
+END
+
+CLONE DEED "Hold2" "BlowDustBook"
+    SET INSTRUCTIONS "Soprar a poeira"
+END
+
+CLONE DEED "SwipeBase" "FlipBirdBook"
+    SET INSTRUCTIONS "Folhear o livro"
+    SET DIRECTION "LEFT,LEFT,LEFT"
+END
+
+CLONE DEED "Hold3" "AbsorbBird"
+    SET INSTRUCTIONS "Tentar absorver informações sobre pássaros"
+END
+
+CLONE DEED "SwipeRight" "CloseBook"
+    SET INSTRUCTIONS "Você pegou a ideia"
+END
+
+DEF TASK "BossBirdBook"
+    SET NAME "O chefe gosta de pássaros. Aprenda sobre pássaros."
+    SET CAPTAIN "ADULTS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "DigOutBook"
+    STEP "2" "BlowDustBook"
+    STEP "3" "FlipBirdBook"
+    STEP "4" "AbsorbBird"
+    STEP "5" "CloseBook"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" "5" FAILURE
+    NEXT "5" SUCCESS FAILURE
+END
+
+
+REM : Boss Meal Gather
+CLONE DEED "GatherMeal" "BossMealIngredients"
+    SET INSTRUCTIONS "Reunir ingredientes para o jantar chique"
+    SET CATEGORY "DINNER"
+
+END
+
+DEF TASK "GatherBossMeal"
+    SET DURATION <8H>
+    SET NAME "Reunir ingredientes para o jantar chique"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET CAPTAINLESS_BEHAVIOR "KICK_ALL"
+    
+    STEP "1" "BossMealIngredients"
+
+    NEXT "1" SUCCESS FAILURE
+
+    CONSEQUENCE SUCCESS "CookBossMeal"
+END
+
+
+REM : Boss Meal Cook
+CLONE DEED "Tap3" "CramBossMeal"
+    SET INSTRUCTIONS "Enfiar na geladeira até amanhã"
+END
+
+DEF TASK "CookBossMeal"
+    SET DURATION <8H>
+    SET NAME "Preparar o jantar chique para o chefe"
+    SET CAPTAIN "MATURE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+
+    STEP "1" "Stir"
+    STEP "2" "CramBossMeal"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" SUCCESS FAILURE
+END
+
+
+REM : -------------------
+
+REM : Greet Boss
+
+CLONE DEED "Hold2" "CheckTeeth"
+    SET INSTRUCTIONS "Conferir os dentes no espelho antes de atender a porta"
+END
+
+CLONE DEED "SwipeRight" "OpenDoorBoss"
+    SET INSTRUCTIONS "Abrir a porta"
+END
+
+CLONE DEED "DialogID" "DialogBossDoor"
+    SET INSTRUCTIONS "Cumprimentar o chefe"
+    SET CONTENT_ID "BOSS_GREET"
+END
+
+DEF TASK "GreetBoss"
+    SET NAME "Cumprimentar o chefe na porta"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "CheckTeeth"
+    STEP "2" "OpenDoorBoss"
+    STEP "3" "DialogBossDoor"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" SUCCESS FAILURE
+END
+
+
+REM : Dinner conversation
+
+CLONE DEED "DialogID" "BossDinnerConvo"
+    SET INSTRUCTIONS "Bater papo com o chefe"
+    SET CONTENT_ID "BOSS_DINNER"
+END
+
+DEF TASK "BossDinnerConvo"
+    SET NAME "Puxar uma conversa educada de jantar com o chefe"
+    SET CAPTAIN "ADULTS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "BossDinnerConvo"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Sing a song
+CLONE DEED "Tap3" "TapToes"
+    SET INSTRUCTIONS "Bater os pés"
+END
+
+CLONE DEED "SwipeLeft" "SashayLeft"
+    SET INSTRUCTIONS "Rebolar para a esquerda"
+END
+
+CLONE DEED "SwipeRight" "SashayRight"
+    SET INSTRUCTIONS "Rebolar para a direita"
+END
+
+CLONE DEED "Hold2" "BigFinish"
+    SET INSTRUCTIONS "Segurar a pose para o gran finale"
+END
+
+DEF TASK "SingSongBoss"
+    SET NAME "Cantar uma musiquinha adorável para o chefe"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "TapToes"
+    STEP "2" "SashayLeft"
+    STEP "3" "SashayRight"
+    STEP "4" "BigFinish"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : Flatter boss
+
+CLONE DEED "DialogID" "FlatterBoss"
+    SET INSTRUCTIONS "Bajular o chefe"
+    SET CONTENT_ID "BOSS_FLATTER"
+END
+
+DEF TASK "FlatterBoss"
+    SET NAME "Bajular o chefe fingindo querer conselho de carreira"
+    SET CAPTAIN "TEENS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "FlatterBoss"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Brew coffee
+CLONE TASK "BrewCoffee" "BrewCoffeeBoss"
+    SET NAME "Fazer o café do chefe depois do jantar"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET CAPTAIN "ADULTS"
+    SET DURATION <8H>
+END

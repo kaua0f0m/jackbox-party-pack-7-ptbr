@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "As três coisas que você pode dizer para desarmar uma situação tensa com reféns",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "mas essa é a sua carta?|Não, sério. Olha|Estarei aqui a semana toda|toc toc|vaca interrompendo|muuu!|você gosta de Frasier?|acho que você gostaria de Frasier|mandando DVDs de Frasier",
+   "n": "SafetyQuips"
+  }
+ ]
+}

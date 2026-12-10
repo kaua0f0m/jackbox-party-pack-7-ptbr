@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "Boa Noite, Lua",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "story",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "book",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "hard",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "bom|noite|lua",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "Goodnight Moon|Good Night Moon",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "place",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "É <article-1> <place-noun-simple-s1> <place-adjective-simple>.|É onde você <place-verb-simple> <article-2> <place-noun-simple-s2>.|Quanto <place-noun-complex>!|Esse lugar tem <article-1> <place-noun-complex> <place-adjective-complex>.|É onde você <place-verb-simple> <article-2> <place-noun-complex>.",
+   "n": "Structures"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Os três principais assuntos das músicas sertanejas tristes",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "minha mulher me deixou | levou o cachorro | e a minha picape Chevrolet|pinga | chuva | tomar pinga na chuva|problemas com a picape|problemas de dinheiro|problemas com a bota/o chapéu",
+   "n": "SafetyQuips"
+  }
+ ]
+}

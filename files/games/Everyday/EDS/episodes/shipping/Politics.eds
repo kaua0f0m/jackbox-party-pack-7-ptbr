@@ -1,0 +1,405 @@
+DEF EPISODE "Politics"
+    SET CHOOSABLE TRUE
+    SET EMERGENCY "EmergencyTasks"
+    SET NAME "Um Caminho Pedregoso para a Liberdade"
+    SET DESCRIPTION "Num ato equivocado de saúde pública, a cidade declarou <font color='#AF0000'>todo sorvete ilegal</font>. Esta injustiça arrasta a família para a política local, bem a tempo da <font color='#AF0000'>eleição para a Câmara Municipal</font>."
+    SET SUCCESS_MESSAGE "A Super Terça diz “Sim” aos sundaes. O sorvete é legal outra vez e o seu recém-descoberto poder político entre os humanos é a cereja do bolo."
+    SET FAILURE_MESSAGE "Devido à sua lamentável falta de “elegibilidade”, o sorvete continua ilegal nesta cidade deprimente. A sua família se afoga no gosto amargo da derrota e do iogurte congelado."
+
+
+    REM : ------------------------------
+
+    REM : SCORE TARGETS
+    INCLUDE "../templates/default/score_target.eds"
+    
+    REM : TASK SCHEDULE
+    INCLUDE "../templates/default/schedule.eds"
+    
+    REM : MEALS
+    INCLUDE "../templates/default/meals.eds"
+
+    REM : ------------------------------
+     
+    REM : ROUND 1 STORY TASKS
+    SCHEDULE TASK "Declare" <1 9:00>
+    SCHEDULE TASK "TextCampaign" <1 11:00>
+    SCHEDULE TASK "PowerOutfit" <1 13:00>
+    SCHEDULE TASK "IceCreamProtest" <1 15:00>
+    
+    REM : ROUND 2 STORY TASKS
+    SCHEDULE TASK "GatherIceCream" <2 8:00>
+    SCHEDULE TASK "Petition" <2 11:00>
+    SCHEDULE TASK "MakeSigns" <2 14:00>
+    
+    REM : ROUND 3 STORY TASKS
+    SCHEDULE TASK "SellIceCream" <3 8:00>
+    SCHEDULE TASK "SneakSigns" <3 10:00>
+    SCHEDULE TASK "SneakStash" <3 13:00>
+    SCHEDULE TASK "BigSpeech" <3 15:00>
+    SCHEDULE TASK "DecorateCampaign" <3 18:00>
+
+END
+
+
+REM : ------------------------------
+
+REM : Define this episode's story tasks below
+REM : Call to declare candidacy
+CLONE DEED "PhoneID" "Declare1"
+    SET INSTRUCTIONS "Ligar para a Prefeitura"
+    SET CONTENT_ID "CITYHALL"
+END
+
+CLONE DEED "Tap1" "Declare2"
+    SET INSTRUCTIONS "Aperte 1 para se candidatar à Câmara Municipal"
+END
+
+CLONE DEED "SwipeRight" "Declare3"
+    SET INSTRUCTIONS "Enxugar o suor da testa"
+END
+
+DEF TASK "Declare"
+    SET NAME "Ligar para declarar candidatura à Câmara Municipal"
+    SET CAPTAIN "ADULTS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "Declare1"
+    STEP "2" "Declare2"
+    STEP "3" "Declare3"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" SUCCESS FAILURE
+END
+
+REM : Come up with "cool" campaign hashtag
+CLONE DEED "TextBase" "TextCampaign"
+    SET CATEGORY "CAMPAIGN"
+END
+
+DEF TASK "TextCampaign"
+    SET DURATION <8H>
+    SET NAME "Bolar uma hashtag de campanha “descolada”"
+    SET ASKER_NAME "Pedir ajuda para bolar uma hashtag de campanha DESCOLADA"
+    SET HELPER_NAME "Ajudar <ASKER> a bolar uma hashtag de campanha “descolada”"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET CAPTAIN "TEENS"
+    SET PARTICIPANT "ADULTS"
+    
+    STEP "1" "TextCampaign"
+    
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Dress in power outfit
+CLONE DEED "SwipeLeft" "PowerOutfit1"
+    SET INSTRUCTIONS "Vasculhar o armário"
+END
+
+CLONE DEED "Tap1" "PowerOutfit2"
+    SET INSTRUCTIONS "Escolher a cor MAIS ousada"
+END
+
+CLONE DEED "Rotate360" "PowerOutfit3"
+    SET INSTRUCTIONS "Adicionar uma gravata ESPERTA"
+END
+
+CLONE DEED "SwipeUp" "PowerOutfit4"
+    SET INSTRUCTIONS "Finalizar com uma touca PICANTE"
+END
+
+DEF TASK "PowerOutfit"
+    SET NAME "Vestir o traje do poder"
+    SET CAPTAIN "ADULTS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "PowerOutfit1"
+    STEP "2" "PowerOutfit2"
+    STEP "3" "PowerOutfit3"
+    STEP "4" "PowerOutfit4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : Stage ice cream protest at school
+CLONE DEED "Nothing3" "IceCreamProtest1"
+    SET INSTRUCTIONS "Começar a entoar “Sem sorvete, sem liberdade!”"
+END
+
+CLONE DEED "Nothing5" "IceCreamProtest2"
+    SET INSTRUCTIONS "Faça isso. Entoe de verdade. Agora mesmo!"
+END
+
+CLONE DEED "Nothing3" "IceCreamProtest3"
+    SET INSTRUCTIONS "Faça todo mundo entoar!"
+END
+
+DEF TASK "IceCreamProtest"
+    SET NAME "Organizar um protesto pró-sorvete na escola"
+    SET CAPTAIN "TEENS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "IceCreamProtest1"
+    STEP "2" "IceCreamProtest2"
+    STEP "3" "IceCreamProtest3"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" SUCCESS FAILURE
+END
+
+REM : ---------------------------------------------------------------
+
+REM : Gather ingreditents for contraband ice cream
+CLONE DEED "GatherID" "GatherIceCream"
+    SET INSTRUCTIONS "Reunir ingredientes de sorvete"
+    SET CONTENT_ID "ICE_CREAM"
+END
+
+DEF TASK "GatherIceCream"
+    SET NAME "Reunir ingredientes para sorvete contrabandeado"
+    SET CAPTAIN "TEENS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "GatherIceCream"
+
+    NEXT "1" SUCCESS FAILURE
+    
+    CONSEQUENCE SUCCESS "ChurnIceCream"
+END
+
+REM : Churn contraband ice cream
+CLONE DEED "Rotate720" "ChurnIceCream"
+    SET INSTRUCTIONS "Bater!"
+END
+
+DEF TASK "ChurnIceCream"
+    SET NAME "Bater o sorvete contrabandeado"
+    SET CAPTAIN "TEENS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "ChurnIceCream"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Ask neighbors to sign proce-ice-cream petition
+CLONE DEED "DialogID" "Petition"
+    SET INSTRUCTIONS "Pedir ao vizinho para assinar o abaixo-assinado"
+    SET CONTENT_ID "POLITICS_PETITION"
+END
+
+DEF TASK "Petition"
+    SET NAME "Pedir ao vizinho para assinar o abaixo-assinado pró-sorvete"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "Petition"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Make campaign signs
+CLONE DEED "ScrubShort" "MakeSigns1"
+    SET INSTRUCTIONS "Desenhar o seu pai ou mãe querido"
+END
+
+CLONE DEED "ScrubShort" "MakeSigns2"
+    SET INSTRUCTIONS "Ficaria ainda melhor com um bigodão"
+END
+
+CLONE DEED "ScrubShort" "MakeSigns3"
+    SET INSTRUCTIONS "E uma espada incrível!"
+END
+
+CLONE DEED "Nothing2" "MakeSigns4"
+    SET INSTRUCTIONS "Isso vai render uns votos!"
+END
+
+DEF TASK "MakeSigns"
+    SET NAME "Fazer cartazes de campanha"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "MakeSigns1"
+    STEP "2" "MakeSigns2"
+    STEP "3" "MakeSigns3"
+    STEP "4" "MakeSigns4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : ---------------------------------------
+
+REM : Sell illegal ice cream in study hall
+CLONE DEED "DialogID" "SellIceCream"
+    SET INSTRUCTIONS "Vender sorvete ilegal"
+    SET CONTENT_ID "POLITICS_ICECREAM"
+END
+
+DEF TASK "SellIceCream"
+    SET NAME "Vender sorvete ilegal na sala de estudos"
+    SET CAPTAIN "TEENS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "SellIceCream"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Sneak campaign sign onto neighbor's yard
+CLONE DEED "QuickTap4" "SneakSigns1"
+    SET INSTRUCTIONS "Entrar na ponta dos pés no gramado"
+END
+
+CLONE DEED "SwipeDown" "SneakSigns2"
+    SET INSTRUCTIONS "Enfiar a placa no gramado perfeito"
+END
+
+CLONE DEED "ScrubMedium" "SneakSigns3"
+    SET INSTRUCTIONS "Enfiar bem fundo"
+END
+
+DEF TASK "SneakSigns"
+    SET NAME "Colocar escondido uma placa de campanha no jardim do vizinho"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "SneakSigns1"
+    STEP "2" "SneakSigns2"
+    STEP "3" "SneakSigns3"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" SUCCESS FAILURE
+END
+
+REM : Sneak into teen's ice cream stash
+CLONE DEED "Tap3" "SneakStash1"
+    SET INSTRUCTIONS "Rastejar até o quarto como soldado"
+END
+
+CLONE DEED "SwipeUp" "SneakStash2"
+    SET INSTRUCTIONS "Levantar a tábua do assoalho"
+END
+
+CLONE DEED "SwipeUp" "SneakStash3"
+    SET INSTRUCTIONS "Tirar o sorvete secreto"
+END
+
+CLONE DEED "Hold5" "SneakStash4"
+    SET INSTRUCTIONS "É forte demais! Dor de cabeça de sorvete!"
+END
+
+CLONE DEED "Nothing3" "SneakStash5"
+    SET INSTRUCTIONS "Agir com naturalidade... mas nem tanta"
+END
+
+DEF TASK "SneakStash"
+    SET NAME "Entrar escondido no estoque de sorvete do adolescente"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "SneakStash1"
+    STEP "2" "SneakStash2"
+    STEP "3" "SneakStash3"
+    STEP "4" "SneakStash4"
+    STEP "5" "SneakStash5"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" "5" FAILURE
+    NEXT "5" SUCCESS FAILURE
+END
+
+REM : Make big campaign speech
+CLONE DEED "Nothing3" "BigSpeech1"
+    SET INSTRUCTIONS "Diga por que você ama sorvete"
+END
+
+CLONE DEED "Nothing10" "BigSpeech2"
+    SET INSTRUCTIONS "Elogie mesmo o sorvete. Na sala. Agora mesmo!"
+END
+
+CLONE DEED "Nothing3" "BigSpeech3"
+    SET INSTRUCTIONS "Esperar os aplausos"
+END
+
+DEF TASK "BigSpeech"
+    SET NAME "Fazer o grande discurso de campanha"
+    SET CAPTAIN "ADULTS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "BigSpeech1"
+    STEP "2" "BigSpeech2"
+    STEP "3" "BigSpeech3"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" SUCCESS FAILURE
+END
+
+REM : Decorate for campaign victory party
+CLONE DEED "SwipeUp" "DecorateCampaign1"
+    SET INSTRUCTIONS "Pendurar faixas"
+END
+
+CLONE DEED "Hold5" "DecorateCampaign2"
+    SET INSTRUCTIONS "Encher balões"
+END
+
+CLONE DEED "ScrubShort" "DecorateCampaign3"
+    SET INSTRUCTIONS "Desenhar “Parabéns!” na parede"
+END
+
+CLONE DEED "ScrubMedium" "DecorateCampaign4"
+    SET INSTRUCTIONS "Foi uma má ideia. Lavar a parede."
+END
+
+DEF TASK "DecorateCampaign"
+    SET NAME "Decorar para a festa da vitória da campanha"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "DecorateCampaign1"
+    STEP "2" "DecorateCampaign2"
+    STEP "3" "DecorateCampaign3"
+    STEP "4" "DecorateCampaign4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END

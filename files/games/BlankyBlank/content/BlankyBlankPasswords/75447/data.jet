@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "Urso Smokey",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "person",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "fictional",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "easy",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "fumacento|smokey|defumado",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "Smokey Bear|Smokey the Bear|Smoky the Bear|Smoky Bear",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

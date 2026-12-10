@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Um outdoor de rodovia que faria você derrapar em direção à saída",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "tigelas de nogueira amish|a maior bola de sabão usado do mundo|um zoológico de carinho pesado",
+   "n": "SafetyQuips"
+  }
+ ]
+}

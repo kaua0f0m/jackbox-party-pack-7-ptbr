@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Dá para saber que um serial killer quer ser pego quando ele <BLANK>",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "se marca nas fotos da cena do crime|fica de bobeira ao lado dos cartazes de procurado|deixa cartão de visita na cena do crime",
+   "n": "SafetyQuips"
+  }
+ ]
+}

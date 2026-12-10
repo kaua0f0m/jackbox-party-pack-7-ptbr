@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "As três coisas em que você precisa ser bom para realmente se dar bem na vida",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "mentir|trapacear|uma combinação de mentir e trapacear|nascer rico|fingir que trabalha duro|só isso|ser bom|ser honesto|perceber que isso é coisa de otário",
+   "n": "SafetyQuips"
+  }
+ ]
+}

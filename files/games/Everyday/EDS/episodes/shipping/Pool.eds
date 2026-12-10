@@ -1,0 +1,403 @@
+DEF EPISODE "Pool"
+    SET CHOOSABLE TRUE
+    SET EMERGENCY "EmergencyTasks"
+    SET NAME "A Água Está Ótima"
+    SET DESCRIPTION "Os dias estão ficando mais quentes, então a nossa família movida a fogo tenta se refrescar com uma <font color='#AF0000'>nova piscina no quintal</font>. Será que eles vão se divertir ao sol ou fazer birra no buraco sem fundo de dinheiro?"
+    SET SUCCESS_MESSAGE "Refresco alcançado! Vocês agora são oficialmente a família descolada da piscina. A gente se vê todo dia pelo resto do verão!"
+    SET FAILURE_MESSAGE "Parece que a construção malfeita e a falta de habilidade social frustraram a sua missão refrescante. Em minutos, a piscina rachou e inundou tudo num raio de três quarteirões. Pelo lado bom, a casa inteira agora é uma piscina."
+
+
+    REM : ------------------------------
+
+    REM : SCORE TARGETS
+    INCLUDE "../templates/default/score_target.eds"
+    
+    REM : TASK SCHEDULE
+    INCLUDE "../templates/default/schedule.eds"
+    
+    REM : MEALS
+    INCLUDE "../templates/default/meals.eds"
+
+    REM : ------------------------------
+     
+    REM : ROUND 1 STORY TASKS
+    SCHEDULE TASK "PoolBlueprints" <1 10:00>
+    SCHEDULE TASK "OrderPoolParts" <1 11:00>
+    SCHEDULE TASK "SwimDryLand" <1 13:00>
+    SCHEDULE TASK "InviteFriendsPool" <1 15:00>
+    SCHEDULE TASK "BuildPool" <1 16:00>
+         
+    REM : ROUND 2 STORY TASKS
+    SCHEDULE TASK "CallContractorPool" <2 8:00>
+    SCHEDULE TASK "FindSwimSuit" <2 10:00>
+    SCHEDULE TASK "KidContractor" <2 13:00>
+    SCHEDULE TASK "FillPool" <2 15:00>
+    
+    REM : ROUND 3 STORY TASKS
+    SCHEDULE TASK "Sunscreen" <3 8:00>
+    SCHEDULE TASK "DivingMove" <3 10:00>
+    SCHEDULE TASK "NegotiateBill" <3 13:00>
+    SCHEDULE TASK "FitInPool" <3 15:00>
+       
+END
+
+
+REM : ------------------------------
+
+REM : Define this episode's story tasks below
+
+REM : Consult blueprints for swimming pool
+CLONE DEED "Instructions4" "PoolBlueprints"
+    SET INSTRUCTIONS "Consultar a planta da piscina"
+
+    SET MECHANIC_0 "SWIPE_RIGHT"
+    SET INSTRUCTIONS_0 "Conferir as dimensões"
+    SET MECHANIC_1 "TAP_3"
+    SET INSTRUCTIONS_1 "Marcar onde as escadas devem ficar"
+    SET MECHANIC_2 "SWIPE_LEFT"
+    SET INSTRUCTIONS_2 "Localizar a bomba da piscina"
+    SET MECHANIC_3 "ROTATE_COUNTER"
+    SET INSTRUCTIONS_3 "Perceber que você está segurando de cabeça para baixo"
+END
+
+DEF TASK "PoolBlueprints"
+    SET NAME "Consultar a planta da piscina"
+    SET ASKER_NAME "Pedir ajuda para consultar a planta da piscina"
+    SET HELPER_NAME "Ajudar <ASKER> a consultar a planta da piscina"
+    SET CAPTAIN "MATURE"
+    SET PARTICIPANT "YOUNG"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "PoolBlueprints"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Order pool parts online
+CLONE DEED "Instructions5" "OrderPoolParts"
+    SET INSTRUCTIONS "Pedir peças de piscina pela internet"
+
+    SET MECHANIC_0 "TAP_3"
+    SET INSTRUCTIONS_0 "Acessar o site da Piscinas e Cia. do Beto Barateiro"
+    SET MECHANIC_1 "SWIPE_DOWN"
+    SET INSTRUCTIONS_1 "Rolar até o link do “Almirante”"
+    SET MECHANIC_2 "TAP_3"
+    SET INSTRUCTIONS_2 "Digitar o número do cartão de crédito"
+    SET MECHANIC_3 "SWIPE_DOWN"
+    SET INSTRUCTIONS_3 "Passar direto pela oferta de instalação profissional"
+    SET MECHANIC_4 "TAP"
+    SET INSTRUCTIONS_4 "Clicar em “Comprar”"
+END
+
+DEF TASK "OrderPoolParts"
+    SET NAME "Pedir peças de piscina pela internet"
+    SET ASKER_NAME "Pedir ajuda para pedir peças de piscina pela internet"
+    SET HELPER_NAME "Ajudar <ASKER> a pedir peças de piscina pela internet"
+    SET CAPTAIN "MATURE"
+    SET PARTICIPANT "YOUNG"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "OrderPoolParts"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Practice swimmming on dry land
+CLONE DEED "SwipeDown" "SwimDryLand1"
+    SET INSTRUCTIONS "Deitar de bruços no chão"
+END
+
+CLONE DEED "Rotate1080" "SwimDryLand2"
+    SET INSTRUCTIONS "Girar os braços"
+END
+
+CLONE DEED "QuickTap5" "SwimDryLand3"
+    SET INSTRUCTIONS "Chutar as pernas"
+END
+
+DEF TASK "SwimDryLand"
+    SET NAME "Praticar natação em terra firme"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "SwimDryLand1"
+    STEP "2" "SwimDryLand2"
+    STEP "3" "SwimDryLand3"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" SUCCESS FAILURE
+END
+
+CLONE DEED "PhoneCategory" "InviteFriendsPool1"
+    SET INSTRUCTIONS "Ligar para o seu melhor amigo"
+    SET CATEGORY "RESIDENCE"
+END
+
+CLONE DEED "Tap4" "InviteFriendsPool2"
+    SET INSTRUCTIONS "Mandar mensagem para o seu crush"
+END
+
+CLONE DEED "SwipeUp" "InviteFriendsPool3"
+    SET INSTRUCTIONS "Postar um convite público na internet"
+END
+
+DEF TASK "InviteFriendsPool"
+    SET NAME "Convidar preventivamente todos os amigos para a festa na piscina"
+    SET CAPTAIN "TEENS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "InviteFriendsPool1"
+    STEP "2" "InviteFriendsPool2"
+    STEP "3" "InviteFriendsPool3"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" SUCCESS FAILURE
+END
+
+REM : Build the pool
+CLONE DEED "TapAll" "BuildPool1"
+    SET INSTRUCTIONS "Dê o seu melhor!"
+END
+
+CLONE DEED "Nothing3" "BuildPool2"
+    SET INSTRUCTIONS "Vocês fizeram um trabalho terrível porque não são empreiteiros"
+    SET PARTICIPATION "ALL"
+END
+
+DEF TASK "BuildPool"
+    SET NAME "Trabalhar juntos para construir a piscina"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "BuildPool1"
+    STEP "2" "BuildPool2"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" SUCCESS FAILURE
+END
+
+REM : --------------------------------------------------------------
+
+REM : Call contractor to build pool instead
+CLONE DEED "PhoneID" "CallContractorPool"
+    SET INSTRUCTIONS "Isto exige um profissional"
+    SET CONTENT_ID "FIXISIN"
+END
+
+DEF TASK "CallContractorPool"
+    SET NAME "Chamar um empreiteiro para construir a piscina"
+    SET CAPTAIN "MATURE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "CallContractorPool"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Try on bathing suits
+REM : Replace with SWIM SUITS
+CLONE DEED "FindCategory" "FindSwimSuit"
+    SET INSTRUCTIONS "Escolher um traje de banho"
+    SET CATEGORY "SWIM_SUIT"
+END
+
+DEF TASK "FindSwimSuit"
+    SET NAME "Achar uma roupa de banho"
+    SET ASKER_NAME "Pedir ajuda para escolher uma roupa de banho"
+    SET HELPER_NAME "Ajudar <ASKER> a escolher uma roupa de banho"
+    SET CAPTAIN "EVERYONE"
+    SET PARTICIPANT "TEENS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "FindSwimSuit"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Ask contractors if you can help build the pool
+CLONE DEED "Hold2" "KidContractor1"
+    SET INSTRUCTIONS "Implorar para os empreiteiros até eles aceitarem"
+END
+
+CLONE DEED "SwipeDown" "KidContractor2"
+    SET INSTRUCTIONS "Colocar o capacete"
+END
+
+CLONE DEED "QuickTap5" "KidContractor3"
+    SET INSTRUCTIONS "Bater o martelo"
+END
+
+CLONE DEED "Rotate360" "KidContractor4"
+    SET INSTRUCTIONS "Usar a furadeira"
+END
+
+CLONE DEED "Nothing1" "KidContractor5"
+    SET INSTRUCTIONS "Impressionar o mestre de obras"
+END
+
+CLONE DEED "ScrubShort" "KidContractor6"
+    SET INSTRUCTIONS "Preencher a ficha de sindicato"
+END
+
+DEF TASK "KidContractor"
+    SET NAME "Perguntar aos empreiteiros se você pode ajudar a construir a piscina"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "KidContractor1"
+    STEP "2" "KidContractor2"
+    STEP "3" "KidContractor3"
+    STEP "4" "KidContractor4"
+    STEP "5" "KidContractor5"
+    STEP "6" "KidContractor6"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" "5" FAILURE
+    NEXT "5" "6" FAILURE
+    NEXT "6" SUCCESS FAILURE
+END
+
+REM : Fill the pool
+CLONE DEED "Nothing3" "FillPool"
+    SET INSTRUCTIONS "Deixar a piscina encher"
+    SET PARTICIPATION "ALL"
+END
+
+DEF TASK "FillPool"
+    SET NAME "Encher a piscina de água!"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "FillPool"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : --------------------------------------------------
+
+REM : Apply sunscreen and show off your sick muscles
+CLONE DEED "ScrubMedium" "Sunscreen1"
+    SET INSTRUCTIONS "Passar loção no corpo"
+END
+
+CLONE DEED "Hold2" "Sunscreen2"
+    SET INSTRUCTIONS "Flexione!"
+END
+
+CLONE DEED "Nothing2" "Sunscreen3"
+    SET INSTRUCTIONS "Recuperar o fôlego..."
+END
+
+CLONE DEED "Hold2" "Sunscreen4"
+    SET INSTRUCTIONS "Flexione!!!"
+END
+
+DEF TASK "Sunscreen"
+    SET NAME "Passar protetor solar e exibir os músculos"
+    SET CAPTAIN "TEENS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "Sunscreen1"
+    STEP "2" "Sunscreen2"
+    STEP "3" "Sunscreen3"
+    STEP "4" "Sunscreen4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : Show off ultimate diving move
+CLONE DEED "Hold1" "DivingMove1"
+    SET INSTRUCTIONS "Gritar “Bomba!”"
+END
+
+CLONE DEED "SwipeRight" "DivingMove2"
+    SET INSTRUCTIONS "Pular da borda"
+END
+
+CLONE DEED "SwipeDown" "DivingMove3"
+    SET INSTRUCTIONS "Molhar todo mundo"
+END
+
+DEF TASK "DivingMove"
+    SET NAME "Exibir o seu mergulho definitivo"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "DivingMove1"
+    STEP "2" "DivingMove2"
+    STEP "3" "DivingMove3"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" SUCCESS FAILURE
+END
+
+REM : Negotiate the exorbitant bill
+CLONE DEED "DialogID" "NegotiateBill"
+    SET INSTRUCTIONS "Negociar a conta"
+    SET CONTENT_ID "POOL_BILL"
+END
+
+DEF TASK "NegotiateBill"
+    SET NAME "Negociar a conta exorbitante"
+    SET CAPTAIN "ADULTS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "NegotiateBill"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Attempt to swim in your crowded pool
+CLONE DEED "Nothing2" "FitInPool1"
+    SET INSTRUCTIONS "Não cabe todo mundo! Você convidou gente demais!"
+END
+
+CLONE DEED "Nothing2" "FitInPool2"
+    SET INSTRUCTIONS "Desistir e ir ver TV"
+END
+
+DEF TASK "FitInPool"
+    SET NAME "Tentar nadar na piscina lotada"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "FitInPool1"
+    STEP "2" "FitInPool2"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" SUCCESS FAILURE
+END

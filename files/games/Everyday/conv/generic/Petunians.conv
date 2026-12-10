@@ -1,0 +1,22 @@
+MAIN(Neighbor): E aí, vizinho!
+-INSULT-> Olá, eu odeio as suas petúnias!
+-BEAUTIFUL-> Posso dizer que as suas petúnias estão lindas.
+-INSULT-> As suas petúnias me deixam furioso!
+
+INSULT(Neighbor): O que há de errado com elas?
+-COMPLAINT-> São coloridas demais!
+-COMPLAINT-> Cheiram doce demais!
+-BEAUTIFUL-> Nada! Só tenho inveja de como são lindas.
+
+BEAUTIFUL(Neighbor): Ora, obrigado! Elas estão crescendo bem.
+-OFFEND-> Eu sempre achei que você era um idiota sem talento, mas acho que é um jardineiro e tanto.
+-FLATTER-> Se eu cuidasse do Prêmio Nobel, você ganharia a medalha de melhores petúnias.
+
+FLATTER(Neighbor): Ah, que isso! Obrigado!
+-SUCCESS-> Não, obrigado VOCÊ por me deixar ver essas petúnias maravilhosas!
+
+OFFEND(Neighbor): ...
+-FAILURE-> Já vai? Foi bom conversar com você!
+
+COMPLAINT(Neighbor): Bem, hmph. Acho que vou indo.
+-FAILURE-> Já vai tarde, seu fracasso de petúnias.

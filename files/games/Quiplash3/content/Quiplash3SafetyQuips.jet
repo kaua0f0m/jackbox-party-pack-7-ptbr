@@ -1,0 +1,641 @@
+{
+ "content": [
+  {
+   "id": 0,
+   "value": "melecas"
+  },
+  {
+   "id": 1,
+   "value": "o cabelo do Donald Trump"
+  },
+  {
+   "id": 2,
+   "value": "bolo de carne"
+  },
+  {
+   "id": 3,
+   "value": "salto com vara por cima de uma girafa"
+  },
+  {
+   "id": 4,
+   "value": "um ator de feira medieval"
+  },
+  {
+   "id": 5,
+   "value": "Hoobastank"
+  },
+  {
+   "id": 6,
+   "value": "twerk"
+  },
+  {
+   "id": 7,
+   "value": "unha encravada"
+  },
+  {
+   "id": 8,
+   "value": "o estilo cômico do Carrot Top"
+  },
+  {
+   "id": 9,
+   "value": "Passo Fundo, RS"
+  },
+  {
+   "id": 10,
+   "value": "placenta"
+  },
+  {
+   "id": 11,
+   "value": "chinelo de banheiro"
+  },
+  {
+   "id": 12,
+   "value": "barbicha de nerd"
+  },
+  {
+   "id": 13,
+   "value": "tuba triste"
+  },
+  {
+   "id": 14,
+   "value": "alguma coisa engraçada"
+  },
+  {
+   "id": 15,
+   "value": "gel demais no cabelo"
+  },
+  {
+   "id": 16,
+   "value": "um alce num teleférico"
+  },
+  {
+   "id": 17,
+   "value": "minhas cremes e pomadas"
+  },
+  {
+   "id": 18,
+   "value": "um acidente com empilhadeira"
+  },
+  {
+   "id": 19,
+   "value": "meias seminovas"
+  },
+  {
+   "id": 20,
+   "value": "dados de pelúcia"
+  },
+  {
+   "id": 21,
+   "value": "manchas difíceis"
+  },
+  {
+   "id": 22,
+   "value": "leveza"
+  },
+  {
+   "id": 23,
+   "value": "molho em pó"
+  },
+  {
+   "id": 24,
+   "value": "a “zona de respingo”"
+  },
+  {
+   "id": 25,
+   "value": "pré-adolescentes ricos"
+  },
+  {
+   "id": 26,
+   "value": "incêndio criminoso"
+  },
+  {
+   "id": 27,
+   "value": "o cara do Faith No More"
+  },
+  {
+   "id": 28,
+   "value": "chocólatras"
+  },
+  {
+   "id": 29,
+   "value": "fixador de dentadura orgânico"
+  },
+  {
+   "id": 30,
+   "value": "acidófilo doce"
+  },
+  {
+   "id": 31,
+   "value": "luta greco-romana"
+  },
+  {
+   "id": 32,
+   "value": "torta de graça"
+  },
+  {
+   "id": 33,
+   "value": "poesia slam"
+  },
+  {
+   "id": 34,
+   "value": "acidente de mergulho"
+  },
+  {
+   "id": 35,
+   "value": "Quadribol"
+  },
+  {
+   "id": 36,
+   "value": "blogs de maternidade descolada"
+  },
+  {
+   "id": 37,
+   "value": "apostar em briga de caranguejo"
+  },
+  {
+   "id": 38,
+   "value": "sapatos sob prescrição"
+  },
+  {
+   "id": 39,
+   "value": "um simples advogado do interior"
+  },
+  {
+   "id": 40,
+   "value": "catarro"
+  },
+  {
+   "id": 41,
+   "value": "sapateado beneficente"
+  },
+  {
+   "id": 42,
+   "value": "romance de golfinhos"
+  },
+  {
+   "id": 43,
+   "value": "Doces ou Travessuras para a UNICEF"
+  },
+  {
+   "id": 44,
+   "value": "caligrafia desleixada"
+  },
+  {
+   "id": 45,
+   "value": "ARANHAS!"
+  },
+  {
+   "id": 46,
+   "value": "Generalíssimo Francisco Franco"
+  },
+  {
+   "id": 47,
+   "value": "amigos de brunch"
+  },
+  {
+   "id": 48,
+   "value": "jazzercise"
+  },
+  {
+   "id": 49,
+   "value": "Detroit"
+  },
+  {
+   "id": 50,
+   "value": "música adulto-contemporânea"
+  },
+  {
+   "id": 51,
+   "value": "teatro comunitário"
+  },
+  {
+   "id": 52,
+   "value": "Mark Ruffalo"
+  },
+  {
+   "id": 53,
+   "value": "o perfil perfeito de Tinder"
+  },
+  {
+   "id": 54,
+   "value": "Velhos Rabugentos 2"
+  },
+  {
+   "id": 55,
+   "value": "drinques de barco"
+  },
+  {
+   "id": 56,
+   "value": "molho de frigideira"
+  },
+  {
+   "id": 57,
+   "value": "coquetéis caros da Lei Seca"
+  },
+  {
+   "id": 58,
+   "value": "vídeos de manobras radicais de skate"
+  },
+  {
+   "id": 59,
+   "value": "textões sobre etiqueta na cozinha"
+  },
+  {
+   "id": 60,
+   "value": "a festa de fim de ano da Receita Federal"
+  },
+  {
+   "id": 61,
+   "value": "massagem constrangedora"
+  },
+  {
+   "id": 62,
+   "value": "treino de lacrosse do time reserva"
+  },
+  {
+   "id": 63,
+   "value": "hot yoga"
+  },
+  {
+   "id": 64,
+   "value": "xampu de cachorro"
+  },
+  {
+   "id": 65,
+   "value": "“Dr. Amor”"
+  },
+  {
+   "id": 66,
+   "value": "precisa de mais cominho"
+  },
+  {
+   "id": 67,
+   "value": "duelo de pistolas ao amanhecer"
+  },
+  {
+   "id": 68,
+   "value": "produtos do Taz-Mania"
+  },
+  {
+   "id": 69,
+   "value": "rei das vespas"
+  },
+  {
+   "id": 70,
+   "value": "As Passas da Califórnia"
+  },
+  {
+   "id": 71,
+   "value": "milkshake de massa de panqueca"
+  },
+  {
+   "id": 72,
+   "value": "um bolso cheio de sonhos"
+  },
+  {
+   "id": 73,
+   "value": "bongôs levemente usados"
+  },
+  {
+   "id": 74,
+   "value": "botas lunares"
+  },
+  {
+   "id": 75,
+   "value": "um soco na boca"
+  },
+  {
+   "id": 76,
+   "value": "bafo de quesadilla"
+  },
+  {
+   "id": 77,
+   "value": "gengivite"
+  },
+  {
+   "id": 78,
+   "value": "torresmo prensado"
+  },
+  {
+   "id": 79,
+   "value": "o Cirilo"
+  },
+  {
+   "id": 80,
+   "value": "cheiro de cachorro molhado"
+  },
+  {
+   "id": 81,
+   "value": "fungo de vestiário"
+  },
+  {
+   "id": 82,
+   "value": "um exército de limpadores de chaminé animados"
+  },
+  {
+   "id": 83,
+   "value": "cinta modeladora de coxas"
+  },
+  {
+   "id": 84,
+   "value": "o tema de abertura de Armação Ilimitada"
+  },
+  {
+   "id": 85,
+   "value": "taco de posto de gasolina"
+  },
+  {
+   "id": 86,
+   "value": "bermuda jeans"
+  },
+  {
+   "id": 87,
+   "value": "parkour ruim"
+  },
+  {
+   "id": 88,
+   "value": "top suado"
+  },
+  {
+   "id": 89,
+   "value": "CÃIBRA NA PERNA! CÃIBRA NA PERNA!"
+  },
+  {
+   "id": 90,
+   "value": "aparas da barba do Guy Fieri"
+  },
+  {
+   "id": 91,
+   "value": "convites indesejados do Facebook"
+  },
+  {
+   "id": 92,
+   "value": "cisnes de origami"
+  },
+  {
+   "id": 93,
+   "value": "bibliotecários mal pagos"
+  },
+  {
+   "id": 94,
+   "value": "a minha coleção de coletes"
+  },
+  {
+   "id": 95,
+   "value": "barba por fazer na axila"
+  },
+  {
+   "id": 96,
+   "value": "bombeiros sem graça"
+  },
+  {
+   "id": 97,
+   "value": "high fives corporativos"
+  },
+  {
+   "id": 98,
+   "value": "biscoitos de dieta"
+  },
+  {
+   "id": 99,
+   "value": "clube de idiomas"
+  },
+  {
+   "id": 100,
+   "value": "safety quip 100"
+  },
+  {
+   "id": 101,
+   "value": "safety quip 101"
+  },
+  {
+   "id": 102,
+   "value": "safety quip 102"
+  },
+  {
+   "id": 103,
+   "value": "safety quip 103"
+  },
+  {
+   "id": 104,
+   "value": "safety quip 104"
+  },
+  {
+   "id": 105,
+   "value": "safety quip 105"
+  },
+  {
+   "id": 106,
+   "value": "safety quip 106"
+  },
+  {
+   "id": 107,
+   "value": "safety quip 107"
+  },
+  {
+   "id": 108,
+   "value": "safety quip 108"
+  },
+  {
+   "id": 109,
+   "value": "safety quip 109"
+  },
+  {
+   "id": 110,
+   "value": "safety quip 110"
+  },
+  {
+   "id": 111,
+   "value": "safety quip 111"
+  },
+  {
+   "id": 112,
+   "value": "safety quip 112"
+  },
+  {
+   "id": 113,
+   "value": "safety quip 113"
+  },
+  {
+   "id": 114,
+   "value": "safety quip 114"
+  },
+  {
+   "id": 115,
+   "value": "safety quip 115"
+  },
+  {
+   "id": 116,
+   "value": "safety quip 116"
+  },
+  {
+   "id": 117,
+   "value": "safety quip 117"
+  },
+  {
+   "id": 118,
+   "value": "safety quip 118"
+  },
+  {
+   "id": 119,
+   "value": "safety quip 119"
+  },
+  {
+   "id": 120,
+   "value": "safety quip 120"
+  },
+  {
+   "id": 121,
+   "value": "safety quip 121"
+  },
+  {
+   "id": 122,
+   "value": "safety quip 122"
+  },
+  {
+   "id": 123,
+   "value": "safety quip 123"
+  },
+  {
+   "id": 124,
+   "value": "safety quip 124"
+  },
+  {
+   "id": 125,
+   "value": "safety quip 125"
+  },
+  {
+   "id": 126,
+   "value": "safety quip 126"
+  },
+  {
+   "id": 127,
+   "value": "safety quip 127"
+  },
+  {
+   "id": 128,
+   "value": "safety quip 128"
+  },
+  {
+   "id": 129,
+   "value": "safety quip 129"
+  },
+  {
+   "id": 130,
+   "value": "safety quip 130"
+  },
+  {
+   "id": 131,
+   "value": "safety quip 131"
+  },
+  {
+   "id": 132,
+   "value": "safety quip 132"
+  },
+  {
+   "id": 133,
+   "value": "safety quip 133"
+  },
+  {
+   "id": 134,
+   "value": "safety quip 134"
+  },
+  {
+   "id": 135,
+   "value": "safety quip 135"
+  },
+  {
+   "id": 136,
+   "value": "safety quip 136"
+  },
+  {
+   "id": 137,
+   "value": "safety quip 137"
+  },
+  {
+   "id": 138,
+   "value": "safety quip 138"
+  },
+  {
+   "id": 139,
+   "value": "safety quip 139"
+  },
+  {
+   "id": 140,
+   "value": "safety quip 140"
+  },
+  {
+   "id": 141,
+   "value": "safety quip 141"
+  },
+  {
+   "id": 142,
+   "value": "safety quip 142"
+  },
+  {
+   "id": 143,
+   "value": "safety quip 143"
+  },
+  {
+   "id": 144,
+   "value": "safety quip 144"
+  },
+  {
+   "id": 145,
+   "value": "safety quip 145"
+  },
+  {
+   "id": 146,
+   "value": "safety quip 146"
+  },
+  {
+   "id": 147,
+   "value": "safety quip 147"
+  },
+  {
+   "id": 148,
+   "value": "safety quip 148"
+  },
+  {
+   "id": 149,
+   "value": "safety quip 149"
+  },
+  {
+   "id": 150,
+   "value": "safety quip 150"
+  },
+  {
+   "id": 151,
+   "value": "safety quip 151"
+  },
+  {
+   "id": 152,
+   "value": "safety quip 152"
+  },
+  {
+   "id": 153,
+   "value": "safety quip 153"
+  },
+  {
+   "id": 154,
+   "value": "safety quip 154"
+  },
+  {
+   "id": 155,
+   "value": "safety quip 155"
+  },
+  {
+   "id": 156,
+   "value": "safety quip 156"
+  },
+  {
+   "id": 157,
+   "value": "safety quip 157"
+  },
+  {
+   "id": 158,
+   "value": "safety quip 158"
+  }
+ ],
+ "episodeid": 1
+}

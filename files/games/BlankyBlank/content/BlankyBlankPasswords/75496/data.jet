@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "Hairspray",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "story",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "musical",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "hard",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "cabelo|peludo",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "Hair Spray|Hairs Spray|Hairsprey|Hairsprays",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

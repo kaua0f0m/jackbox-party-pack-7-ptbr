@@ -1,0 +1,17 @@
+MAIN(Riley): O mundo vai acabar?
+-LOVE->Sim, eu te amo. 
+-BREAK-> É, vamos terminar
+-BYE-> Aham, tchau-tchau
+-RECORD-> Posso pegar os meus discos de volta?
+
+LOVE(Riley): Se a gente sobreviver, vamos nos casar!
+-SUCCESS-> Ih
+
+BREAK(Riley): É esse tipo de dia!
+-SUCCESS-> Vou sentir falta do seu sarcasmo
+
+BYE(Riley): tchau-tchau, Amorzinho
+-SUCCESS-> Lidamos com isso de forma muito madura. 
+
+RECORD(Riley): Jamais!
+-SUCCESS-> Por que eu ainda tenho discos!

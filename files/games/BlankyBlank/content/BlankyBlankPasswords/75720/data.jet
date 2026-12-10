@@ -1,0 +1,29 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "porta-lata",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "thing",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "medium",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "Koozie|Coozy|Coozie|Koozy|Stubby holder|Drink holder|Drink Insulator|Drink Sleeve|Koozies|Coozies|Koozys|Coozys|Coosy|Koosy",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

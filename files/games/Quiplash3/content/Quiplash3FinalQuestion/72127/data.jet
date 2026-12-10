@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Três nomes que uma criança pode dar ao avô além de “vovô”",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "vovozão|pai do papai|o velhinho|vovovô|vopai|megapai|homem bobo|dador de doces|crânio grisalho",
+   "n": "SafetyQuips"
+  }
+ ]
+}

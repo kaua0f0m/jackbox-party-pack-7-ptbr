@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "As três coisas que você DEVE fazer para sobreviver a um ataque de urso",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "parar|se jogar no chão|levantar e correr|se esconder numa caverna|perceber que é a caverna DELE|achar uma caverna nova|se vestir de urso sexy|casar com o urso|fugir no 15º aniversário",
+   "n": "SafetyQuips"
+  }
+ ]
+}

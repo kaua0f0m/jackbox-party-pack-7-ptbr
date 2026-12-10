@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "Carros",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "story",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "animation",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "easy",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "Cars|Car|The Car|The Cars|Cars 2|Cars 3|Cars II|Cars III|Pixar Cars|Pixar's Cars|Pixars Cars|Cars Franchise|Cars Pixar",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

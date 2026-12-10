@@ -1,0 +1,4869 @@
+{
+ "content": [
+  {
+   "id": "100",
+   "includesPlayerName": false,
+   "prompt": "Plano de assalto ao banco: Passo 1. Chegar ao caixa. Passo 2. <BLANK>",
+   "safetyQuips": [
+    "Chorar",
+    "Convidá-los para o cinema",
+    "Desconstruir o capitalismo"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "104",
+   "includesPlayerName": false,
+   "prompt": "O maior truque que o Diabo já aprontou foi <BLANK>",
+   "safetyQuips": [
+    "aquela flor que esguichava água",
+    "a necessidade humana de amar",
+    "enfiar uma bola de basquete debaixo da camisa"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "105",
+   "includesPlayerName": false,
+   "prompt": "A frase mais intrigante para achar num perfil de namoro",
+   "safetyQuips": [
+    "Sem Cavalos",
+    "Odeio viajar absolutamente!",
+    "meus amigos dizem que eu sou normalmente estável"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "110",
+   "includesPlayerName": false,
+   "prompt": "Se um candidato fizesse isso, ele ganharia o meu voto na hora",
+   "safetyQuips": [
+    "Chocolate grátis para todo mundo",
+    "Falou a verdade, né??",
+    "Usou uma bandana do Naruto"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "111",
+   "includesPlayerName": false,
+   "prompt": "Um sinal claro de que o seu colega de trabalho é um robô",
+   "safetyQuips": [
+    "O crachá diz “Oi, eu sou um robô”",
+    "Comunicados da empresa em binário",
+    "Pede óleo de motor no happy hour"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "112",
+   "includesPlayerName": false,
+   "prompt": "Qual signo ficou de fora do zodíaco?",
+   "safetyQuips": [
+    "Capricafé",
+    "Alberto, o Jacaré",
+    "Aquáricarne"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "116",
+   "includesPlayerName": false,
+   "prompt": "Pode esperar uma tragédia quando a taróloga virar a carta que representa <BLANK>",
+   "safetyQuips": [
+    "uma geladeira vazia",
+    "o Contador de Copas",
+    "alguém comprando um financiamento imobiliário podre"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "117",
+   "includesPlayerName": false,
+   "prompt": "O que as escolas super progressistas dão em vez de notas?",
+   "safetyQuips": [
+    "Tartarugas",
+    "Apertos de mão firmes",
+    "Uma tigela saudável de cereal"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "118",
+   "includesPlayerName": false,
+   "prompt": "Qual é o único truque que os mágicos se recusam a fazer?",
+   "safetyQuips": [
+    "Se apaixonar",
+    "Roubar o nariz de um bebê",
+    "Fraude no mercado de capitais"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "119",
+   "includesPlayerName": false,
+   "prompt": "Um trabalho realmente horrível seria ser embaixador da marca de <BLANK>",
+   "safetyQuips": [
+    "lixo",
+    "meias de compressão",
+    "depressão"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "120",
+   "includesPlayerName": false,
+   "prompt": "Existe uma assassina famosa que não mostra misericórdia. Chamam ela de <BLANK>",
+   "safetyQuips": [
+    "Dona Misantropia",
+    "Marcinha, a Impiedosa",
+    "Intoxicação Alimentar"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "121",
+   "includesPlayerName": false,
+   "prompt": "O que os elfos do Papai Noel fazem quando o velhote está dormindo",
+   "safetyQuips": [
+    "Criam um sindicato",
+    "Flertam com a Mamãe Noel",
+    "Revendem brinquedos no mercado clandestino"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "122",
+   "includesPlayerName": false,
+   "prompt": "A coisa secreta que você deve fazer para passar nas provas finais de Hogwarts",
+   "safetyQuips": [
+    "Subornar o Professor Flitwick",
+    "Lutar contra o Voldemort, pelo jeito"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "124",
+   "includesPlayerName": false,
+   "prompt": "A única coisa em que a família inteira concorda na ceia de Natal",
+   "safetyQuips": [
+    "Passa de uva-passa estraga a farofa",
+    "os vizinhos do lado estão se divertindo mais",
+    "O cachorro velho não está com uma cara boa"
+   ],
+   "us": true,
+   "x": false
+  },
+  {
+   "id": "129",
+   "includesPlayerName": false,
+   "prompt": "“Ela é policial. Ele é chef de cozinha famoso! Neste verão, eles...”",
+   "safetyQuips": [
+    "Lei & Ordem de Serviço",
+    "Algemas & Panelas",
+    "vão grelhar uns suspeitos"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "133",
+   "includesPlayerName": false,
+   "prompt": "Depois da “roda” e do “fogo”, qual foi a terceira descoberta da humanidade?",
+   "safetyQuips": [
+    "o cartório de patentes",
+    "cuecas",
+    "a pizza de bagel"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "135",
+   "includesPlayerName": false,
+   "prompt": "Uma peça de teatro que você nunca vai ver numa escola de ensino fundamental",
+   "safetyQuips": [
+    "Insane Clown Posse Acústico",
+    "Cordeirilton, um musical-ensaio sobre a indústria da carne",
+    "Facas! Facas! Facas! O Musical"
+   ],
+   "us": true,
+   "x": true
+  },
+  {
+   "id": "155",
+   "includesPlayerName": false,
+   "prompt": "Todo mundo esquece aquele episódio de <i>Friends</i> chamado “Aquele em que <BLANK>”",
+   "safetyQuips": [
+    "o Joey Conhece Outros Amigos",
+    "a Turma É Indiciada",
+    "o Ross Conhece Deus"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "158",
+   "includesPlayerName": false,
+   "prompt": "Com o que o Ronald McDonald sonha",
+   "safetyQuips": [
+    "hambúrgueres do Grimace",
+    "a Wendy",
+    "alergia a maquiagem de palhaço"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "159",
+   "includesPlayerName": false,
+   "prompt": "O especialista do <i>Queer Eye</i> que não foi aprovado era especialista em <BLANK>",
+   "safetyQuips": [
+    "monster trucks",
+    "montanhas-russas",
+    "cardiologia"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "161",
+   "includesPlayerName": false,
+   "prompt": "A pior coisa para ouvir depois de dizer “eu te amo”",
+   "safetyQuips": [
+    "Ai, que fofo da sua parte!",
+    "Você poderia falar para o meu marido também?",
+    "Vai querer batata frita junto?"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "163",
+   "includesPlayerName": false,
+   "prompt": "O que Deus estava pensando quando inventou os testículos",
+   "safetyQuips": [
+    "Eu arrumo isso depois",
+    "Eu ADORO hacky sack",
+    "kkk, sou tão ruim ;D"
+   ],
+   "us": false,
+   "x": true
+  },
+  {
+   "id": "164",
+   "includesPlayerName": false,
+   "prompt": "A pergunta que a ciência talvez nunca responda",
+   "safetyQuips": [
+    "Quem roubou os biscoitos do pote?",
+    "Por que as pessoas fazem faculdade de teatro?",
+    "Essa pinta está infeccionada?"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "166",
+   "includesPlayerName": false,
+   "prompt": "Você sabe que a manhã está parada quando <BLANK> está nos trending topics do Twitter",
+   "safetyQuips": [
+    "a contagem de pólen",
+    "a felicidade",
+    "uma nuvem de formato engraçado"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "167",
+   "includesPlayerName": false,
+   "prompt": "O que tem atrás da porta trancada que o corretor de imóveis se recusa a mostrar?",
+   "safetyQuips": [
+    "um corretor de imóveis concorrente",
+    "uma formigueira de parede a parede",
+    "banheiro sem chuveiro, pia ou vaso"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "169",
+   "includesPlayerName": false,
+   "prompt": "Regras da Casa Mal-Assombrada: 1. Não toque nos atores 2. <BLANK>",
+   "safetyQuips": [
+    "Não se apaixone",
+    "Sempre use uvas como olhos",
+    "Proibido beijar"
+   ],
+   "us": true,
+   "x": false
+  },
+  {
+   "id": "170",
+   "includesPlayerName": false,
+   "prompt": "O que mais broxa um vampiro sexy?",
+   "safetyQuips": [
+    "Vulnerabilidade emocional",
+    "Gente matinal",
+    "Bafo de alho"
+   ],
+   "us": false,
+   "x": true
+  },
+  {
+   "id": "171",
+   "includesPlayerName": false,
+   "prompt": "A única coisa pior que assistir a <BLANK> é assistir em câmera lenta",
+   "safetyQuips": [
+    "um arroto",
+    "um término",
+    "tinta secando"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "172",
+   "includesPlayerName": false,
+   "prompt": "Uma brincadeira sexual perigosa de casal: você se amarra na cama e a pessoa <BLANK>",
+   "safetyQuips": [
+    "faz malabarismo com motosserras",
+    "compra jogos na deep web",
+    "tenta ligar a lava-louças sozinha"
+   ],
+   "us": false,
+   "x": true
+  },
+  {
+   "id": "176",
+   "includesPlayerName": false,
+   "prompt": "O nome de uma startup que está condenada a fracassar",
+   "safetyQuips": [
+    "Falhr",
+    "Entrega Domiciliar de Vidro Quebrado",
+    "Gosmeiro"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "180",
+   "includesPlayerName": false,
+   "prompt": "Qual é o crime mais denunciado em Sabor Cidade?",
+   "safetyQuips": [
+    "Intoxicação por Molho do Jegue",
+    "nada de toalha xadrez",
+    "o molho de pimenta é suave demais"
+   ],
+   "us": true,
+   "x": false
+  },
+  {
+   "id": "184",
+   "includesPlayerName": false,
+   "prompt": "O primeiro sinal de que você está assistindo a um filme de terror muito artístico",
+   "safetyQuips": [
+    "30 minutos examinando a “ideia de um Lobisomem”",
+    "Falam “Barthelona”",
+    "O verdadeiro assassino é “a sociedade”"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "19",
+   "includesPlayerName": true,
+   "prompt": "<ANYPLAYER> fez um teste de DNA. Descobriu que é 100% <BLANK>",
+   "safetyQuips": [
+    "triste",
+    "vai ceder aquele último pedaço de pizza",
+    "o melhor amigo de todo mundo"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "192",
+   "includesPlayerName": false,
+   "prompt": "Um tema original para uma sala de escape",
+   "safetyQuips": [
+    "Equipe “Desconstrução”",
+    "Cair de um avião",
+    "Fuga de Prisão de Três Horas com Pouco Risco"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "198",
+   "includesPlayerName": false,
+   "prompt": "Um podcast irresistível seria sobre <BLANK>",
+   "safetyQuips": [
+    "resenhas de outros podcasts de resenha de filme",
+    "crimes verdadeiros e também falsos",
+    "caçadoras de fantasmas feministas"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "202",
+   "includesPlayerName": false,
+   "prompt": "Morte por <BLANK> é rara, exceto na Flórida",
+   "safetyQuips": [
+    "turista perdido",
+    "aerobarco",
+    "peixe-boi"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "208",
+   "includesPlayerName": false,
+   "prompt": "O Thanos foi longe demais desta vez! Ele destruiu metade dos <BLANK> do universo.",
+   "safetyQuips": [
+    "Bombons Sonho de Valsa",
+    "filmes da Marvel",
+    "pacotes de quatro rolos de papel higiênico"
+   ],
+   "us": false,
+   "x": true
+  },
+  {
+   "id": "214",
+   "includesPlayerName": false,
+   "prompt": "Você sabe que o seu clone não é uma cópia perfeita quando ele <BLANK>",
+   "safetyQuips": [
+    "se sai melhor que você nas provas finais",
+    "consegue de verdade que as pessoas saiam com ele",
+    "termina um Sudoku pela primeira vez"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "218",
+   "includesPlayerName": false,
+   "prompt": "A melhor vantagem de estar numa seita",
+   "safetyQuips": [
+    "Grande variedade de bebidas",
+    "Muitos parceiros de Twister",
+    "Sem “pensar” chato"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "222",
+   "includesPlayerName": false,
+   "prompt": "Dá para perceber que você é filho do meio porque você <BLANK>",
+   "safetyQuips": [
+    "faz comédia de improviso",
+    "chora muito",
+    "responde corrente de WhatsApp"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "228",
+   "includesPlayerName": false,
+   "prompt": "O prazer culposo secreto do Homem-Aranha",
+   "safetyQuips": [
+    "moscas",
+    "balançar na varanda",
+    "ficar sem cueca"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "230",
+   "includesPlayerName": false,
+   "prompt": "O nome de um cruzeiro voltado apenas para tias solteironas",
+   "safetyQuips": [
+    "O Ponto Cruz",
+    "A Solteirona"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "231",
+   "includesPlayerName": false,
+   "prompt": "Uma frase horripilante para ver bordada na almofada da vovó",
+   "safetyQuips": [
+    "Foi Aqui que o Vovô Morreu",
+    "Solteira e Pronta para Socializar",
+    "uma linha vermelha riscando as palavras “amo meus netos”"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "233",
+   "includesPlayerName": false,
+   "prompt": "Se o jantar de Dia dos Pais fosse tradição, qual seria o enfeite da mesa?",
+   "safetyQuips": [
+    "um Big Mouth Billy Bass",
+    "um buquê de chaves de fenda",
+    "um balde de cerveja Skol"
+   ],
+   "us": true,
+   "x": false
+  },
+  {
+   "id": "235",
+   "includesPlayerName": false,
+   "prompt": "Seria ótimo ter um dublê quando você <BLANK>",
+   "safetyQuips": [
+    "tem um colapso mental",
+    "termina com a sua namorada",
+    "liga para a vovó no Natal"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "238",
+   "includesPlayerName": false,
+   "prompt": "O vídeo aleatório que o YouTube fica recomendando e que você acaba adorando",
+   "safetyQuips": [
+    "Guia do Iniciante para a Dissecação de Insetos",
+    "101 Coisas que O Sexto Sentido Errou sobre Fantasmas",
+    "TikToks Épicos Feitos por Cachorros"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "245",
+   "includesPlayerName": false,
+   "prompt": "Uma coisa terrível de lembrar durante o sexo",
+   "safetyQuips": [
+    "o forno ainda está ligado",
+    "você é freira",
+    "onde você deixou as chaves agora há pouco"
+   ],
+   "us": false,
+   "x": true
+  },
+  {
+   "id": "258",
+   "includesPlayerName": false,
+   "prompt": "O jeito mais rápido de ser demitido do Spoleto",
+   "safetyQuips": [
+    "Acumular pãezinhos",
+    "Duas palavras: banho de macarrão",
+    "Passar os segredos da empresa para o Madero"
+   ],
+   "us": true,
+   "x": false
+  },
+  {
+   "id": "259",
+   "includesPlayerName": false,
+   "prompt": "Uma pesquisa que você provavelmente encontraria no histórico de navegação do presidente",
+   "safetyQuips": [
+    "Como fazer bolo de caneca",
+    "Relações Internacionais para Leigos"
+   ],
+   "us": true,
+   "x": false
+  },
+  {
+   "id": "264",
+   "includesPlayerName": false,
+   "prompt": "A frase mais escandalosa do seu diário de sonhos",
+   "safetyQuips": [
+    "...e eram colegas de quarto!",
+    "Não consigo mais olhar para a minha professora de cerâmica do mesmo jeito",
+    "Eu vomitei de um jeito muito legal"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "265",
+   "includesPlayerName": false,
+   "prompt": "A música que fez você ser expulso da noite de karaokê",
+   "safetyQuips": [
+    "tema dos Teletubbies",
+    "qualquer coisa do Anthrax",
+    "Parabéns pra Você"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "272",
+   "includesPlayerName": false,
+   "prompt": "Um bom jeito de se destacar como o “bad boy” do escritório",
+   "safetyQuips": [
+    "grampeador cravejado",
+    "entrar de moto no elevador",
+    "se recusar a organizar os seus documentos"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "276",
+   "includesPlayerName": false,
+   "prompt": "Algo surpreendente que IMPRESSIONA muito a Shania Twain",
+   "safetyQuips": [
+    "arquitetura sumeriana",
+    "um copo de leite morno",
+    "o irmão ainda mais bonito do Brad Pitt"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "284",
+   "includesPlayerName": false,
+   "prompt": "Ideia para melhorar a plaquinha do quarto de hotel: “Privacidade, por favor. Estou <BLANK>”",
+   "safetyQuips": [
+    "vomitando no vaso",
+    "Se vestindo de mulher",
+    "tímido com as camareiras"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "286",
+   "includesPlayerName": false,
+   "prompt": "Dois bons emojis para mandar ao terminar com alguém",
+   "safetyQuips": [
+    "berinjela e martelo",
+    "coração e dedão para baixo",
+    "anel de diamante e privada"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "29",
+   "includesPlayerName": false,
+   "prompt": "Um sinal de que o seu instrutor de spinning te odeia",
+   "safetyQuips": [
+    "Sem selim na sua bike",
+    "Nova aula “Só Ladeira”",
+    "Todo mundo ganha o desaquecimento, menos você"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "303",
+   "includesPlayerName": false,
+   "prompt": "Fantasmas passivo-agressivos estão sempre escrevendo <BLANK> na sua parede com sangue",
+   "safetyQuips": [
+    "Que tal passar aspirador?",
+    "Belas calças, perdedor",
+    "Comendo fora de novo?"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "304",
+   "includesPlayerName": false,
+   "prompt": "Lava-jato de biquíni é uma ótima forma de arrecadar dinheiro. Biquíni <BLANK> não é.",
+   "safetyQuips": [
+    "bolo da dança das cadeiras",
+    "competição de salto com vara",
+    "curso preparatório de cálculo"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "31",
+   "includesPlayerName": true,
+   "prompt": "<ANYPLAYER> será um dia o assunto de um meme viral chamado <BLANK>",
+   "safetyQuips": [
+    "A Barracuda",
+    "Quando o Salto com Vara Dá Errado",
+    "Tudo Estragado"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "311",
+   "includesPlayerName": false,
+   "prompt": "O Prêmio Nobel descontinuado: o Prêmio Nobel de <BLANK>",
+   "safetyQuips": [
+    "Pausas para Lanche",
+    "Fúria no Trânsito",
+    "memes da internet"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "312",
+   "includesPlayerName": false,
+   "prompt": "Dizem que <i>O Pensador</i>, de Rodin, estava pensando em <BLANK>",
+   "safetyQuips": [
+    "hipotecas reversas",
+    "esticar as pernas e se vestir",
+    "onde almoçar"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "314",
+   "includesPlayerName": false,
+   "prompt": "A resolução de Ano Novo mais deprimente",
+   "safetyQuips": [
+    "passar mais tempo sozinho",
+    "continuar comendo fritura",
+    "se mudar para o interior"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "319",
+   "includesPlayerName": false,
+   "prompt": "Uma coisa meio ruim que você desejaria ao seu segundo pior inimigo",
+   "safetyQuips": [
+    "tumores benignos",
+    "usar tênis branco novo na chuva",
+    "ser recusado no emprego dos sonhos"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "320",
+   "includesPlayerName": false,
+   "prompt": "A melhor forma de convencer clientes de fast food a pedir o combo",
+   "safetyQuips": [
+    "cada real ajuda um órfão",
+    "conversa sexy no drive-thru",
+    "virar o Hulk"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "329",
+   "includesPlayerName": false,
+   "prompt": "Um segredinho: se a fila do banheiro estiver muito grande, é só <BLANK>",
+   "safetyQuips": [
+    "usar o bebedouro",
+    "fazer numa parte manchada do carpete",
+    "dizer “Alguém chamou o encanador?”"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "337",
+   "includesPlayerName": false,
+   "prompt": "Nome de uma pegadinha de festa do pijama que é um pouco cruel demais",
+   "safetyQuips": [
+    "Fazer a família inteira de alguém fazer xixi nas calças",
+    "7 Minutos no Barraco Mal-Assombrado",
+    "Roubar a dentadura da vovó"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "338",
+   "includesPlayerName": false,
+   "prompt": "A pior parte de criar um filho zumbi é <BLANK>",
+   "safetyQuips": [
+    "nunca ter curativo suficiente",
+    "ele sempre resmunga, não articula",
+    "ele não diz “eu te amo” de volta"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "339",
+   "includesPlayerName": false,
+   "prompt": "Qual é a resposta mais descolada para a pergunta “Como você ganhou essa cicatriz?”",
+   "safetyQuips": [
+    "fazendo a barba... com um machado",
+    "resgatando alguém de um prédio em chamas",
+    "briga com o Mufasa"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "34",
+   "includesPlayerName": false,
+   "prompt": "O nome do subreddit que só tem um seguidor: “r/<BLANK>”",
+   "safetyQuips": [
+    "cirurgias caseiras",
+    "As Aventuras de Plutão Nash",
+    "debate calmo"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "345",
+   "includesPlayerName": false,
+   "prompt": "A nação finalmente se uniu quando o porta-voz do presidente anunciou: “<BLANK>”",
+   "safetyQuips": [
+    "Está na hora da soneca.",
+    "Feliz Dia do Milkshake Grátis!",
+    "Eu acabei de ganhar um cachorrinho"
+   ],
+   "us": true,
+   "x": false
+  },
+  {
+   "id": "356",
+   "includesPlayerName": false,
+   "prompt": "Numa realidade alternativa, a gente não joga <i>Quiplash</i> nas festas. A gente <BLANK>",
+   "safetyQuips": [
+    "olha para as próprias mãos em contemplação",
+    "toca órgãos individuais",
+    "joga outros jogos divertidos da Jackbox"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "365",
+   "includesPlayerName": false,
+   "prompt": "O som de <i>Law & Order</i> deveria tocar sempre que <BLANK>",
+   "safetyQuips": [
+    "eu me sento no vaso",
+    "alguém faz um strike no boliche",
+    "você derrota um chefão"
+   ],
+   "us": true,
+   "x": false
+  },
+  {
+   "id": "367",
+   "includesPlayerName": false,
+   "prompt": "O apocalipse zumbi será substituído pelo apocalipse <BLANK>, que está mais na moda",
+   "safetyQuips": [
+    "papel higiênico",
+    "de podcast",
+    "de hashtag"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "37",
+   "includesPlayerName": false,
+   "prompt": "Você sabe que o seu cachorro é básico demais quando...",
+   "safetyQuips": [
+    "Ele só bebe água mineral da privada",
+    "Ele só come cocô de gato orgânico"
+   ],
+   "us": false,
+   "x": true
+  },
+  {
+   "id": "375",
+   "includesPlayerName": false,
+   "prompt": "Os furtos diminuiriam bastante se os shoppings adotassem <BLANK>",
+   "safetyQuips": [
+    "embalagens escorregadias nas mercadorias",
+    "só compra pela internet",
+    "fossos e pontes levadiças em shoppings"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "379",
+   "includesPlayerName": false,
+   "prompt": "O impresso estava morrendo até lançarem a <i>Revista</i> <BLANK>",
+   "safetyQuips": [
+    "Dinheiro de Graça",
+    "Amizades Improváveis entre Animais",
+    "Salve as Revistas"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "383",
+   "includesPlayerName": false,
+   "prompt": "O nome de um programa de culinária extremamente competitivo",
+   "safetyQuips": [
+    "Churrasco ou Morte",
+    "Torta ou Morte"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "385",
+   "includesPlayerName": false,
+   "prompt": "Nas festas de sexo mais bizarras, as pessoas não usam máscaras. Usam <BLANK>",
+   "safetyQuips": [
+    "uniformes de cobrador de pedágio",
+    "perucas íntimas",
+    "pedaços de puçá"
+   ],
+   "us": false,
+   "x": true
+  },
+  {
+   "id": "388",
+   "includesPlayerName": false,
+   "prompt": "O que o selo azul de verificado no Twitter realmente significa",
+   "safetyQuips": [
+    "Ignore esta pessoa",
+    "nada, é puramente decorativo",
+    "Uma pessoa que gosta de doce"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "393",
+   "includesPlayerName": false,
+   "prompt": "Um vídeo que não faria sucesso no TikTok",
+   "safetyQuips": [
+    "como proteger a sua identidade",
+    "curtir música em silêncio",
+    "a hora de esmagar insetos"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "394",
+   "includesPlayerName": false,
+   "prompt": "A atividade da gincana considerada “mortal demais”",
+   "safetyQuips": [
+    "Corrida de Revezamento da Morte",
+    "Quatro Sustos",
+    "Corrida de Três Pernas e Duas Cabeças"
+   ],
+   "us": true,
+   "x": false
+  },
+  {
+   "id": "396",
+   "includesPlayerName": false,
+   "prompt": "Digamos que você esteja num bloqueio criativo durante um jogo de comédia... qual é a cura?",
+   "safetyQuips": [
+    "jogar um jogo da família de produtos Jackbox",
+    "Girar tão rápido que você desmaia",
+    "Definitivamente NÃO são drogas"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "397",
+   "includesPlayerName": false,
+   "prompt": "Os gregos inventaram a democracia, mas poucos sabem que também inventaram <BLANK>",
+   "safetyQuips": [
+    "depressão",
+    "um jeito melhor de fazer bolinho de batata",
+    "a ideia de pássaros"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "399",
+   "includesPlayerName": false,
+   "prompt": "A principal causa de divórcio entre os cidadãos da LEGOLÂNDIA",
+   "safetyQuips": [
+    "não conseguem encaixar",
+    "não gostam de dinamarqueses",
+    "conheceu uma peça DUPLO"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "401",
+   "includesPlayerName": false,
+   "prompt": "O único cachorro que não entrou no céu",
+   "safetyQuips": [
+    "Clifford. Ele sabe o que fez.",
+    "Aquele maldito poodle do vizinho",
+    "Cérbero"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "409",
+   "includesPlayerName": false,
+   "prompt": "Que descrição de uma sobremesa também daria um bom nome de drag queen?",
+   "safetyQuips": [
+    "Chantilly Firme",
+    "Doce e Azedinha",
+    "Pecaminosamente Deliciosa"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "410",
+   "includesPlayerName": false,
+   "prompt": "Um diploma universitário que será surpreendentemente útil daqui a 20 anos",
+   "safetyQuips": [
+    "Estudos Avançados de Twitter",
+    "Gestão de Hordas",
+    "Bacharelado em Teatro Político"
+   ],
+   "us": true,
+   "x": false
+  },
+  {
+   "id": "411",
+   "includesPlayerName": false,
+   "prompt": "Qual é o jeito mais fácil de aparecer no Globo Esporte?",
+   "safetyQuips": [
+    "Beijar a câmera",
+    "Tropeção na bunda",
+    "Acrescentar uma ou duas cambalhotas"
+   ],
+   "us": true,
+   "x": false
+  },
+  {
+   "id": "414",
+   "includesPlayerName": false,
+   "prompt": "O grupo de aventureiros perfeito inclui um guerreiro, um mago e um <BLANK>",
+   "safetyQuips": [
+    "Brian",
+    "Encanador",
+    "garoto dos petiscos"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "416",
+   "includesPlayerName": false,
+   "prompt": "Não, sério... o que é o amor?",
+   "safetyQuips": [
+    "o motivo pelo qual eu perdi a minha casa",
+    "uma falha fatal de projeto",
+    "por que a minha mãe nunca vai me expulsar de casa"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "423",
+   "includesPlayerName": false,
+   "prompt": "Como o Papai Noel entra em casas sem chaminé?",
+   "safetyQuips": [
+    "vira membro do conselho do condomínio",
+    "se espreme pela abertura da porta",
+    "saindo pela TV, no estilo “O Chamado”"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "426",
+   "includesPlayerName": false,
+   "prompt": "Como dá para saber que uma Inteligência Artificial ficou malvada?",
+   "safetyQuips": [
+    "Olhos vermelhos brilhando, óbvio",
+    "Começa a assistir Hell's Kitchen",
+    "Ela se candidata a prefeita."
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "428",
+   "includesPlayerName": false,
+   "prompt": "Como a sociedade passaria o tempo se a Netflix não existisse?",
+   "safetyQuips": [
+    "encarando o teto",
+    "brincando de bola de gude",
+    "lendo!"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "430",
+   "includesPlayerName": false,
+   "prompt": "O título de um livro conhecido como “o próximo <i>Cinquenta Tons de Cinza</i>”",
+   "safetyQuips": [
+    "Cem Tons de Bege",
+    "Sexy, Mais ou Menos",
+    "Erotismo para Mães Boazinhas"
+   ],
+   "us": false,
+   "x": true
+  },
+  {
+   "id": "434",
+   "includesPlayerName": false,
+   "prompt": "A pior forma de terminar o discurso do padrinho de casamento",
+   "safetyQuips": [
+    "Boa sorte, você vai precisar",
+    "Se vocês tiverem filhos, eu nunca vou perdoar",
+    "Você pode ser minha ex-mulher, mas não é minha ex-amiga"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "437",
+   "includesPlayerName": true,
+   "prompt": "A estante de troféus de <ANYPLAYER> está cheia de <BLANK>",
+   "safetyQuips": [
+    "certificados de conclusão",
+    "medalhas de concurso de bomba na piscina",
+    "placas roubadas de campeonato de roller derby"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "49",
+   "includesPlayerName": false,
+   "prompt": "Ih, sobre o que o Tio da Conspiração Assustadora está falando este ano?",
+   "safetyQuips": [
+    "O governo controla a gente pelo Candy Crush",
+    "O 5G deixa os dentes moles demais para mastigar carne vermelha",
+    "Alienígenas existem, e são muuuito chatos"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "504",
+   "includesPlayerName": false,
+   "prompt": "Dá para perceber que um documentário de natureza é falso quando <BLANK>",
+   "safetyQuips": [
+    "Não dá nem para encostar nos pássaros",
+    "Os dinossauros não comem ninguém",
+    "Ele recomenda um tempero perfeito para carne de pinguim"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "506",
+   "includesPlayerName": false,
+   "prompt": "O tema de baile de formatura mais rejeitado pelas escolas",
+   "safetyQuips": [
+    "Pichando a Noite Inteira",
+    "Fugindo para Casar em Las Vegas",
+    "Cruzeiro da Cachaça"
+   ],
+   "us": true,
+   "x": false
+  },
+  {
+   "id": "509",
+   "includesPlayerName": false,
+   "prompt": "Nos novos contos de fadas, o “príncipe encantado” será substituído por <BLANK>",
+   "safetyQuips": [
+    "o barista simpático",
+    "a influenciadora de gênero neutro",
+    "o nerd de Letras"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "511",
+   "includesPlayerName": false,
+   "prompt": "Na Renascença, o apelido do Bob Ross teria sido <BLANK>",
+   "safetyQuips": [
+    "A Arvorezinha",
+    "Signore Paisagem",
+    "Bobângelo"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "512",
+   "includesPlayerName": false,
+   "prompt": "O acessório secreto que o James Bond nunca mais vai usar",
+   "safetyQuips": [
+    "repelente de mulher",
+    "indutor de acne facial"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "513",
+   "includesPlayerName": false,
+   "prompt": "O que você nunca quer ouvir depois das palavras: “Não se preocupe...”",
+   "safetyQuips": [
+    "só dói no primeiro ano",
+    "pensando bem, preocupe-se",
+    "quão difícil pode ser pilotar um avião?"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "514",
+   "includesPlayerName": false,
+   "prompt": "Do que as cabeças do Monte Rushmore reclamam",
+   "safetyQuips": [
+    "O Washington é esnobe",
+    "O Roosevelt não para de falar!",
+    "meu nariz está coçando!"
+   ],
+   "us": true,
+   "x": false
+  },
+  {
+   "id": "517",
+   "includesPlayerName": false,
+   "prompt": "O que é considerado autocuidado para bruxos antigos?",
+   "safetyQuips": [
+    "Banho de espuma de sangue",
+    "Organizar as suas runas amaldiçoadas",
+    "Um sacrifício humano extra, de brinde"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "519",
+   "includesPlayerName": false,
+   "prompt": "Um bom sinal de que todo mundo está contra você",
+   "safetyQuips": [
+    "Em vez de aperto de mão, aperto de cobra!",
+    "Placa no gramado diz “Estamos contra você.”",
+    "Tachinhas em todos os pneus que você tem"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "520",
+   "includesPlayerName": false,
+   "prompt": "A resenha curta de Deus sobre a humanidade",
+   "safetyQuips": [
+    "Muito barulhento",
+    "kkk adoro esses carinhas",
+    "Cheiro estranho, mas o atendimento é bom"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "523",
+   "includesPlayerName": false,
+   "prompt": "Deus mandou este aviso e a gente nem percebeu",
+   "safetyQuips": [
+    "A estranha popularidade da saga Crepúsculo",
+    "Outdoor dizendo “Cuidado! — Deus”",
+    "O que sai durante uma sinusite"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "528",
+   "includesPlayerName": false,
+   "prompt": "Uma forma educada de enfraquecer a aristocracia",
+   "safetyQuips": [
+    "dizer às pessoas que bolo de dinheiro é brega",
+    "comentários no Twitter",
+    "“esquecer” de convidar para as festas de beijo"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "534",
+   "includesPlayerName": false,
+   "prompt": "A pior coisa para dizer numa entrevista logo depois de ganhar na loteria",
+   "safetyQuips": [
+    "Eu trapaceei, e muito",
+    "Vou comprar tantas drogas",
+    "Estou tão feliz, aqui está o meu endereço"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "535",
+   "includesPlayerName": false,
+   "prompt": "O elogio mais estranho que o seu médico poderia fazer durante uma colonoscopia",
+   "safetyQuips": [
+    "que cólon lindo",
+    "eu passaria o dia inteiro aí dentro",
+    "você tem olhos muito bonitos"
+   ],
+   "us": false,
+   "x": true
+  },
+  {
+   "id": "537",
+   "includesPlayerName": false,
+   "prompt": "O que os duendes de verdade dizem sobre como aparecem na cultura pop",
+   "safetyQuips": [
+    "Alguns de nós têm cabelo castanho!",
+    "Qual é a dessa mania de arco-íris?",
+    "Nem todos nós somos homens! Pensem nisso!"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "541",
+   "includesPlayerName": false,
+   "prompt": "O que acontece depois que você rolou todas as páginas da internet?",
+   "safetyQuips": [
+    "Finalmente permitem que você morra",
+    "O Clippy vem buscar a sua alma",
+    "Você joga jogos da família de produtos Jackbox"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "543",
+   "includesPlayerName": false,
+   "prompt": "O que realmente acontece com aquela metade de rosquinha que sobrou na copa do escritório?",
+   "safetyQuips": [
+    "Sacrificada aos deuses do escritório aberto",
+    "Moída para virar toner de impressora",
+    "Oferenda à Rainha dos Ratos do Escritório"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "549",
+   "includesPlayerName": false,
+   "prompt": "Esqueça o karaokê. A próxima série viral vai se chamar <i>Carona Solidária</i> <BLANK>",
+   "safetyQuips": [
+    "Mímica",
+    "Terapia Familiar",
+    "Jenga"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "550",
+   "includesPlayerName": false,
+   "prompt": "Uma resenha absolutamente demolidora para uma borracha",
+   "safetyQuips": [
+    "Isso aqui NÃO é mágica!",
+    "Pedaço de borracha idiota nem quica",
+    "Não apaga a lembrança dos meus erros"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "556",
+   "includesPlayerName": false,
+   "prompt": "Desculpe, como é que você me chamou!?",
+   "safetyQuips": [
+    "Quem você pensa que é!?",
+    "Seu Bundão Bolha Gigante",
+    "você mandou chamar de Boca de Mingau, não foi?"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "559",
+   "includesPlayerName": false,
+   "prompt": "A pior forma de começar um pedido de desculpas",
+   "safetyQuips": [
+    "Ei, seu bobão",
+    "E aqui está o que sobrou do seu cachorro",
+    "Como dono da maior loja do Burger King do mundo"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "560",
+   "includesPlayerName": false,
+   "prompt": "Por algum motivo, ainda não fizeram um tabuleiro de <i>Banco Imobiliário</i> temático de <BLANK>",
+   "safetyQuips": [
+    "apocalipse nuclear",
+    "esqueleto",
+    "cooperativa de artistas do interior"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "568",
+   "includesPlayerName": false,
+   "prompt": "A coisa mais surpreendente no histórico de buscas do Batman",
+   "safetyQuips": [
+    "Onde adotar acrobatas",
+    "Como falar com ladrões gatos",
+    "Como administrar o seu mordomo/pai"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "584",
+   "includesPlayerName": false,
+   "prompt": "Uma boa fantasia de Halloween para uma criança com “alma velha”",
+   "safetyQuips": [
+    "Dercy Gonçalves",
+    "o elenco de A Grande Família",
+    "dono de concessionária"
+   ],
+   "us": true,
+   "x": false
+  },
+  {
+   "id": "66",
+   "includesPlayerName": false,
+   "prompt": "O que você esperaria ver no canal 1.000.000 da TV a cabo",
+   "safetyQuips": [
+    "A sua morte",
+    "O futuro",
+    "A segunda metade de Uma História de Natal"
+   ],
+   "us": true,
+   "x": false
+  },
+  {
+   "id": "68",
+   "includesPlayerName": false,
+   "prompt": "O nome de um filme que só usa imagens da câmera de ré do carro",
+   "safetyQuips": [
+    "Meninos de Trás",
+    "Batida",
+    "Os Pequenos e Borrados Mistérios da Dona Fisher"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68002",
+   "includesPlayerName": false,
+   "prompt": "A função mais estranha que a armadura de alta tecnologia do Homem de Ferro consegue executar",
+   "safetyQuips": [
+    "cafeteira expresso",
+    "massagem sueca",
+    "aparar a barba no estilo “Tony Stark”"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68004",
+   "includesPlayerName": false,
+   "prompt": "O teste de personalidade que o BuzzFeed se recusa a publicar",
+   "safetyQuips": [
+    "Qual pão de fermentação natural que deu errado você é?",
+    "De que jeito VOCÊ derrubaria o governo?",
+    "Qual mapa do Santo Graal combina mais com a sua personalidade?"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68008",
+   "includesPlayerName": false,
+   "prompt": "O uso mais subestimado de uma árvore",
+   "safetyQuips": [
+    "Um bom encosto",
+    "Treino de beijo",
+    "Casa para exército de esquilos"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68013",
+   "includesPlayerName": false,
+   "prompt": "Como fazer o cara do aluguel de caiaques dizer: “Eca, pode ficar com ele”",
+   "safetyQuips": [
+    "Provar o negócio todo",
+    "Explicar como você não achou um banheiro",
+    "Pedir o barco em casamento"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68020",
+   "includesPlayerName": false,
+   "prompt": "Um país só é forte quanto os seus <BLANK>",
+   "safetyQuips": [
+    "bandeira bem legal",
+    "Kevins",
+    "ursos"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68022",
+   "includesPlayerName": false,
+   "prompt": "“Protesto, Excelência! O advogado de defesa está claramente <BLANK> a testemunha!”",
+   "safetyQuips": [
+    "namorando",
+    "dando beijinhos suaves em",
+    "esfaqueando"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68025",
+   "includesPlayerName": false,
+   "prompt": "Uma dinâmica de integração extrema demais para a maioria dos retiros de empresa",
+   "safetyQuips": [
+    "queda de confiança de três andares",
+    "andar sobre lava vulcânica",
+    "reencenar Rambo III"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68032",
+   "includesPlayerName": false,
+   "prompt": "Em vez de escuridão, uma coisa incrível para ver toda vez que você pisca",
+   "safetyQuips": [
+    "um joinha caloroso",
+    "um filme da Marvel",
+    "o seu cérebro no espelho"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68035",
+   "includesPlayerName": false,
+   "prompt": "O nome de um sinal de pontuação usado quando uma frase é seguida de um pum",
+   "safetyQuips": [
+    "pontofurado",
+    "ponto de flatulência",
+    "um estrondo"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68036",
+   "includesPlayerName": false,
+   "prompt": "Uma nova penalidade no futebol americano: o ataque perde 20 jardas por <BLANK>",
+   "safetyQuips": [
+    "usar ombreira de hóquei",
+    "existir",
+    "camisas para fora"
+   ],
+   "us": true,
+   "x": false
+  },
+  {
+   "id": "68038",
+   "includesPlayerName": false,
+   "prompt": "Seu cônjuge está guardando um segredo terrível. O <BLANK> dele não é de verdade!!!",
+   "safetyQuips": [
+    "receita de biscoito",
+    "avó"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68044",
+   "includesPlayerName": false,
+   "prompt": "Horário da Piscina: Depois do nado livre e do nado adulto, haverá nado de <BLANK>.",
+   "safetyQuips": [
+    "crise de meia-idade",
+    "o gelo"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68046",
+   "includesPlayerName": false,
+   "prompt": "Uma tradição de casamento melhor do que jogar o buquê seria jogar <BLANK>",
+   "safetyQuips": [
+    "o seu café da manhã",
+    "moedas soltas",
+    "o Pai da Noiva"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68047",
+   "includesPlayerName": false,
+   "prompt": "AVISO: O pó de fada pode conter <BLANK>",
+   "safetyQuips": [
+    "amianto",
+    "fibra de vidro",
+    "os pecados dos homens"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68050",
+   "includesPlayerName": false,
+   "prompt": "O nome na rua para vitamina C mastigável",
+   "safetyQuips": [
+    "Bem-Estar",
+    "Limãozinho",
+    "VC Rider"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68052",
+   "includesPlayerName": false,
+   "prompt": "Um reality show que ninguém sentiria falta: <i>O Mascarado</i> <BLANK>",
+   "safetyQuips": [
+    "Todo Mundo",
+    "Primeiro-Ministro",
+    "Cachorro"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68055",
+   "includesPlayerName": false,
+   "prompt": "A melhor forma de evitar que alguém sente do seu lado no ônibus",
+   "safetyQuips": [
+    "falar o quanto você ama o filme Velocidade Máxima",
+    "lamber de forma agressiva",
+    "apresentar o seu boneco de ventríloquo"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68057",
+   "includesPlayerName": false,
+   "prompt": "Um sinal de que o zoológico da sua cidade ficou sem dinheiro",
+   "safetyQuips": [
+    "A área das aves só tem pombos",
+    "Cobras à venda por dúzia",
+    "A área dos pinguins é só uma sessão de “Happy Feet”"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68059",
+   "includesPlayerName": false,
+   "prompt": "Uma forma mais gentil de dizer “baixa contagem de espermatozoides”",
+   "safetyQuips": [
+    "Os meninos estão sozinhos",
+    "Não há tantos peixes no mar",
+    "não tem muita gasosa no seu... você sabe"
+   ],
+   "us": false,
+   "x": true
+  },
+  {
+   "id": "68061",
+   "includesPlayerName": false,
+   "prompt": "O que você colocaria num filme para garantir que ganhasse o Oscar?",
+   "safetyQuips": [
+    "muitos sotaques britânicos",
+    "o protagonista faz um ato de autossacrifício",
+    "pelo menos três cenas de choro"
+   ],
+   "us": true,
+   "x": false
+  },
+  {
+   "id": "68062",
+   "includesPlayerName": false,
+   "prompt": "Um bom sinal de que você está se transformando lentamente num esquilo",
+   "safetyQuips": [
+    "as bochechas estão incomumente inchadas",
+    "passar mais tempo na casa da árvore",
+    "continuar roubando comida de passarinho"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68064",
+   "includesPlayerName": false,
+   "prompt": "O maior motivo pelo qual o mundo será melhor daqui a cem anos",
+   "safetyQuips": [
+    "Acabaram os podcasts",
+    "Finalmente fazem aquele reboot de Firefly",
+    "carros voadores. Quer dizer, até lá, né?"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68067",
+   "includesPlayerName": false,
+   "prompt": "O que costuma passar pela cabeça do Drácula ao morder alguém",
+   "safetyQuips": [
+    "virei o meu pai",
+    "pele é nojenta",
+    "será que o meu hotel está indo bem?"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68078",
+   "includesPlayerName": false,
+   "prompt": "Um bom sinal de que você vai ser expulso da Liga da Justiça",
+   "safetyQuips": [
+    "não é emburrado o bastante",
+    "te chamam de Aquaman Pior",
+    "você é muito, muito malvado"
+   ],
+   "us": true,
+   "x": false
+  },
+  {
+   "id": "68079",
+   "includesPlayerName": true,
+   "prompt": "O conselho que <ANYPLAYER> receberia de um planejador financeiro: “Você gasta demais com <BLANK>”",
+   "safetyQuips": [
+    "rallies de monster truck",
+    "comprar o afeto dos outros",
+    "estatuetas de tartarugas pequenas"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68080",
+   "includesPlayerName": false,
+   "prompt": "Um tema brutalmente honesto para o discurso do orador da turma",
+   "safetyQuips": [
+    "Esqueçam a Faculdade — Muito Cara",
+    "Vamos Encarar: Nunca Fomos Amigos",
+    "As Minhas Notas Eram Melhores que as Suas"
+   ],
+   "us": true,
+   "x": false
+  },
+  {
+   "id": "68083",
+   "includesPlayerName": false,
+   "prompt": "Como dá para saber que você foi sequestrado por criminosos amadores",
+   "safetyQuips": [
+    "eles usam crachá",
+    "pedem resgate em bitcoin",
+    "fazem uma roda e se apresentam"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68084",
+   "includesPlayerName": false,
+   "prompt": "Os pais não podem se orgulhar demais quando o filho vira um prodígio em <BLANK>",
+   "safetyQuips": [
+    "bater carteira",
+    "identificar animes",
+    "marcha atlética competitiva"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68089",
+   "includesPlayerName": false,
+   "prompt": "Um bom nome para uma agência de detetives dirigida por crianças",
+   "safetyQuips": [
+    "A CIA",
+    "Lei & Ordem: Unidade de Vítimas de Cocô",
+    "Detetives Mirins"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68095",
+   "includesPlayerName": false,
+   "prompt": "A noite de jogos em família ficou num silêncio mortal quando a vovó sugeriu jogarmos <BLANK>",
+   "safetyQuips": [
+    "valendo dinheiro",
+    "The Witcher 2"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68101",
+   "includesPlayerName": false,
+   "prompt": "Algo que Andy Warhol provavelmente pintaria hoje",
+   "safetyQuips": [
+    "o logotipo do TikTok",
+    "latas de sopa Campbell's",
+    "um monte de couve"
+   ],
+   "us": true,
+   "x": false
+  },
+  {
+   "id": "68102",
+   "includesPlayerName": false,
+   "prompt": "O que o Bill Murray sussurrou para a Scarlett Johansson no final de <i>Encontros e Desencontros</i>",
+   "safetyQuips": [
+    "perdi as minhas chaves",
+    "Parabéns por terminar o filme comigo",
+    "Melancia melancia melancia"
+   ],
+   "us": true,
+   "x": false
+  },
+  {
+   "id": "68106",
+   "includesPlayerName": false,
+   "prompt": "O que a marmota Phil faz nas férias de primavera?",
+   "safetyQuips": [
+    "Faz festa com a própria sombra",
+    "Sai com o Coelhinho da Páscoa",
+    "Fica em casa"
+   ],
+   "us": true,
+   "x": false
+  },
+  {
+   "id": "68107",
+   "includesPlayerName": true,
+   "prompt": "Você sabe que alguém roubou o cartão de crédito de <ANYPLAYER> quando aparece uma cobrança de <BLANK>",
+   "safetyQuips": [
+    "canetas de gel chiques",
+    "calendários de plantas em edição especial",
+    "um Switch novo para todo mundo!!"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68113",
+   "includesPlayerName": false,
+   "prompt": "A pior parte de ter o Tom Hanks como inimigo mortal",
+   "safetyQuips": [
+    "Ele sabe fazer fogueira",
+    "provavelmente consegue gastar mais que você com o exército",
+    "ninguém fica do seu lado"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68114",
+   "includesPlayerName": false,
+   "prompt": "Algo que você poderia ouvir na Batcaverna",
+   "safetyQuips": [
+    "Robin, você está de castigo de novo.",
+    "Mestre Wayne, o senhor está sujando o carpete de sangue",
+    "Eu nem ligo tanto para morcegos."
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68115",
+   "includesPlayerName": false,
+   "prompt": "Um bom sinal de que o seu parceiro está te traindo com um boneco de neve",
+   "safetyQuips": [
+    "Mechas novas descoloridas",
+    "Cenoura na bolsa",
+    "Colarinho sujo de carvão"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68118",
+   "includesPlayerName": false,
+   "prompt": "Se a sua mãe fosse uma super-heroína, qual sinal você projetaria no céu para chamá-la?",
+   "safetyQuips": [
+    "um prato vazio",
+    "meu pai cochilando",
+    "um M gigante"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68119",
+   "includesPlayerName": false,
+   "prompt": "Qual é um fato interessante no currículo do Stephen King?",
+   "safetyQuips": [
+    "nunca viu um cachorro",
+    "tem medo de livros curtos"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68122",
+   "includesPlayerName": false,
+   "prompt": "Uma escolha ousada e inesperada de música para a primeira dança de um casal de noivos",
+   "safetyQuips": [
+    "Heart and Soul",
+    "Duel Of The Fates",
+    "Barbie Girl"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68125",
+   "includesPlayerName": false,
+   "prompt": "Um bom nome para um golfista bad boy de verdade",
+   "safetyQuips": [
+    "Taco Grande",
+    "Notorious G.O.L.F.",
+    "Papai Tacada Longa"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68133",
+   "includesPlayerName": false,
+   "prompt": "Boa notícia: tem bolo na copa. Má notícia: está escrito <BLANK>",
+   "safetyQuips": [
+    "meus sentimentos",
+    "Não coma, este bolo está envenen-",
+    "O primeiro que me comer está demitido"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68181",
+   "includesPlayerName": true,
+   "prompt": "A casa dos sonhos de <ANYPLAYER> já vem abastecida com <BLANK>",
+   "safetyQuips": [
+    "Kit Kats",
+    "lustres empoeirados",
+    "as melhores caixinhas de suco que o dinheiro pode comprar"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68189",
+   "includesPlayerName": false,
+   "prompt": "Se apaixonar não é só cachorrinhos e unicórnios. Às vezes é <BLANK>",
+   "safetyQuips": [
+    "bom de verdade",
+    "DOIS cachorrinhos e TRÊS unicórnios",
+    "gatinhos e Pégasos"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68221",
+   "includesPlayerName": false,
+   "prompt": "O que você dá de presente para a mulher que tem tudo?",
+   "safetyQuips": [
+    "um emprego",
+    "dois de cada",
+    "uma noção"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68222",
+   "includesPlayerName": false,
+   "prompt": "O dedetizador mais compassivo do mundo remove insetos <BLANK>",
+   "safetyQuips": [
+    "terminando o namoro com eles",
+    "varrendo com delicadeza"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68225",
+   "includesPlayerName": false,
+   "prompt": "Ah, você não acredita em milagres? Então explique <BLANK>!",
+   "safetyQuips": [
+    "o sorvete",
+    "essas promoções"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68228",
+   "includesPlayerName": false,
+   "prompt": "Qual é o segredo sombrio do chocolate amargo?",
+   "safetyQuips": [
+    "adultério",
+    "morte por chocolate",
+    "ele ama chocolate ao leite"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68232",
+   "includesPlayerName": false,
+   "prompt": "Qual é a regra não dita dos clubes de tricô hardcore?",
+   "safetyQuips": [
+    "Você tem que brigar na sua primeira noite",
+    "Sem polícia"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68238",
+   "includesPlayerName": false,
+   "prompt": "Que tatuagem realmente ajuda numa entrevista para vaga de programador?",
+   "safetyQuips": [
+    "algo com minions",
+    "“C+”"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68241",
+   "includesPlayerName": false,
+   "prompt": "Você acordou coberto de calda de chocolate, ao lado de um porco vivo. Onde você estava ontem à noite?",
+   "safetyQuips": [
+    "na Disney proibida",
+    "em uma festa de aniversário solitária"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68293",
+   "includesPlayerName": false,
+   "prompt": "Um jeito brilhante de enganar a tecnologia de reconhecimento facial",
+   "safetyQuips": [
+    "bigodes falsos de alta qualidade",
+    "andar rápido",
+    "investir em tecnologia de remoção de rosto"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68296",
+   "includesPlayerName": false,
+   "prompt": "Um sinal claro de que alguém já foi atingido por um raio mais de uma vez",
+   "safetyQuips": [
+    "pontas duplas terríveis",
+    "crânio magnético",
+    "não para de falar do “rei das nuvens”"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68299",
+   "includesPlayerName": false,
+   "prompt": "Um slogan político sem graça de um candidato de centro",
+   "safetyQuips": [
+    "o pão de forma importa",
+    "vamos tornar Sorocaba grande de novo",
+    "leiam meus lábios: chega de manchetes!"
+   ],
+   "us": true,
+   "x": false
+  },
+  {
+   "id": "68300",
+   "includesPlayerName": false,
+   "prompt": "O lugar mais constrangedor para presenciar alguém gritando: “Quero falar com o seu gerente!”",
+   "safetyQuips": [
+    "um mosteiro",
+    "o quarto dos meus pais",
+    "um cemitério"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68306",
+   "includesPlayerName": false,
+   "prompt": "Quer saber o que acaba com a dor de cabeça rapidinho? Experimente <BLANK>",
+   "safetyQuips": [
+    "não cheirar cola",
+    "ganhar na loteria",
+    "verduras, pela primeira vez"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68308",
+   "includesPlayerName": false,
+   "prompt": "Algo que é melhor deixar para quem tem menos de 30 anos",
+   "safetyQuips": [
+    "parkour",
+    "trollar na internet"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68313",
+   "includesPlayerName": false,
+   "prompt": "O segundo passatempo favorito do Brasil",
+   "safetyQuips": [
+    "comer",
+    "choro",
+    "cupom de desconto extremo"
+   ],
+   "us": true,
+   "x": false
+  },
+  {
+   "id": "68326",
+   "includesPlayerName": false,
+   "prompt": "Como dá para saber que o seu alfaiate está apaixonado por você?",
+   "safetyQuips": [
+    "Usa a linha mais macia",
+    "só faz vestidos de noiva para você",
+    "passa tempo demais te medindo de novo"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68327",
+   "includesPlayerName": false,
+   "prompt": "O que os manequins fazem quando a loja de departamentos fecha?",
+   "safetyQuips": [
+    "polo aquático",
+    "trocam o tamanho das calças jeans",
+    "ficam parados"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68366",
+   "includesPlayerName": false,
+   "prompt": "Um novo acessório de privada que ninguém admite usar na verdade consegue <BLANK>",
+   "safetyQuips": [
+    "melhorar a sua confiança",
+    "tornar os seus puns irresistíveis",
+    "firmar o seu bumbum"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68367",
+   "includesPlayerName": false,
+   "prompt": "A pior coisa que um pai poderia dizer ao filho no dia do casamento",
+   "safetyQuips": [
+    "Não vou conseguir ir. Hoje é a festa do escritório.",
+    "Convidei todas as suas ex",
+    "Eu não sou o seu pai biológico"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68368",
+   "includesPlayerName": false,
+   "prompt": "Uma placa de aviso de estrada que ninguém ignoraria",
+   "safetyQuips": [
+    "travessia de bebês sem supervisão",
+    "cuidado com as mães do futebol",
+    "joias inestimáveis adiante"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68370",
+   "includesPlayerName": false,
+   "prompt": "Em vez de música de espera, as empresas deveriam oferecer a quem liga <BLANK>",
+   "safetyQuips": [
+    "doce silêncio",
+    "massagens no pescoço sob demanda",
+    "música de espera ao vivo"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68371",
+   "includesPlayerName": false,
+   "prompt": "O fora mais comum em encontros entre dragões",
+   "safetyQuips": [
+    "mau hálito",
+    "usar delineador demais",
+    "voar perto demais no primeiro encontro"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68372",
+   "includesPlayerName": false,
+   "prompt": "O que a maioria das pessoas não entende sobre o sexo dos elefantes",
+   "safetyQuips": [
+    "papai-e-mamãe é má ideia",
+    "tamanho importa, sim",
+    "está tudo na tromba"
+   ],
+   "us": false,
+   "x": true
+  },
+  {
+   "id": "68373",
+   "includesPlayerName": false,
+   "prompt": "O thriller erótico que ninguém quer ver: <i>Os Diários Proibidos de</i> <BLANK>",
+   "safetyQuips": [
+    "as mães do círculo de tricô",
+    "meu professor de álgebra",
+    "frutos do mar"
+   ],
+   "us": false,
+   "x": true
+  },
+  {
+   "id": "68381",
+   "includesPlayerName": false,
+   "prompt": "O objeto mais assombrado de um bazar de herança",
+   "safetyQuips": [
+    "uma boneca com um olho só",
+    "aquela bolinha brilhante",
+    "o fantasma"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68386",
+   "includesPlayerName": false,
+   "prompt": "Dá para saber que um serial killer quer ser pego quando ele <BLANK>",
+   "safetyQuips": [
+    "se marca nas fotos da cena do crime",
+    "fica de bobeira ao lado dos cartazes de procurado",
+    "deixa cartão de visita na cena do crime"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68391",
+   "includesPlayerName": false,
+   "prompt": "O erro mais comum na Wikipédia",
+   "safetyQuips": [
+    "O meu cachorro não está listado como o melhor cachorro",
+    "Ninguém sabe escrever Timothée Chalamet"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68394",
+   "includesPlayerName": false,
+   "prompt": "Este jogo de aventura e fantasia em 3D é tão real que você pode até <BLANK>",
+   "safetyQuips": [
+    "conhecer as famílias das suas vítimas",
+    "abraçar um dragão"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68398",
+   "includesPlayerName": false,
+   "prompt": "Que nome de usuário dá para assumir logo de cara que é um robô?",
+   "safetyQuips": [
+    "João",
+    "FaDeTendencia7",
+    "NomeSobrenome"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68402",
+   "includesPlayerName": false,
+   "prompt": "Por rigor científico, o museu de história natural teve que retirar a exposição de <BLANK>",
+   "safetyQuips": [
+    "coelho-chifrudo",
+    "o presidente Pé-Grande",
+    "celebridades de cera"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68404",
+   "includesPlayerName": false,
+   "prompt": "A última coisa que um segurança de museu de arte quer encontrar à noite",
+   "safetyQuips": [
+    "Alguém comeu todas as molduras",
+    "Besteira de Código Da Vinci",
+    "adolescentes mascarados"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68408",
+   "includesPlayerName": false,
+   "prompt": "A coisa mais poderosa que você pode declarar antes de sair de uma sala",
+   "safetyQuips": [
+    "tentem se divertir sem mim",
+    "a conta, por favor",
+    "é bom ser rei"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68409",
+   "includesPlayerName": true,
+   "prompt": "Se <ANYPLAYER> tivesse um bordão, seria...",
+   "safetyQuips": [
+    "Aqui é o Mestre do Amor!",
+    "um pouquinho desafinado, tá?",
+    "Eu estou com o burro!"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68410",
+   "includesPlayerName": true,
+   "prompt": "<ANYPLAYER> ganharia um concurso de talentos...",
+   "safetyQuips": [
+    "subornando os jurados",
+    "cantando toda a discografia da Céline Dion",
+    "só sendo fofo"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68411",
+   "includesPlayerName": true,
+   "prompt": "Uma habilidade especial listada no currículo de <ANYPLAYER>",
+   "safetyQuips": [
+    "assobio competitivo",
+    "dança teórica",
+    "esquecer as chaves de casa"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68412",
+   "includesPlayerName": true,
+   "prompt": "O nome do passo de dança característico de <ANYPLAYER>",
+   "safetyQuips": [
+    "o Moinho Furioso",
+    "a Flor Agonizante",
+    "o Mato"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68413",
+   "includesPlayerName": true,
+   "prompt": "A primeira fala do show solo de <ANYPLAYER>",
+   "safetyQuips": [
+    "Ah, oi! Eu não tinha visto você aí.",
+    "Você deve estar se perguntando como eu vim parar nesta situação.",
+    "Quantas galinhas CABEM num carro?"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68414",
+   "includesPlayerName": true,
+   "prompt": "Você precisa derrotar <ANYPLAYER> num combate de gladiadores. Que arma você escolhe?",
+   "safetyQuips": [
+    "respostas ácidas e espirituosas",
+    "meias úmidas",
+    "uvas soltas"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68415",
+   "includesPlayerName": true,
+   "prompt": "<ANYPLAYER> nunca conheceu um(a) <BLANK> de que não gostasse",
+   "safetyQuips": [
+    "cachorrinho minúsculo",
+    "camisa xadrez",
+    "salada gourmet"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68417",
+   "includesPlayerName": true,
+   "prompt": "Se alienígenas abduzissem <ANYPLAYER>, o que aprenderiam sobre os humanos?",
+   "safetyQuips": [
+    "a gente solta muito gás",
+    "a gente fala “hum” o tempo todo",
+    "a gente é viciado em Instagram"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68418",
+   "includesPlayerName": true,
+   "prompt": "<ANYPLAYER> nunca machucaria uma mosca, mas machucaria <BLANK>",
+   "safetyQuips": [
+    "a porta de um armário",
+    "os seus sentimentos",
+    "os seus ouvidos cantando"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "276",
+   "includesPlayerName": false,
+   "prompt": "Algo surpreendente que IMPRESSIONA muito a Shania Twain",
+   "safetyQuips": [
+    "arquitetura sumeriana",
+    "um copo de leite morno",
+    "o irmão ainda mais bonito do Brad Pitt"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68423",
+   "includesPlayerName": false,
+   "prompt": "O motivo pelo qual você foi retirado do testamento do seu avô",
+   "safetyQuips": [
+    "minha calça deixava os tornozelos à mostra",
+    "briguei por causa de ovo caipira",
+    "sou tão rico que não preciso do dinheiro dele"
+   ],
+   "us": false,
+   "x": true
+  },
+  {
+   "id": "68426",
+   "includesPlayerName": false,
+   "prompt": "Só depois da morte dela descobrimos a tatuagem da vovó de <BLANK>",
+   "safetyQuips": [
+    "“Vovô” estampado na panturrilha",
+    "Calvin e Haroldo descendo de trenó para o inferno",
+    "um patinho sorridente e simpático"
+   ],
+   "us": false,
+   "x": true
+  },
+  {
+   "id": "68433",
+   "includesPlayerName": false,
+   "prompt": "Um pensamento que você teve nas últimas 24 horas, mas não contou a ninguém",
+   "safetyQuips": [
+    "as pessoas conseguem sentir esse cheiro?",
+    "eu amo a minha esposa",
+    "queria poder comer sabão"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68439",
+   "includesPlayerName": true,
+   "prompt": "É fácil irritar <ANYPLAYER>. É só <BLANK>",
+   "safetyQuips": [
+    "ficar ligando sem querer",
+    "sumir da face da Terra por 60 dias",
+    "bater na porta às 5 da manhã"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68440",
+   "includesPlayerName": true,
+   "prompt": "Se você pegar febre de <ANYPLAYER>, só tem cura com <BLANK>",
+   "safetyQuips": [
+    "Silêncio",
+    "10 cc de abraços"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68441",
+   "includesPlayerName": true,
+   "prompt": "Se <ANYPLAYER> fosse modelo, seria famoso por usar <BLANK>",
+   "safetyQuips": [
+    "Bermuda cargo",
+    "Suspensórios de arco-íris"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68442",
+   "includesPlayerName": true,
+   "prompt": "Dei o nome de <ANYPLAYER> ao meu gato porque ele está sempre <BLANK>",
+   "safetyQuips": [
+    "corrigindo a minha gramática",
+    "deixando os ratos viverem",
+    "derrubando copos de água"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68443",
+   "includesPlayerName": true,
+   "prompt": "A única coisa que impede <ANYPLAYER> de ser um agente secreto internacional",
+   "safetyQuips": [
+    "não tem roupa social",
+    "não acha o Canadá"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68444",
+   "includesPlayerName": true,
+   "prompt": "O espaço no abrigo antiaéreo é limitado, mas <ANYPLAYER> insistiu em levar <BLANK>",
+   "safetyQuips": [
+    "um presente de inauguração",
+    "vários cachorros",
+    "um pula-pula"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68445",
+   "includesPlayerName": true,
+   "prompt": "Por que <ANYPLAYER> seria a primeira pessoa a morrer num filme de terror?",
+   "safetyQuips": [
+    "alergia a facas",
+    "é o menos querido da plateia"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68446",
+   "includesPlayerName": true,
+   "prompt": "Preciso esconder um tesouro num lugar onde <ANYPLAYER> nunca olharia. Onde ele deve ficar?",
+   "safetyQuips": [
+    "pregado na porta da frente",
+    "debaixo de um arbusto bem grande",
+    "dentro de uma salada"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68448",
+   "includesPlayerName": true,
+   "prompt": "Por que <ANYPLAYER> não aparece em fotografias?",
+   "safetyQuips": [
+    "regras do programa de proteção a testemunhas",
+    "deve ser aquele encontro com o vampiro",
+    "sempre chega atrasado"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68449",
+   "includesPlayerName": true,
+   "prompt": "Quero ir de <ANYPLAYER> no Halloween, mas não tenho <BLANK>",
+   "safetyQuips": [
+    "atitude",
+    "uma jaqueta jeans"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68454",
+   "includesPlayerName": true,
+   "prompt": "O novo boneco de <ANYPLAYER> é perfeito! Toda vez que você puxa o fio ele diz “<BLANK>”",
+   "safetyQuips": [
+    "Mais tacos!",
+    "Eu não quero ir"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68455",
+   "includesPlayerName": false,
+   "prompt": "A pior coisa para dizer depois de trocar olhares com alguém no elevador",
+   "safetyQuips": [
+    "Eu te amo",
+    "Mãe?",
+    "Só um de nós sai daqui vivo"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68467",
+   "includesPlayerName": false,
+   "prompt": "Todos os bobos da corte falharam! Só uma coisa vai divertir o rei...",
+   "safetyQuips": [
+    "observações espirituosas",
+    "programas de reforma de casas"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68473",
+   "includesPlayerName": false,
+   "prompt": "Qual é a parte mais difícil de lutar contra uma boneca assassina?",
+   "safetyQuips": [
+    "Diminui o valor de revenda",
+    "É muito, muito assustadora",
+    "talvez seja uma paródia de boneca assassina"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68483",
+   "includesPlayerName": false,
+   "prompt": "A principal diferença entre médicos de TV e médicos de verdade",
+   "safetyQuips": [
+    "estetoscópios mais atraentes",
+    "falta de galã de novela",
+    "só um fez faculdade de teatro"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68488",
+   "includesPlayerName": false,
+   "prompt": "Deveria existir um emoji que expressasse a sensação de <BLANK>",
+   "safetyQuips": [
+    "com fome, mas nem tanta",
+    "com raiva do Greg",
+    "superando um término"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68490",
+   "includesPlayerName": false,
+   "prompt": "Pouco antes de uma cirurgia de coração aberto, aumente as suas chances dizendo ao médico <BLANK>",
+   "safetyQuips": [
+    "“Eu tenho cupons de desconto sobrando”",
+    "“Você tem olhos gentis”"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68498",
+   "includesPlayerName": false,
+   "prompt": "O que Deus estava pensando quando projetou o bumbum",
+   "safetyQuips": [
+    "Quero que seja atraente, mas também fedido",
+    "Quanto pelo devo colocar nele?",
+    "Preciso fazer esse “cocô” sair de algum lugar"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68502",
+   "includesPlayerName": false,
+   "prompt": "Ai, meu Deus, agora o Lin-Manuel Miranda está escrevendo um musical de hip-hop sobre <BLANK>",
+   "safetyQuips": [
+    "como paquerar",
+    "Garfield",
+    "a Mamãe Noel"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68504",
+   "includesPlayerName": false,
+   "prompt": "A decisão histórica da Suprema Corte de 2045: Minha Esposa x <BLANK>",
+   "safetyQuips": [
+    "colonos em Marte",
+    "aumento do nível do mar",
+    "minha esposa de IA"
+   ],
+   "us": true,
+   "x": false
+  },
+  {
+   "id": "68513",
+   "includesPlayerName": false,
+   "prompt": "Qual é a assinatura de e-mail mais comum entre golpistas?",
+   "safetyQuips": [
+    "Eu sou muito real",
+    "Você tem que me contar se é policial",
+    "disculpe os errus de digitação"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68518",
+   "includesPlayerName": false,
+   "prompt": "Suspiro... por que é impossível encontrar um homem decente hoje em dia?",
+   "safetyQuips": [
+    "É mais divertido caçar Pokémon",
+    "ocupados demais jogando WoW",
+    "eles ainda estão em quarentena"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68520",
+   "includesPlayerName": false,
+   "prompt": "Algo que você queria que a vida real tivesse em comum com as sitcoms",
+   "safetyQuips": [
+    "cabelo perfeito",
+    "queria que o meu chefe viesse jantar em casa",
+    "risadas gravadas"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68525",
+   "includesPlayerName": false,
+   "prompt": "É o seu grande momento no palco! Você encontra o seu holofote, encara a plateia e <BLANK>",
+   "safetyQuips": [
+    "vende um seguro de vida",
+    "segura um espirro",
+    "erra uma piada de toc-toc"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68526",
+   "includesPlayerName": false,
+   "prompt": "Qual é a pior mensagem que você poderia deixar na caixa postal do seu terapeuta?",
+   "safetyQuips": [
+    "“Esqueci o seu nome”",
+    "“Você é o médico mais alto que já tive até agora”",
+    "Estou ligando do seu quarto"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68538",
+   "includesPlayerName": false,
+   "prompt": "O nome de uma boy band dos anos 1890",
+   "safetyQuips": [
+    "Moleques do Beco",
+    "Alegres Companheiros",
+    "Cavalo 2 Cavalo"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68551",
+   "includesPlayerName": false,
+   "prompt": "Uma mensagem de madrugada que você poderia receber de um dos Irmãos Mario",
+   "safetyQuips": [
+    "É o eu, tá acordado?",
+    "Essa é uma mensagem apimentada",
+    "cano novo. quem é?"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68567",
+   "includesPlayerName": true,
+   "prompt": "A palavra secreta (ou palavras) para entrar no quarto de <ANYPLAYER>",
+   "safetyQuips": [
+    "cerveja",
+    "roxo",
+    "Cersei Lannister"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68572",
+   "includesPlayerName": false,
+   "prompt": "A coisa mais estranha para descobrir ao acordar da anestesia",
+   "safetyQuips": [
+    "Eu voltei no tempo",
+    "você está coberto de molho barbecue",
+    "você está no meio de um cruzamento"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68573",
+   "includesPlayerName": false,
+   "prompt": "A pior coisa que alguém poderia colocar no seu peito antes de fechar o caixão",
+   "safetyQuips": [
+    "desodorante",
+    "fotos do meu ex",
+    "um bilhete que diz “já vai tarde”"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68576",
+   "includesPlayerName": false,
+   "prompt": "O que você poderia ver numa foto sexy de Tinder em 1930",
+   "safetyQuips": [
+    "um cara segurando uma placa de “trabalho por comida”",
+    "uma gata na fila para comprar papel higiênico",
+    "uma namoradinha da Lei Seca"
+   ],
+   "us": true,
+   "x": true
+  },
+  {
+   "id": "68577",
+   "includesPlayerName": false,
+   "prompt": "Uma coisa muito perturbadora que um salva-vidas poderia dizer durante um resgate",
+   "safetyQuips": [
+    "Desculpe, eu sou novo nisso",
+    "boca a boca? ah, não.",
+    "Eu é que preciso ser salvo"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68578",
+   "includesPlayerName": false,
+   "prompt": "O que um segurança extremamente simpático diz ao colocar gente para fora do bar",
+   "safetyQuips": [
+    "Adorei o seu sapato!",
+    "Pelo menos deixa eu pagar o seu Uber",
+    "Quer tomar uma depois?"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68586",
+   "includesPlayerName": false,
+   "prompt": "Um sinal claro de que você está num filme de Natal do canal Hallmark",
+   "safetyQuips": [
+    "você tem uma padaria",
+    "você é uma princesa disfarçada",
+    "o seu amante é um quebra-nozes"
+   ],
+   "us": true,
+   "x": false
+  },
+  {
+   "id": "68587",
+   "includesPlayerName": true,
+   "prompt": "Se <ANYPLAYER> fundasse uma religião, ela se chamaria Igreja da <BLANK>",
+   "safetyQuips": [
+    "Procrastinação",
+    "Gestos Inúteis",
+    "Pão com Mortadela"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68594",
+   "includesPlayerName": false,
+   "prompt": "Quer chamar atenção? Vá a um bar de solteiros com uma camiseta escrito “<BLANK>”",
+   "safetyQuips": [
+    "a primeira rodada é por minha conta!",
+    "a sua mãe me odiaria",
+    "garantia de devolução do dinheiro"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68598",
+   "includesPlayerName": false,
+   "prompt": "A sorte mais memorável do biscoito da sorte: Você vai <BLANK> ...na cama.",
+   "safetyQuips": [
+    "dormir mais do que o suficiente",
+    "escalar o Monte Everest",
+    "assistir a todos os episódios de Law & Order"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68599",
+   "includesPlayerName": false,
+   "prompt": "Beleza, você prendeu um pum num pote. E agora?",
+   "safetyQuips": [
+    "soltar na natureza",
+    "mandar para o Museu Nacional",
+    "abrir em caso de emergência"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68602",
+   "includesPlayerName": false,
+   "prompt": "O que o Papai Noel faz no dia 26 de dezembro",
+   "safetyQuips": [
+    "bebe até esquecer o próprio nome",
+    "começa os brinquedos do ano que vem",
+    "tempo a sós com a Mamãe Noel"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68606",
+   "includesPlayerName": false,
+   "prompt": "Nem por R$ 100.000 você tatuaria esta frase nas costas",
+   "safetyQuips": [
+    "o meu CPF",
+    "Mãe mãe mãe por favor me desculpa",
+    "fracasso épico"
+   ],
+   "us": true,
+   "x": false
+  },
+  {
+   "id": "68614",
+   "includesPlayerName": false,
+   "prompt": "O nome das novas memórias de partir o coração do Shrek",
+   "safetyQuips": [
+    "Até Ogros Podem Encontrar o Amor",
+    "A Fiona Nunca Me Amou, Não de Verdade",
+    "Eu Sou o Shrek: A Minha História Triste"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68617",
+   "includesPlayerName": false,
+   "prompt": "Uma pegadinha que o Abraham Lincoln adorava fazer na Casa Branca",
+   "safetyQuips": [
+    "a Guerra Civil",
+    "colocar o chapéu num cachorro"
+   ],
+   "us": true,
+   "x": false
+  },
+  {
+   "id": "68623",
+   "includesPlayerName": false,
+   "prompt": "Um péssimo slogan para ravióli",
+   "safetyQuips": [
+    "Isso aqui é nojento!",
+    "Almofadas italianas de cocô",
+    "recheado de gosma!"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68626",
+   "includesPlayerName": false,
+   "prompt": "Papai, para onde a gente vai quando morre?",
+   "safetyQuips": [
+    "para o abismo, filha",
+    "para o Applebee's",
+    "um parque temático na Flórida"
+   ],
+   "us": false,
+   "x": true
+  },
+  {
+   "id": "68628",
+   "includesPlayerName": false,
+   "prompt": "A avaliação honesta de um extraterrestre sobre <i>Star Trek</i>",
+   "safetyQuips": [
+    "O Data é gatíssimo, sério",
+    "Ah, todos nós temos holodecks",
+    "Deep Space Nine não foi tão ruim"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68631",
+   "includesPlayerName": false,
+   "prompt": "O que Júpiter fala dos outros planetas quando fica bêbado",
+   "safetyQuips": [
+    "Eu faço cocô maior que Mercúrio",
+    "Arruma uma vida, Terra! Trocadilho intencional!",
+    "Netuno está em órbita própria"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68633",
+   "includesPlayerName": false,
+   "prompt": "A principal atração da pior cerimônia de abertura da história das Olimpíadas",
+   "safetyQuips": [
+    "fantoches de meia",
+    "reprises de shows do intervalo do Super Bowl",
+    "stand-up de microfone aberto"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68646",
+   "includesPlayerName": false,
+   "prompt": "Poetas são assim...",
+   "safetyQuips": [
+    "as rosas são CARMESIM, as violetas, TRISTES",
+    "métrica, verso, estrofe",
+    "blá blá blá"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68649",
+   "includesPlayerName": false,
+   "prompt": "Um bordão para um vaso sanitário mal-assombrado",
+   "safetyQuips": [
+    "Eu assustei... o seu bumbum?",
+    "Buuuuuuuu! Eu sou um vaso sanitário.",
+    "Dê descarga no fantasma!"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68654",
+   "includesPlayerName": false,
+   "prompt": "O Renascimento de 2030 será definido pelo ressurgimento de <BLANK>",
+   "safetyQuips": [
+    "TikTok",
+    "fanfic de Harry Potter",
+    "ser gentil uns com os outros"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68657",
+   "includesPlayerName": false,
+   "prompt": "O nome do especial de stand-up de uma sereia na Netflix",
+   "safetyQuips": [
+    "Debaixo do Már!?!",
+    "Tá Molhado!"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68658",
+   "includesPlayerName": false,
+   "prompt": "O oposto de música",
+   "safetyQuips": [
+    "uma pedra",
+    "Post Malone",
+    "uma batida de carro"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68662",
+   "includesPlayerName": false,
+   "prompt": "Seria muito estranho se este item tivesse uma data de validade impressa",
+   "safetyQuips": [
+    "cueca",
+    "fruta de plástico",
+    "certidão de casamento"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68664",
+   "includesPlayerName": false,
+   "prompt": "Você sabe que o seu mecânico está te enganando quando ele diz isto",
+   "safetyQuips": [
+    "Os seus pneus precisam de pilhas novas",
+    "Precisamos refazer o eixo do seu porta-malas",
+    "Preciso encomendar peças com um cara na Amazônia"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68665",
+   "includesPlayerName": false,
+   "prompt": "O que a boneca assustadora da loja de antiguidades está tentando te dizer com os olhos",
+   "safetyQuips": [
+    "me mate",
+    "me leva para casa, papai",
+    "Eu posso te dar poderes com que você só sonhou"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68671",
+   "includesPlayerName": false,
+   "prompt": "O que você faria se tivesse só 5 centímetros de altura?",
+   "safetyQuips": [
+    "entraria numa concha",
+    "tomaria banho num copo de leite morno"
+   ],
+   "us": true,
+   "x": false
+  },
+  {
+   "id": "68678",
+   "includesPlayerName": false,
+   "prompt": "Você compraria em segredo um livro chamado <i>Como</i> <BLANK>",
+   "safetyQuips": [
+    "Entrar no Céu",
+    "Ficar Mais Poderoso que o Seu Pai",
+    "Ser Gato"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68682",
+   "includesPlayerName": true,
+   "prompt": "O título da série do MasterClass de <ANYPLAYER>",
+   "safetyQuips": [
+    "Como Dormir Depois do Meio-Dia",
+    "Sobre Peidar",
+    "Perder as Chaves: Um Estilo de Vida"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68708",
+   "includesPlayerName": false,
+   "prompt": "Um outdoor de rodovia que faria você derrapar em direção à saída",
+   "safetyQuips": [
+    "tigelas de nogueira amish",
+    "a maior bola de sabão usado do mundo",
+    "um zoológico de carinho pesado"
+   ],
+   "us": true,
+   "x": false
+  },
+  {
+   "id": "68709",
+   "includesPlayerName": false,
+   "prompt": "A pior coisa para ler no quadro branco quando você entra numa sala de reunião",
+   "safetyQuips": [
+    "Semana que vem: Demissões",
+    "o seu endereço residencial",
+    "Como Fazer Sinergia"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68711",
+   "includesPlayerName": false,
+   "prompt": "Uma epifania que você tem na reunião de 20 anos de formatura do colégio",
+   "safetyQuips": [
+    "Eu me casei com o homem errado",
+    "A vida não tem sentido",
+    "a gente parecia mais jovem há 10 anos"
+   ],
+   "us": true,
+   "x": false
+  },
+  {
+   "id": "68712",
+   "includesPlayerName": false,
+   "prompt": "O nome de uma comédia romântica em que dois pescadores se apaixonam",
+   "safetyQuips": [
+    "Mar Fundo, Amor Mais Fundo, Tesão Fundíssimo",
+    "Peixe para o Meu Amor",
+    "Fisgado por Você"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68722",
+   "includesPlayerName": false,
+   "prompt": "Deveria ter um patch em <i>Stardew Valley</i> que deixasse você <BLANK> na fazenda",
+   "safetyQuips": [
+    "comer fast food ruim",
+    "criar coelhos gigantes",
+    "se divertir"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68742",
+   "includesPlayerName": false,
+   "prompt": "A pior resposta para “manda nudes”",
+   "safetyQuips": [
+    "sem nudes",
+    "“aqui é a sua mãe”"
+   ],
+   "us": false,
+   "x": true
+  },
+  {
+   "id": "69867",
+   "includesPlayerName": false,
+   "prompt": "Pergunta séria: quem é o bom menino? Quem é o bom menino??",
+   "safetyQuips": [
+    "Eu! Eu eu eu!",
+    "Meu melhor amigo"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68752",
+   "includesPlayerName": false,
+   "prompt": "Você nunca deveria assinar um documento que inclua a frase...",
+   "safetyQuips": [
+    "em caso de ops",
+    "em troca da sua alma",
+    "aqui não precisa de advogado"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68768",
+   "includesPlayerName": false,
+   "prompt": "Um candidato improvável a Cor do Ano da Pantone",
+   "safetyQuips": [
+    "cor de pulga",
+    "roxo de três semanas",
+    "marrom de nugget de frango"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68772",
+   "includesPlayerName": false,
+   "prompt": "A melhor coisa que saiu de Pernambuco",
+   "safetyQuips": [
+    "Bandas cover de Bruce Springsteen",
+    "Ratos de Nova York",
+    "Um sanduíche chamado “A Calota”"
+   ],
+   "us": true,
+   "x": false
+  },
+  {
+   "id": "68777",
+   "includesPlayerName": false,
+   "prompt": "O nome de um jornal que só noticia crimes sensuais",
+   "safetyQuips": [
+    "O Libidinoso Diário",
+    "O Gostosa Folha",
+    "O Notícias Populares"
+   ],
+   "us": false,
+   "x": true
+  },
+  {
+   "id": "68802",
+   "includesPlayerName": false,
+   "prompt": "Como transformar a agricultura em “alta-costura”",
+   "safetyQuips": [
+    "modelos dirigem tratores",
+    "encher um chapéu de vaqueiro de glitter",
+    "passarelas em milharais"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68804",
+   "includesPlayerName": false,
+   "prompt": "Um efeito colateral incrível da mudança climática, tomara",
+   "safetyQuips": [
+    "as pessoas ficam mais gentis",
+    "a água fica mais gostosa",
+    "ursos-polares vêm morar com a gente e arrumam emprego"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68806",
+   "includesPlayerName": false,
+   "prompt": "Um novo uso radical para uma molheira",
+   "safetyQuips": [
+    "um chapéu para cavalo",
+    "encher de pudim de baunilha",
+    "um brinquedo de banho"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68820",
+   "includesPlayerName": false,
+   "prompt": "Esse relógio de cuco é nojento. Quando toca, em vez de um passarinho sai um(a) <BLANK>.",
+   "safetyQuips": [
+    "nariz escorrendo",
+    "estatueta do Geleca",
+    "crítico de cinema"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68823",
+   "includesPlayerName": false,
+   "prompt": "Guitarra-teclado já era! O novo instrumento combinado do momento é o <BLANK>",
+   "safetyQuips": [
+    "trompete duplo",
+    "tuba-baixo",
+    "cantar na bateria"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68826",
+   "includesPlayerName": false,
+   "prompt": "Um novo recurso do iPhone 37",
+   "safetyQuips": [
+    "implantes na pele",
+    "mensagem de cérebro para cérebro",
+    "sinal mais ou menos decente"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68828",
+   "includesPlayerName": false,
+   "prompt": "A última frase mais decepcionante de um romance de mistério, provavelmente",
+   "safetyQuips": [
+    "Nunca vamos saber quem foi",
+    "Era tudo um sonho",
+    "Ops."
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68831",
+   "includesPlayerName": false,
+   "prompt": "Viu que está em promoção aquele perfume de marca bem, bem, bem pirata, <BLANK>?",
+   "safetyQuips": [
+    "Chanel Nº 31",
+    "Eau de Bidê",
+    "Linho Manchado"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68845",
+   "includesPlayerName": false,
+   "prompt": "Nome de uma nova dança do TikTok que a molecada adora",
+   "safetyQuips": [
+    "O Dar as Mãos",
+    "Mortal Triplo Duplo Nova",
+    "Renegade II — O Renegadamento"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68847",
+   "includesPlayerName": false,
+   "prompt": "Nome para um programa de rádio matinal verdadeiramente insuportável",
+   "safetyQuips": [
+    "Drive da Gosma",
+    "Bom Dia com a Kátia e o Porco",
+    "Acorde com o Styx"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68851",
+   "includesPlayerName": false,
+   "prompt": "A pior coisa de namorar um homem barbudo",
+   "safetyQuips": [
+    "ciúme de bigode",
+    "pentes perdidos"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68852",
+   "includesPlayerName": false,
+   "prompt": "O seu banheiro não está sujo, mas começou a criar <BLANK>",
+   "safetyQuips": [
+    "uma personalidade vibrante",
+    "um reino de cogumelos",
+    "bandos de lagartixas"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68854",
+   "includesPlayerName": false,
+   "prompt": "O que a tabela de visão soletra quando o oftalmologista te odeia em segredo",
+   "safetyQuips": [
+    "E U T O D E I O",
+    "V O C E E L I X O",
+    "OLHOS BONITOS PERDEDOR"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68855",
+   "includesPlayerName": false,
+   "prompt": "Por que o Monstro do Lago Ness não quer ser encontrado?",
+   "safetyQuips": [
+    "maior introvertido do mundo",
+    "não gosta do apelido “monstro”"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68862",
+   "includesPlayerName": false,
+   "prompt": "A invenção mais inteligente de Euclides foi a geometria. A mais idiota foi <BLANK>",
+   "safetyQuips": [
+    "a álgebra",
+    "um barco para a terra firme",
+    "hashi do tamanho de palito de dente"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68863",
+   "includesPlayerName": false,
+   "prompt": "O que uma mulher das cavernas disse quando criou o fogo pela primeira vez",
+   "safetyQuips": [
+    "que massa!!",
+    "hora de fazer pão de banana"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68867",
+   "includesPlayerName": false,
+   "prompt": "Valhalla é o céu dos guerreiros. As Casas Bahia são o céu dos <BLANK>",
+   "safetyQuips": [
+    "a sua mãe",
+    "guerreiros"
+   ],
+   "us": true,
+   "x": false
+  },
+  {
+   "id": "68890",
+   "includesPlayerName": false,
+   "prompt": "Algo que nunca deveria ser decidido no cara ou coroa",
+   "safetyQuips": [
+    "nome de bebê",
+    "sentenças judiciais"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68892",
+   "includesPlayerName": false,
+   "prompt": "A próxima meta no quadro de visão do Jeff Bezos",
+   "safetyQuips": [
+    "fama no YouTube",
+    "um iate de três andares",
+    "comprar um peru de Natal para uma família pobre"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68893",
+   "includesPlayerName": false,
+   "prompt": "Um jogo que você só joga quando está muito, muito, muito, MUITO entediado",
+   "safetyQuips": [
+    "Não Perturbe o Sono REM do Papai",
+    "Olha-Pro-Graveto",
+    "Corrida de Bola de Feno"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68894",
+   "includesPlayerName": false,
+   "prompt": "Algo que um professor desesperado para ser descolado diria",
+   "safetyQuips": [
+    "A fonética é radical, mano!",
+    "E aí, adolescentes?",
+    "Eu baixei o Snapchat!"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68898",
+   "includesPlayerName": false,
+   "prompt": "Que nova regra deixaria o MMA mais seguro?",
+   "safetyQuips": [
+    "pausas para suco",
+    "3 médicos por lutador"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68912",
+   "includesPlayerName": false,
+   "prompt": "Uma inscrição comum na lápide de um pirata",
+   "safetyQuips": [
+    "não está em boa forma de navio",
+    "enterrado com o papagaio"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68931",
+   "includesPlayerName": false,
+   "prompt": "Um personagem que daria mais tempero à Bíblia",
+   "safetyQuips": [
+    "Jesus Apimentado",
+    "o Pateta e o cachorro dele, o Pluto"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68933",
+   "includesPlayerName": false,
+   "prompt": "Um jeito antiquado de animar a sua amiga depois de um término",
+   "safetyQuips": [
+    "rolar ela num barril até o rio",
+    "fazer um bolo de pólvora e feijão",
+    "montar de novo no cavalo, literalmente"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68942",
+   "includesPlayerName": false,
+   "prompt": "Uma peça de Shakespeare escrita especialmente para contadores",
+   "safetyQuips": [
+    "A Domesticação das Planilhas",
+    "A Décima Segunda Noite de Auditoria"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68945",
+   "includesPlayerName": false,
+   "prompt": "O melhor prato para impressionar o seu namorado vampiro",
+   "safetyQuips": [
+    "Carlos Assado em Fogo Baixo",
+    "chouriço de sangue"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68949",
+   "includesPlayerName": false,
+   "prompt": "Um sabor de líquido de vape feito especialmente para maiores de 70 anos",
+   "safetyQuips": [
+    "Bala Butter Toffees",
+    "Uva da Visita dos Netos",
+    "chiclete, mas o chiclete antigo"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68950",
+   "includesPlayerName": false,
+   "prompt": "Um apelido para a maconha que nunca pegou",
+   "safetyQuips": [
+    "Seu Folhinha Bobo",
+    "O remédio do primo Lauro",
+    "O Grandão Scooby-Doo"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68960",
+   "includesPlayerName": false,
+   "prompt": "Um nome bem pouco profissional para um canal de chat do escritório",
+   "safetyQuips": [
+    "A gente odeia o Estevão",
+    "Nada Bobo para o Trabalho"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68963",
+   "includesPlayerName": false,
+   "prompt": "Uma vantagem inesperada de ser assistente de mágico",
+   "safetyQuips": [
+    "coelhos ilimitados",
+    "caixa grátis para dormir",
+    "férias em Las Vegas"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68964",
+   "includesPlayerName": false,
+   "prompt": "Cuidado! Uma bruxa me amaldiçoou e agora estou condenado a uma vida de <BLANK>",
+   "safetyQuips": [
+    "amor incondicional",
+    "unhas encravadas",
+    "ataques de urso"
+   ],
+   "us": false,
+   "x": true
+  },
+  {
+   "id": "68969",
+   "includesPlayerName": false,
+   "prompt": "Qual é a tarefa mais desafiadora de um faz-tudo de casa mal-assombrada?",
+   "safetyQuips": [
+    "limpar as calhas dos ghouls",
+    "tapar o buraco nesta dimensão"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68971",
+   "includesPlayerName": false,
+   "prompt": "Prometo não contar para ninguém... mas, sério... por que você MATARIA?",
+   "safetyQuips": [
+    "duas pizzas",
+    "um par de ingressos de cinema"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68977",
+   "includesPlayerName": false,
+   "prompt": "Uma revista que você não quer ver na sala de espera do seu médico",
+   "safetyQuips": [
+    "Erro Médico Hoje",
+    "O Que É uma Perna?"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68978",
+   "includesPlayerName": false,
+   "prompt": "Um comentário que teria te ofendido dez anos atrás, mas hoje você está cagando",
+   "safetyQuips": [
+    "você comprou isso num brechó?",
+    "você parece mais velho"
+   ],
+   "us": false,
+   "x": true
+  },
+  {
+   "id": "68979",
+   "includesPlayerName": false,
+   "prompt": "A biblioteca local não quer a sua doação deste livro",
+   "safetyQuips": [
+    "As Ideias Mal Cozidas do Kleber sobre Socialismo",
+    "Fanfic de My Little Pony de 2003"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68980",
+   "includesPlayerName": false,
+   "prompt": "As pessoas pagariam uma boa grana para ver imagens históricas de <BLANK>",
+   "safetyQuips": [
+    "Napoleão pelado",
+    "Cleópatra sem maquiagem",
+    "Mozart bêbado"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "68984",
+   "includesPlayerName": false,
+   "prompt": "Numa sociedade justa, qual deveria ser a punição por jogar lixo no chão?",
+   "safetyQuips": [
+    "nunca mais ganhar abraço",
+    "picada de abelha imediata",
+    "nada. Eu jogo lixo no chão o tempo todo!"
+   ],
+   "us": true,
+   "x": false
+  },
+  {
+   "id": "69",
+   "includesPlayerName": false,
+   "prompt": "O pior nome para uma empresa de segurança residencial",
+   "safetyQuips": [
+    "Quase Dura",
+    "Casas Abertas",
+    "Chave de Pedra"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "69002",
+   "includesPlayerName": false,
+   "prompt": "Um codinome que um espião nervoso daria a si mesmo na primeira missão",
+   "safetyQuips": [
+    "Daniel Nãoéespião",
+    "Henrique B. Simpático"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "69005",
+   "includesPlayerName": false,
+   "prompt": "O que costuma impedir os bumerangues de voltar?",
+   "safetyQuips": [
+    "o orgulho deles",
+    "medida protetiva"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "69010",
+   "includesPlayerName": false,
+   "prompt": "Alguém pode me dizer o que deixa os bateristas tão sexies?!",
+   "safetyQuips": [
+    "braços longos",
+    "paixonite pelo Animal dos Muppets"
+   ],
+   "us": false,
+   "x": true
+  },
+  {
+   "id": "69013",
+   "includesPlayerName": false,
+   "prompt": "O título de uma websérie que ninguém pediu",
+   "safetyQuips": [
+    "A Vida Secreta dos Cartógrafos",
+    "Amigos de Apartamento",
+    "Piercings Infeccionados — Segunda Temporada"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "69016",
+   "includesPlayerName": false,
+   "prompt": "O presente de Natal mais desejado em 1910",
+   "safetyQuips": [
+    "Um canário novo para a sua mina de carvão",
+    "Um fonógrafo portátil",
+    "Uma assinatura mensal de penicilina"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "69018",
+   "includesPlayerName": false,
+   "prompt": "A maior vantagem de morar numa caverna",
+   "safetyQuips": [
+    "Todos os morcegos que você conseguir comer",
+    "Visitas semanais de arqueólogos",
+    "Economizar uma fortuna em protetor solar"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "69021",
+   "includesPlayerName": false,
+   "prompt": "Por que a maioria dos mímicos acaba no hospital?",
+   "safetyQuips": [
+    "palhaços",
+    "explosões muito barulhentas"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "69041",
+   "includesPlayerName": false,
+   "prompt": "O nome mais confuso para uma cor de esmalte",
+   "safetyQuips": [
+    "Branco Verde",
+    "Não É o Que Você Rosa Que É"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "69058",
+   "includesPlayerName": false,
+   "prompt": "O cientista provavelmente estava com fome quando batizou a ave que descobriu de <BLANK>",
+   "safetyQuips": [
+    "a combo-de-crista",
+    "o nhac-nhac azul"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "69074",
+   "includesPlayerName": false,
+   "prompt": "Uma cantada certeira para um jogador de hóquei",
+   "safetyQuips": [
+    "Você é o meu único gol da noite",
+    "Você curte gelo?",
+    "pode me dar uma trombada quando quiser"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "69077",
+   "includesPlayerName": false,
+   "prompt": "O monumento à conquista humana que os alienígenas vão destruir primeiro",
+   "safetyQuips": [
+    "O Taco Bell BOM",
+    "As pirâmides secretas"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "69079",
+   "includesPlayerName": false,
+   "prompt": "Quando a Terra for pó e as estrelas se apagarem, só uma coisa vai restar...",
+   "safetyQuips": [
+    "um cara tentando dar a opinião dele",
+    "torradeiras"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "69081",
+   "includesPlayerName": false,
+   "prompt": "Por que o Pac-Man e a Ms. Pac-Man acabaram se separando?",
+   "safetyQuips": [
+    "acabaram as fichas",
+    "não conseguem recuperar a magia dos anos 80"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "69083",
+   "includesPlayerName": false,
+   "prompt": "O estranho trote que os astronautas precisam aguentar na primeira missão espacial",
+   "safetyQuips": [
+    "queimada humana",
+    "dormir de cabeça para baixo",
+    "caminhada espacial de olhos vendados"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "69181",
+   "includesPlayerName": false,
+   "prompt": "Um bom sinal de que a sua avó te odeia",
+   "safetyQuips": [
+    "Borda um ponto-cruz “Você Não Presta”",
+    "Fica te chamando de “Meu único arrependimento”",
+    "A torta de maçã dela está fazendo tic-tac"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "69226",
+   "includesPlayerName": false,
+   "prompt": "DesculpEm galeRa, sem quereR eU deRramei <BLANK> tuuuudo no meU tecla-do",
+   "safetyQuips": [
+    "leite quente",
+    "Guaraná Antarctica",
+    "emoções"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "69237",
+   "includesPlayerName": false,
+   "prompt": "Você sabe que está viciado na Wikipédia quando começa a ler sobre <BLANK>",
+   "safetyQuips": [
+    "colinas holandesas famosas",
+    "a sua própria morte",
+    "como as baleias são tristes"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "69247",
+   "includesPlayerName": false,
+   "prompt": "Você vai saber que encontrou a sua alma gêmea quando ela <BLANK>",
+   "safetyQuips": [
+    "disser “oi, alma gêmea”",
+    "cheirar como a sua mãe e o seu pai combinados",
+    "fizer você sentir que um gato adormeceu no seu colo"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "69302",
+   "includesPlayerName": false,
+   "prompt": "Um novo jogo de cassino em que você com certeza vai perder dinheiro",
+   "safetyQuips": [
+    "Roleta de Regras Radicais",
+    "Blackjack II: A Escolha do Crupiê"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "69320",
+   "includesPlayerName": false,
+   "prompt": "Descreva o modelo da capa do calendário “Gatões Medievais de 1506”",
+   "safetyQuips": [
+    "Da Vinci de fio dental",
+    "um ferreiro e a sua bigorna",
+    "um cara com um arco longo"
+   ],
+   "us": false,
+   "x": true
+  },
+  {
+   "id": "69321",
+   "includesPlayerName": false,
+   "prompt": "Um comando dado ao cachorro mais intelectual do mundo",
+   "safetyQuips": [
+    "leia Proust!",
+    "faça as palavras cruzadas do jornal!",
+    "dê uma palestra sobre Marx"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "69332",
+   "includesPlayerName": false,
+   "prompt": "A forma mais radical e totalmente extrema de pedir desculpa",
+   "safetyQuips": [
+    "mortal de 360 graus por cima do coração dela",
+    "Poema de desculpas no gramado da frente, pegando fogo"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "69338",
+   "includesPlayerName": true,
+   "prompt": "É só uma questão de tempo até alguém mexer no celular de <ANYPLAYER> e encontrar <BLANK>",
+   "safetyQuips": [
+    "os seus memes",
+    "uma segunda família",
+    "fotos de narinas em close"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "69354",
+   "includesPlayerName": false,
+   "prompt": "A desculpa menos convincente para aquele chupão",
+   "safetyQuips": [
+    "briguei com um aspirador de pó",
+    "um experimento científico bem-sucedido"
+   ],
+   "us": false,
+   "x": true
+  },
+  {
+   "id": "69361",
+   "includesPlayerName": false,
+   "prompt": "Um sinal claro de que o seu terapeuta parou de te escutar",
+   "safetyQuips": [
+    "te chamam de mãe",
+    "o ronco",
+    "está comendo um sanduíche de festa"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "69376",
+   "includesPlayerName": false,
+   "prompt": "A grande ação de participação do público nas sessões da madrugada de <i>O Mágico de Oz</i>",
+   "safetyQuips": [
+    "todo mundo joga palha",
+    "o pessoal grita “Fora do Kansas?”",
+    "a plateia grita “covarde!”"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "69394",
+   "includesPlayerName": false,
+   "prompt": "Um sinal de que o seu parceiro romântico é, na verdade, um espantalho",
+   "safetyQuips": [
+    "os beijos dele arranham muito",
+    "ele está sempre carregando aquele cabo de vassoura",
+    "não tem corvos no seu quarto"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "69395",
+   "includesPlayerName": false,
+   "prompt": "O título da música mais Bruce Springsteen que não existe",
+   "safetyQuips": [
+    "amantes da siderúrgica",
+    "new jersey é minha esposa",
+    "uma metáfora para a américa"
+   ],
+   "us": true,
+   "x": false
+  },
+  {
+   "id": "69413",
+   "includesPlayerName": false,
+   "prompt": "O melhor jeito de distrair uma criança que está tomando vacina",
+   "safetyQuips": [
+    "fogos de artifício dentro de casa",
+    "cachorro falante"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "69429",
+   "includesPlayerName": false,
+   "prompt": "Que escândalo vai abalar o Polo Norte este ano?",
+   "safetyQuips": [
+    "ser comprado pela Amazon",
+    "o novo casaco do Papai Noel feito de pele de rena"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "69431",
+   "includesPlayerName": false,
+   "prompt": "Quando um astro do rock pergunta: “E aí, galera, como vocês estão hoje!?”... nunca grite de volta “<BLANK>”",
+   "safetyQuips": [
+    "“Estou resfriado!”",
+    "“Chega de falar de mim. E você?”"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "69434",
+   "includesPlayerName": false,
+   "prompt": "Um jeito divertido de avisar o parceiro que você está “sem clima” hoje à noite",
+   "safetyQuips": [
+    "sair de casa",
+    "colocar uma placa na calça",
+    "fingir que não conhece"
+   ],
+   "us": false,
+   "x": true
+  },
+  {
+   "id": "69441",
+   "includesPlayerName": false,
+   "prompt": "Qual foi a SEGUNDA coisa que Alexander Graham Bell disse na primeiríssima ligação telefônica?",
+   "safetyQuips": [
+    "Está me ouvindo agora?",
+    "Só manda mensagem."
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "69447",
+   "includesPlayerName": false,
+   "prompt": "A seguir, na TV Cultura, a nova e extremamente britânica comédia <BLANK>",
+   "safetyQuips": [
+    "Esse Não É o Padre, É a Minha Mãe!",
+    "Dois Cachorros e Uma Amante Encharcada",
+    "Hartforshire-On-Green: Os Primeiros Anos"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "69451",
+   "includesPlayerName": false,
+   "prompt": "Bem-vindo à cidade de Flangenheidenparanudevallen, que, em português, significa “<BLANK>”",
+   "safetyQuips": [
+    "Porto Alegre",
+    "A Cidade Perto da Nascente, Mas Não Muito Perto"
+   ],
+   "us": false,
+   "x": true
+  },
+  {
+   "id": "69462",
+   "includesPlayerName": false,
+   "prompt": "Que crítica serve tanto para um filme blockbuster de verão quanto para o seu último encontro?",
+   "safetyQuips": [
+    "“Deixe o cérebro na porta”",
+    "“Personagens demais”"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "69470",
+   "includesPlayerName": false,
+   "prompt": "O nome de uma nova série policial sobre crimes no céu",
+   "safetyQuips": [
+    "CSI: (Três Mil Metros Acima de) Miami",
+    "Lei & Ordem: Intenção Aérea"
+   ],
+   "us": true,
+   "x": false
+  },
+  {
+   "id": "69475",
+   "includesPlayerName": false,
+   "prompt": "Eles realmente deveriam cancelar a aula de educação física e substituir por <BLANK>",
+   "safetyQuips": [
+    "Pelotons para todos os alunos",
+    "uma animada partida de damas"
+   ],
+   "us": true,
+   "x": false
+  },
+  {
+   "id": "69494",
+   "includesPlayerName": false,
+   "prompt": "Uma nova loja no shopping voltada para um público específico demais",
+   "safetyQuips": [
+    "Moda para Octogenários",
+    "Empório de Espadas e Estátuas de Dragão de Vidro Soprado"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "69501",
+   "includesPlayerName": false,
+   "prompt": "Clubes de <BLANK> são os novos clubes do livro",
+   "safetyQuips": [
+    "Jackbox Games",
+    "podcasts de hobbistas"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "69502",
+   "includesPlayerName": false,
+   "prompt": "Dica de segurança no trânsito: não é sensato dirigir um veículo e <BLANK> ao mesmo tempo.",
+   "safetyQuips": [
+    "fazer uma transformação completa no visual",
+    "andar de bicicleta",
+    "tirar uma soneca rápida"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "69503",
+   "includesPlayerName": false,
+   "prompt": "Uma dedicatória sincera num livro que faria você imediatamente não querer ler o livro",
+   "safetyQuips": [
+    "Esta é para a Kappa Kappa Delta! É NÓIS, MANOS!",
+    "Para Josef Stálin, que realmente se importava"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "69806",
+   "includesPlayerName": false,
+   "prompt": "O nome de um curta-metragem pretensioso produzido por um gato",
+   "safetyQuips": [
+    "Copos de Água Derramados: Uma Meditação",
+    "Le Chat Tédio"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "69808",
+   "includesPlayerName": false,
+   "prompt": "As críticas foram mistas para a nova série <i>Meditações Guiadas de 20 Minutos com</i> <BLANK>",
+   "safetyQuips": [
+    "unhas no quadro-negro",
+    "um vocalista de metal ácido",
+    "um cachorro raivoso"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "69810",
+   "includesPlayerName": false,
+   "prompt": "O que a Cachinhos Dourados disse quando levou o date para casa?",
+   "safetyQuips": [
+    "Está no ponto certinho.",
+    "Shh, eu estou invadindo a casa de outra pessoa."
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "69833",
+   "includesPlayerName": false,
+   "prompt": "A cantada favorita do seu professor de geometria",
+   "safetyQuips": [
+    "Quer ser o meu fiador?",
+    "O nosso amor não é um teorema.",
+    "Acho você agudo(a)"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "69854",
+   "includesPlayerName": false,
+   "prompt": "Curiosamente, o projeto vencedor da Feira Mundial de Ciências é <BLANK>",
+   "safetyQuips": [
+    "“A Resistência à Tração da Teia de Charlotte”",
+    "“Quantos Livros Eu Consigo Comer?”"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "69867",
+   "includesPlayerName": false,
+   "prompt": "Pergunta séria: quem é o bom menino? Quem é o bom menino??",
+   "safetyQuips": [
+    "Eu! Eu eu eu!",
+    "Meu melhor amigo"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "69875",
+   "includesPlayerName": false,
+   "prompt": "Uma manchete que você gostaria muito de ver no jornal de amanhã",
+   "safetyQuips": [
+    "Todos os Rios Agora São de Queijo de Nacho",
+    "Todas as Histórias de Abdução Alienígena São Comprovadas",
+    "Espelhos que Emagrecem São os Mais Precisos"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "69886",
+   "includesPlayerName": false,
+   "prompt": "Um crossover de quadrinhos pelo qual você pagaria caro demais no cinema",
+   "safetyQuips": [
+    "Homem-Formiga contra Batman",
+    "Quarteto Fantástico Conhece Jesus"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "69896",
+   "includesPlayerName": false,
+   "prompt": "A lição mais importante numa aula de redes sociais para idosos",
+   "safetyQuips": [
+    "Você não precisa encaminhar tudo",
+    "O Instagram não é real"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "69902",
+   "includesPlayerName": false,
+   "prompt": "O Mark Zuckerberg provavelmente tem uma pasta na área de trabalho chamada “<BLANK>”",
+   "safetyQuips": [
+    "dados de todo mundo",
+    "como sorrir",
+    "vídeos de queimar dinheiro"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "69910",
+   "includesPlayerName": false,
+   "prompt": "Fomos uns tolos! Nunca deveríamos ter dado às máquinas a capacidade de <BLANK>",
+   "safetyQuips": [
+    "insultar as nossas celebridades mais queridas",
+    "reconhecer ironia"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "69911",
+   "includesPlayerName": false,
+   "prompt": "Um verso que você nunca vai ouvir numa música de punk rock",
+   "safetyQuips": [
+    "a conformidade tem os seus méritos",
+    "dá para me passar essa receita?",
+    "o meu terno de tweed favorito"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "69912",
+   "includesPlayerName": false,
+   "prompt": "Por que ninguém quer dividir apartamento com o Sherlock Holmes",
+   "safetyQuips": [
+    "O Benedict Cumberbatch vai roubar seus dates",
+    "ele sempre sabe quem comeu o molho de tomate",
+    "fumaça de cachimbo passiva"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "69922",
+   "includesPlayerName": false,
+   "prompt": "Em termos realistas, o terceiro porquinho deveria ter feito a casa com <BLANK>",
+   "safetyQuips": [
+    "metáforas",
+    "repelente de lobo",
+    "uma estrutura de concreto com bom isolamento"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "69924",
+   "includesPlayerName": false,
+   "prompt": "Está saindo fumaça verde da chaminé da Capela Sistina! Isso significa que <BLANK>",
+   "safetyQuips": [
+    "o Papa é irlandês",
+    "alguém está fazendo sopa de legumes",
+    "os canos do Vaticano entupiram"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "69931",
+   "includesPlayerName": false,
+   "prompt": "Seria devastador ter um caricaturista desenhando você <BLANK>",
+   "safetyQuips": [
+    "choro",
+    "sendo devorado por um tigre",
+    "fazendo um joinha"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "69983",
+   "includesPlayerName": false,
+   "prompt": "Isso simplesmente não deveria ser a imagem de um quebra-cabeça",
+   "safetyQuips": [
+    "tigre comendo cachorro comendo coelho comendo inseto",
+    "cirurgia de coração aberto",
+    "um quadrado totalmente branco"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70003",
+   "includesPlayerName": false,
+   "prompt": "“Pronto-Socorro” é muito estressante! Por que não chamamos de <BLANK>?",
+   "safetyQuips": [
+    "linha de montagem humana",
+    "um veterinário, mas para pessoas",
+    "lugar seguro do hospital"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70011",
+   "includesPlayerName": true,
+   "prompt": "O título do grande romance brasileiro de <ANYPLAYER>",
+   "safetyQuips": [
+    "Um Conto de Dois Gatinhos",
+    "A Letra Escarlate de Mensagem de Texto",
+    "Piercings de Septo na Primavera: Memórias"
+   ],
+   "us": true,
+   "x": false
+  },
+  {
+   "id": "70019",
+   "includesPlayerName": false,
+   "prompt": "Você não pode esquiar naquela montanha!! Ela se chama <BLANK> por um motivo!",
+   "safetyQuips": [
+    "Passagem Destroça-Esquiador",
+    "Montanha Estoura-Baço",
+    "Calha da Avalanche"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70028",
+   "includesPlayerName": false,
+   "prompt": "Qual é a coisa menos útil que você pode fazer enquanto ajuda alguém a desarmar uma bomba?",
+   "safetyQuips": [
+    "comer batatas chips bem crocantes",
+    "treinar bichinhos de bexiga",
+    "ficar repetindo “é só cortar o fio azul”"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70030",
+   "includesPlayerName": false,
+   "prompt": "O título do vídeo do YouTube com MAIS comentários negativos",
+   "safetyQuips": [
+    "“A maioria das crenças está errada”",
+    "“Veja como eu ignoro um cachorro que quer carinho”",
+    "Michael Jordan era mediano"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70033",
+   "includesPlayerName": true,
+   "prompt": "Se você não tem cachorro... por que tem aquela casinha de cachorro?",
+   "safetyQuips": [
+    "bom negócio imobiliário",
+    "É casa de porco!",
+    "alojamento depois de uma noite tensa de jogo de tabuleiro"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70034",
+   "includesPlayerName": false,
+   "prompt": "Como uma dupla de policiais que não combinam passa o tempo numa campana?",
+   "safetyQuips": [
+    "assistindo a Máquina Mortífera",
+    "se apaixonar",
+    "“E esse tempo, hein?”"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70035",
+   "includesPlayerName": false,
+   "prompt": "Qual será a principal causa de morte em 2200?",
+   "safetyQuips": [
+    "revolução dos macacos",
+    "precisamos de mais Soylent Green"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70086",
+   "includesPlayerName": false,
+   "prompt": "Para que poderia servir um aplicativo chamado Squishlr?",
+   "safetyQuips": [
+    "rastrear cocô de cachorro",
+    "melhores lugares para comprar slime"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70096",
+   "includesPlayerName": false,
+   "prompt": "Qual é a cantada mais suave que um jardineiro poderia soltar na Noite dos Solteiros?",
+   "safetyQuips": [
+    "Já foi ao Éden? Eu já.",
+    "Estou arrancando os encontros terríveis pela raiz",
+    "Prometo que sou perene"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70139",
+   "includesPlayerName": false,
+   "prompt": "Para passar pelo troll da internet debaixo desta ponte, você precisa responder a esta charada...",
+   "safetyQuips": [
+    "“Por que eu perco tanto tempo no Twitter?”",
+    "“Tá acordado?”",
+    "“Por que existe hashtag em telefone fixo?”"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70141",
+   "includesPlayerName": false,
+   "prompt": "Qual causa de morte é uma tragédia e uma comédia ao mesmo tempo?",
+   "safetyQuips": [
+    "esmagado pelo famoso gato gordo Garfield",
+    "desastre de carro de palhaço",
+    "tombo de cima de um penhasco"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70142",
+   "includesPlayerName": false,
+   "prompt": "Qual é a maior diferença entre pássaros e aviões?",
+   "safetyQuips": [
+    "O Coronel não consegue temperar um avião",
+    "Aviões não dão à luz",
+    "pássaros não vêm estampados com a logo da Boeing"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70144",
+   "includesPlayerName": false,
+   "prompt": "O que acalma o Hulk?",
+   "safetyQuips": [
+    "As músicas da Adele",
+    "números de bilheteria",
+    "máquina de som com paisagens marinhas"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70145",
+   "includesPlayerName": false,
+   "prompt": "O primeiro astronauta a pisar em Marte vai dizer esta frase famosa",
+   "safetyQuips": [
+    "“A lua é uma porcaria”",
+    "“Eu não volto mais para a Terra”",
+    "“Não é tão vermelho quanto eu esperava”"
+   ],
+   "us": false,
+   "x": true
+  },
+  {
+   "id": "70150",
+   "includesPlayerName": false,
+   "prompt": "O que você adoraria enquanto o seu líder conversava com Deus lá nas montanhas?",
+   "safetyQuips": [
+    "Bezerro de ouro sempre, mano!",
+    "Zeus com uma pitada de Pã para dar um charme",
+    "celulares, né"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70163",
+   "includesPlayerName": false,
+   "prompt": "Sejamos honestos, seria difícil NÃO entrar numa van com <BLANK> escrito",
+   "safetyQuips": [
+    "um mago sarado",
+    "uma placa de “Faculdade Grátis”",
+    "um bolo de chocolate alemão"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70428",
+   "includesPlayerName": false,
+   "prompt": "Um sinal claro de que você trouxe o bebê errado da maternidade",
+   "safetyQuips": [
+    "Tem 24 anos",
+    "Tem um cordão de puxar nas costas",
+    "Consegue levitar"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70732",
+   "includesPlayerName": false,
+   "prompt": "Uma coisa muito mais difícil de fazer se você está com diarreia",
+   "safetyQuips": [
+    "dizer “eu não estou com diarreia”",
+    "ficar com prisão de ventre",
+    "agachamentos profundos de potência"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "70753",
+   "includesPlayerName": false,
+   "prompt": "A melhor desculpa para ser um péssimo amante",
+   "safetyQuips": [
+    "Na minha escola não tinha aula de amor",
+    "Vou melhorar quando alcançarmos a paz mundial",
+    "Eu não sou ruim, só estou à frente do meu tempo"
+   ],
+   "us": false,
+   "x": true
+  },
+  {
+   "id": "71087",
+   "includesPlayerName": false,
+   "prompt": "A dica menos útil de <i>A Arte da Guerra</i>, de Sun Tzu",
+   "safetyQuips": [
+    "Guerra forte, diversão forte",
+    "Lembre-se de se divertir!",
+    "Não morra"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "71115",
+   "includesPlayerName": false,
+   "prompt": "A única coisa que sempre faz um guarda do Palácio de Buckingham abrir um sorriso",
+   "safetyQuips": [
+    "a risada de um bebê",
+    "barulho de pum",
+    "comédia de observação na hora certa"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "71160",
+   "includesPlayerName": false,
+   "prompt": "A principal qualidade que os produtores procuram num participante de reality show",
+   "safetyQuips": [
+    "desconhece o conceito de vergonha",
+    "pavio bem curto",
+    "uma dona de casa DE VERDADE"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "71165",
+   "includesPlayerName": false,
+   "prompt": "O pior momento absoluto para divulgar o seu podcast",
+   "safetyQuips": [
+    "Quando um salva-vidas está te salvando",
+    "Durante uma cirurgia de coração aberto",
+    "Enquanto dá à luz"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "71228",
+   "includesPlayerName": false,
+   "prompt": "Uma emenda que você acrescentaria à Constituição",
+   "safetyQuips": [
+    "Eleições decididas por luta na lama",
+    "Terça do Taco consagrada em lei",
+    "O Supremo Tribunal deve emitir os votos cantando"
+   ],
+   "us": true,
+   "x": false
+  },
+  {
+   "id": "71315",
+   "includesPlayerName": false,
+   "prompt": "A forma mais evasiva de dizer “eu te amo”",
+   "safetyQuips": [
+    "sabe, você é bem legal",
+    "eu amo... trocar mensagem com você",
+    "nossa, você é tão engraçado"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "71871",
+   "includesPlayerName": false,
+   "prompt": "Algo que um “cara descolado” diz quando tropeça e cai",
+   "safetyQuips": [
+    "você não viu nada!!!",
+    "o quê? Foi de propósito.",
+    "ei, olha essa formiga!"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "79",
+   "includesPlayerName": false,
+   "prompt": "Algo que você nunca quer ouvir gritado da cozinha de um restaurante",
+   "safetyQuips": [
+    "Fugiu!!!",
+    "Faz só uma hora que caiu aí embaixo, tá de boa",
+    "O que é esse hambúr-guer de que você fala?"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "80",
+   "includesPlayerName": true,
+   "prompt": "Provavelmente existe uma foto do Google Earth que flagra <ANYPLAYER> <BLANK>",
+   "safetyQuips": [
+    "sendo super descolado",
+    "comendo um pote de sorvete",
+    "arrasando absurdamente"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "83",
+   "includesPlayerName": false,
+   "prompt": "Algo que a Gwyneth Paltrow tem na mesa de cabeceira, provavelmente",
+   "safetyQuips": [
+    "a Arca da Aliança",
+    "claras de ovo",
+    "todo tipo de ovo “especial”"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "84",
+   "includesPlayerName": false,
+   "prompt": "O endereço de e-mail mais constrangedor para colocar num currículo",
+   "safetyQuips": [
+    "contato@tenhoimplantecapilar.biz",
+    "porfavor@meDaUmEmprego.com",
+    "totó@emailparacachorro.au"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "86",
+   "includesPlayerName": false,
+   "prompt": "O verdadeiro motivo pelo qual os tubarões não vão para a terra firme",
+   "safetyQuips": [
+    "o McRib ainda não voltou",
+    "propaganda a favor dos peixes",
+    "baixos demais para andar em montanha-russa"
+   ],
+   "us": false,
+   "x": false
+  },
+  {
+   "id": "98",
+   "includesPlayerName": false,
+   "prompt": "Se existisse uma Olimpíada de Outono, o esporte mais perigoso seria <BLANK>",
+   "safetyQuips": [
+    "escultura radical de abóbora",
+    "colheita de maçã sincronizada",
+    "duelo de sopradores de folhas"
+   ],
+   "us": false,
+   "x": false
+  }
+ ]
+}

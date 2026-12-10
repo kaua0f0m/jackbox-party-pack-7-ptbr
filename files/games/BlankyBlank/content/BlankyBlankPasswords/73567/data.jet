@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "Os Incríveis",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "story",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "animation",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "easy",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "incrível",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "Os Incriveis|The Incredibles|Incredibles|The Incredables|Incredables|The Incredibels|Incredibels|The Incredibals|Incredibals|The Incredabels|Incredabels",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

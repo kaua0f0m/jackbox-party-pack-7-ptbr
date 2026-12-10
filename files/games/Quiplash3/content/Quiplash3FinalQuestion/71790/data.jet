@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Três coisas que vão acontecer no melhor dia da sua vida",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "andar de montanha-russa|ter um bebê|comer queijo mole|matar o meu inimigo|dançar no túmulo dele|perdoar a mim mesmo|achar dinheiro|comprar bilhete de loteria|chegar muito perto de ganhar",
+   "n": "SafetyQuips"
+  }
+ ]
+}

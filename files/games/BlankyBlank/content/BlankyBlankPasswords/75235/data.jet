@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "Grease",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "story",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "musical",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "medium",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "gorduroso",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "Grease |Greese|Greece|Grease 2|Grease the Musical|Grease Musical|Greace",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Digamos que você esteja num bloqueio criativo durante um jogo de comédia... qual é a cura?",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "jogar um jogo da família de produtos Jackbox|Girar tão rápido que você desmaia|Definitivamente NÃO são drogas",
+   "n": "SafetyQuips"
+  }
+ ]
+}

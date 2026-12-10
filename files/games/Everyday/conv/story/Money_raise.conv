@@ -1,0 +1,13 @@
+MAIN(Boss): Por que você merece um aumento?
+-WORK-> Eu trabalho duro
+-TATTLE-> Vou dedurar os outros
+-WANT-> Porque eu quero
+
+WORK(Boss): Não é assim que o sistema funciona, desculpe.
+-SUCCESS-> O mundo mortal é esquisito
+
+TATTLE(Boss): Fechado!
+-SUCCESS-> Haha... outros idiotas.
+
+WANT(Boss: I like your gumption. It's a deal!
+-SUCCESS-> Então é assim que é se sentir confiante

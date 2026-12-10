@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "Jessica Rabbit",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "person",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "fictional",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "medium",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "coelho",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "Jessica Rabbit |Jessica Rabbitt|Jessicca Rabbit |Jessica Rabit|Jessica Rabitt",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Três coisas que o mundo vai enfrentar ano que vem e que ninguém previu",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "ataque de pássaros|invasão alienígena|a volta do Gangnam Style|tempestades de gansos|raios de queijo|zumbido global|doença do pum|hamsters inteligentes|chuva de pudim",
+   "n": "SafetyQuips"
+  }
+ ]
+}

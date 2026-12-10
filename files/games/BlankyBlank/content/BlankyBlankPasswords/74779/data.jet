@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "A Felicidade Não se Compra",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "story",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "movie",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "medium",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "maravilhoso",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "A Felicidade Nao se Compra|It's a Wonderful Life|its a wonderful life|a wonderful life|wonderful life",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

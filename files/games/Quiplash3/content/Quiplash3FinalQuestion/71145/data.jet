@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Três modelos de carro Chevrolet recolhidos por serem “incríveis demais”",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "O Foguete|O Martelo|O Compensador|A Joia|O Diamante|O Super Camaro|O Carro Bom|O Carro Melhor|O Carro Ótimo",
+   "n": "SafetyQuips"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Três coisas que você pode dizer para chamar a atenção de todo mundo na hora",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "fogo|taco grátis|os tacos grátis estão pegando fogo|Eu|Fiz cocô|Nas calças|Ninguém entre em pânico|Está tudo bem|Mas tem uma naja solta",
+   "n": "SafetyQuips"
+  }
+ ]
+}

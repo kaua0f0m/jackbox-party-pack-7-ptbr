@@ -1,0 +1,17 @@
+MAIN(Fridge): Certo, então que tipo de barulho a sua geladeira está fazendo?
+-HURM-> HHuurrMM-Hrr-Hrrr
+-CHUNK-> Toc-Toc-Clang
+-BZZZ-> Bzzzzzzzzzz
+-FINE-> Deixa pra lá... está funcionando bem
+
+HURM(Fridge): É só dar um chute nela
+-SUCCESS-> Funciona melhor do que antes!
+
+CHUNK(Fridge): Você vai precisar de uma geladeira nova
+-SUCCESS-> É melhor eu comer todos os frios.
+
+BZZZ(Fridge): É só dar um chute nela
+-SUCCESS-> Parece... melhor...
+
+FINE(Fridge): Então é melhor você pegá-la. 
+-SUCCESS-> Me dei bem mal. 

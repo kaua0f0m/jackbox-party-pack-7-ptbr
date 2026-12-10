@@ -1,0 +1,17 @@
+MAIN(Moonley): Você tem alguma dúvida sobre o espaço?
+-SMELL-> Qual é o cheiro?
+-WORLD-> Alienígenas são legais?
+-STAR-> Por que estrelas?
+-WHERE-> Onde está?
+
+SMELL(Moonley): Tipo ovos
+-SUCCESS-> Eu sabia!
+
+WORLD(Moonley): Todos menos o Gary
+-SUCCESS-> Gary idiota.
+
+STAR(Moonley): Os cientistas perguntam há anos.
+-SUCCESS-> *Olha para o sol* Por quê?
+
+WHERE(Moonley): É... hã... lá em cima
+-SUCCESS-> Isso é o teto

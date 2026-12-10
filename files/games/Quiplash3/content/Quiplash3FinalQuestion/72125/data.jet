@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Siga estas três dicas de sobrevivência se você se perder na selva",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "Entrar em pânico|Correr pela mata gritando|Chorar como um bebê|Encontrar uma matilha de lobos|Derrotar o lobo alfa|Agora você é o rei dos lobos|Acender uma fogueira|Ferver água|Abrir uma pequena cafeteria",
+   "n": "SafetyQuips"
+  }
+ ]
+}

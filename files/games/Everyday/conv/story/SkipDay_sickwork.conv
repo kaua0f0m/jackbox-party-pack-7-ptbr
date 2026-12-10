@@ -1,0 +1,17 @@
+MAIN(Boss): Por que você não pode vir trabalhar hoje?
+-SICK-> Estou me sentindo meio mal
+-HEAD-> A minha cabeça está explodindo
+-PARTY-> Exagerei na festa
+-CAUGHT-> Estou preso numa armadilha de urso
+
+SICK(Boss): Hmmm, vago demais para eu investigar
+-SUCCESS-> Perfeito! Quer dizer... *tosse*
+
+HEAD(Boss): Hmm, vago demais para eu investigar
+-SUCCESS-> Perfeito! Quer dizer... ai
+
+PARTY(Boss): Então isso conta como dia de férias
+-SUCCESS-> Odeio a sociedade mortal
+
+CAUGHT(Boss): Tá, mas você só tem mais 2 dias de armadilha de urso.
+-SUCCESS-> Espero estar livre amanhã... *começa a roer*

@@ -1,0 +1,24 @@
+MAIN(Radio Host): Você está no Rádio Hora do Rush com Marty e o Pelo! Faltam só algumas perguntas para ganhar uma lava e seca nova!
+-EXCITED-> Uhuuu, é isso aí!
+-EXCITED-> É isso aí, uhuuu!
+
+EXCITED(Radio Host): Qual animal australiano é conhecido por pular?
+-WRONG-> Fácil, é um cachorro.
+-WRONG-> Cavalo. Só pode ser cavalo.
+-KANGAROO-> Canguru?
+
+KANGAROO(Radio Host): Correto! Próxima pergunta: H2O é a fórmula química de qual líquido?
+-WRONG-> Ketchup!
+-WRONG-> Hã... vinagre?
+-WATER-> Droga, eu sei essa... hã... ooh, é água!
+
+WATER(Radio Host): Última pergunta! Segundo o mito, quais monstros chifrudos vivem num submundo flamejante?
+-WIN-> Demônios.
+-WIN-> Ooh, essa é difícil. Talvez sejam demônios.
+-WIN-> Foi só um palpite, mas vou dizer demônios.
+
+WRONG(Radio Host): Uau, não acredito que errou essa. Você perdeu.
+-FAILURE-> Droga, eu queria muito aquela lava e seca.
+
+WIN(Radio Host): Parabéns, temos um vencedor!
+-SUCCESS-> Finalmente, uma lava e seca só minha que não preciso dividir com a família!

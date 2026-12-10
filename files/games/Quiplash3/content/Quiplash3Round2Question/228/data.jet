@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "chocolate|chocolate bars|chocolate sauce|chocolat|choclate|choclet|chocolet",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "It’s true. He’s addicted to chocolate. How does he keep so trim!?",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "O prazer culposo secreto do Homem-Aranha",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "moscas|balançar na varanda|ficar sem cueca",
+   "n": "SafetyQuips"
+  }
+ ]
+}

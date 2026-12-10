@@ -1,0 +1,29 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "Declaração de Independência",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "thing",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "medium",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "Declaracao de Independencia|The Declaration of Independence|Declaration of Independence|U.S. Declaration of Independence|united states declaration of independence",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

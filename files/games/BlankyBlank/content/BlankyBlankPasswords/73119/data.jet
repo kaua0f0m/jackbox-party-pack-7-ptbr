@@ -1,0 +1,29 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "banjo",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "thing",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "easy",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "violão",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "Banjoe|Banjos|Banjoes",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

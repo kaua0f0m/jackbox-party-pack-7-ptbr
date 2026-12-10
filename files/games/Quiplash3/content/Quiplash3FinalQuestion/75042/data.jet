@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Uau! Cientistas acabaram de descobrir estes três fatos surpreendentes sobre pandas!",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "Eles voam|Eles morrem no sol|Não, isso é vampiro|Eles são fofos demais|Eles odeiam bambu|Eles são feitos de marshmallow|Eles não são ursos|Eles não são gatos|Eles são, na verdade, gambás gigantes",
+   "n": "SafetyQuips"
+  }
+ ]
+}

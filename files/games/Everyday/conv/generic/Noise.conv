@@ -1,0 +1,18 @@
+MAIN(Neighbor): A sua música está um pouco alta, não acha?
+-WHAT-> O QUÊ!?
+-SORRY-> DESCULPA!
+-JAM-> QUER TOCAR?
+-BAD-> MATA OS PENSAMENTOS RUINS!
+
+
+WHAT(Neighbor): Vou me mudar
+-SUCCESS-> O QUÊ?!?!?
+
+SORRY(Neighbor): TÁ TUDO BEM!
+-SUCCESS-> QUE BOM QUE A GENTE PODE CONVERSAR!
+
+JAM(Neighbor): ...CLARO!!!
+-SUCCESS-> PEGA UM LAÚDE E VAMOS NESSA!
+
+BAD(Neighbor): Quer conversar?
+-SUCCESS-> ...sim, por favor.

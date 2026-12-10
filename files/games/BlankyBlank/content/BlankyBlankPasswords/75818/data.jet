@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "tábua ouija",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "thing",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "toy",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "medium",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "tabuleiro|espírito",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "tabua ouija|Ouija board|spirit board|talking board|ouija|the ouija|ghost board|weegee board|wigi board",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

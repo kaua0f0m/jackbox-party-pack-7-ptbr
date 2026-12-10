@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "João e o Pé de Feijão",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "story",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "myth",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "easy",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "Joao e o Pe de Feijao|Jack and the Beanstalk|Jack & the Beanstalk|Jack and the Beanstock|jack and the giant beanstalk|jack and the bean stalk|jack and the giant beanstock",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

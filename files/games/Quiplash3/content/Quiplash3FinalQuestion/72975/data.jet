@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Os três sinais de que você agora é... um adulto",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "o cabelo cai|o cabelo cresce em outros lugares|vive dizendo “hã”|começa a falar de gramado|começa a falar de imposto|descobre a rádio pública|come mais fibra|na cama às 22h|de repente entende de financiamento",
+   "n": "SafetyQuips"
+  }
+ ]
+}

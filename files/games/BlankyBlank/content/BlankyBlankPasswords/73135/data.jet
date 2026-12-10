@@ -1,0 +1,29 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "avião",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "thing",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "medium",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "aviao|airplane|airplanes|plane|air plane|aeroplane|aeroplanes|aircraft|passenger plane|jet plane|commercial plane",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

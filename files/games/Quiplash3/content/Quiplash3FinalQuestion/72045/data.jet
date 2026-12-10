@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Três coisas que te fazem grunhir",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "levantar peso|um soco na barriga|um selim de bicicleta barato|imitação de porco|engolir uma moeda|passar essa moeda|gás ruim|gás bom|o gás de outra pessoa",
+   "n": "SafetyQuips"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Três sinais de que você se hospedou numa casa de aluguel muito ruim",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "sem torradeira|sem liquidificador|sem telhado|sem ar-condicionado|sem móveis|tenho certeza de que é um posto de gasolina|carpete fedido|fotógrafos por toda parte|contorno de giz ainda visível",
+   "n": "SafetyQuips"
+  }
+ ]
+}

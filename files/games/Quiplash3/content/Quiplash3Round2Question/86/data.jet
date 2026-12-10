@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "O verdadeiro motivo pelo qual os tubarões não vão para a terra firme",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "o McRib ainda não voltou|propaganda a favor dos peixes|baixos demais para andar em montanha-russa",
+   "n": "SafetyQuips"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Três coisas que um bom pai coloca na mochila do filho",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "uma banana|uma caneta|um fundo fiduciário|um potinho de pudim|um bilhete carinhoso|as chaves de um robô|uma revista em quadrinhos|uns giz de cera|a escritura do vinhedo da família",
+   "n": "SafetyQuips"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Três coisas que você colocaria numa armadilha como isca para o Ben Affleck",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "cigarros|ingressos do Red Sox|más decisões|café da Dunkin' Donuts|rosquinhas da Dunkin' Donuts|o CEO da Dunkin' Donuts",
+   "n": "SafetyQuips"
+  }
+ ]
+}

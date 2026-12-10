@@ -1,0 +1,30 @@
+MAIN(Boss): Boa noite.
+-POLITE-> E uma ótima noite para a senhora.
+-PARK-> Você não estacionou na rua, estacionou?
+-WRONG-> Desculpa, casa errada.
+
+POLITE(Boss): Onde eu ponho o meu casaco?
+-TAKECOAT-> Eu fico com ele!
+-WHOCARES-> Quem liga.
+-WHOCARES-> Joga no chão mesmo.
+
+TAKECOAT(Boss): Ora, obrigado!
+-SUCCESS-> Estou arrasando!
+
+WHOCARES(Boss): Hã... eu só penduro?
+-SOUNDSGOOD-> Beleza!
+-WHOCARES2-> EU DISSE QUEM LIGA.
+
+WHOCARES2(Boss): Estou me arrependendo de ter aceitado isto.
+-SUCCESS-> Não dá para saber o que fiz de errado.
+
+SOUNDSGOOD(Boss): Ótimo, acho.
+-SUCCESS-> Estou arrasando!
+
+PARK(Boss): Sim, isso é ruim?
+-WHOCARES2-> É, o seu carro idiota está bloqueando a minha vista da linda rua.
+-TAKECOAT-> Vou proteger aquele carro com a minha vida.
+
+WRONG(Boss): Mas tenho certeza de que este é o endereço certo...
+-WHOCARES2-> Bem, tenho certeza de que não ligo.
+-POLITE-> Brincadeira! Bem-vindo à nossa casa!

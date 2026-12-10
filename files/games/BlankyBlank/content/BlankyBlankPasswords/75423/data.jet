@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "Home Depot",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "place",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "brand",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "medium",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "casa",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "The Depot|The Home Depot|The Homedepot|Homedepot|Home Depo|The Home Depo|homedepo|the homedepo",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

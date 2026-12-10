@@ -1,0 +1,17 @@
+MAIN(Cute Student): Não... não tenho par para o baile. Por que pergunta?
+-WANT-> Quer ir comigo?
+-GROUP-> Entre no nosso grupo!
+-MOCK-> Vamos lá zoar as pessoas.
+-SURVEY-> Só fazendo uma pesquisa. Nem vou.
+
+SURVEY(Cute Student): Ah. Tá.
+-SUCCESS-> Agora tenho que ligar para a turma toda para a minha história ficar convincente.
+
+WANT(Cute Student): Sim! Parece divertido!
+-SUCCESS-> Peraí. Ser sincero com as pessoas é bom?
+
+GROUP(Cute Student): Sim... ah. Tá.
+-SUCCESS-> Talvez eu tenha mirado baixo demais
+
+MOCK(Cute Student): Eu adoro odiar coisas!
+-SUCCESS-> Vamos fazer dela a noite mais odiável de todas!

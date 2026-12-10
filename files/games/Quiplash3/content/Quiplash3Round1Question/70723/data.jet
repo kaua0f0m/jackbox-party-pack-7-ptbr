@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Uma coisa que alguém poderia sussurrar no seu ouvido para conquistar o seu coração para sempre",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "Eu tenho bacon|Eu sou rico|Eu vou trazer sorvete",
+   "n": "SafetyQuips"
+  }
+ ]
+}

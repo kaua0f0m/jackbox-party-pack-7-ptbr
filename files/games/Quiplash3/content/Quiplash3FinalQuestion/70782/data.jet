@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Três coisas que só melhoram com a idade",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "queijo|vinho|algum tipo de vinho de queijo|velhos amigos|piadas velhas|peraí, não melhoram não|gatinhos|cachorrinhos|seja lá como se chamam os filhotes de cisne",
+   "n": "SafetyQuips"
+  }
+ ]
+}

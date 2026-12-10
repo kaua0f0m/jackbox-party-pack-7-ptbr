@@ -1,0 +1,398 @@
+DEF EPISODE "Barbecue"
+    SET CHOOSABLE TRUE
+    SET EMERGENCY "EmergencyTasks"
+    SET NAME "Churrasco Pra Lá e Pra Cá"
+    SET DESCRIPTION "O verão chegou e é hora de um <font color='#AF0000'>churrasco</font> relaxante com os vizinhos. Será que a família consegue fazer um churrasco humano normal sem convidar o bairro inteiro, ou vai levar uma carne no espeto?"
+    SET SUCCESS_MESSAGE "Nossas redes de fofoca relatam que o seu churrasquinho foi suculento, saboroso e nem mal nem bem temperado! Quando o assunto é grelha, esta família está no ponto. Dá para entender."
+    SET FAILURE_MESSAGE "Nossos churrasqueiros secretos souberam que o seu churrasco estava lotado, grudento e nem sequer tinha uma opção decente de espetinho! Divirta-se recuperando o gramado destruído, com salmonela de acompanhamento."
+
+
+    REM : ------------------------------
+
+    REM : SCORE TARGETS
+    INCLUDE "../templates/default/score_target.eds"
+    
+    REM : TASK SCHEDULE
+    INCLUDE "../templates/default/schedule.eds"
+    
+    REM : MEALS
+    INCLUDE "../templates/default/meals.eds"
+
+    REM : ------------------------------
+     
+    REM : ROUND 1 STORY TASKS
+    SCHEDULE TASK "InviteNeighborsBBQ" <1 8:00>
+    SCHEDULE TASK "SecretMarinade" <1 10:00>
+    SCHEDULE TASK "MeatGuy" <1 13:00>
+    SCHEDULE TASK "TeenInviteSO" <1 15:00>
+
+    REM : ROUND 2 STORY TASKS
+    SCHEDULE TASK "UnfoldTable" <2 8:00>
+    SCHEDULE TASK "SearchForCoals" <2 10:00>
+    SCHEDULE TASK "BarbecuePotatoSalad" <2 13:00>
+    SCHEDULE TASK "MeatRun" <2 15:00>
+
+    REM : ROUND 3 STORY TASKSSCHEDULE TASK "LightUpGrill" <3 ##:00>
+    SCHEDULE TASK "BurnReportCard" <3 8:00>
+    SCHEDULE TASK "SearchHotSauce" <3 10:00>
+    SCHEDULE TASK "WorkTheGrill" <3 13:00>
+    SCHEDULE TASK "HideMeatShortage" <3 15:00>
+
+END
+
+
+REM : ------------------------------
+
+REM : Define this episode's story tasks below
+CLONE DEED "DialogID" "InviteNeighborsBBQ"
+    SET INSTRUCTIONS "Convidar os vizinhos para o churrasco"
+    SET CONTENT_ID "BARBECUE_INVITE1"
+END
+
+DEF TASK "InviteNeighborsBBQ"
+    SET NAME "Convidar vizinhos para o churrasco"
+    SET CAPTAIN "ADULTS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "InviteNeighborsBBQ"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Mix up the family secret marinade
+CLONE DEED "Hold3" "SecretMarinade1"
+    SET INSTRUCTIONS "Despejar os ingredientes líquidos"
+END
+
+CLONE DEED "QuickTap5" "SecretMarinade2"
+    SET INSTRUCTIONS "Adicionar os temperos secretos"
+END
+
+CLONE DEED "Nothing3" "SecretMarinade3"
+    SET INSTRUCTIONS "Deixar marinar"
+END
+
+CLONE DEED "Nothing4" "SecretMarinade4"
+    SET INSTRUCTIONS "Continuar marinando"
+END
+
+CLONE DEED "Nothing5" "SecretMarinade5"
+    SET INSTRUCTIONS "Deixar descansar por mais uma semana, por segurança"
+END
+
+DEF TASK "SecretMarinade"
+    SET NAME "Misturar a marinada secreta da família"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "SecretMarinade1"
+    STEP "2" "SecretMarinade2"
+    STEP "3" "SecretMarinade3"
+    STEP "4" "SecretMarinade4"
+    STEP "5" "SecretMarinade5"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" "5" FAILURE
+    NEXT "5" SUCCESS FAILURE
+END
+
+REM : Call your meet guy
+CLONE DEED "PhoneID" "MeatGuy1"
+    SET INSTRUCTIONS "Ligar para o seu açougueiro"
+    SET CONTENT_ID "THE_BACON_BA"
+END
+
+CLONE DEED "DialogCategory" "MeatGuy2"
+    SET INSTRUCTIONS "Falar de carne"
+    SET CONTENT_ID "BARBECUE_INVITE2"
+END
+
+DEF TASK "MeatGuy"
+    SET NAME "Ligar para o seu açougueiro"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "MeatGuy1"
+    STEP "2" "MeatGuy2"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" SUCCESS FAILURE
+END
+
+REM : Invite a date without permission
+CLONE DEED "DialogID" "TeenInviteSO"
+    SET INSTRUCTIONS "Convidar um par para o churrasco sem permissão"
+    SET CONTENT_ID "BARBECUE_INVITE3"
+END
+
+DEF TASK "TeenInviteSO"
+    SET NAME "Convidar um par para o churrasco sem permissão"
+    SET CAPTAIN "TEENS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "TeenInviteSO"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : ------------------------------------------------------
+
+REM : Unfold the backyard table
+CLONE DEED "Instructions4" "UnfoldTable"
+    SET INSTRUCTIONS "Abrir a mesa do quintal"
+
+    SET MECHANIC_0 "SWIPE_DOWN"
+    SET INSTRUCTIONS_0 "Puxe aqui para baixo"
+    SET MECHANIC_1 "TAP"
+    SET INSTRUCTIONS_1 "Coloque os pinos aqui"
+    SET MECHANIC_2 "ROTATE_CLOCK"
+    SET INSTRUCTIONS_2 "Parafusar aquela coisinha"
+    SET MECHANIC_3 "TAP_HOLD"
+    SET INSTRUCTIONS_3 "Torcer para que fique em pé"
+END
+
+DEF TASK "UnfoldTable"
+    SET NAME "Abrir a mesa do quintal"
+    SET ASKER_NAME "Pedir ajuda para abrir a mesa do quintal"
+    SET HELPER_NAME "Ajudar <ASKER> a abrir a mesa do quintal"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "UnfoldTable"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Find the good coals
+CLONE DEED "SearchID" "SearchForCoals"
+    SET INSTRUCTIONS "Achar carvão do submundo de primeira"
+    SET CONTENT_ID "COALS"
+END
+
+DEF TASK "SearchForCoals"
+    SET NAME "Achar o carvão do submundo de primeira"
+    SET CAPTAIN "ADULTS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "SearchForCoals"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Gather ingredients for potato salad
+CLONE DEED "GatherID" "BarbecuePotatoSalad"
+    SET INSTRUCTIONS "Reunir ingredientes para a salada de batata"
+    SET CONTENT_ID "POTATO_SALAD"
+END
+
+DEF TASK "BarbecuePotatoSalad"
+    SET NAME "Reunir ingredientes para a salada de batata"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "BarbecuePotatoSalad"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Go on emergency meat run
+CLONE DEED "TravelCategory" "MeatRun"
+    SET INSTRUCTIONS "Sair em corrida de emergência atrás de carne"
+    SET CATEGORY "GROCERY"
+END
+
+DEF TASK "MeatRun"
+    SET NAME "Sair em corrida de emergência atrás de carne"
+    SET ASKER_NAME "Acompanhar na corrida de emergência atrás de carne"
+    SET HELPER_NAME "Ir com <ASKER> na corrida de emergência atrás de carne"
+    SET CAPTAIN "MATURE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "MeatRun"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : -------------------------------------
+
+REM : Light up the grill!
+CLONE DEED "Tap1" "LightUpGrill1"
+    SET INSTRUCTIONS "Adicionar um pouco de álcool para acender"
+END
+
+CLONE DEED "Tap3" "LightUpGrill2"
+    SET INSTRUCTIONS "Só mais um pouquinho"
+END
+
+CLONE DEED "QuickTap5" "LightUpGrill3"
+    SET INSTRUCTIONS "Melhor prevenir do que remediar"
+END
+
+CLONE DEED "SwipeRight" "LightUpGrill4"
+    SET INSTRUCTIONS "Riscar um fósforo!"
+END
+
+CLONE DEED "Hold3" "LightUpGrill5"
+    SET INSTRUCTIONS "Agora estamos grelhando!"
+END
+
+DEF TASK "LightUpGrill"
+    SET NAME "Acender a churrasqueira!"
+    SET CAPTAIN "ADULTS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "LightUpGrill1"
+    STEP "2" "LightUpGrill2"
+    STEP "3" "LightUpGrill3"
+    STEP "4" "LightUpGrill4"
+    STEP "5" "LightUpGrill5"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" "5" FAILURE
+    NEXT "5" SUCCESS FAILURE
+END
+
+REM : Burn your report card in the BBQ
+CLONE DEED "SwipeBase" "BurnReportCard1"
+    SET INSTRUCTIONS "Rasgar as provas"
+    SET DIRECTION "RIGHT,RIGHT"
+END
+
+CLONE DEED "SwipeDown" "BurnReportCard2"
+    SET INSTRUCTIONS "Enfiar os pedaços debaixo das costelas"
+END
+
+CLONE DEED "Tap1" "BurnReportCard3"
+    SET INSTRUCTIONS "Missão cumprida!"
+END
+
+CLONE DEED "Nothing3" "BurnReportCard4"
+    SET INSTRUCTIONS "Ser pego imediatamente"
+END
+
+DEF TASK "BurnReportCard"
+    SET NAME "Queimar o seu boletim na churrasqueira"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "BurnReportCard1"
+    STEP "2" "BurnReportCard2"
+    STEP "3" "BurnReportCard3"
+    STEP "4" "BurnReportCard4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : Search for the spiciest hot sauce
+CLONE DEED "SearchID" "SearchHotSauce"
+    SET INSTRUCTIONS "Procurar o molho de pimenta mais picante"
+    SET CONTENT_ID "HOTSAUCE"
+END
+
+DEF TASK "SearchHotSauce"
+    SET NAME "Procurar o molho de pimenta mais picante"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "SearchHotSauce"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Work the grill
+CLONE DEED "QuickTap3" "WorkTheGrill1"
+    SET INSTRUCTIONS "Vestir o uniforme de churrasqueiro"
+END
+
+CLONE DEED "SwipeUp" "WorkTheGrill2"
+    SET INSTRUCTIONS "Virar"
+END
+
+CLONE DEED "SwipeUp" "WorkTheGrill3"
+    SET INSTRUCTIONS "Virar de novo!"
+END
+
+CLONE DEED "Hold2" "WorkTheGrill4"
+    SET INSTRUCTIONS "Selar os sucos"
+END
+
+CLONE DEED "Nothing2" "WorkTheGrill5"
+    SET INSTRUCTIONS "Aceitar os elogios"
+END
+
+DEF TASK "WorkTheGrill"
+    SET NAME "Cuidar da churrasqueira"
+    SET CAPTAIN "TEENS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "WorkTheGrill1"
+    STEP "2" "WorkTheGrill2"
+    STEP "3" "WorkTheGrill3"
+    STEP "4" "WorkTheGrill4"
+    STEP "5" "WorkTheGrill5"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" "5" FAILURE
+    NEXT "5" SUCCESS FAILURE
+END
+
+REM : Hode the fact you're out of meat
+CLONE DEED "Instructions4" "HideMeatShortage"
+    SET INSTRUCTIONS "Esconder que a carne acabou"
+
+    SET MECHANIC_0 "TAP"
+    SET INSTRUCTIONS_0 "Achar um pão solto"
+    SET MECHANIC_1 "TAP_3"
+    SET INSTRUCTIONS_1 "Rechear com o que você encontrar"
+    SET MECHANIC_2 "SWIPE_LEFT"
+    SET INSTRUCTIONS_2 "Cobrir com molho barbecue"
+    SET MECHANIC_3 "TAP_HOLD"
+    SET INSTRUCTIONS_3 "Apresentar ao vizinho bravo"
+END
+
+DEF TASK "HideMeatShortage"
+    SET NAME "Esconder que a carne acabou"
+    SET ASKER_NAME "Pedir ajuda para esconder que a carne acabou"
+    SET HELPER_NAME "Ajudar <ASKER> a esconder que a carne acabou"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "HideMeatShortage"
+
+    NEXT "1" SUCCESS FAILURE
+END

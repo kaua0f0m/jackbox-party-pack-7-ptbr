@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Para passar pelo troll da internet debaixo desta ponte, você precisa responder a esta charada...",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "“Por que eu perco tanto tempo no Twitter?”|“Tá acordado?”|“Por que existe hashtag em telefone fixo?”",
+   "n": "SafetyQuips"
+  }
+ ]
+}

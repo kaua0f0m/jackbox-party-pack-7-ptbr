@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Além da raiva ou da negação, as três fases do luto que a Kübler-Ross não mencionou",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "comer bolo|comer sorvete|comer bolo de sorvete|jogatina|alpinismo|gritar com videogames|culpar a si mesmo|perceber que a culpa é sua|destruir as provas",
+   "n": "SafetyQuips"
+  }
+ ]
+}

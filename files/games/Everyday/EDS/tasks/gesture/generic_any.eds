@@ -1,0 +1,2054 @@
+REM : Generic tasks that can be used for most episodes
+
+REM : Channel Surf
+
+CLONE DEED "QuickTap5" "Flip1"
+    SET INSTRUCTIONS "Zapear os canais"
+END
+
+CLONE DEED "QuickTap5" "Flip2"
+    SET INSTRUCTIONS "Mais rápido, bobo!"
+END
+
+CLONE DEED "Nothing3" "Watch"
+    SET INSTRUCTIONS "Encarar a TV sem expressão"
+    SET PARTICIPATION "SOLO"
+END
+
+DEF TASK "ChannelSurf"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+    SET NAME "Zapear"
+    SET THEME "RECREATION"
+    SET CATEGORY "LOW"
+    
+    STEP "1" "Flip1"
+    STEP "2" "Flip2"
+    STEP "3" "Watch"
+    
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" SUCCESS FAILURE
+END
+
+REM : Change Batteries in Remote
+
+CLONE DEED "Rotate180Counter" "UnscrewSD"
+    SET INSTRUCTIONS "Desparafusar o detector de fumaça"
+END
+
+CLONE DEED "Tap2" "StealBatteries"
+    SET INSTRUCTIONS "Roubar pilhas AA"
+END
+
+CLONE DEED "SwipeDown" "InsertBatteries"
+    SET INSTRUCTIONS "Colocar pilhas no controle remoto da TV"
+END
+
+CLONE DEED "Tap1" "TurnOnTV"
+    SET INSTRUCTIONS "Ligar a TV"
+END
+
+DEF TASK "ChangeBatteriesRemote"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+    SET NAME "Trocar as pilhas do controle da TV"
+    SET THEME "FIXING"
+
+    STEP "1" "UnscrewSD"
+    STEP "2" "StealBatteries"
+    STEP "3" "InsertBatteries"
+    STEP "4" "TurnOnTV"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : Flush the goldfish
+
+CLONE DEED "SwipeBase" "ScoopFish"
+    SET INSTRUCTIONS "Pegar o peixe escorregadio"
+    SET DIRECTION "UP,LEFT,RIGHT,UP,UP"
+END
+
+CLONE DEED "Hold3" "CarryFish"
+    SET INSTRUCTIONS "Carregar o Sr. Bolhas até o banheiro"
+END
+
+CLONE DEED "Tap1" "TossFish"
+    SET INSTRUCTIONS "Jogar o Sr. Bolhas no vaso"
+END
+
+CLONE DEED "Nothing3" "Prayer"
+    SET INSTRUCTIONS "Fazer um momento de silêncio"
+    SET PARTICIPATION "SOLO"
+END
+
+CLONE DEED "Rotate360" "FinalFlush"
+    SET INSTRUCTIONS "Dar descarga no Sr. Bolhas"
+END
+
+DEF TASK "FlushFish"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+    SET NAME "Dar descarga no peixinho dourado morto"
+    SET THEME "BATHROOM"
+    SET CATEGORY "MEDIUM"
+    SET LEWD TRUE
+    
+    STEP "1" "ScoopFish"
+    STEP "2" "CarryFish"
+    STEP "3" "TossFish"
+    STEP "4" "Prayer"
+    STEP "5" "FinalFlush"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" "5" FAILURE
+    NEXT "5" SUCCESS FAILURE
+END
+
+
+REM : Clean the house
+
+CLONE DEED "Tap5" "PickUpClothes"
+    SET INSTRUCTIONS "Recolher as roupas sujas"
+END
+
+CLONE DEED "SwipeBase" "Clutter"
+    SET INSTRUCTIONS "Tirar a bagunça das bancadas"
+    SET DIRECTION "LEFT,LEFT,LEFT,RIGHT,RIGHT,DOWN"
+END
+
+CLONE DEED "Hold5" "Vacuum"
+    SET INSTRUCTIONS "Aspirar o carpete"
+END
+
+CLONE DEED "Rotate360Counter" "WindCord"
+    SET INSTRUCTIONS "Enrolar o fio"
+END
+
+DEF TASK "CleanHouse"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+    SET NAME "Arrumar a casa"
+    SET THEME "CLEANING"
+    SET CATEGORY "MEDIUM"
+    
+    STEP "1" "PickUpClothes"
+    STEP "2" "Clutter"
+    STEP "3" "Vacuum"
+    STEP "4" "WindCord"
+    
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+
+REM : Clean The Gutters
+
+CLONE DEED "Rotate1080" "GutterStep1"
+    SET INSTRUCTIONS "Armar a escada"
+END
+
+CLONE DEED "SwipeBase" "GutterStep2"
+    SET INSTRUCTIONS "Tirar as folhas"
+    SET DIRECTION "LEFT,LEFT,LEFT,LEFT"
+END
+
+CLONE DEED "Hold2" "GutterStep3"
+    SET INSTRUCTIONS "Cuidado! Fique parado ou vai cair!"
+END
+
+CLONE DEED "SwipeBase" "GutterStep4"
+    SET INSTRUCTIONS "Tirar o resto das folhas"
+    SET DIRECTION "LEFT,LEFT,LEFT,LEFT"
+END
+
+DEF TASK "CleanTheGutters"
+    SET NAME "Limpar as calhas"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+    SET THEME "YARD_WORK"
+    SET CATEGORY "LOW"
+
+    STEP "Step1" "GutterStep1"
+    STEP "Step2" "GutterStep2"
+    STEP "Step3" "GutterStep3"
+    STEP "Step4" "GutterStep4"
+
+    NEXT "Step1" "Step2" FAILURE
+    NEXT "Step2" "Step3" FAILURE
+    NEXT "Step3" "Step4" FAILURE
+    NEXT "Step4" SUCCESS FAILURE
+END
+
+
+REM : Wash The Dishes 1
+
+CLONE DEED "ScrubMedium" "Dish1Step1"
+    SET INSTRUCTIONS "Esfregar a louça"
+END
+
+CLONE DEED "Rotate360Counter" "Dish1Step2"
+    SET INSTRUCTIONS "Secar esses carinhas"
+END
+
+CLONE DEED "Tap3" "Dish1Step3"
+    SET INSTRUCTIONS "Jogar em qualquer lugar"
+END
+
+DEF TASK "WashDishes1"
+    SET NAME "Lavar a louça"
+    SET THEME "KITCHEN"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+    SET CATEGORY "MEDIUM"
+
+    STEP "Step1" "Dish1Step1"
+    STEP "Step2" "Dish1Step2"
+    STEP "Step3" "Dish1Step3"
+ 
+    NEXT "Step1" "Step2" FAILURE
+    NEXT "Step2" "Step3" FAILURE
+    NEXT "Step3" SUCCESS FAILURE
+END
+
+REM : Wash The Dishes 2
+
+CLONE DEED "ScrubMedium" "Dish2Step1"
+    SET INSTRUCTIONS "Esfregar a louça"
+END
+
+CLONE DEED "ScrubLong" "Dish2Step2"
+    SET INSTRUCTIONS "Tem uma mancha muito teimosa"
+END
+
+CLONE DEED "Rotate360Counter" "Dish2Step3"
+    SET INSTRUCTIONS "Já está bom! Seque"
+END
+
+CLONE DEED "Tap3" "Dish2Step4"
+    SET INSTRUCTIONS "Guardar"
+END
+
+DEF TASK "WashDishes2"
+    SET NAME "Lavar a louça"
+    SET THEME "KITCHEN"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+    SET CATEGORY "MEDIUM"
+
+    STEP "Step1" "Dish2Step1"
+    STEP "Step2" "Dish2Step2"
+    STEP "Step3" "Dish2Step3"
+    STEP "Step4" "Dish2Step4"
+
+    NEXT "Step1" "Step2" FAILURE
+    NEXT "Step2" "Step3" FAILURE
+    NEXT "Step3" "Step4" FAILURE
+    NEXT "Step4" SUCCESS FAILURE
+END
+
+REM : Wash The Dishes 3
+
+CLONE DEED "ScrubMedium" "Dish3Step1"
+    SET INSTRUCTIONS "Esfregar a louça"
+END
+
+CLONE DEED "ScrubLong" "Dish3Step2"
+    SET INSTRUCTIONS "Tem uma mancha muito teimosa"
+END
+
+CLONE DEED "ScrubXLong" "Dish3Step3"
+    SET INSTRUCTIONS "NÃO. SAI. DE JEITO. NENHUM!!!"
+END
+
+CLONE DEED "Rotate360Counter" "Dish3Step4"
+    SET INSTRUCTIONS "Esquece! Seque!"
+END
+
+CLONE DEED "Tap3" "Dish3Step5"
+    SET INSTRUCTIONS "Esconda em algum lugar!"
+END
+
+DEF TASK "WashDishes3"
+    SET NAME "Lavar a louça"
+    SET THEME "KITCHEN"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+    SET CATEGORY "HIGH"
+
+    STEP "Step1" "Dish3Step1"
+    STEP "Step2" "Dish3Step2"
+    STEP "Step3" "Dish3Step3"
+    STEP "Step4" "Dish3Step4"
+    STEP "Step5" "Dish3Step5"
+
+    NEXT "Step1" "Step2" FAILURE
+    NEXT "Step2" "Step3" FAILURE
+    NEXT "Step3" "Step4" FAILURE
+    NEXT "Step4" "Step5" FAILURE
+    NEXT "Step5" SUCCESS FAILURE
+END
+
+
+REM : Mess with Thermostat
+
+CLONE DEED "Rotate360" "Thermo1"
+    SET INSTRUCTIONS "Está quente aqui?"
+END
+
+CLONE DEED "Rotate360" "Thermo2"
+    SET INSTRUCTIONS "Vai ligar daqui a pouco"
+END
+
+CLONE DEED "Rotate720Counter" "Thermo3"
+    SET INSTRUCTIONS "Tá, coloque de volta"
+END
+
+CLONE DEED "Rotate720" "Thermo4"
+    SET INSTRUCTIONS "Dane-se, ligue no máximo"
+END
+
+DEF TASK "MessWithThermo"
+    SET NAME "Mexer no termostato"
+    SET THEME "MISC"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+    SET CATEGORY "LOW"
+
+    STEP "1" "Thermo1"
+    STEP "2" "Thermo2"
+    STEP "3" "Thermo3"
+    STEP "4" "Thermo4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+
+END
+
+
+REM : Unclog Toilet
+
+CLONE DEED "SwipeBase" "UnclogStep1"
+    SET INSTRUCTIONS "Começar a desentupir!"
+    SET DIRECTION "DOWN,UP"
+END
+
+CLONE DEED "SwipeBase" "UnclogStep2"
+    SET INSTRUCTIONS "Coloque as costas nisso!"
+    SET DIRECTION "DOWN,UP,DOWN,UP"
+END
+
+CLONE DEED "SwipeBase" "UnclogStep3"
+    SET INSTRUCTIONS "Quase!"
+    SET DIRECTION "DOWN,UP,DOWN,UP,DOWN,UP"
+END
+
+DEF TASK "UnclogToilet"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+    SET NAME "Desentupir o vaso sanitário"
+    SET THEME "BATHROOM"
+    SET CAPTAIN "MATURE"
+    SET CATEGORY "LOW"
+
+    STEP "1" "UnclogStep1"
+    STEP "2" "UnclogStep2"
+    STEP "3" "UnclogStep3"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" SUCCESS FAILURE
+END
+
+
+REM : Play Checkers
+
+CLONE DEED "SwipeBase" "FindBoard"
+    SET INSTRUCTIONS "Achar o tabuleiro de damas"
+    SET DIRECTION "LEFT,RIGHT,UP,RIGHT"
+END
+
+CLONE DEED "Tap1" "GrabBoard"
+    SET INSTRUCTIONS "Aí está"
+END
+
+CLONE DEED "Tap5" "PlayCheckers"
+    SET INSTRUCTIONS "Jogar damas, acho"
+END
+
+CLONE DEED "SwipeUp" "FlipBoard"
+    SET INSTRUCTIONS "Você perdeu. Vire o tabuleiro de raiva."
+END
+
+DEF TASK "PlayCheckers"
+    SET NAME "Jogar damas"
+    SET THEME "RECREATION"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+    SET CATEGORY "LOW"
+
+    STEP "1" "FindBoard"
+    STEP "2" "GrabBoard"
+    STEP "3" "PlayCheckers"
+    STEP "4" "FlipBoard"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE 
+END
+
+
+REM : Make the Bed
+
+CLONE DEED "SwipeRight" "TuckLeft"
+    SET INSTRUCTIONS "Enfiar o lado esquerdo"
+END
+
+CLONE DEED "SwipeLeft" "TuckRight"
+    SET INSTRUCTIONS "Enfiar o lado direito"
+END
+
+CLONE DEED "SwipeRight" "TuckLeftAgain"
+    SET INSTRUCTIONS "O lado esquerdo soltou de novo"
+END
+
+CLONE DEED "SwipeUp" "ThrowBlanket"
+    SET INSTRUCTIONS "Deixa para lá, jogue um cobertor por cima"
+END
+
+DEF TASK "MakeBed"
+    SET NAME "Arrumar a cama"
+    SET THEME "BEDROOM"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+    SET CATEGORY "LOW"
+
+    STEP "1" "TuckLeft"
+    STEP "2" "TuckRight"
+    STEP "3" "TuckLeftAgain"
+    STEP "4" "ThrowBlanket"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE 
+END
+
+
+REM : Charge Electronics
+
+CLONE DEED "SwipeLeft" "DrawerLookLeft"
+    SET INSTRUCTIONS "Onde está?"
+END
+
+CLONE DEED "SwipeRight" "DrawerLookRight"
+    SET INSTRUCTIONS "Onde está?"
+END
+
+CLONE DEED "Rotate720" "UntangleWires"
+    SET INSTRUCTIONS "Desembaraçar os fios"
+END
+
+CLONE DEED "Hold3" "PlugOutlet"
+    SET INSTRUCTIONS "Ligar na tomada"
+END
+
+DEF TASK "ChargeElectronics"
+    SET NAME "Carregar eletrônicos"
+    SET THEME "MISC"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+    SET CATEGORY "LOW"
+
+    STEP "1" "DrawerLookLeft"
+    STEP "2" "DrawerLookRight"
+    STEP "3" "UntangleWires"
+    STEP "4" "PlugOutlet"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE 
+END
+
+
+REM : Pick Weeds
+
+CLONE DEED "Tap2" "PickWeeds1"
+    SET INSTRUCTIONS "Arrancar ervas daninhas"
+END
+
+CLONE DEED "Nothing4" "AvoidFlowers1"
+    SET INSTRUCTIONS "Evitar as flores"
+    SET PARTICIPATION "SOLO"
+END
+
+CLONE DEED "Tap2" "PickWeeds2"
+    SET INSTRUCTIONS "Arrancar ervas daninhas"
+END
+
+CLONE DEED "Nothing4" "AvoidFlowers2"
+    SET INSTRUCTIONS "Evitar as flores"
+    SET PARTICIPATION "SOLO"
+END
+
+CLONE DEED "SwipeBase" "YankRoots"
+    SET INSTRUCTIONS "Arrancar as raízes"
+    SET DIRECTION "UP,UP,UP"
+END
+
+DEF TASK "PickWeeds"
+    SET NAME "Arrancar ervas daninhas"
+    SET THEME "YARD_WORK"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+    SET CATEGORY "MEDIUM"
+
+    STEP "1" "PickWeeds1"
+    STEP "2" "AvoidFlowers1"
+    STEP "3" "PickWeeds2"
+    STEP "4" "AvoidFlowers2"
+    STEP "5" "YankRoots"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" "5" FAILURE
+    NEXT "5" SUCCESS FAILURE 
+END
+
+
+REM : Water Plants
+
+CLONE DEED "Hold5" "PlantWater"
+    SET INSTRUCTIONS "Regar as plantas"
+END
+
+CLONE DEED "Nothing5" "PlantDead"
+    SET INSTRUCTIONS "Encarar a planta morta"
+    SET PARTICIPATION "SOLO"
+END
+
+CLONE DEED "Tap1" "PlantTear"
+    SET INSTRUCTIONS "Tentar trazê-la de volta com as suas lágrimas"
+END
+
+DEF TASK "WaterPlants"
+    SET NAME "Regar as Plantas"
+    SET THEME "YARD_WORK"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+    SET CATEGORY "LOW"
+
+    STEP "1" "PlantWater"
+    STEP "2" "PlantDead"
+    STEP "3" "PlantTear"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" SUCCESS FAILURE 
+END
+
+
+REM : Pick Herbs From Window Garden
+
+CLONE DEED "SwipeLeft" "CutParsley"
+    SET INSTRUCTIONS "Cortar salsinha"
+END
+
+CLONE DEED "SwipeRight" "CutCilantro"
+    SET INSTRUCTIONS "Cortar coentro"
+END
+
+CLONE DEED "Nothing5" "CilantroParsley"
+    SET INSTRUCTIONS "Peraí, qual é o coentro?"
+    SET PARTICIPATION "SOLO"
+END
+
+DEF TASK "PickWindowHerbs"
+    SET NAME "Colher ervas da horta da janela"
+    SET THEME "YARD_WORK"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+    SET CATEGORY "LOW"
+
+    STEP "1" "CutParsley"
+    STEP "2" "CutCilantro"
+    STEP "3" "CilantroParsley"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" SUCCESS FAILURE 
+END
+
+
+REM : Toast a bagel (ToastBagel)
+
+CLONE DEED "SwipeRight" "CutBagel"
+    SET INSTRUCTIONS "Cortar ao meio"
+END
+REM : Change swipe direction to match bagel art
+
+
+CLONE DEED "SwipeDown" "ToastBagel"
+    SET INSTRUCTIONS "Colocar na torradeira"
+END
+
+CLONE DEED "Nothing5" "ToasterTune"
+    SET INSTRUCTIONS "Cantarolar uma musiquinha enquanto espera"
+    SET PARTICIPATION "SOLO"
+END
+
+CLONE DEED "ScrubBase" "CreamCheese"
+    SET DISTANCE "SHORT"
+    SET INSTRUCTIONS "Passar bastante cream cheese"
+END
+
+DEF TASK "ToastBagel"
+    SET NAME "Torrar um bagel"
+    SET THEME "COOKING"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+    SET CATEGORY "LOW"
+
+    STEP "1" "CutBagel"
+    STEP "2" "ToastBagel"
+    STEP "3" "ToasterTune"
+    STEP "4" "CreamCheese"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE 
+END
+
+
+REM : Sort Recyclables (SortRecyclables)
+
+CLONE DEED "Tap3" "RecycleBottles"
+    SET INSTRUCTIONS "Juntar todas as garrafas"
+END
+
+CLONE DEED "Tap3" "RecycleCans"
+    SET INSTRUCTIONS "Juntar todas as latas"
+END
+
+CLONE DEED "Hold5" "RecycleLandfill"
+    SET INSTRUCTIONS "Empacotar tudo para o aterro"
+END
+
+CLONE DEED "Tap1" "RecycleReward"
+    SET INSTRUCTIONS "Receber os seus cinquenta centavos"
+END
+
+DEF TASK "SortRecyclables"
+    SET NAME "Separar os recicláveis"
+    SET THEME "KITCHEN"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+    SET CATEGORY "LOW"
+
+    STEP "1" "RecycleBottles"
+    STEP "2" "RecycleCans"
+    STEP "3" "RecycleLandfill"
+    STEP "4" "RecycleReward"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE 
+END
+
+
+REM : Catch a spider (CatchSpider)
+ 
+CLONE DEED "Nothing5" "SpiderWait"
+    SET INSTRUCTIONS "Esperar o momento de atacar"
+    SET PARTICIPATION "SOLO"
+END
+
+CLONE DEED "Tap1" "SpiderTrap"
+    SET INSTRUCTIONS "Prender a aranha embaixo do copo"
+END
+
+CLONE DEED "Hold5" "SpiderOutside"
+    SET INSTRUCTIONS "Levar para fora"
+END
+
+CLONE DEED "SwipeUp" "SpiderFreedom"
+    SET INSTRUCTIONS "Vai, aranha, seja livre"
+END
+
+DEF TASK "CatchSpider"
+    SET NAME "Pegar uma aranha"
+    SET THEME "MISC"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+    SET CATEGORY "LOW"
+
+    STEP "1" "SpiderWait"
+    STEP "2" "SpiderTrap"
+    STEP "3" "SpiderOutside"
+    STEP "4" "SpiderFreedom"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE 
+END
+	
+
+REM : Fill up the kiddie pool (KiddiePool)
+
+CLONE DEED "SwipeBase" "DragOutPool"
+    SET INSTRUCTIONS "Arrastar para fora da garagem"
+    SET DIRECTION "LEFT,LEFT,LEFT"
+END
+
+CLONE DEED "Rotate1080Counter" "PoolWater"
+    SET INSTRUCTIONS "Abrir a água"
+END
+
+CLONE DEED "Hold5" "FillKiddiePool"
+    SET INSTRUCTIONS "Segurar a mangueira"
+END
+
+CLONE DEED "Nothing5" "PoolDistraction"
+    SET INSTRUCTIONS "Se distrair"
+    SET PARTICIPATION "SOLO"
+END
+
+CLONE DEED "Tap1" "ForgetPool"
+    SET INSTRUCTIONS "Esquecer o que estava fazendo e voltar para dentro"
+END
+
+DEF TASK "KiddiePool"
+    SET NAME "Encher a piscininha de plástico"
+    SET THEME "PLAYING"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+    SET CATEGORY "LOW"
+    
+    STEP "1" "DragOutPool"
+    STEP "2" "PoolWater"
+    STEP "3" "FillKiddiePool"
+    STEP "4" "PoolDistraction"
+    STEP "5" "ForgetPool"
+    
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" "5" FAILURE
+    NEXT "5" SUCCESS FAILURE 
+END
+
+
+REM : Build a Birdhouse
+
+CLONE DEED "Hold5" "BirdhouseStep1"
+    SET INSTRUCTIONS "Colar a madeira"
+END
+
+CLONE DEED "Tap3" "BirdhouseStep2"
+    SET INSTRUCTIONS "Martelar pregos"
+END
+
+CLONE DEED "QuickTap5" "BirdhouseStep3"
+    SET INSTRUCTIONS "Vamos acabar logo com isto"
+END
+
+CLONE DEED "Nothing5" "BirdhouseStep4"
+    SET INSTRUCTIONS "Se unir à família pela conquista"
+END
+
+DEF TASK "Birdhouse"
+    SET NAME "Construir uma Casinha de Passarinho"
+    SET THEME "FIXING"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+    SET CATEGORY "MEDIUM"
+
+    STEP "Step1" "BirdhouseStep1"
+    STEP "Step2" "BirdhouseStep2"
+    STEP "Step3" "BirdhouseStep3"
+    STEP "Step4" "BirdhouseStep4"
+
+    NEXT "Step1" "Step2" FAILURE
+    NEXT "Step2" "Step3" FAILURE
+    NEXT "Step3" "Step4" FAILURE
+    NEXT "Step4" SUCCESS FAILURE
+END
+
+
+REM : Rearrange Tupperware Cabinet 1
+
+CLONE DEED "Tap3" "TupperwareStep1"
+    SET INSTRUCTIONS "Empilhar os pequenos"
+END
+
+CLONE DEED "SwipeRight" "TupperwareStep2"
+    SET INSTRUCTIONS "Mover os grandalhões"
+END
+
+CLONE DEED "Rotate720" "TupperwareStep3"
+    SET INSTRUCTIONS "Enfiar tudo"
+END
+
+DEF TASK "RearrangeTupperware1"
+    SET NAME "Reorganizar o Armário de Caixas Plásticas"
+    SET THEME "KITCHEN"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+    SET CATEGORY "LOW"
+
+    STEP "Step1" "TupperwareStep1"
+    STEP "Step2" "TupperwareStep2"
+    STEP "Step3" "TupperwareStep3"
+
+    NEXT "Step1" "Step2" FAILURE
+    NEXT "Step2" "Step3" FAILURE
+    NEXT "Step3" SUCCESS FAILURE
+END
+
+
+REM : Rearrange Tupperware Cabinet 2
+
+CLONE DEED "Tap3" "TupperwareStep1"
+    SET INSTRUCTIONS "Empilhar os pequenos"
+END
+
+CLONE DEED "SwipeRight" "TupperwareStep2"
+    SET INSTRUCTIONS "Mover os grandalhões"
+END
+
+CLONE DEED "Rotate720" "TupperwareStep3"
+    SET INSTRUCTIONS "Enfiar tudo"
+END
+
+CLONE DEED "Hold10" "TupperwareStep4"
+    SET INSTRUCTIONS "Está caindo! Empurre de volta!"
+END
+
+CLONE DEED "Tap4" "TupperwareStep5"
+    SET INSTRUCTIONS "Jogar fora algumas"
+END
+
+CLONE DEED "Rotate720" "TupperwareStep6"
+    SET INSTRUCTIONS "Está pior agora, mas enfie"
+END
+
+DEF TASK "RearrangeTupperware2"
+    SET NAME "Reorganizar o Armário de Caixas Plásticas"
+    SET THEME "KITCHEN"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+    SET CATEGORY "MEDIUM"
+
+    STEP "Step1" "TupperwareStep1"
+    STEP "Step2" "TupperwareStep2"
+    STEP "Step3" "TupperwareStep3"
+    STEP "Step4" "TupperwareStep4"
+    STEP "Step5" "TupperwareStep5"
+    STEP "Step6" "TupperwareStep6"
+
+    NEXT "Step1" "Step2" FAILURE
+    NEXT "Step2" "Step3" FAILURE
+    NEXT "Step3" "Step4" FAILURE
+    NEXT "Step4" "Step5" FAILURE
+    NEXT "Step5" "Step6" FAILURE
+    NEXT "Step6" SUCCESS FAILURE
+END
+
+
+REM : Oh No Ants v2
+
+CLONE DEED "Hold5" "VacuumAnts"
+    SET INSTRUCTIONS "Tentar aspirar?"
+END
+
+CLONE DEED "QuickTap5" "SquishEscape"
+    SET INSTRUCTIONS "Estão fugindo! Esmague!"
+END
+
+CLONE DEED "Rotate1080" "GatherCarnage"
+    SET INSTRUCTIONS "Juntar a carnificina"
+END
+
+CLONE DEED "Tap1" "TossAnts"
+    SET INSTRUCTIONS "Jogar fora"
+END
+
+DEF TASK "OhNoAnts2"
+    SET NAME "Ai, não! Formigas!"
+    SET THEME "CLEANING"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "LOW"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+    SET LEWD TRUE
+
+    STEP "1" "VacuumAnts"
+    STEP "2" "SquishEscape"
+    STEP "3" "GatherCarnage"
+    STEP "4" "TossAnts"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+
+REM : Fix the TV reception (FixTV)
+
+CLONE DEED "Rotate360Counter" "RotateTV"
+    SET INSTRUCTIONS "Um pouco para a esquerda"
+END
+
+CLONE DEED "Rotate270Counter" "RotateTV2"
+    SET INSTRUCTIONS "Um pouco mais"
+END
+
+CLONE DEED "Rotate360" "RotateTVBack"
+    SET INSTRUCTIONS "Foi longe demais, volte"
+END
+
+CLONE DEED "Tap3" "SmackTV"
+    SET INSTRUCTIONS "Dê um tapa nessa porcaria!"
+END
+
+DEF TASK "FixTV"
+    SET NAME "Consertar o sinal da TV"
+    SET THEME "RECREATION"
+    SET CATEGORY "LOW"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+
+    STEP "1" "RotateTV"
+    STEP "2" "RotateTV2"
+    STEP "3" "RotateTVBack"
+    STEP "4" "SmackTV"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+
+REM : Microwave soup (MicrowaveSoup)
+
+CLONE DEED "Tap1" "MicroStart"
+    SET INSTRUCTIONS "Ligar o micro-ondas"
+END
+
+CLONE DEED "NothingBase" "MicroCook"
+    SET INSTRUCTIONS "Cozinhar"
+    SET DURATION 5S
+END
+
+CLONE DEED "ScrubMedium" "MicroStir"
+    SET INSTRUCTIONS "Tirar e mexer"
+END
+
+CLONE DEED "Tap1" "MicroStartAgain"
+    SET INSTRUCTIONS "Recomeçar"
+END
+
+CLONE DEED "NothingBase" "MicroWait"
+    SET INSTRUCTIONS "Esperar mais um pouco"
+    SET DURATION 5S
+END
+
+CLONE DEED "ScrubLong" "MicroCool"
+    SET INSTRUCTIONS "Mexer até esfriar"
+END
+
+DEF TASK "MicrowaveSoup"
+    SET NAME "Sopa no Micro-ondas"
+    SET THEME "COOKING"
+    SET CATEGORY "MEDIUM"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+
+    STEP "1" "MicroStart"
+    STEP "2" "MicroCook"
+    STEP "3" "MicroStir"
+    STEP "4" "MicroStartAgain"
+    STEP "5" "MicroWait"
+    STEP "6" "MicroCool"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" "5" FAILURE
+    NEXT "5" "6" FAILURE
+    NEXT "6" SUCCESS FAILURE
+END
+
+
+REM : Put out the nice tablecloth (NiceTablecloth)
+
+CLONE DEED "SwipeUp" "UnfurlCloth"
+    SET INSTRUCTIONS "Desdobrar a toalha de mesa"
+END
+
+CLONE DEED "ScrubShort" "FlattenCloth"
+    SET INSTRUCTIONS "Alisar as dobras"
+END
+
+CLONE DEED "ScrubMedium" "FlattenMore"
+    SET INSTRUCTIONS "Estão em todo lugar!"
+END
+
+CLONE DEED "Tap1" "Candelabra"
+    SET INSTRUCTIONS "Adicionar um lindo candelabro"
+END
+
+DEF TASK "NiceTablecloth"
+    SET NAME "Pôr a toalha de mesa boa"
+    SET THEME "GUESTS"
+    SET CATEGORY "LOW"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+
+    STEP "1" "UnfurlCloth"
+    STEP "2" "FlattenCloth"
+    STEP "3" "FlattenMore"
+    STEP "4" "Candelabra"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+
+REM : Sweep Chimney
+
+CLONE DEED "Tap1" "Chimney1Step1"
+    SET INSTRUCTIONS "Enfiar a vassoura lá em cima"
+END
+
+CLONE DEED "SwipeLeft" "Chimney1Step2"
+    SET INSTRUCTIONS "Hmm, tem alguma coisa lá em cima"
+END
+
+CLONE DEED "ScrubMedium" "Chimney1Step3"
+    SET INSTRUCTIONS "Tatear atrás disso"
+END
+
+CLONE DEED "SwipeDown" "Chimney1Step4"
+    SET INSTRUCTIONS "Peguei! Ai, não..."
+END
+
+CLONE DEED "Tap1" "Chimney1Step5"
+    SET INSTRUCTIONS "Recolher os restos... nunca falar disso"
+END
+
+DEF TASK "Chimney1"
+    SET NAME "Limpar a Chaminé"
+    SET THEME "CLEANING"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+    SET CATEGORY "LOW"
+    SET LEWD TRUE
+
+    STEP "Step1" "Chimney1Step1"
+    STEP "Step2" "Chimney1Step2"
+    STEP "Step3" "Chimney1Step3"
+    STEP "Step4" "Chimney1Step4"
+    STEP "Step5" "Chimney1Step5"
+
+    NEXT "Step1" "Step2" FAILURE
+    NEXT "Step2" "Step3" FAILURE
+    NEXT "Step3" "Step4" FAILURE
+    NEXT "Step4" "Step5" FAILURE
+    NEXT "Step5" SUCCESS FAILURE
+END
+
+
+REM : Sweep Chimney
+
+CLONE DEED "Tap1" "Chimney2Step1"
+    SET INSTRUCTIONS "Enfiar a vassoura lá em cima"
+END
+
+CLONE DEED "SwipeLeft" "Chimney2Step2"
+    SET INSTRUCTIONS "Hmm, tem alguma coisa lá em cima"
+END
+
+CLONE DEED "ScrubMedium" "Chimney2Step3"
+    SET INSTRUCTIONS "Tatear atrás disso"
+END
+
+CLONE DEED "SwipeDown" "Chimney2Step4"
+    SET INSTRUCTIONS "Peguei! Ai, não..."
+END
+
+CLONE DEED "Tap1" "Chimney2Step5"
+    SET INSTRUCTIONS "Então era para lá que foram"
+END
+
+DEF TASK "Chimney2"
+    SET NAME "Limpar a Chaminé"
+    SET THEME "CLEANING"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+    SET CATEGORY "LOW"
+
+    STEP "Step1" "Chimney2Step1"
+    STEP "Step2" "Chimney2Step2"
+    STEP "Step3" "Chimney2Step3"
+    STEP "Step4" "Chimney2Step4"
+    STEP "Step5" "Chimney2Step5"
+
+    NEXT "Step1" "Step2" FAILURE
+    NEXT "Step2" "Step3" FAILURE
+    NEXT "Step3" "Step4" FAILURE
+    NEXT "Step4" "Step5" FAILURE
+    NEXT "Step5" SUCCESS FAILURE
+END
+
+
+REM : Greet the Neighbor
+
+CLONE DEED "Hold5" "GreetNeighborStep1"
+    SET INSTRUCTIONS "Sorrir como se tudo estivesse normal"
+END
+
+CLONE DEED "ScrubShort" "GreetNeighborStep2"
+    SET INSTRUCTIONS "Acenar para convencer de verdade"
+END
+
+CLONE DEED "Hold5" "GreetNeighborStep3"
+    SET INSTRUCTIONS "Recuar devagar"
+END
+
+DEF TASK "GreetNeighbor"
+    SET NAME "Receber o Vizinho"
+    SET THEME "TALKING"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+    SET CATEGORY "LOW"
+
+    STEP "Step1" "GreetNeighborStep1"
+    STEP "Step2" "GreetNeighborStep2"
+    STEP "Step3" "GreetNeighborStep3"
+
+    NEXT "Step1" "Step2" FAILURE
+    NEXT "Step2" "Step3" FAILURE
+    NEXT "Step3" SUCCESS FAILURE
+END
+
+
+REM : Set the table
+
+CLONE DEED "Tap5" "SetTable1"
+    SET INSTRUCTIONS "Pôr os copos"
+END
+
+CLONE DEED "SwipeUp" "SetTable2"
+    SET INSTRUCTIONS "Dispor os talheres"
+END
+
+CLONE DEED "Rotate180" "SetTable3"
+    SET INSTRUCTIONS "Posicionar os pratos direitinho"
+END
+
+CLONE DEED "ScrubMedium" "SetTable4"
+    SET INSTRUCTIONS "Tem uma sujeirinha neste aqui, raspe"
+END
+
+DEF TASK "SetTable"
+    SET NAME "Pôr a mesa"
+    SET CATEGORY "MEDIUM"
+    SET THEME "KITCHEN"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+
+    STEP "1" "SetTable1"
+    STEP "2" "SetTable2"
+    STEP "3" "SetTable3"
+    STEP "4" "SetTable4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : Throw out expired food
+
+CLONE DEED "Tap3" "ExpiredFood1"
+    SET INSTRUCTIONS "Conferir as datas de validade"
+END
+
+CLONE DEED "Hold2" "ExpiredFood2"
+    SET INSTRUCTIONS "Este iogurte venceu há dois meses"
+END
+
+CLONE DEED "Tap3" "ExpiredFood3"
+    SET INSTRUCTIONS "Talvez ainda esteja bom? Cheire"
+END
+
+CLONE DEED "SwipeDown" "ExpiredFood4"
+    SET INSTRUCTIONS "Eca, definitivamente estragado! Jogue fora"
+END
+
+DEF TASK "ExpiredFood"
+    SET NAME "Jogar fora a comida vencida"
+    SET CATEGORY "MEDIUM"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+    SET THEME "KITCHEN"
+
+    STEP "1" "ExpiredFood1"
+    STEP "2" "ExpiredFood2"
+    STEP "3" "ExpiredFood3"
+    STEP "4" "ExpiredFood4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : Mop the floor
+
+CLONE DEED "Rotate360Counter" "MopFloor1"
+    SET INSTRUCTIONS "Passar o esfregão para a esquerda"
+END
+
+CLONE DEED "Rotate360" "MopFloor2"
+    SET INSTRUCTIONS "Passar o esfregão para a direita"
+END
+
+CLONE DEED "SwipeBase" "MopFloor3"
+    SET INSTRUCTIONS "Fazer uma dancinha divertida com o esfregão"
+    SET DIRECTION "LEFT,RIGHT"
+END
+
+CLONE DEED "Hold3" "MopFloor4"
+    SET INSTRUCTIONS "Olhar ao redor para garantir que ninguém viu"
+END
+
+DEF TASK "MopFloor"
+    SET NAME "Passar o esfregão no chão"
+    SET CATEGORY "MEDIUM"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+    SET THEME "CLEANING"
+
+    STEP "1" "MopFloor1"
+    STEP "2" "MopFloor2"
+    STEP "3" "MopFloor3"
+    STEP "4" "MopFloor4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : Put leftovers in the fridge
+
+CLONE DEED "Tap1" "LeftoversFridge1"
+    SET INSTRUCTIONS "Jogar a caixa de pizza"
+END
+
+CLONE DEED "Hold2" "LeftoversFridge2"
+    SET INSTRUCTIONS "Empurrar o refrigerante para o fundo"
+END
+
+CLONE DEED "Nothing3" "LeftoversFridge3"
+    SET INSTRUCTIONS "Agora não tem lugar para o presunto"
+END
+
+CLONE DEED "SwipeDown" "LeftoversFridge4"
+    SET INSTRUCTIONS "Tirar a caixa de pizza"
+END
+
+CLONE DEED "Tap1" "LeftoversFridge5"
+    SET INSTRUCTIONS "Jogar o presunto"
+END
+
+CLONE DEED "SwipeUp" "LeftoversFridge6"
+    SET INSTRUCTIONS "Abrir a caixa de pizza"
+END
+
+CLONE DEED "Hold5" "LeftoversFridge7"
+    SET INSTRUCTIONS "Resolver o problema comendo pizza"
+END
+
+DEF TASK "LeftoversFridge"
+    SET NAME "Guardar as sobras na geladeira"
+    SET CATEGORY "MEDIUM"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+    SET THEME "KITCHEN"
+
+    STEP "1" "LeftoversFridge1"
+    STEP "2" "LeftoversFridge2"
+    STEP "3" "LeftoversFridge3"
+    STEP "4" "LeftoversFridge4"
+    STEP "5" "LeftoversFridge5"
+    STEP "6" "LeftoversFridge6"
+    STEP "7" "LeftoversFridge7"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" "5" FAILURE
+    NEXT "5" "6" FAILURE
+    NEXT "6" "7" FAILURE
+    NEXT "7" SUCCESS FAILURE
+END
+
+REM : Throw away old plastic souvenir cups
+
+CLONE DEED "Tap1" "PlasticSouvenirCups1"
+    SET INSTRUCTIONS "Este pode ir"
+END
+
+CLONE DEED "Tap1" "PlasticSouvenirCups2"
+    SET INSTRUCTIONS "Dizer adeus a este aqui"
+END
+
+CLONE DEED "Tap1" "PlasticSouvenirCups3"
+    SET INSTRUCTIONS "Nunca nem usei este"
+END
+
+CLONE DEED "Hold4" "PlasticSouvenirCups4"
+    SET INSTRUCTIONS "Considerar o possível valor de colecionador deste..."
+END
+
+CLONE DEED "Tap1" "PlasticSouvenirCups5"
+    SET INSTRUCTIONS "Jogar fora mesmo assim"
+END
+
+DEF TASK "PlasticSouvenirCups"
+    SET NAME "Jogar fora copos de lembrancinha de plástico velhos"
+    SET CATEGORY "MEDIUM"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+    SET THEME "CLEANING"
+
+    STEP "1" "PlasticSouvenirCups1"
+    STEP "2" "PlasticSouvenirCups2"
+    STEP "3" "PlasticSouvenirCups3"
+    STEP "4" "PlasticSouvenirCups4"
+    STEP "5" "PlasticSouvenirCups5"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" "5" FAILURE
+    NEXT "5" SUCCESS FAILURE
+END
+
+REM : Bird Watching
+
+CLONE DEED "Nothing2" "BirdWatch1"
+    SET INSTRUCTIONS "Que pássaro é esse no seu quintal?"
+END
+
+CLONE DEED "SwipeLeft" "BirdWatch2"
+    SET INSTRUCTIONS "Consultar o seu guia de observação de aves"
+END
+
+CLONE DEED "SwipeLeft" "BirdWatch3"
+    SET INSTRUCTIONS "Não, não é um papa-moscas-de-crista"
+END
+
+CLONE DEED "SwipeLeft" "BirdWatch4"
+    SET INSTRUCTIONS "Não, não é um tico-tico-de-asa-vermelha"
+END
+
+CLONE DEED "SwipeDown" "BirdWatch5"
+    SET INSTRUCTIONS "Aha! É um chucrute-de-topete!"
+END
+
+CLONE DEED "ScrubMedium" "BirdWatch6"
+    SET INSTRUCTIONS "Desenhar no seu diário de observação de aves"
+END
+
+DEF TASK "BirdWatch"
+    SET NAME "Observar pássaros"
+    SET CATEGORY "MEDIUM"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+    SET THEME "YARD_WORK"
+
+    STEP "1" "BirdWatch1"
+    STEP "2" "BirdWatch2"
+    STEP "3" "BirdWatch3"
+    STEP "4" "BirdWatch4"
+    STEP "5" "BirdWatch5"
+    STEP "6" "BirdWatch6"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" "5" FAILURE
+    NEXT "5" "6" FAILURE
+    NEXT "6" SUCCESS FAILURE
+END
+
+REM : Make Ice Cubes
+
+CLONE DEED "Rotate1080Counter" "MakeIceCubes1"
+    SET INSTRUCTIONS "Abrir a torneira da cozinha"
+END
+
+CLONE DEED "TapBase" "MakeIceCubes2"
+    SET NUM_TAPS 8
+    SET WAIT 0.25S
+    SET INSTRUCTIONS "Encher a forma de gelo"
+END
+
+CLONE DEED "SwipeUp" "MakeIceCubes3"
+    SET INSTRUCTIONS "Enfiar no freezer"
+END
+
+DEF TASK "MakeIceCubes"
+    SET NAME "Fazer cubos de gelo"
+    SET CATEGORY "MEDIUM"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+    SET THEME "KITCHEN"
+
+    STEP "1" "MakeIceCubes1"
+    STEP "2" "MakeIceCubes2"
+    STEP "3" "MakeIceCubes3"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" SUCCESS FAILURE
+END
+
+REM : Hose down the patio furniture
+
+CLONE DEED "Rotate720Counter" "HosePatioFurniture1"
+    SET INSTRUCTIONS "Abrir o registro de água"
+END
+
+CLONE DEED "SwipeRight" "HosePatioFurniture2"
+    SET INSTRUCTIONS "Tirar as almofadas"
+END
+
+CLONE DEED "Hold4" "HosePatioFurniture3"
+    SET INSTRUCTIONS "Borrifar os móveis do pátio"
+END
+
+CLONE DEED "SwipeLeft" "HosePatioFurniture4"
+    SET INSTRUCTIONS "Colocar almofadas secas nos móveis encharcados"
+END
+
+CLONE DEED "Rotate720" "HosePatioFurniture5"
+    SET INSTRUCTIONS "Fechar o registro de água"
+END
+
+DEF TASK "HosePatioFurniture"
+    SET NAME "Lavar os móveis do pátio com a mangueira"
+    SET CATEGORY "MEDIUM"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+    SET THEME "YARD_WORK"
+
+    STEP "1" "HosePatioFurniture1"
+    STEP "2" "HosePatioFurniture2"
+    STEP "3" "HosePatioFurniture3"
+    STEP "4" "HosePatioFurniture4"
+    STEP "5" "HosePatioFurniture5"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" "5" FAILURE
+    NEXT "5" SUCCESS FAILURE
+END
+
+REM : Clean the shower curtain
+
+CLONE DEED "Rotate720" "CleanShowerCurtain1"
+    SET INSTRUCTIONS "Passar a esponja na cortina do chuveiro"
+END
+
+CLONE DEED "SwipeRight" "CleanShowerCurtain2"
+    SET INSTRUCTIONS "Descobrir mofo preto"
+END
+
+CLONE DEED "SwipeUp" "CleanShowerCurtain3"
+    SET INSTRUCTIONS "Raspar o mofo com uma espátula"
+END
+
+CLONE DEED "SwipeDown" "CleanShowerCurtain4"
+    SET INSTRUCTIONS "Raspar o mofo de novo"
+END
+
+CLONE DEED "SwipeUp" "CleanShowerCurtain5"
+    SET INSTRUCTIONS "Ah, sim, isso é satisfatório"
+END
+
+CLONE DEED "SwipeDown" "CleanShowerCurtain6"
+    SET INSTRUCTIONS "Raspar bem"
+END
+
+CLONE DEED "Tap1" "CleanShowerCurtain7"
+    SET INSTRUCTIONS "Jogar fora uma espátula perfeitamente boa"
+END
+
+DEF TASK "CleanShowerCurtain"
+    SET NAME "Limpar a cortina do chuveiro"
+    SET CATEGORY "MEDIUM"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+    SET THEME "BATHROOM"
+
+    STEP "1" "CleanShowerCurtain1"
+    STEP "2" "CleanShowerCurtain2"
+    STEP "3" "CleanShowerCurtain3"
+    STEP "4" "CleanShowerCurtain4"
+    STEP "5" "CleanShowerCurtain5"
+    STEP "6" "CleanShowerCurtain6"
+    STEP "7" "CleanShowerCurtain7"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" "5" FAILURE
+    NEXT "5" "6" FAILURE
+    NEXT "6" "7" FAILURE
+    NEXT "7" SUCCESS FAILURE
+END
+
+REM : Put away clean laundry
+
+CLONE DEED "Rotate360" "PutAwayLaundry1"
+    SET INSTRUCTIONS "Tirar as meias das laterais da secadora"
+END
+
+CLONE DEED "Hold2" "PutAwayLaundry2"
+    SET INSTRUCTIONS "Despejar as roupas na cama"
+END
+
+CLONE DEED "SwipeBase" "PutAwayLaundry3"
+    SET INSTRUCTIONS "Dobre!"
+    SET DIRECTION "LEFT,RIGHT,UP,DOWN"
+END
+
+CLONE DEED "Nothing2" "PutAwayLaundry4"
+    SET INSTRUCTIONS "Tirar uma soneca merecida na roupa quentinha"
+END
+
+DEF TASK "PutAwayLaundry"
+    SET NAME "Guardar a roupa limpa"
+    SET CAPTAIN "ADULTS"
+    SET CATEGORY "LOW"
+    SET THEME "CLOTHES"
+    SET DURATION <3H>
+    REM : SOLO TIMEOUT
+
+    STEP "1" "PutAwayLaundry1"
+    STEP "2" "PutAwayLaundry2"
+    STEP "3" "PutAwayLaundry3"
+    STEP "4" "PutAwayLaundry4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : Clean the fancy dishes
+
+CLONE DEED "SwipeDown" "CleanFancyDishes1"
+    SET INSTRUCTIONS "Tirar a louça do sótão"
+END
+
+CLONE DEED "Hold3" "CleanFancyDishes2"
+    SET INSTRUCTIONS "Encher uma banheira de água morna"
+END
+
+CLONE DEED "ScrubMedium" "CleanFancyDishes3"
+    SET INSTRUCTIONS "Limpar delicadamente a poeira"
+END
+
+CLONE DEED "Tap1" "CleanFancyDishes4"
+    SET INSTRUCTIONS "Secar com um fino pano de prato de lã de carneiro"
+END
+
+DEF TASK "CleanFancyDishes"
+    SET NAME "Limpar a louça chique"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "MEDIUM"
+    SET THEME "KITCHEN"
+    SET DURATION <5H>
+
+    STEP "1" "CleanFancyDishes1"
+    STEP "2" "CleanFancyDishes2"
+    STEP "3" "CleanFancyDishes3"
+    STEP "4" "CleanFancyDishes4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+
+REM : Hang framed picture
+
+CLONE DEED "SwipeUp" "HangFrame1"
+    SET INSTRUCTIONS "Pendurar o quadro no prego"
+END
+
+CLONE DEED "SwipeLeft" "HangFrame2"
+    SET INSTRUCTIONS "Está torto. Incline."
+END
+
+CLONE DEED "SwipeRight" "HangFrame3"
+    SET INSTRUCTIONS "Ainda torto"
+END
+
+CLONE DEED "SwipeUp" "HangFrame4"
+    SET INSTRUCTIONS "Caiu da parede. Pendure de novo."
+END
+
+DEF TASK "HangFrame"
+    SET NAME "Pendurar quadro emoldurado"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "LOW"
+    SET THEME "DECORATING"
+    SET DURATION <3H>
+
+    STEP "1" "HangFrame1"
+    STEP "2" "HangFrame2"
+    STEP "3" "HangFrame3"
+    STEP "4" "HangFrame4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : Put books away
+
+CLONE DEED "SwipeLeft" "PutBooksAway1"
+    SET INSTRUCTIONS "Terminar o seu romance em lágrimas"
+END
+
+CLONE DEED "Hold3" "PutBooksAway2"
+    SET INSTRUCTIONS "Carregar com cuidado a sua pilha de livros até a estante"
+END
+
+CLONE DEED "QuickTap5" "PutBooksAway3"
+    SET INSTRUCTIONS "Tentar enfiar todos"
+END
+
+CLONE DEED "SwipeRight" "PutBooksAway4"
+    SET INSTRUCTIONS "Começar a folhear aquele romance de novo"
+END
+
+CLONE DEED "Nothing4" "PutBooksAway5"
+    SET INSTRUCTIONS "Se perder num mundo de fantasia e deleite"
+END
+
+DEF TASK "PutBooksAway"
+    SET NAME "Guardar os livros"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "LOW"
+    SET THEME "PAPERWORK"
+    SET DURATION <3H>
+
+    STEP "1" "PutBooksAway1"
+    STEP "2" "PutBooksAway2"
+    STEP "3" "PutBooksAway3"
+    STEP "4" "PutBooksAway4"
+    STEP "5" "PutBooksAway5"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" "5" FAILURE
+    NEXT "5" SUCCESS FAILURE
+END
+
+REM : Clean up the paint spill
+
+CLONE DEED "SwipeLeft" "PaintSpill1"
+    SET INSTRUCTIONS "Derrubar a lata de tinta sem querer"
+END
+
+CLONE DEED "Hold3" "PaintSpill2"
+    SET INSTRUCTIONS "Praguejar contra a sua falta de jeito"
+END
+
+CLONE DEED "Tap1" "PaintSpill3"
+    SET INSTRUCTIONS "Jogar serragem no derramamento"
+END
+
+CLONE DEED "SwipeUp" "PaintSpill4"
+    SET INSTRUCTIONS "Recolher com a pá de lixo"
+END
+
+CLONE DEED "Hold3" "PaintSpill5"
+    SET INSTRUCTIONS "Jogar no lixo"
+END
+
+CLONE DEED "SwipeRight" "PaintSpill6"
+    SET INSTRUCTIONS "Derrubar a lata de tinta sem querer de novo"
+END
+
+DEF TASK "PaintSpill"
+    SET NAME "Limpar o derramamento de tinta"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "MEDIUM"
+    SET THEME "DECORATING"
+    SET DURATION <3H>
+
+    STEP "1" "PaintSpill1"
+    STEP "2" "PaintSpill2"
+    STEP "3" "PaintSpill3"
+    STEP "4" "PaintSpill4"
+    STEP "5" "PaintSpill5"
+    STEP "6" "PaintSpill6"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" "5" FAILURE
+    NEXT "5" "6" FAILURE
+    NEXT "6" SUCCESS FAILURE
+END
+
+REM : Fold the laundry
+
+CLONE DEED "Rotate360" "FoldLaundry1"
+    SET INSTRUCTIONS "Virar a camiseta"
+END
+
+CLONE DEED "SwipeLeft" "FoldLaundry2"
+    SET INSTRUCTIONS "Dobrar o lado direito"
+END
+
+CLONE DEED "SwipeRight" "FoldLaundry3"
+    SET INSTRUCTIONS "Dobrar o lado esquerdo"
+END
+
+CLONE DEED "SwipeUp" "FoldLaundry4"
+    SET INSTRUCTIONS "Dobrar tudo ao meio"
+END
+
+CLONE DEED "Tap1" "FoldLaundry5"
+    SET INSTRUCTIONS "Colocar com carinho na gaveta"
+END
+
+DEF TASK "FoldLaundry"
+    SET NAME "Dobrar a roupa"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "LOW"
+    SET THEME "CLOTHES"
+    SET DURATION <3H>
+
+    STEP "1" "FoldLaundry1"
+    STEP "2" "FoldLaundry2"
+    STEP "3" "FoldLaundry3"
+    STEP "4" "FoldLaundry4"
+    STEP "5" "FoldLaundry5"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" "5" FAILURE
+    NEXT "5" SUCCESS FAILURE
+END
+
+REM : Have a picnic
+
+CLONE DEED "Tap1" "HavePicnic1"
+    SET INSTRUCTIONS "Arrumar a cesta"
+END
+
+CLONE DEED "SwipeBase" "HavePicnic2"
+    SET INSTRUCTIONS "Estender a manta"
+    SET DIRECTION "LEFT,RIGHT,UP,DOWN"
+END
+
+CLONE DEED "QuickTap5" "HavePicnic3"
+    SET INSTRUCTIONS "Derrotar o exército invasor de insetos"
+END
+
+CLONE DEED "Nothing5" "HavePicnic4"
+    SET INSTRUCTIONS "Aproveitar o dia lindo!"
+END
+
+DEF TASK "HavePicnic"
+    SET NAME "Fazer um piquenique"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "LOW"
+    SET THEME "YARD_WORK"
+    SET DURATION <3H>
+
+    STEP "1" "HavePicnic1"
+    STEP "2" "HavePicnic2"
+    STEP "3" "HavePicnic3"
+    STEP "4" "HavePicnic4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : Play Mahjong v1
+
+CLONE DEED "QuickTap4" "Mahjong1Step1"
+    SET INSTRUCTIONS "Pegar peças"
+END
+
+CLONE DEED "SwipeLeft" "Mahjong1Step2"
+    SET INSTRUCTIONS "Pegar a peça de outro jogador"
+END
+
+CLONE DEED "Nothing5" "Mahjong1Step3"
+    SET INSTRUCTIONS "Somar os pontos de cabeça"
+END
+
+DEF TASK "Mahjong1"
+    SET NAME "Jogar Mahjong"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "MEDIUM"
+    SET THEME "RECREATION"
+    SET DURATION <3H>
+
+    STEP "1" "Mahjong1Step1"
+    STEP "2" "Mahjong1Step2"
+    STEP "3" "Mahjong1Step3"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" SUCCESS FAILURE
+END
+
+REM : Play Mahjong v2
+
+CLONE DEED "QuickTap4" "Mahjong2Step1"
+    SET INSTRUCTIONS "Pegar peças"
+END
+
+CLONE DEED "SwipeLeft" "Mahjong2Step2"
+    SET INSTRUCTIONS "Pegar a peça de outro jogador"
+END
+
+CLONE DEED "Nothing5" "Mahjong2Step3"
+    SET INSTRUCTIONS "Perdeu a conta dos naipes secundários"
+END
+
+CLONE DEED "SwipeDown" "Mahjong2Step4"
+    SET INSTRUCTIONS "Derrubar as peças"
+END
+
+CLONE DEED "QuickTap5" "Mahjong2Step5"
+    SET INSTRUCTIONS "Rastejar para longe"
+END
+
+DEF TASK "Mahjong2"
+    SET NAME "Jogar Mahjong"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "MEDIUM"
+    SET THEME "RECREATION"
+    SET DURATION <3H>
+
+    STEP "1" "Mahjong2Step1"
+    STEP "2" "Mahjong2Step2"
+    STEP "3" "Mahjong2Step3"
+    STEP "4" "Mahjong2Step4"
+    STEP "5" "Mahjong2Step5"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" "5" FAILURE
+    NEXT "5" SUCCESS FAILURE
+END
+
+REM : Play Shogi
+
+CLONE DEED "Tap1" "PlayShogi1"
+    SET INSTRUCTIONS "Avançar a Lança"
+END
+
+CLONE DEED "Tap1" "PlayShogi2"
+    SET INSTRUCTIONS "Mover o General de Ouro para o lado"
+END
+
+CLONE DEED "Nothing5" "PlayShogi3"
+    SET INSTRUCTIONS "Olhar de Intimidação"
+END
+
+CLONE DEED "Tap1" "PlayShogi4"
+    SET INSTRUCTIONS "Mover o Rei para trás"
+END
+
+DEF TASK "PlayShogi"
+    SET NAME "Jogar Shogi"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "LOW"
+    SET THEME "RECREATION"
+    SET DURATION <3H>
+
+    STEP "1" "PlayShogi1"
+    STEP "2" "PlayShogi2"
+    STEP "3" "PlayShogi3"
+    STEP "4" "PlayShogi4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : Check Milk v1
+CLONE DEED "SwipeLeft" "CheckMilkA1"
+    SET INSTRUCTIONS "Abrir a geladeira"
+END
+
+CLONE DEED "Tap1" "CheckMilkA2"
+    SET INSTRUCTIONS "Pegar o leite"
+END
+
+CLONE DEED "Hold3" "CheckMilkA3"
+    SET INSTRUCTIONS "Dar uma bela cheirada"
+END
+
+CLONE DEED "Tap1" "CheckMilkA4"
+    SET INSTRUCTIONS "Está bom, coloque de volta"
+END
+
+
+DEF TASK "CheckMilkA"
+    SET NAME "Conferir o leite"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "LOW"
+    SET THEME "KITCHEN"
+    SET DURATION <3H>
+
+    STEP "1" "CheckMilkA1"
+    STEP "2" "CheckMilkA2"
+    STEP "3" "CheckMilkA3"
+    STEP "4" "CheckMilkA4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : Check Milk v2
+CLONE DEED "SwipeLeft" "CheckMilkB1"
+    SET INSTRUCTIONS "Abrir a geladeira"
+END
+
+CLONE DEED "Tap1" "CheckMilkB2"
+    SET INSTRUCTIONS "Pegar o leite"
+END
+
+CLONE DEED "Hold3" "CheckMilkB3"
+    SET INSTRUCTIONS "Dar uma bela cheirada"
+END
+
+CLONE DEED "Hold5" "CheckMilkB4"
+    SET INSTRUCTIONS "Está muito ruim. Tente não vomitar."
+END
+
+DEF TASK "CheckMilkB"
+    SET NAME "Conferir o leite"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "LOW"
+    SET THEME "KITCHEN"
+    SET DURATION <3H>
+
+    STEP "1" "CheckMilkB1"
+    STEP "2" "CheckMilkB2"
+    STEP "3" "CheckMilkB3"
+    STEP "4" "CheckMilkB4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+
+
+
+REM : ------------------------------------------------
+REM : Define Task Set
+
+DEF TASKSET "GenericTasks"
+    ADDTASK "ChannelSurf"
+    ADDTASK "ChangeBatteriesRemote"
+    ADDTASK "FlushFish"
+    ADDTASK "CleanHouse"
+    ADDTASK "CleanTheGutters"
+    ADDTASK "WashDishes1"
+    ADDTASK "WashDishes2"
+    ADDTASK "WashDishes3"
+    ADDTASK "MessWithThermo"
+    ADDTASK "UnclogToilet"
+    ADDTASK "PlayCheckers"
+    ADDTASK "MakeBed"
+    ADDTASK "ChargeElectronics"
+    ADDTASK "PickWeeds"
+    ADDTASK "WaterPlants"
+    ADDTASK "PickWindowHerbs"
+    ADDTASK "ToastBagel"
+    ADDTASK "SortRecyclables"
+    ADDTASK "CatchSpider"
+    ADDTASK "KiddiePool"
+    ADDTASK "Birdhouse"
+    ADDTASK "RearrangeTupperware1"
+    ADDTASK "RearrangeTupperware2"
+    ADDTASK "OhNoAnts2"
+    ADDTASK "FixTV"
+    ADDTASK "MicrowaveSoup"
+    ADDTASK "NiceTablecloth"
+    ADDTASK "Chimney1"
+    ADDTASK "Chimney2"
+    ADDTASK "GreetNeighbor"
+    ADDTASK "SetTable"
+    ADDTASK "ExpiredFood"
+    ADDTASK "MopFloor"
+    ADDTASK "LeftoversFridge"
+    ADDTASK "PlasticSouvenirCups"
+    ADDTASK "BirdWatch"
+    ADDTASK "MakeIceCubes"
+    ADDTASK "HosePatioFurniture"
+    ADDTASK "CleanShowerCurtain"
+    ADDTASK "PutAwayLaundry"
+    ADDTASK "CleanFancyDishes"
+    ADDTASK "HangFrame"
+    ADDTASK "PutBooksAway"
+    ADDTASK "PaintSpill"
+    ADDTASK "FoldLaundry"
+    ADDTASK "HavePicnic"
+    ADDTASK "Mahjong1"
+    ADDTASK "Mahjong2"
+    ADDTASK "PlayShogi"
+    ADDTASK "CheckMilkA"
+    ADDTASK "CheckMilkB"
+END

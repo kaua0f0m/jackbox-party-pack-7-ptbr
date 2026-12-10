@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "O primeiro sinal de que você está assistindo a um filme de terror muito artístico",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "30 minutos examinando a “ideia de um Lobisomem”|Falam “Barthelona”|O verdadeiro assassino é “a sociedade”",
+   "n": "SafetyQuips"
+  }
+ ]
+}

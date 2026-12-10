@@ -1,0 +1,26 @@
+MAIN(Grandma): O quê?
+-POLITE-> Oi, vovó! Está tendo um bom aniversário?
+-OLD-> Então, como é ter 666?
+-INSULT-> Ainda de pé, seu saco de ossos velho?
+
+POLITE(Grandma): Não! Está frio demais! Cadê a sopa de que eu gosto? No meu tempo, existia uma coisinha chamada respeito!
+-RANT2-> Bem, eu...
+-RANT2-> Sopa?
+-INSULT-> No seu tempo, Lúcifer usava fralda.
+
+RANT2(Grandma): Ninguém se arruma mais para andar de avião! A televisão está deixando os jovens moles! Vote no Getúlio!
+-RANT3-> Na verdade, isso não...
+-RANT3-> O Juscelino realmente nos deu as rodovias...
+-INSULT-> Você cheira a chulé, vovó.
+
+RANT3(Grandma): A dança de hoje é indecente demais! No meu tempo ninguém precisava de ovo para fazer bolo instantâneo! Exijo redes de proteção social, mas só quando me beneficiarem pessoalmente!
+-POLITE-> Claro, mas fora isso, você está bem?
+-SUCCESS->(Se afastar em silêncio e considerar um sucesso)
+
+OLD(Grandma): Terrível! As minhas costas doem! Os meus dentes estão cheios de buracos! Os meus chifres estão quebradiços e escamosos! A remela dos meus olhos pesa de um lado da cabeça!
+-RANT2-> Hã, sinto muito ouvir isso.
+-INSULT-> Ah, ninguém liga.
+
+INSULT(Grandma): O que você disse?!
+-RANT2-> Eu disse, me conte todas as suas maravilhosas queixas chatas!
+-SUCCESS-> Esquece isso, vou pegar bolo.

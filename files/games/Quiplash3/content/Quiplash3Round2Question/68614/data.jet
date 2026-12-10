@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "O nome das novas memórias de partir o coração do Shrek",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "Até Ogros Podem Encontrar o Amor|A Fiona Nunca Me Amou, Não de Verdade|Eu Sou o Shrek: A Minha História Triste",
+   "n": "SafetyQuips"
+  }
+ ]
+}

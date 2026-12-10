@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Três perguntas que você DEVE fazer ao proprietário antes de comprar uma casa",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "quão assombrada ela é?|qual é o melhor lugar para chorar|eles vão visitar?|que cheiro é esse?|é à prova de Godzilla?|filmaram Operação Cupido aqui?|esse é o rodapé original?|é um bom bairro escolar?|posso comprar só metade?",
+   "n": "SafetyQuips"
+  }
+ ]
+}

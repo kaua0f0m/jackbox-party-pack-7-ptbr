@@ -1,0 +1,69 @@
+{
+ "payload": [
+  {
+   "id": "EAT_BUGS",
+   "name": "GATINHO BONZINHO! Coma os insetos",
+   "taskIdToSpawn": "AudienceGiveKittyTreat"
+  },
+  {
+   "id": "POSE_FOR_PIC",
+   "name": "GATINHO BONZINHO! Faça pose para a foto da rede social",
+   "taskIdToSpawn": "AudienceTakeKittyPic"
+  },
+  {
+   "id": "SHOW_BELLY",
+   "name": "GATINHO BONZINHO! Role e mostre a barriga",
+   "taskIdToSpawn": "AudiencePetKitty"
+  },
+  {
+   "id": "SHOW_CLAWS",
+   "name": "GATINHO BONZINHO! Deixe seus diabinhos cortarem as suas garras",
+   "taskIdToSpawn": "AudienceClipClaws"
+  },
+  {
+   "id": "FIGHT_VACUUM",
+   "name": "GATINHO MAL-CRIADO! Brigue com o robô aspirador",
+   "taskIdToSpawn": "AudienceFixVacuum"
+  },
+  {
+   "id": "DESTROY_LITTER",
+   "name": "GATINHO MAL-CRIADO! Destrua a caixa de areia",
+   "taskIdToSpawn": "AudienceCleanLitter"
+  },
+  {
+   "id": "LAY_ON_LAPTOP",
+   "name": "GATINHO MAL-CRIADO! Deite no notebook e se recuse a sair",
+   "taskIdToSpawn": "AudienceMoveKitty"
+  },
+  {
+   "id": "VOMIT",
+   "name": "GATINHO MAL-CRIADO! Vomite nos lençóis limpinhos",
+   "taskIdToSpawn": "AudienceVetTrip"
+  },
+  {
+   "id": "DART_OUT",
+   "name": "GATINHO MAL-CRIADO! Dispare pela porta da frente e suma",
+   "taskIdToSpawn": "AudienceFindKitty"
+  },
+  {
+   "id": "SCRATCH_CHAIR",
+   "name": "GATINHO MAL-CRIADO! Arranhe a poltrona boa",
+   "taskIdToSpawn": "AudienceScoldKitty"
+  },
+  {
+   "id": "KNOCK_ITEMS",
+   "name": "GATINHO MAL-CRIADO! Derrube objetos aleatórios da mesa",
+   "taskIdToSpawn": "AudiencePickUp"
+  },
+  {
+   "id": "PAW_WATER",
+   "name": "GATINHO MAL-CRIADO! Enfie a pata no copo d'água do dono",
+   "taskIdToSpawn": "AudienceGetWater"
+  },
+  {
+   "id": "SHOW_BELLY_TRAP",
+   "name": "GATINHO MAL-CRIADO! Role e mostre a barriga (mas é uma armadilha)",
+   "taskIdToSpawn": "AudiencePetKittyScratch"
+  }
+ ]
+}

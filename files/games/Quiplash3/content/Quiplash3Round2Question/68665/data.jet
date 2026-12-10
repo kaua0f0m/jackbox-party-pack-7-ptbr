@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "O que a boneca assustadora da loja de antiguidades está tentando te dizer com os olhos",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "me mate|me leva para casa, papai|Eu posso te dar poderes com que você só sonhou",
+   "n": "SafetyQuips"
+  }
+ ]
+}

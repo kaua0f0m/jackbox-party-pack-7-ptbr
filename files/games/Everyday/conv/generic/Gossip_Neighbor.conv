@@ -1,0 +1,18 @@
+MAIN(Gossipy Neighbor): O que o Han e o Sean estavam fazendo no gramado do Sean ao amanhecer?!
+-FIGHT-> Brigando
+-SMOOCH-> Se beijando
+-ASTRO-> Astrofísica
+-NONE-> Não é da minha conta
+
+
+FIGHT(Gossipy Neighbor): Continue!
+-SUCCESS-> Com PALAVRAS!!!
+
+SMOOCH(Gossipy Neighbor): Continue!
+-SUCCESS-> Com a língua!!!
+
+ASTRO(Gossipy Neighbor): Astrofísica romântica?
+-SUCCESS-> Existe outro tipo?
+
+NONE(Gossipy Neighbor): Você é um chato.
+-FAILURE-> Ah, certo... humanos espionam uns aos outros por diversão.

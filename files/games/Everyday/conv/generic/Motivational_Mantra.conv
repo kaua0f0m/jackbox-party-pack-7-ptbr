@@ -1,0 +1,16 @@
+MAIN(Motivational Cassette Tape): Você é lindo por dentro e por fora.
+-REASSURE-> Eu sou lindo por dentro e por fora.
+-DOUBT-> Eu sou um lixo.
+
+DOUBT(Motivational Cassette Tape):*desligado*
+-FAILURE-> Não me sinto melhor por algum motivo.
+
+REASSURE(Motivational Cassette Tape): Você consegue realizar qualquer coisa.
+-DESPAIR-> A minha vida está um caos.
+-BELIEVEINYOURSELF-> Eu consigo realizar qualquer coisa.
+
+DESPAIR(Motivational Cassette Tape):*desligado*
+-FAILURE-> Estou condenado! Condenado!
+
+BELIEVEINYOURSELF(Motivational Cassette Tape): Você vai superar o dia de hoje. Está tudo bem.
+-SUCCESS-> Eu vou superar o dia de hoje. Está tudo bem.

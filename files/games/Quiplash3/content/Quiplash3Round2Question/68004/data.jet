@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "O teste de personalidade que o BuzzFeed se recusa a publicar",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "Qual pão de fermentação natural que deu errado você é?|De que jeito VOCÊ derrubaria o governo?|Qual mapa do Santo Graal combina mais com a sua personalidade?",
+   "n": "SafetyQuips"
+  }
+ ]
+}

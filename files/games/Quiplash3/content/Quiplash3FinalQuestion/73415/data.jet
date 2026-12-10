@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Vamos ser positivos! Diga três coisas que você está ansioso para fazer!",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "Quiplash 4|Quiplash 5|Quiplash: A Montanha-Russa|férias na praia|uma caipirinha|tirar areia das meias|o próximo filme de super-herói|a não ser que seja idiota|provavelmente vai ser idiota",
+   "n": "SafetyQuips"
+  }
+ ]
+}

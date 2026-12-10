@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Três nomes que servem tanto para cachorro quanto para brinquedo adulto",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "Pintado|Rex|Coelho|Turbinado|Relâmpago|Seu Alegria|Au Au|Faísca|Sir Latido",
+   "n": "SafetyQuips"
+  }
+ ]
+}

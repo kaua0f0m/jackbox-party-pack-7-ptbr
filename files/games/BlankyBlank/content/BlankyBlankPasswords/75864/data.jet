@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "Parque Nacional de Yellowstone",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "place",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "nature",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "medium",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "amarelo",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "Yellowstone National Park|Yellowstone|Yellowstone Park|Yellow Stone|Yellow Stone Park|Yellow Stone National Park|Yellowstones National Park|Yellow Stones National Park|Yellowstones Park|Yellow Stones Park|Yellowstones|Yellow Stones",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

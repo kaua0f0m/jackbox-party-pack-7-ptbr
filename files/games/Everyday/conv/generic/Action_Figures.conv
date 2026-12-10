@@ -1,0 +1,18 @@
+MAIN(Supertremendous Man): Saudações, herói! Preciso da sua ajuda para derrotar o Dr. Planomau.
+-YES-> Vou picá-lo com a minha espada laser!
+-NAH-> Hmm, é melhor eu ir ver TV.
+
+NAH(Supertremendous Man): Por favor, não abandone a Cidade dos Arranha-Céus na hora de maior necessidade!
+-FAILURE-> Estou velho demais para brincar de boneco. Cadê o controle remoto?
+-YES-> Beleza, vou fulminar o Dr. Planomau com a minha visão de calor.
+
+YES(Dr Vileplan): Muahaha! Quando eu soltar a minha Mecha-Vaca, a Cidade dos Arranha-Céus está condenada!
+-DOOMED-> Acho que o Dr. Planomau vence esta rodada.
+-NOTSOFAST-> Não tão rápido, doutor. Bam! Pow! Kabum!
+
+DOOMED(Dr Vileplan): Sério? Você vai simplesmente me deixar ganhar?
+-NOTSOFAST-> Não, eu estava te enganando... para poder te fulminar com o meu raio hiper! ZZZORCH!
+-FAILURE-> Não quero mais brincar de super-herói. Cadê o controle remoto?
+
+NOTSOFAST(Supertremendous Man): Viva! Você matou o Dr. Planomau e salvou a cidade!
+-SUCCESS-> Tudo num dia de trabalho do maior herói do mundo!

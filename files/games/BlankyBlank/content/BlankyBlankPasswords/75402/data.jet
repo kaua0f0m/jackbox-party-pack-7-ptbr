@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "O Poderoso Chefinho",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "story",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "animation",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "medium",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "chefe|bebê",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "The Boss Baby|Boss Baby|bossbaby|the bossbaby",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

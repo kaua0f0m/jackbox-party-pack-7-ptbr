@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Três coisas que um bilhão de bilhetes te dão no balcão de prêmios do fliperama",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "borrachas legais|uma pulseira de estalo|a Presidência da República|o tigre de pelúcia|a camiseta do Bob Esponja|um milhão de fantoches de dedo|um carro esportivo|um apartamento de três quartos|uma apendicectomia",
+   "n": "SafetyQuips"
+  }
+ ]
+}

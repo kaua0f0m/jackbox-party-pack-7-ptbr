@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Três jeitos de “fazer amor” sem contato físico",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "olhares intensos|sorrisos severos|piscadelas hardcore|escrever um poema|cantar uma música|construir um presunto|sussurrar segredos|gritar declarações|cantar palavrões",
+   "n": "SafetyQuips"
+  }
+ ]
+}

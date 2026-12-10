@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "As três coisas mais surpreendentes escondidas debaixo das almofadas do sofá",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "calça perdida|alma humana|sanduíche de frango|o seu último sofá | moedas escondidas no segundo sofá | sanduíche|um mafioso|um cadáver|dinheiro para esquecer o que você viu",
+   "n": "SafetyQuips"
+  }
+ ]
+}

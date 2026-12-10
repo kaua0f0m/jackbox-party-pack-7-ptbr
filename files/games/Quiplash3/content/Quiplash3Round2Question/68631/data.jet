@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "O que Júpiter fala dos outros planetas quando fica bêbado",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "Eu faço cocô maior que Mercúrio|Arruma uma vida, Terra! Trocadilho intencional!|Netuno está em órbita própria",
+   "n": "SafetyQuips"
+  }
+ ]
+}

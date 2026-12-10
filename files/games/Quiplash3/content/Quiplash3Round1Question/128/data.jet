@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Seus peixes estão entediados! Coloque no aquário <BLANK> para entretê-los.",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "um humorista de stand-up minúsculo|Nintendo 64|livro “Histórias para Aquecer o Coração”",
+   "n": "SafetyQuips"
+  }
+ ]
+}

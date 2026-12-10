@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Os gregos inventaram a democracia, mas poucos sabem que também inventaram <BLANK>",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "depressão|um jeito melhor de fazer bolinho de batata|a ideia de pássaros",
+   "n": "SafetyQuips"
+  }
+ ]
+}

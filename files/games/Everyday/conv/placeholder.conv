@@ -1,0 +1,17 @@
+MAIN(Jackbox): Oi, esta é uma conversa provisória para diálogos que ainda não foram escritos.
+-BUG-> O conteúdo não devia estar pronto a esta altura?
+-UNDERSTAND-> Fazer jogos é difícil.
+-BUG-> Isto é um bug?
+
+BUG(Jackbox): Depende. O jogo já foi lançado?
+-RELEASEYES-> Sim
+-RELEASENO-> Não
+
+RELEASENO(Jackbox): Ah, graças a Deus. Enfim, volte para o jogo.
+-SUCCESS-> Foi um prazer.
+
+RELEASEYES(Jackbox): Hã, então sim, isto é um bug.
+-SUCCESS-> Vou ao help.jackboxgames.com e vou relatar isto imediatamente.
+
+UNDERSTAND(Jackbox): Valeu! Aproveite os seus pontos!
+-SUCCESS-> Ah, vou sim. Vou sim.

@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "<ARTICLE> beer | beer|<ARTICLE> six pack | six pack|<ARTICLE> six pack of beer | six pack of beer|<ARTICLE> beer bottle | beer bottle|<ARTICLE> beer can | beer can|<ARTICLE> bottle of beer | bottle of beer|<ARTICLE> six-pack | six-pack|<ARTICLE> six-pack of beer | six-pack of beer|<ARTICLE>  6 pack | 6 pack|<ARTICLE> 6 pack of beer | 6 pack of beer|<ARTICLE> 6-pack | 6-pack|<ARTICLE> 6-pack of beer | 6-pack of beer",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "(Schmitty gets choked up) A beer centerpiece for Dad. Ah boy, that just really hits me right in the heart. (belches) Excuse me.",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Se o jantar de Dia dos Pais fosse tradição, qual seria o enfeite da mesa?",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "um Big Mouth Billy Bass|um buquê de chaves de fenda|um balde de cerveja Skol",
+   "n": "SafetyQuips"
+  }
+ ]
+}

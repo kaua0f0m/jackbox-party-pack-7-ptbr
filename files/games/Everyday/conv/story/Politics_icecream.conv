@@ -1,0 +1,14 @@
+MAIN(Fellow Student): Ouvi dizer que você tem... “a coisa gelada”?
+-PASSWORD-> Qual é a senha?
+-MONEY-> Depende. Você tem o dinheiro?
+-NAIVE-> Não, só trouxe este sorvete ilegal!
+
+PASSWORD(Fellow Student): ...“Pistache.”
+-SUCCESS-> Esqueci se essa é a senha, mas provavelmente tá de boa.
+
+MONEY(Fellow Student): Qual é, cara, eu pago!
+-SUCCESS-> Tá bom, mas você me deve uma das grandes.
+
+NAIVE(Fellow Student): Fale baixo, cara!
+-NAIVE2-> MAS EU SÓ ESTOU FALANDO DESTE ÓTIMO SORVETE ILEGAL!
+-SUCCESS-> Ah, certo! Crimes.

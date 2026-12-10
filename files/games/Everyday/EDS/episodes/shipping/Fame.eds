@@ -1,0 +1,351 @@
+DEF EPISODE "Fame"
+    SET CHOOSABLE TRUE
+    SET EMERGENCY "EmergencyTasks"
+    SET NAME "Você Tem Que Ser Fera nas Fotos"
+    SET DESCRIPTION "Hollywood chegou à nossa cidadezinha. Um <font color='#AF0000'>filme de grande orçamento</font> está sendo rodado por perto e a família está determinada a provar a fama."
+    SET SUCCESS_MESSAGE "Imaginem a empolgação aqui embaixo ao ver um dos nossos estampado na telona. Vocês lembraram de inserir aquelas mensagens subliminares que pedimos, né?"
+    SET FAILURE_MESSAGE "Infelizmente, os seus 15 minutos de fama acabaram. Pelo visto, uma família de diabos de desenho animado não é a propriedade de entretenimento viável que a Jackbox Games achava."
+
+
+    REM : ------------------------------
+
+    REM : SCORE TARGETS
+    INCLUDE "../templates/default/score_target.eds"
+    
+    REM : TASK SCHEDULE
+    INCLUDE "../templates/default/schedule.eds"
+    
+    REM : MEALS
+    INCLUDE "../templates/default/meals.eds"
+
+    REM : ------------------------------
+     
+    REM : ROUND 1 STORY TASKS
+    SCHEDULE TASK "FameAudition" <1 10:00>
+    SCHEDULE TASK "FameAuditionParent" <1 13:00>
+    SCHEDULE TASK "SneakFilmSet" <1 15:00>
+         
+    REM : ROUND 2 STORY TASKS
+    SCHEDULE TASK "FameCallProducer" <2 8:00>
+    SCHEDULE TASK "FameRehearseLines" <2 10:00>
+    SCHEDULE TASK "FameShowUpHotel" <2 13:00>
+    SCHEDULE TASK "MeetBilly" <2 15:00>
+    
+    REM : ROUND 3 STORY TASKS
+    SCHEDULE TASK "TakeSelfieBilly" <3 8:00>
+    SCHEDULE TASK "FilmBigScene" <3 10:00>
+    SCHEDULE TASK "DrivePremiere" <3 13:00>
+    SCHEDULE TASK "SignAutographs" <3 15:00>
+
+END
+
+
+REM : ------------------------------
+
+REM : Define this episode's story tasks below
+
+REM : Audition to play the adorable child sidekick
+CLONE DEED "Hold3" "FameAudition1"
+    SET INSTRUCTIONS "Estudar as suas falas"
+END
+
+CLONE DEED "SwipeRight" "FameAudition2"
+    SET INSTRUCTIONS "Jogar o roteiro fora e improvisar"
+END
+
+CLONE DEED "Tap3" "FameAudition3"
+    SET INSTRUCTIONS "Soltar uns bordões adoráveis"
+END
+
+CLONE DEED "Rotate360" "FameAudition4"
+    SET INSTRUCTIONS "Dar um giro fofinho"
+END
+
+DEF TASK "FameAudition"
+    SET NAME "Fazer teste para o papel do ajudante criança adorável"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "FameAudition1"
+    STEP "2" "FameAudition2"
+    STEP "3" "FameAudition3"
+    STEP "4" "FameAudition4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : Audition to play 'Cop #2'
+CLONE DEED "SwipeBase" "FameAuditionParent1"
+    SET INSTRUCTIONS "Apertar a mão do produtor"
+    SET DIRECTION "UP,DOWN,UP,DOWN"
+END
+
+CLONE DEED "ScrubMedium" "FameAuditionParent2"
+    SET INSTRUCTIONS "Tentar enxugar o suor da mão dela"
+END
+
+CLONE DEED "SwipeLeft" "FameAuditionParent3"
+    SET INSTRUCTIONS "Derramar água no produtor sem querer"
+END
+
+CLONE DEED "Hold3" "FameAuditionParent4"
+    SET INSTRUCTIONS "Sair da sala de costas, devagar"
+END
+
+DEF TASK "FameAuditionParent"
+    SET NAME "Fazer teste para o papel do “Policial nº 2”"
+    SET CAPTAIN "ADULTS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "FameAuditionParent1"
+    STEP "2" "FameAuditionParent2"
+    STEP "3" "FameAuditionParent3"
+    STEP "4" "FameAuditionParent4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : Sneak on to film set
+CLONE DEED "SwipeUp" "SneakFilmSet1"
+    SET INSTRUCTIONS "Pular a barreira de concreto"
+END
+
+CLONE DEED "Tap3" "SneakFilmSet2"
+    SET INSTRUCTIONS "Passar na ponta dos pés pelo serviço de bufê"
+END
+
+CLONE DEED "Hold2" "SneakFilmSet3"
+    SET INSTRUCTIONS "Espiar dentro do trailer ao lado"
+END
+
+CLONE DEED "Nothing3" "SneakFilmSet4"
+    SET INSTRUCTIONS "Meu Deus, é o galã adolescente Billy O'Brien!!!"
+END
+
+DEF TASK "SneakFilmSet"
+    SET NAME "Entrar escondido no set do filme ao lado"
+    SET CAPTAIN "TEENS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "SneakFilmSet1"
+    STEP "2" "SneakFilmSet2"
+    STEP "3" "SneakFilmSet3"
+    STEP "4" "SneakFilmSet4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : ------------------------------------------
+
+REM : Call producer to ask for second audition
+CLONE DEED "PhoneID" "FameCallProducer1"
+    SET INSTRUCTIONS "Ligar para os Estúdios Onipresentes"
+    SET CONTENT_ID "OMNI"
+END
+
+CLONE DEED "DialogID" "FameCallProducer2"
+    SET INSTRUCTIONS "Implorar por uma segunda audição"
+    SET CONTENT_ID "FAME_BEG"
+END
+
+DEF TASK "FameCallProducer"
+    SET NAME "Ligar para o produtor pedindo uma segunda audição"
+    SET CAPTAIN "ADULTS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "FameCallProducer1"
+    STEP "2" "FameCallProducer2"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" SUCCESS FAILURE
+END
+
+REM : Rehearse lines with your co-star
+CLONE DEED "DialogID" "FameRehearseLines"
+    SET INSTRUCTIONS "Ensaiar as suas falas"
+    SET CONTENT_ID "FAME_REHEARSE"
+END
+
+DEF TASK "FameRehearseLines"
+    SET NAME "Ensaiar as falas com o seu parceiro de cena"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "FameRehearseLines"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Show up at producer's hotel room in costume
+CLONE DEED "Nothing3" "FameShowUpHotel1"
+    SET INSTRUCTIONS "Você é preso imediatamente"
+END
+
+CLONE DEED "Nothing3" "FameShowUpHotel2"
+    SET INSTRUCTIONS "Você não ficou com o papel"
+END
+
+DEF TASK "FameShowUpHotel"
+    SET NAME "Aparecer fantasiado no quarto de hotel do produtor"
+    SET CAPTAIN "ADULTS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "FameShowUpHotel1"
+    STEP "2" "FameShowUpHotel2"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" SUCCESS FAILURE
+END
+
+REM : Meet teen heartthrob Billy O'Brien!
+CLONE DEED "DialogID" "MeetBilly"
+    SET INSTRUCTIONS "Falar com o superastro Billy O'Brien!"
+    SET CONTENT_ID "FAME_BILLY"
+END
+
+DEF TASK "MeetBilly"
+    SET NAME "Conhecer o galã adolescente Billy O'Brien!"
+    SET CAPTAIN "TEENS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "MeetBilly"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : ----------------------------------------------
+
+REM : Take selfie with Billy O'Brien!
+CLONE DEED "Tap1" "TakeSelfieBilly1"
+    SET INSTRUCTIONS "Diga xis!"
+END
+
+CLONE DEED "Tap1" "TakeSelfieBilly2"
+    SET INSTRUCTIONS "Mais uma por segurança..."
+END
+
+CLONE DEED "Tap1" "TakeSelfieBilly3"
+    SET INSTRUCTIONS "Agora uma engraçada..."
+END
+
+CLONE DEED "Tap1" "TakeSelfieBilly4"
+    SET INSTRUCTIONS "Só mais uma..."
+END
+
+CLONE DEED "Tap1" "TakeSelfieBilly5"
+    SET INSTRUCTIONS "A última, com certeza..."
+END
+
+CLONE DEED "Tap1" "TakeSelfieBilly6"
+    SET INSTRUCTIONS "Melhores amigos para sempre!!!"
+END
+
+DEF TASK "TakeSelfieBilly"
+    SET NAME "Tirar uma selfie com o Billy O'Brien!"
+    SET CAPTAIN "TEENS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "TakeSelfieBilly1"
+    STEP "2" "TakeSelfieBilly2"
+    STEP "3" "TakeSelfieBilly3"
+    STEP "4" "TakeSelfieBilly4"
+    STEP "5" "TakeSelfieBilly5"
+    STEP "6" "TakeSelfieBilly6"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" "5" FAILURE
+    NEXT "5" "6" FAILURE
+    NEXT "6" SUCCESS FAILURE
+END
+
+REM : Film the big scene
+CLONE DEED "Instructions4" "FilmBigScene"
+    SET INSTRUCTIONS "Filmar a cena importante"
+
+    SET MECHANIC_0 "TAP_3"
+    SET INSTRUCTIONS_0 "Acertar a marca"
+    SET MECHANIC_1 "ROTATE_CLOCK"
+    SET INSTRUCTIONS_1 "Passar voando pelas suas falas"
+    SET MECHANIC_2 "TAP_HOLD"
+    SET INSTRUCTIONS_2 "Emocionar-se intensamente"
+    SET MECHANIC_3 "TAP_3"
+    SET INSTRUCTIONS_3 "Correr para o trailer para vomitar"
+END
+
+DEF TASK "FilmBigScene"
+    SET NAME "Filmar a cena importante"
+    SET ASKER_NAME "Ajudar a criança a filmar a cena importante"
+    SET HELPER_NAME "Filmar a sua cena importante com a ajuda de <ASKER>"
+    SET CAPTAIN "CHILDREN"
+    SET PARTICIPANT "MATURE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "FilmBigScene"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Drive to film premiere
+CLONE DEED "TravelCategory" "DrivePremiere"
+    SET INSTRUCTIONS "Dirigir até a estreia do filme"
+    SET CATEGORY "THEATER"
+END
+
+DEF TASK "DrivePremiere"
+    SET NAME "Dirigir até a estreia do filme"
+    SET CAPTAIN "MATURE"
+    SET PARTICIPANT "CHILDREN"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "DrivePremiere"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Sign autographs at the premiere
+CLONE DEED "ScrubXLong" "SignAutographs"
+    SET INSTRUCTIONS "Dar autógrafos para os seus fãs apaixonados"
+END
+
+DEF TASK "SignAutographs"
+    SET NAME "Dar autógrafos na estreia"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "SignAutographs"
+
+    NEXT "1" SUCCESS FAILURE
+END

@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "As três regras de ouro da academia de cama elástica",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "nada de pulo duplo|meias nos pés|quebrou, pagou|não quebre nada|sem processo|divirta-se|não pule com comida|não pule com bebida|não pule com a bexiga cheia",
+   "n": "SafetyQuips"
+  }
+ ]
+}

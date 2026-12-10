@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Os três passos para castrar um cavalo",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "ler livros|consultar especialistas|tomar um café da manhã leve|cumprimentar o cavalo|pedir desculpas|cortar|calçar as luvas|raspar a área|se perguntar como veio parar aqui",
+   "n": "SafetyQuips"
+  }
+ ]
+}

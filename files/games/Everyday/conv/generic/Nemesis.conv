@@ -1,0 +1,28 @@
+MAIN(Nemesis): Salve, vizinho! Sou eu, o seu arqui-inimigo! Está pronto para o nosso confronto final, covarde?
+-ENGAGE-> Em guarda, vilão!
+-RUNAWAY-> Você nunca vai me pegar, desgraçado imundo! 
+-TRICK-> Eu sei que você é, mas e eu, o que sou?
+-FORGOT-> Peraí, quem é você mesmo?
+
+
+ENGAGE(Nemesis): A minha vingança chegou! Espadas, quintal, cinco minutos!
+-SUCCESS-> Espero que você acredite no coração das cartas, porque é hora do duelo!
+
+
+RUNAWAY(Nemesis): Você nunca vai escapar! A minha fúria é eterna! 
+-FAILURE-> Hora de voltar a fugir!
+
+
+TRICK(Nemesis): Eu sou... eu sou... ai meu Deus, quem SOU eu?? Trinta anos desperdiçados!!
+-SUCCESS-> O jogo de palavras vence o dia! 
+
+
+FORGOT(Nemesis): Sou eu! O seu arqui-inimigo? Um ex-amigo que virou rival depois de uma grande traição?
+-SUCCESS-> Hmmm, não me lembra ninguém. Prazer em conhecer, mesmo assim!
+-TRYAGAIN-> Ohhh, é! Esse tapa-olho é novo?
+
+
+TRYAGAIN(Nemesis): Não. É o mesmo. Agora, está pronto para o nosso confronto final ou não?
+-ENGAGE-> Em guarda, vilão!
+-RUNAWAY-> Você nunca vai me pegar, desgraçado imundo! 
+-TRICK-> Eu sei que você é, mas e eu, o que sou?

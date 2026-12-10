@@ -1,0 +1,18 @@
+MAIN(Doctor): Por favor, descreva os seus sintomas.
+-BURNS-> Queima quando espirro
+-CLAM-> A pele está úmida e vibrando
+-HORNS-> Os meus chifres estão murchando
+-PULSE-> Pulsação negativa
+
+
+BURNS(Doctor): Durma oito horas.
+-SUCCESS-> Sexta à noite de sempre? Entendido!
+
+CLAM(Doctor): Durma oito horas.
+-SUCCESS-> Sexta à noite de sempre? Entendido!
+
+HORNS(Doctor): Chifres?
+-SUCCESS-> Ah, esquece, vou só dormir um pouco.
+
+PULSE(Doctor): Isso é impossível. Vá dormir.
+-SUCCESS-> Você é impossível!

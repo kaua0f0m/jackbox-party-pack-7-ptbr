@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "As três coisas que você precisa fazer no dia do seu casamento",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "se divertir|tirar um tempo a dois|evitar qualquer maldição de bruxa|brigar pelo preço do open bar|dançar|arrumar uma carona para a tia Cida|cortar o bolo|esfregar na cara um do outro|guardar rancor por anos",
+   "n": "SafetyQuips"
+  }
+ ]
+}

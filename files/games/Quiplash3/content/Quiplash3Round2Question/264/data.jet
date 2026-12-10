@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "A frase mais escandalosa do seu diário de sonhos",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "...e eram colegas de quarto!|Não consigo mais olhar para a minha professora de cerâmica do mesmo jeito|Eu vomitei de um jeito muito legal",
+   "n": "SafetyQuips"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+MAIN(Neighbor): Posso pegar meu frisbee de volta?
+-NEVER-> Jamais!
+-YEP-> É isso aí!
+-MAYBE-> Talvez!
+-PLEASE-> Leve! É amaldiçoado!
+
+
+NEVER(Neighbor): UÁÁÁ!!!!
+-FAILURE-> Por que eu afasto as pessoas?
+
+YEP(Neighbor): Obrigado!
+-SUCCESS-> Eu sou um herói.
+
+MAYBE(Neighbor): Você pode brincar com a gente.
+-SUCCESS-> Fechado!
+
+PLEASE(Neighbor): Acho que não.
+-SUCCESS-> Então como é que ele desafia a gravidade?!?!

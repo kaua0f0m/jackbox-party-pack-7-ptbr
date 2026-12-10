@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Reviravolta enorme! No fim das contas, o monstro era <BLANK> usando máscara o tempo todo!",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "capitalismo|um ursinho de pelúcia|um sundae de sorvete",
+   "n": "SafetyQuips"
+  }
+ ]
+}

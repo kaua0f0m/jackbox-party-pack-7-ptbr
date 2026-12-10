@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "Museu Metropolitano de Arte",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "place",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "cultural",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "hard",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "The Metropolitan Museum of Art|Metropolitan Museum of Art|The Met|Metropolitan Art Museum|Met|The Metropolitan Art Museum|The Metropolitan|Metropolitan Museum",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

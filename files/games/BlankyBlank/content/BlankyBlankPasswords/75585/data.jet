@@ -1,0 +1,29 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "katana",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "thing",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "hard",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "afiado",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "wakizashi|kantana",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

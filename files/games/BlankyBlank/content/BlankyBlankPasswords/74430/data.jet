@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "Edward Mãos de Tesoura",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "story",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "movie",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "medium",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "tesoura|tesouras|mãos",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "Edward Maos de Tesoura|Edward Scissorhands|Scissorhands|Scissorhand|Edward Scissorhand|Edward Scissor Hand|Scissor hand|Edward Scissor Hands",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

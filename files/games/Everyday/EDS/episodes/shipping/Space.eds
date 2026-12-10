@@ -1,0 +1,351 @@
+DEF EPISODE "Space"
+    SET CHOOSABLE TRUE
+    SET EMERGENCY "EmergencyTasks"
+    SET NAME "Diabos no Espaço"
+    SET DESCRIPTION "Do submundo ao <font color='#AF0000'>espaço sideral</font>, a família vai aonde nenhum diabo jamais foi quando é escolhida para ser lançada em órbita."
+    SET SUCCESS_MESSAGE "Este é um pequeno passo para o subúrbio, um salto gigantesco para os demônios. E vocês fizeram tudo isso pelo patrocinador, a ração para cães Poocho! Poocho, a primeira ração no espaço!"
+    SET FAILURE_MESSAGE "Nossos espiões na NASA dizem que o lançamento foi um fracasso lamentável. Se vocês tivessem levado a missão a sério, talvez tivessem mesmo saído da atmosfera. Já vimos treino melhor em vídeo de ioga de celebridade."
+
+
+    REM : ------------------------------
+
+    REM : SCORE TARGETS
+    INCLUDE "../templates/default/score_target.eds"
+    
+    REM : TASK SCHEDULE
+    INCLUDE "../templates/default/schedule.eds"
+    
+    REM : MEALS
+    INCLUDE "../templates/default/meals.eds"
+
+    REM : ------------------------------
+     
+    REM : ROUND 1 STORY TASKS
+    SCHEDULE TASK "SpaceTVAdult" <1 8:00>
+    SCHEDULE TASK "SpaceTVTeen" <1 8:00>
+    SCHEDULE TASK "SpaceTVKid" <1 8:00>
+    SCHEDULE TASK "SpaceBags" <1 11:00>
+    SCHEDULE TASK "DriveToNASA" <1 14:00>
+    SCHEDULE TASK "SpaceSim" <1 16:00>
+         
+    REM : ROUND 2 STORY TASKS
+    SCHEDULE TASK "SpaceToilet" <2 8:00>
+    SCHEDULE TASK "Centrifuge" <2 10:00>
+    SCHEDULE TASK "SpaceSwim" <2 13:00>
+    SCHEDULE TASK "MeetSkip" <2 15:00>
+
+    REM : ROUND 3 STORY TASKS
+    SCHEDULE TASK "OxygenScrubber" <3 8:00>
+    SCHEDULE TASK "PoochoPromo" <3 10:00>
+    SCHEDULE TASK "AstroFindBook" <3 13:00>
+    SCHEDULE TASK "BlastOff" <3 15:00>
+        
+END
+
+
+REM : ------------------------------
+
+REM : Define this episode's story tasks below
+
+REM : Do TV interview ADULT
+CLONE DEED "DialogID" "SpaceTVAdult"
+    SET INSTRUCTIONS "Dar entrevista para a TV"
+    SET CONTENT_ID "SPACE_PARENT"
+END
+
+DEF TASK "SpaceTVAdult"
+    SET NAME "Dar entrevista para a TV sobre ser a primeira família no espaço"
+    SET CAPTAIN "ADULTS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "SpaceTVAdult"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Do TV interview TEEN
+CLONE DEED "DialogID" "SpaceTVTeen"
+    SET INSTRUCTIONS "Dar entrevista para a TV"
+    SET CONTENT_ID "SPACE_TEEN"
+END
+
+DEF TASK "SpaceTVTeen"
+    SET NAME "Dar entrevista para a TV sobre ser o primeiro adolescente no espaço"
+    SET CAPTAIN "TEENS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "SpaceTVTeen"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Do TV interview KID
+CLONE DEED "DialogID" "SpaceTVKid"
+    SET INSTRUCTIONS "Dar entrevista para a TV"
+    SET CONTENT_ID "SPACE_KID"
+END
+
+DEF TASK "SpaceTVKid"
+    SET NAME "Dar entrevista para a TV sobre ser a primeira criança no espaço"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "SpaceTVKid"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Pack bags for space
+CLONE DEED "GatherID" "SpaceBags"
+    SET INSTRUCTIONS "Fazer as malas para o espaço"
+    SET CONTENT_ID "SPACE_SUPPLIES"
+END
+
+DEF TASK "SpaceBags"
+    SET NAME "Fazer as malas para o espaço"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "SpaceBags"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Drive to NASA for training
+CLONE DEED "TravelID" "DriveToNASA"
+    SET INSTRUCTIONS "Dirigir até a NASA"
+    SET CONTENT_ID "NASA"
+END
+
+DEF TASK "DriveToNASA"
+    SET NAME "Dirigir até a NASA para o treinamento"
+    SET ASKER_NAME "Arranjar carona até a NASA para o treinamento"
+    SET HELPER_NAME "Levar <ASKER> de carro até a NASA para o treinamento"
+    SET CAPTAIN "MATURE"
+    SET PARTICIPANT "YOUNG"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "DriveToNASA"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Train in space simulator
+CLONE DEED "Gizmos6" "SpaceSim"
+    SET INSTRUCTIONS "Treinar no simulador espacial"
+    SET NAME "Espaço-Tron 99"
+END
+
+DEF TASK "SpaceSim"
+    SET NAME "Treinar no simulador espacial"
+    SET ASKER_NAME "Pedir ajuda para treinar no simulador espacial"
+    SET HELPER_NAME "Ajudar <ASKER> a treinar no simulador espacial"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "SpaceSim"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : -----------------------------------------------------
+
+REM : Learn how to use space toilet
+CLONE DEED "Gizmos12" "SpaceToilet"
+    SET INSTRUCTIONS "Aprender a usar o vaso sanitário espacial"
+    SET NAME "Vaso Sanitário Espacial"
+    SET TEXT_GIZMO_CHANCE_RATIO 0
+END
+
+DEF TASK "SpaceToilet"
+    SET NAME "Aprender como usar o vaso sanitário espacial"
+    SET ASKER_NAME "Pedir ajuda para aprender como usar o vaso sanitário espacial"
+    SET HELPER_NAME "Ajudar <ASKER> a aprender como usar o vaso sanitário espacial"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "SpaceToilet"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Train in the centrifuge
+CLONE DEED "RotateBase" "Centrifuge"
+    SET INSTRUCTIONS "Gire pela Ciência!"
+    SET ROTATIONS_IN_DEG 2070
+END
+
+DEF TASK "Centrifuge"
+    SET NAME "Treinar na centrífuga"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "Centrifuge"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Train in swimming pool
+CLONE DEED "SwipeDown" "SpaceSwim1"
+    SET INSTRUCTIONS "Colocar o capacete"
+END
+
+CLONE DEED "SwipeDown" "SpaceSwim2"
+    SET INSTRUCTIONS "Descer na piscina"
+END
+
+CLONE DEED "ScrubLong" "SpaceSwim3"
+    SET INSTRUCTIONS "Avançar pela água"
+END
+
+CLONE DEED "Tap3" "SpaceSwim4"
+    SET INSTRUCTIONS "Pegar os brinquedos de piscina soltos"
+END
+
+DEF TASK "SpaceSwim"
+    SET NAME "Treinar na piscina da NASA"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "SpaceSwim1"
+    STEP "2" "SpaceSwim2"
+    STEP "3" "SpaceSwim3"
+    STEP "4" "SpaceSwim4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : Speak with legendary astronaught Commander Skip Moonely
+CLONE DEED "DialogID" "MeetSkip"
+    SET INSTRUCTIONS "Falar com o astronauta Comandante Skip Moonley"
+    SET CONTENT_ID "SPACE_SKIP"
+END
+
+DEF TASK "MeetSkip"
+    SET NAME "Falar com o lendário astronauta Comandante Skip Moonley"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "MeetSkip"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : ------------------------------------------------------------
+
+REM : Practice fixing oxygen scrubber
+CLONE DEED "Instructions5" "OxygenScrubber"
+    SET INSTRUCTIONS "Praticar o conserto do purificador de oxigênio"
+
+    SET MECHANIC_0 "TAP"
+    SET INSTRUCTIONS_0 "Remover a bolsa da Roupa de Resfriamento Líquido"
+    SET MECHANIC_1 "TAP_HOLD"
+    SET INSTRUCTIONS_1 "Tampar o buraco do desvio com uma toalha"
+    SET MECHANIC_2 "ROTATE_CLOCK"
+    SET INSTRUCTIONS_2 "Criar um “cinto” com um rolo de fita adesiva"
+    SET MECHANIC_3 "TAP"
+    SET INSTRUCTIONS_3 "Prender a bolsa na mangueira vermelha do traje"
+    SET MECHANIC_4 "SWIPE_DOWN"
+    SET INSTRUCTIONS_4 "Fixar a toalha no buraco do desvio"
+END
+
+DEF TASK "OxygenScrubber"
+    SET NAME "Praticar o conserto do purificador de oxigênio"
+    SET ASKER_NAME "Pedir ajuda para praticar o conserto do purificador de oxigênio"
+    SET HELPER_NAME "Ajudar <ASKER> a praticar o conserto do purificador de oxigênio"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "OxygenScrubber"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Pose for promotional photo
+CLONE DEED "NothingBase" "PoochoPromo1"
+    SET INSTRUCTIONS "Erguer o saco de “Poocho”, a ração patrocinadora da missão"
+    SET DURATION 3S
+    SET PARTICIPATION "ALL"
+END
+
+CLONE DEED "NothingBase" "PoochoPromo2"
+    SET INSTRUCTIONS "Sorrir e dizer “Poocho!”"
+    SET DURATION 3S
+    SET PARTICIPATION "ALL"
+END
+
+DEF TASK "PoochoPromo"
+    SET NAME "Posar para a foto de divulgação"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "PoochoPromo1"
+    STEP "2" "PoochoPromo2"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" SUCCESS FAILURE
+END
+
+REM : Find astrophyysics text book
+CLONE DEED "FindID" "AstroFindBook"
+    SET INSTRUCTIONS "Achar o livro de astrofísica"
+    SET CATEGORY "BOOK"
+END
+
+DEF TASK "AstroFindBook"
+    SET NAME "Achar o livro de astrofísica"
+    SET ASKER_NAME "Pedir ajuda para achar o livro de astrofísica"
+    SET HELPER_NAME "Ajudar <ASKER> a achar o livro de astrofísica"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "AstroFindBook"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : BLAST OFF!
+CLONE DEED "TapAll" "BlastOff"
+    SET INSTRUCTIONS "Esmague aquele botão grandão de lançamento!"
+END
+
+DEF TASK "BlastOff"
+    SET NAME "DECOLAR!"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "BlastOff"
+
+    NEXT "1" SUCCESS FAILURE
+END

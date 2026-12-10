@@ -1,0 +1,49 @@
+MAIN(Aunt Hecuba): Alô? Quem está ligando?
+-GRANDMA-> Você está convidado para a festa da Vovó Pazuzu
+-MURDER-> Você está convidado para um mistério de assassinato dos anos 1940
+-SCAM-> Você está perdendo economias fantásticas em longa distância!
+
+GRANDMA(Aunt Hecuba): Pazuzu? Odeio aquela velha chata! Esquece!
+-REASON-> Eu disse Pazuzu? Quis dizer... alguém de quem você gosta?
+-PIECE-> Então venha à festa e diga umas poucas e boas a ela!
+
+REASON(Aunt Hecuba): Sei. Me dê um bom motivo para ir a esta festa chata.
+-CAKE-> Bolo grátis
+-PIECE-> Você finalmente pode dizer umas poucas e boas a ela
+-TWENTY-> Te dou 20 pratas
+
+CAKE(Aunt Hecuba): Não é muito, mas aceito. Eu vou.
+-SUCCESS-> Tanto faz
+
+PIECE(Aunt Hecuba): Ha! Agora você fala a minha língua. Eu vou.
+-SUCCESS-> Já parei de ouvir
+
+TWENTY(Aunt Hecuba): Faça por R$ 50.
+-FINE-> Ugh. Tá bom.
+-NOWAY-> De jeito nenhum!
+
+NOWAY(Aunt Hecuba): Então esquece!
+-FINE-> Peraí! Eu pago!
+-FINE-> Peraí! Vou fingir que vou pagar!
+
+
+FINE(Aunt Hecuba): Caramba! Eu vou!
+-SUCCESS-> É bom que valha a pena.
+
+MURDER(Aunt Hecuba): Odeio essas coisas de encenação! É sempre o mordomo mesmo!
+-GRANDMA-> Brincadeira, é o aniversário da Vovó Pazuzu
+-ESCAPEROOM-> E que tal um jogo de fuga em vez disso?
+
+ESCAPEROOM(Aunt Hecuba): Não sei o que é isso.
+-GRANDMA-> Deixa pra lá. Estou tentando te convidar para o aniversário da Vovó Pazuzu.
+
+SCAM(Aunt Hecuba): Ah é? Conte mais!
+-BIGBAND-> A Internet Bandalarga tem um plano certo para todo mundo!
+-GRANDMA-> Brincadeira, é o aniversário da Vovó Pazuzu
+
+BIGBAND(Aunt Hecuba): E os limites de franquia de dados?
+-LIMITS-> Embora alguns planos tenham limites, a maioria dos usuários nunca os atinge.
+-GRANDMA-> Deixa pra lá. Estou tentando te convidar para o aniversário da Vovó Pazuzu.
+
+LIMITS(Aunt Hecuba): É o que todos dizem! Boa tentativa, golpista! *CLIQUE*
+-SUCCESS-> Vou mandar uma mensagem para ela sobre a festa depois.

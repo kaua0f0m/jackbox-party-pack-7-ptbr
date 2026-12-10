@@ -1,0 +1,398 @@
+DEF EPISODE "CousinVisit"
+    SET CHOOSABLE TRUE
+    SET EMERGENCY "EmergencyTasks"
+    SET NAME "Só Porque Sim"
+    SET DESCRIPTION "O seu <font color='#AF0000'>primo Rompo</font> nos escreveu dizendo que quer te visitar. Até se ofereceu para ajudar nas suas tarefas diárias! Tenho certeza de que os boatos de que é um encrenqueiro precoce são totalmente infundados."
+    SET SUCCESS_MESSAGE "O Rompo se divertiu muito! Ele nos contou que a sua casa é um ótimo lugar para monstros e demônios visitantes. Então prepare o quarto de hóspedes, porque temos vários espíritos travessos precisando de um lugar para cair. Literalmente."
+    SET FAILURE_MESSAGE "O primo Rompo foi meio problemático, e é com pesar que dizemos que vocês fizeram feio. Da próxima vez que um criptídeo visitar a cidade, sugerimos gastar mais tempo respondendo aos hábitos únicos dele e menos tempo tirando fotos tremidas para o álbum."
+
+
+    REM : ------------------------------
+
+    REM : SCORE TARGETS
+    INCLUDE "../templates/default/score_target.eds"
+    
+    REM : TASK SCHEDULE
+    INCLUDE "../templates/default/schedule.eds"
+    
+    REM : MEALS
+    INCLUDE "../templates/default/meals.eds"
+
+    REM : ------------------------------
+     
+    REM : ROUND 1 STORY TASKS
+    SCHEDULE TASK "GreetCousin" <1 8:00>
+    SCHEDULE TASK "RompoPhoto" <1 10:00>
+    SCHEDULE TASK "CousinGutters" <1 13:00>
+    SCHEDULE TASK "CousinRoof" <1 15:00>
+         
+    REM : ROUND 2 STORY TASKS
+    SCHEDULE TASK "DishesCousin" <2 8:00>
+    SCHEDULE TASK "FloorCleaner" <2 10:00>
+    SCHEDULE TASK "GatherSamosa" <2 13:00>
+
+    REM : ROUND 3 STORY TASKS
+    SCHEDULE TASK "HideFromCousin" <3 8:00>
+    SCHEDULE TASK "VacuumCousin" <3 10:00>
+    SCHEDULE TASK "SearchRompoGame" <3 13:00>
+    SCHEDULE TASK "FindCousinBag" <3 15:00>
+
+END
+
+
+REM : ------------------------------
+
+REM : Define this episode's story tasks below
+
+REM : Greet cousin at door
+CLONE DEED "SwipeLeft" "GreetCousin1"
+    SET INSTRUCTIONS "Abrir a porta para o primo"
+END
+
+CLONE DEED "DialogID" "GreetCousin2"
+    SET INSTRUCTIONS "Cumprimentar o primo Rompo"
+    SET CONTENT_ID "COUSINVISIT_GREET"
+END
+
+DEF TASK "GreetCousin"
+    SET NAME "Cumprimentar o primo Rompo na porta"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "GreetCousin1"
+    STEP "2" "GreetCousin2"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" SUCCESS FAILURE
+END
+
+REM : Take family photo with cousin Rompo
+CLONE DEED "Nothing3" "RompoPhoto"
+    SET INSTRUCTIONS "Espremam-se!"
+    SET PARTICIPATION "ALL"
+END
+
+DEF TASK "RompoPhoto"
+    SET NAME "Tirar a foto da família com o primo Rompo"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "RompoPhoto"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Clean gutters with cousin 
+CLONE DEED "QuickTap4" "CousinGutters1"
+    SET INSTRUCTIONS "Subir na escada"
+END
+
+CLONE DEED "ScrubMedium" "CousinGutters2"
+    SET INSTRUCTIONS "Limpar a sujeira"
+END
+
+CLONE DEED "SwipeUp" "CousinGutters3"
+    SET INSTRUCTIONS "Escorregar quando o primo Rompo derruba a escada"
+END
+
+CLONE DEED "Hold5" "CousinGutters4"
+    SET INSTRUCTIONS "Agarrar na calha por pura sobrevivência"
+END
+
+DEF TASK "CousinGutters"
+    SET NAME "Limpar as calhas com o primo"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "CousinGutters1"
+    STEP "2" "CousinGutters2"
+    STEP "3" "CousinGutters3"
+    STEP "4" "CousinGutters4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : Help cousin off roof
+
+CLONE DEED "Instructions4" "CousinRoof"
+    SET INSTRUCTIONS "Tirar o primo Rompo do telhado"
+
+    SET MECHANIC_0 "SWIPE_UP"
+    SET INSTRUCTIONS_0 "Puxar-se para cima"
+    SET MECHANIC_1 "TAP_HOLD"
+    SET INSTRUCTIONS_1 "Pegar a mão do Rompo"
+    SET MECHANIC_2 "TAP"
+    SET INSTRUCTIONS_2 "Colocar o Rompo nas costas"
+    SET MECHANIC_3 "TAP_3"
+    SET INSTRUCTIONS_3 "Descer"
+END
+
+DEF TASK "CousinRoof"
+    SET NAME "Tirar o primo Rompo do telhado"
+    SET ASKER_NAME "Pedir ajuda para tirar o primo Rompo do telhado"
+    SET HELPER_NAME "Ajudar <ASKER> a tirar o primo Rompo do telhado"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "CousinRoof"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : ------------------------------------
+
+REM : Do dishes with cousin
+CLONE DEED "Rotate90Counter" "DishesCousin1"
+    SET INSTRUCTIONS "Abrir a torneira"
+END
+
+CLONE DEED "ScrubMedium" "DishesCousin2"
+    SET INSTRUCTIONS "Esfregar o prato"
+END
+
+CLONE DEED "Nothing3" "DishesCousin3"
+    SET INSTRUCTIONS "Os seus pés estão ficando molhados..."
+END
+
+CLONE DEED "Hold5" "DishesCousin4"
+    SET INSTRUCTIONS "Tirar o pano que o primo Rompo deixou no ralo"
+END
+
+DEF TASK "DishesCousin"
+    SET NAME "Lavar a louça com o primo Rompo"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "DishesCousin1"
+    STEP "2" "DishesCousin2"
+    STEP "3" "DishesCousin3"
+    STEP "4" "DishesCousin4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : Run kitchen floor cleaner
+CLONE DEED "Gizmos3" "FloorCleaner"
+    SET INSTRUCTIONS "Passar o limpador de piso da cozinha"
+    SET NAME "Limpador de Piso"
+END
+
+DEF TASK "FloorCleaner"
+    SET NAME "Passar o limpador de piso da cozinha"
+    SET ASKER_NAME "Pedir ajuda para passar o limpador de piso da cozinha"
+    SET HELPER_NAME "Ajudar <ASKER> a passar o limpador de piso da cozinha"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "FloorCleaner"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Gather ingredients for samosa
+CLONE DEED "GatherLunch" "GatherSamosa"
+    SET INSTRUCTIONS "Reunir os ingredientes da samosa"
+    SET CONTENT_ID "SAMOSA"
+END
+
+DEF TASK "GatherSamosa"
+    SET NAME "Reunir os ingredientes da samosa com o primo Rompo"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "GatherSamosa"
+
+    NEXT "1" SUCCESS FAILURE
+
+    CONSEQUENCE SUCCESS "MakeSamosaCousin"
+END
+
+REM : Make Samosa with Cousin Rompo
+CLONE DEED "Rotate360" "MakeSamosaCousin1"
+    SET INSTRUCTIONS "Misturar a massa"
+END
+
+CLONE DEED "Tap1" "MakeSamosaCousin2"
+    SET INSTRUCTIONS "Esquentar óleo na panela"
+END
+
+CLONE DEED "SwipeUp" "MakeSamosaCousin3"
+    SET INSTRUCTIONS "Abrir a massa"
+END
+
+CLONE DEED "Nothing5" "MakeSamosaCousin4"
+    SET INSTRUCTIONS "Perceber o fogo na cozinha se espalhando..."
+END
+
+DEF TASK "MakeSamosaCousin"
+    SET NAME "Fazer samosa com o primo Rompo"
+    SET CAPTAIN "MATURE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "MakeSamosaCousin1"
+    STEP "2" "MakeSamosaCousin2"
+    STEP "3" "MakeSamosaCousin3"
+    STEP "4" "MakeSamosaCousin4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+
+    CONSEQUENCE SUCCESS "PutOutFireCousin"
+END
+
+REM : Put out fire
+CLONE DEED "Hold2" "PutOutFireCousin1"
+    SET INSTRUCTIONS "Usar o extintor"
+END
+
+CLONE DEED "SwipeUp" "PutOutFireCousin2"
+    SET INSTRUCTIONS "Jogar água"
+END
+
+CLONE DEED "ScrubMedium" "PutOutFireCousin3"
+    SET INSTRUCTIONS "Simplesmente pisar em cima"
+END
+
+DEF TASK "PutOutFireCousin"
+    SET NAME "Apagar o incêndio da cozinha causado pelo primo Rompo"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "PutOutFireCousin1"
+    STEP "2" "PutOutFireCousin2"
+    STEP "3" "PutOutFireCousin3"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" SUCCESS FAILURE
+END
+
+REM : ------------------------------------------
+
+REM : Hide from cousin
+CLONE DEED "SwipeLeft" "HideFromCousin1"
+    SET INSTRUCTIONS "Abrir o armário"
+END
+
+CLONE DEED "Hold3" "HideFromCousin2"
+    SET INSTRUCTIONS "Empurrar o irmão para fora"
+END
+
+CLONE DEED "SwipeRight" "HideFromCousin3"
+    SET INSTRUCTIONS "Bater a porta"
+END
+
+DEF TASK "HideFromCousin"
+    SET NAME "Se esconder do primo Rompo"
+    SET CAPTAIN "YOUNG"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "HideFromCousin1"
+    STEP "2" "HideFromCousin2"
+    STEP "3" "HideFromCousin3"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" SUCCESS FAILURE
+END
+
+REM : Vacuum rug with cousin
+CLONE DEED "Tap1" "VacuumCousin1"
+    SET INSTRUCTIONS "Ligar o aspirador"
+END
+
+CLONE DEED "Hold3" "VacuumCousin2"
+    SET INSTRUCTIONS "Passar no carpete"
+END
+
+CLONE DEED "Tap2" "VacuumCousin3"
+    SET INSTRUCTIONS "Está preso em alguma coisa"
+END
+
+CLONE DEED "Rotate180" "VacuumCousin4"
+    SET INSTRUCTIONS "Esvaziar o saco"
+END
+
+DEF TASK "VacuumCousin"
+    SET NAME "Aspirar o tapete com o primo Rompo"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "VacuumCousin1"
+    STEP "2" "VacuumCousin2"
+    STEP "3" "VacuumCousin3"
+    STEP "4" "VacuumCousin4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : Search for cousin's lost cup and ball game
+CLONE DEED "SearchID" "SearchRompoGame"
+    SET INSTRUCTIONS "Procurar o amado jogo de copo e bolinha perdido do primo Rompo"
+    SET CONTENT_ID "ROMPO"
+END
+
+DEF TASK "SearchRompoGame"
+    SET NAME "Procurar o amado jogo de copo e bolinha perdido do primo Rompo"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "SearchRompoGame"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Find cousin's backpack so they can leave
+CLONE DEED "FindCategory" "FindCousinBag"
+    SET INSTRUCTIONS "Achar a mochila do primo Rompo"
+    SET CATEGORY "BAGS"
+END
+
+DEF TASK "FindCousinBag"
+    SET NAME "Achar a mochila do primo Rompo para ele poder ir embora"
+    SET ASKER_NAME "Pedir ajuda para achar a mochila do primo Rompo para ele poder IR EMBORA"
+    SET HELPER_NAME "Ajudar <ASKER> a achar a mochila do primo Rompo para ele poder IR EMBORA"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "FindCousinBag"
+
+    NEXT "1" SUCCESS FAILURE
+END

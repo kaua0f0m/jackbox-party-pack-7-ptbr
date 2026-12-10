@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "As três coisas na lista de afazeres do Todo-Poderoso hoje",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "pensar em redesenhar os pássaros|parar aquele asteroide|descansar à tarde|tomar um café|ver as redes sociais|voltar a dormir|cortar a grama|fazer aula de surfe|encontrar a turma para comer tacos",
+   "n": "SafetyQuips"
+  }
+ ]
+}

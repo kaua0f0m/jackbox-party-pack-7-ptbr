@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Três jeitos de dar um up na sua velha e chata água",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "laranjas|pepinos|pregos enferrujados|gaseificar|sacudir|afogar uma cidade com ela|beber na montanha-russa|colocar um peixe dentro|jogar um rojão dentro",
+   "n": "SafetyQuips"
+  }
+ ]
+}

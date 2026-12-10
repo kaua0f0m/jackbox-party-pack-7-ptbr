@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Quais são as três coisas de que você precisa para a MELHOR. DESPEDIDA. DE SOLTEIRO. DE TODAS!!!???",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "bebidas|parceiros|um médico na discagem rápida|charutos|champanhe|fluidos|vinho barato|um urso pequeno|um forte instinto de sobrevivência",
+   "n": "SafetyQuips"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "fart|pass gas|cut one|pass wind|farting|passing gas|passing wind|cutting one|rip one|cut the cheese",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "Oh yeah, the oldest trick in the book! Doesn’t work on airplanes though. Believe me, I’ve tried.",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "A melhor forma de evitar que alguém sente do seu lado no ônibus",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "falar o quanto você ama o filme Velocidade Máxima|lamber de forma agressiva|apresentar o seu boneco de ventríloquo",
+   "n": "SafetyQuips"
+  }
+ ]
+}

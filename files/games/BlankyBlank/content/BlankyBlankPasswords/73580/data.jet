@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "Cachinhos Dourados e os Três Ursos",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "story",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "myth",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "easy",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "ouro",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "Cachinhos Dourados e os Tres Ursos|Goldilocks and the Three Bears|Goldilocks|Goldielocks and the three bears|Goldylocks|Goldylocks and the three bears|Goldielocks|The Three Bears",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

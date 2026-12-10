@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "As três coisas mais difíceis de ser o Mario",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "pesadelos com o Bowser|assadura de lançar bolas de fogo|nome sujo|bigode sempre coçando|pular tanto faz mal aos joelhos|não consegue se concentrar no encanamento|lembra de toda vez que morre|não usa o diploma de podologia|não consegue começar a carreira de cantor",
+   "n": "SafetyQuips"
+  }
+ ]
+}

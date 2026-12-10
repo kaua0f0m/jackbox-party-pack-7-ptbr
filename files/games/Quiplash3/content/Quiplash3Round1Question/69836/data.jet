@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "Schmitty",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "Well, that’s just mean. Why do I put up with this abuse?",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "A pior coisa para descobrir que o seu filho de cinco anos está desenhando",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "o seu rosto com chifres de diabo|o pônei de estimação que nunca vão ter|o sol com cara de triste",
+   "n": "SafetyQuips"
+  }
+ ]
+}

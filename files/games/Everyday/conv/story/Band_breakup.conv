@@ -1,0 +1,18 @@
+MAIN(Breakup): Por que a sua banda está acabando?
+-EGO-> Egos demais
+-SOLD-> Nos vendemos
+-SOLO-> Vou seguir carreira solo
+-MUSIC-> A música vinha em primeiro lugar
+
+
+EGO(Breakup): De partir o coração
+-SUCCESS-> Por favor, respeitem a nossa privacidade neste momento
+
+SOLD(Breakup): Óbvio
+-SUCCESS-> Por favor, comprem uns produtos na saída
+
+SOLO(Breakup): Qual de vocês você era mesmo?
+-SUCCESS-> Não tenho os fãs que pensei que tinha
+
+MUSIC(Breakup): De partir o coração
+-SUCCESS-> Por favor, respeitem a nossa privacidade neste momento

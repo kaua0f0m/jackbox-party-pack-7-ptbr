@@ -1,0 +1,17 @@
+MAIN(Neighbor): Uau. E por que você se rendeu a este carro novo?
+-MILEAGE-> Faz uma quilometragem ótima
+-SEATS-> Tem bancos de couro
+-FAST-> É tipo... muito rápido
+-FLY-> Ele voa
+
+MILEAGE(Neighbor): Muito responsável.
+-SUCCESS-> Não dá para escrever “Gasto consciente” sem “Gas”
+
+SEATS(Neighbor): Legal
+-SUCCESS-> Quantas vacas cabem no seu carro?
+
+FAST(Neighbor): Isso é tipo... muito legal
+-SUCCESS-> Olha só a gente! Conversando como mecânicos.
+
+FLY(Neighbor): Legal. Vamos jogar de um penhasco!
+-SUCCESS-> A mentira valeu a pena para ganhar um amigo de carro!

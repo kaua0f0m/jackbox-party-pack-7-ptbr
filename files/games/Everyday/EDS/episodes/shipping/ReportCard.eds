@@ -1,0 +1,323 @@
+DEF EPISODE "ReportCard"
+    SET CHOOSABLE TRUE
+    SET EMERGENCY "EmergencyTasks"
+    SET NAME "Passa/Reprova"
+    SET DESCRIPTION "Os <font color='#AF0000'>boletins</font> estão chegando pelo correio. Alguns são bons. Alguns são ruins. Será que a família sobrevive a estes altos e baixos acadêmicos?"
+    SET SUCCESS_MESSAGE "As boas notas foram recompensadas, as notas ruins foram discutidas, e todos os Diabos ganham um “A” de “Adequada Dinâmica Familiar”. Mas também uma nota de verdade."
+    SET FAILURE_MESSAGE "A família foi reprovada e vai ter que repetir estas interações sociais neste verão. Vocês podem começar escrevendo “Eu reprovei nos jogos de festa” 100 vezes no quadro-negro mais próximo."
+
+
+    REM : ------------------------------
+
+    REM : SCORE TARGETS
+    INCLUDE "../templates/default/score_target.eds"
+    
+    REM : TASK SCHEDULE
+    INCLUDE "../templates/default/schedule.eds"
+    
+    REM : MEALS
+    INCLUDE "../templates/default/meals.eds"
+
+    REM : ------------------------------
+     
+    REM : ROUND 1 STORY TASKS
+    SCHEDULE TASK "ReportCardFridge" <1 9:00>
+    SCHEDULE TASK "ChangeReportCard" <1 11:00>
+    SCHEDULE TASK "CallTeenTeacher" <1 13:00>
+         
+    REM : ROUND 2 STORY TASKS
+    SCHEDULE TASK "TakeTeenPhone" <2 8:00>
+    SCHEDULE TASK "TravelPizzaRedeem" <2 10:00>
+    SCHEDULE TASK "StealBackPhone" <2 13:00>
+    
+    REM : ROUND 3 STORY TASKS
+    SCHEDULE TASK "FindToy" <3 8:00>
+    SCHEDULE TASK "TextMakeUpWork" <3 10:00>
+    SCHEDULE TASK "DigOutReportCards" <3 13:00>
+    SCHEDULE TASK "EduGame" <3 15:00>
+
+END
+
+
+REM : ------------------------------
+
+REM : Define this episode's story tasks below
+
+REM : Put A+ report card on fridge
+CLONE DEED "SwipeDown" "ReportCardFridge1"
+    SET INSTRUCTIONS "Tirar a foto do irmão"
+END
+
+CLONE DEED "Tap1" "ReportCardFridge2"
+    SET INSTRUCTIONS "Pendurar o boletim na geladeira com um ímã"
+END
+
+CLONE DEED "Tap1" "ReportCardFridge3"
+    SET INSTRUCTIONS "Usar o ímã mais bonito"
+END
+
+DEF TASK "ReportCardFridge"
+    SET NAME "Pendurar o boletim com notas 10 na geladeira"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "ReportCardFridge1"
+    STEP "2" "ReportCardFridge2"
+    STEP "3" "ReportCardFridge3"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" SUCCESS FAILURE
+END
+
+REM : Intercept and change bad report card
+CLONE DEED "Tap4" "ChangeReportCard1"
+    SET INSTRUCTIONS "Ir na ponta dos pés até a caixa de correio"
+END
+
+CLONE DEED "Rotate180" "ChangeReportCard2"
+    SET INSTRUCTIONS "Remover o boletim VERDADEIRO"
+END
+
+CLONE DEED "Rotate180Counter" "ChangeReportCard3"
+    SET INSTRUCTIONS "Colocar o boletim FALSO"
+END
+
+CLONE DEED "QuickTap4" "ChangeReportCard4"
+    SET INSTRUCTIONS "Sair na ponta dos pés"
+END
+
+DEF TASK "ChangeReportCard"
+    SET NAME "Interceptar e alterar o boletim ruim"
+    SET CAPTAIN "TEENS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "ChangeReportCard1"
+    STEP "2" "ChangeReportCard2"
+    STEP "3" "ChangeReportCard3"
+    STEP "4" "ChangeReportCard4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : Call teen's teacher
+CLONE DEED "PhoneID" "CallTeenTeacher1"
+    SET INSTRUCTIONS "Ligar para o professor do adolescente"
+    SET CONTENT_ID "YANLUO"
+END
+
+CLONE DEED "DialogID" "CallTeenTeacher2"
+    SET INSTRUCTIONS "Falar com a Professora Yanluo"
+    SET CONTENT_ID "REPORTCARD_TEACHER"
+END
+
+DEF TASK "CallTeenTeacher"
+    SET NAME "Ligar para o professor do adolescente"
+    SET CAPTAIN "ADULTS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "CallTeenTeacher1"
+    STEP "2" "CallTeenTeacher2"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" SUCCESS FAILURE
+END
+
+REM : -------------------------------------------------
+
+REM : Take teen's phone
+CLONE DEED "Nothing3" "TakeTeenPhone1"
+    SET INSTRUCTIONS "Encarar o adolescente"
+END
+
+CLONE DEED "SwipeUp" "TakeTeenPhone2"
+    SET INSTRUCTIONS "Estender a mão pedindo o celular"
+END
+
+CLONE DEED "Tap1" "TakeTeenPhone3"
+    SET INSTRUCTIONS "Dizer “É para o seu próprio bem!”"
+END
+
+CLONE DEED "Tap1" "TakeTeenPhone4"
+    SET INSTRUCTIONS "Pegar o celular"
+END
+
+DEF TASK "TakeTeenPhone"
+    SET NAME "Tirar o celular do adolescente como castigo"
+    SET CAPTAIN "ADULTS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "TakeTeenPhone1"
+    STEP "2" "TakeTeenPhone2"
+    STEP "3" "TakeTeenPhone3"
+    STEP "4" "TakeTeenPhone4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : Redeem good grades for pizza
+CLONE DEED "TravelID" "TravelPizzaRedeem"
+    SET INSTRUCTIONS "Dirigir até a Pizza Hora da Diversão"
+    SET CONTENT_ID "PIZZA_FUN_TI"
+END
+
+DEF TASK "TravelPizzaRedeem"
+    SET NAME "Trocar as boas notas por pizza"
+    SET ASKER_NAME "Arranjar carona para trocar as boas notas por pizza"
+    SET HELPER_NAME "Levar <ASKER> de carro para trocar as boas notas por pizza"
+    SET CAPTAIN "ADULTS"
+    SET PARTICIPANT "CHILDREN"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "TravelPizzaRedeem"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Steal phone back from parents
+CLONE DEED "Tap3" "StealBackPhone1"
+    SET INSTRUCTIONS "Rastejar como soldado até o quarto dos pais"
+END
+
+CLONE DEED "SwipeUp" "StealBackPhone2"
+    SET INSTRUCTIONS "Tirar o celular da gaveta de fininho"
+END
+
+CLONE DEED "QuickTap5" "StealBackPhone3"
+    SET INSTRUCTIONS "Mandar mensagem aos amigos: “Celular sumiu. Usem telégrafo.”"
+END
+
+CLONE DEED "SwipeDown" "StealBackPhone4"
+    SET INSTRUCTIONS "Devolver o celular à gaveta"
+END
+
+DEF TASK "StealBackPhone"
+    SET NAME "Roubar o seu celular de volta"
+    SET CAPTAIN "TEENS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "StealBackPhone1"
+    STEP "2" "StealBackPhone2"
+    STEP "3" "StealBackPhone3"
+    STEP "4" "StealBackPhone4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+REM : ------------------------------------------------------------
+
+REM : Choose new reward toy
+REM : Replace with TOYS
+CLONE DEED "FindCategory" "FindToy"
+    SET INSTRUCTIONS "Escolher o novo brinquedo de recompensa"
+    SET CATEGORY "TOYS"
+END
+
+DEF TASK "FindToy"
+    SET NAME "Escolher o novo brinquedo de recompensa"
+    SET ASKER_NAME "Pedir ajuda para escolher o novo brinquedo de recompensa"
+    SET HELPER_NAME "Ajudar <ASKER> a escolher o novo brinquedo de recompensa"
+    SET CAPTAIN "MATURE"
+    SET PARTICIPANT "CHILDREN"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "FindToy"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Do make-up assignment
+CLONE DEED "TextBase" "TextMakeUpWork"
+    SET CATEGORY "GEOGRAPHY"
+END
+
+DEF TASK "TextMakeUpWork"
+    SET NAME "Fazer o trabalho de recuperação"
+    SET ASKER_NAME "Pedir ajuda ao pai ou à mãe com o trabalho de recuperação"
+    SET HELPER_NAME "Ajudar <ASKER> com o trabalho de recuperação"
+    SET CAPTAIN "ADULTS"
+    SET PARTICIPANT "TEENS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "TextMakeUpWork"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Dig out your old report cards
+CLONE DEED "QuickTap4" "DigOutReportCards1"
+    SET INSTRUCTIONS "Subir ao sótão"
+END
+
+CLONE DEED "Tap2" "DigOutReportCards2"
+    SET INSTRUCTIONS "Abrir a velha caixa de sapatos"
+END
+
+CLONE DEED "Nothing3" "DigOutReportCards3"
+    SET INSTRUCTIONS "Encarar as suas notas antigas com horror"
+END
+
+CLONE DEED "Tap1" "DigOutReportCards4"
+    SET INSTRUCTIONS "Fechar a caixa e aceitar a sua hipocrisia"
+END
+
+DEF TASK "DigOutReportCards"
+    SET NAME "Desenterrar os seus velhos boletins"
+    SET CAPTAIN "ADULTS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "DigOutReportCards1"
+    STEP "2" "DigOutReportCards2"
+    STEP "3" "DigOutReportCards3"
+    STEP "4" "DigOutReportCards4"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+
+REM : Play eductaional board game 
+CLONE DEED "Nothing4" "EduGame"
+    SET INSTRUCTIONS "Divirta-se sendo edu-tretido!"
+END
+
+DEF TASK "EduGame"
+    SET NAME "Jogar um jogo de tabuleiro educativo em família"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "EduGame"
+
+    NEXT "1" SUCCESS FAILURE
+END

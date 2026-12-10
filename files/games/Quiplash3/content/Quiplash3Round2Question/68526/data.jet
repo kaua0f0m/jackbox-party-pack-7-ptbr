@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Qual é a pior mensagem que você poderia deixar na caixa postal do seu terapeuta?",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "“Esqueci o seu nome”|“Você é o médico mais alto que já tive até agora”|Estou ligando do seu quarto",
+   "n": "SafetyQuips"
+  }
+ ]
+}

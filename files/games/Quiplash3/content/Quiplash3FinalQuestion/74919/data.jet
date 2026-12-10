@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Três avisos que precisam colocar na lateral das latas de cerveja",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "pode causar dor de cabeça|pode causar autoestima inflada|pode causar conversas intermináveis|pode causar ressaca|pode causar compras por impulso|pode causar mensagens para o ex de madrugada",
+   "n": "SafetyQuips"
+  }
+ ]
+}

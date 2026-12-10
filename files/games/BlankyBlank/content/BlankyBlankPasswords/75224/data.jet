@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "Banzé no Oeste",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "story",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "movie",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "hard",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "flamejante|sela",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "Banze no Oeste|Blazing Saddles|Blaze Saddles|Blazing Saddels|Blaze Saddels|Blazing Sadles|Blazing Sadels|Blazed Saddles|Blazed Saddels|Blazed Sadels|Blazed Sadles",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

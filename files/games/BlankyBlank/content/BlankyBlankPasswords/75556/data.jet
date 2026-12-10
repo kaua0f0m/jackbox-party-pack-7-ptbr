@@ -1,0 +1,29 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "máquina de escrever",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "thing",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "easy",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "digitar|escrever",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "maquina de escrever|typewriter|typewriters|type writer|type writers|typerighter|typewrighter",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

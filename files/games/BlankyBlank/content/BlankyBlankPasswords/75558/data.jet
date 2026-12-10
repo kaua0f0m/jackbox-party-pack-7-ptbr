@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "gemada de Natal",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "thing",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "edible",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "hard",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "ovo",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "Eggnog|egg nog",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

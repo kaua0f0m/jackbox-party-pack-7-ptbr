@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Um novo acessório de privada que ninguém admite usar na verdade consegue <BLANK>",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "melhorar a sua confiança|tornar os seus puns irresistíveis|firmar o seu bumbum",
+   "n": "SafetyQuips"
+  }
+ ]
+}

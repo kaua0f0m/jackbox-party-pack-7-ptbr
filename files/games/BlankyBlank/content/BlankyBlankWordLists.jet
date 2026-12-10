@@ -1,0 +1,8154 @@
+{
+ "content": [
+  {
+   "amount": "",
+   "id": "70577",
+   "maxChoices": "1",
+   "name": "article-1",
+   "optional": true,
+   "placeholder": "um",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "um"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "uma"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "o"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "a"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "seu"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "sua"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "nosso"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "nossa"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "um monte de"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70580",
+   "maxChoices": "3",
+   "name": "thing-adjective-simple",
+   "optional": false,
+   "placeholder": "brancoso",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "nada"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<size>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<age>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<good>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<bad>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<texture>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<taste>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<emotion-good>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<emotion-bad>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<color>"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70582",
+   "maxChoices": "",
+   "name": "size",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "grande"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "pequeno"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "gigantesco"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "mínimo"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "grosso"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "enorme"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "baixo"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "alto"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70584",
+   "maxChoices": "",
+   "name": "age",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "jovem"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "velho"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "antigo"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "juvenil"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "recente"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70585",
+   "maxChoices": "",
+   "name": "good",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "bom"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "incrível"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "maravilhoso"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "sensacional"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "fantástico"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70586",
+   "maxChoices": "",
+   "name": "bad",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "ruim"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "horrível"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "terrível"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "cruel"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70587",
+   "maxChoices": "",
+   "name": "texture",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "duro"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "macio"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "gosmento"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "cheio de calombos"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "brilhante"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "chato"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "quente"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "frio"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70588",
+   "maxChoices": "",
+   "name": "taste",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "delicioso"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "nojento"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "azedinho"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "enjoativo"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "gostoso"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70589",
+   "maxChoices": "",
+   "name": "emotion-good",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "feliz"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "alegre"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "positivo"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "glorioso"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "legal"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70590",
+   "maxChoices": "",
+   "name": "emotion-bad",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "bravo"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "de partir o coração"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "triste"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "assustador"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "chato"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "chocante"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "malvado"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "grosseiro"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "cruel"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70591",
+   "maxChoices": "",
+   "name": "color",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "colorido"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "sem graça"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "vibrante"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "opaco"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "multicolorido"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70592",
+   "maxChoices": "2",
+   "name": "thing-noun-simple",
+   "optional": false,
+   "placeholder": "branco",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "<thing>"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "<shape>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<creature>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<tool>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<material>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<building>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<problem>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<idea>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<event>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<person>"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "<abstract-concept>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<place-complex>"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70593",
+   "maxChoices": "",
+   "name": "thing",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "negócio"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "objeto"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "item"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "troço"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70594",
+   "maxChoices": "",
+   "name": "shape",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "formato"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "retângulo"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "círculo"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "cubo"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "volume"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "corpo"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70595",
+   "maxChoices": "",
+   "name": "creature",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "bicho"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "monstro"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "exemplar"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "ser"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70596",
+   "maxChoices": "",
+   "name": "tool",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "utensílio"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "treco"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "geringonça"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "dispositivo"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "aparelho"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "instrumento"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "motor"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "mecanismo"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "eletrodoméstico"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70597",
+   "maxChoices": "",
+   "name": "material",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "material"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "tecido"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "revestimento"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "líquido"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "pó"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "elemento"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70598",
+   "maxChoices": "",
+   "name": "building",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "prédio"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "estabelecimento"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "casarão"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "edifício"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70599",
+   "maxChoices": "",
+   "name": "problem",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "problema"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "dilema"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "perrengue"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "obstáculo"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "pepino"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70600",
+   "maxChoices": "",
+   "name": "idea",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "conceito"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "palpite"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "pensamento"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "plano"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70601",
+   "maxChoices": "",
+   "name": "event",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "evento"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "acontecimento"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "momento"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "caso"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "fenômeno"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "rolê"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70602",
+   "maxChoices": "",
+   "name": "person",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "cara"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "sujeito"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "indivíduo"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "alguém"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70603",
+   "maxChoices": "1",
+   "name": "article-2",
+   "optional": true,
+   "placeholder": "um",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "um"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "uma"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "seu"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "sua"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "nosso"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "nossa"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "cada"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "um monte de"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70604",
+   "maxChoices": "1",
+   "name": "thing-verb-simple",
+   "optional": false,
+   "placeholder": "branqueia",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "é"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "tem"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "faz"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<is in relation to>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<wants>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<loves>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<hates>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<is>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<symbolizes>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<general-verb-dump>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<makes>"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "serve para"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70605",
+   "maxChoices": "",
+   "name": "is-in-relation-to",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "se relaciona com"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "faz bem para"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "pertence a"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "se destaca por"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "está num relacionamento com"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70606",
+   "maxChoices": "",
+   "name": "wants",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "quer"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "deseja"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "anseia por"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "exige"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "cobiça"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "ambiciona"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70607",
+   "maxChoices": "",
+   "name": "loves",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "ama"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "curte"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "adora"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70608",
+   "maxChoices": "",
+   "name": "hates",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "odeia"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "detesta"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "despreza"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "abomina"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "não aguenta"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70609",
+   "maxChoices": "",
+   "name": "is",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "encarna"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "é feito com"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "mistura"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "envolve"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70610",
+   "maxChoices": "",
+   "name": "symbolizes",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "simboliza"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "exemplifica"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "representa"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "significa"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "expressa"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70611",
+   "maxChoices": "1",
+   "name": "general-verb-dump",
+   "optional": false,
+   "placeholder": "branqueia",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "pertence a"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "mora com"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "ajuda"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "conhece"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "fracassa com"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "muda"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "vai para"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70613",
+   "maxChoices": "",
+   "name": "makes",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "faz"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "cria"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "gera"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "fabrica"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "realiza"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "constrói"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70614",
+   "maxChoices": "3",
+   "name": "thing-adjective-complex",
+   "optional": false,
+   "placeholder": "brancoso",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "nada"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<size-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<age-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<good-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<bad-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<texture-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<taste-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<emotion-good-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<emotion-bad-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<color-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<normal-weird>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<general-adjective-dump>"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70615",
+   "maxChoices": "",
+   "name": "size-complex",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "<size>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "colossal"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "gargantuesco"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "titânico"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "jumbo"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "minúsculo"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "de pequena escala"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "mini"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "miúdo"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "de bolso"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "atrofiado"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "esguio"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "magrelo"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "magricela"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "fofinho"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "parrudo"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "gordinho"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "forte"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "troncudo"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70616",
+   "maxChoices": "",
+   "name": "age-complex",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "<age>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "juvenil"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "recém-nascido"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "moderno"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "molecote"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "adolescente"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "inexperiente"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "idoso"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "maduro"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "infantil"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "geriátrico"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "ultrapassado"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "à moda antiga"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "vintage"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "novidadeiro"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "retrô"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "antiquado"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "fossilizado"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "datado"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "de meia-idade"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70617",
+   "maxChoices": "",
+   "name": "good-complex",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "<good>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "tremendo"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "fenomenal"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "estupendo"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "de explodir a cabeça"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "de outro mundo"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "bacana"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "de primeira"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "nos trinques"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "top"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "superior"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "supremo"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "nota dez"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "perfeito"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "transcendente"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "certo"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "correto"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "notável"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70618",
+   "maxChoices": "",
+   "name": "normal-weird",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "comum"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "normal"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "tradicional"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "médio"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "convencional"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "mais do mesmo"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "peculiar"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "extravagante"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "estranho"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "esquisito"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "bizarro"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "incomum"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "excêntrico"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "maluco"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "ridículo"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70619",
+   "maxChoices": "",
+   "name": "bad-complex",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "<bad>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "atroz"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "péssimo"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "vagabundo"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "meia-boca"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "mixuruca"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "sem graça"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "bode"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "bestial"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "tosco"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "falso"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "errôneo"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "defeituoso"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "negativo"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "inadequado"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "pecaminoso"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "desagradável"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "perverso"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "ofensivo"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "desastroso"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "miserável"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "patético"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "tolo"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "irritante"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "errado"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "furioso"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "desprezível"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70620",
+   "maxChoices": "",
+   "name": "texture-complex",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "<texture>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "áspero"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "barato"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "úmido"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "careca"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "molhadinho"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "desidratado"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "encharcado"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "seco feito osso"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "ensopado"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "incrustado"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "emplumado"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "gasoso"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "impecável"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "gélido"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "em chamas"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "escamoso"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "fofo"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "espumoso"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "sujo"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "chato feito tapioca"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "peludinho"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "gelatinoso"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "arenoso"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "vítreo"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "imundo"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "encardido"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "lustroso"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "peludo"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "coçante"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "inflamado"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "pontiagudo"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "em camadas"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "mole"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "molenga"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "maleável"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "metálico"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "fosco"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "acolchoado"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "pontudo"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "estampado"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "polido"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "com padrão"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "pastoso"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "cheio de cicatrizes"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "rígido"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "sedoso"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "espinhento"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "esculpido"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "empapado"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "arranhento"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "escorregadio"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "limpinho"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "xaroposo"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "felpudo"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "espinhoso"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "aveludado"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "viscoso"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "alagado"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "lanoso"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70621",
+   "maxChoices": "",
+   "name": "taste-complex",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "<taste>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "aromático"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "salgado"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "delicioso demais"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "forte"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "ácido"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "amargo"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "agridoce"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "apimentado"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "azedo"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "encorpado"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "rico"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "terroso"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "doce"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "fermentado"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "picante"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "açucarado"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "amanteigado"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "mastigável"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "crocante"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "cremoso"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "farelento"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "suculento"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "macio"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "caramelizado"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "queimadinho"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "frito"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "glaceado"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "molhudo"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "infusionado"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "marinado"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "escaldado"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "assado"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "defumado"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "batido"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "apetitoso"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "saboroso"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "uma delícia"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "de dar água na boca"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "de comer rezando"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "gosmento"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70622",
+   "maxChoices": "",
+   "name": "emotion-good-complex",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "<emotion-good>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "animado"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "empolgado"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "radiante"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "alegrinho"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "nas nuvens"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "serelepe"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "gentil"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "otimista"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "contente"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "precioso"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "querido"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "jovial"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "luminoso"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70623",
+   "maxChoices": "",
+   "name": "emotion-bad-complex",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "<emotion-bad>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "revoltado"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "impaciente"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "irritadiço"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "aborrecido"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "hostil"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "agressivo"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "manipulador"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "furioso"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "chateado"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "exasperado"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "transtornado"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "desesperado"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "preocupado"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "deprimido"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "ansioso"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "exausto"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "entediado"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "ciumento"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "assustado"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "medroso"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "desesperançoso"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "culpado"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "profano"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "blasfemo"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "ranzinza"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "bárbaro"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "vingativo"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70624",
+   "maxChoices": "",
+   "name": "color-complex",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "<color>"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "vermelho"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "laranja"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "amarelo"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "verde"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "azul"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "roxo"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "claro"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "arco-íris"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "bege"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "brilhante"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "prateado"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "dourado"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "translúcido"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70650",
+   "maxChoices": "",
+   "name": "shape-complex",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "<shape>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "bloco"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "caixa"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "massa"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "monte"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "naco"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "pedaço"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "bolo"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "inteiro"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "retângulo"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "polígono"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70651",
+   "maxChoices": "2",
+   "name": "thing-noun-complex",
+   "optional": false,
+   "placeholder": "branco",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "<thing>"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "<shape-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<creature-complex>"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "<tool-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<material-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<building-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<problem-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<idea-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<event-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<person-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<food>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<body-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<group>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<parts-of-body>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<general-career-sector>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<period-of-time>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<abstract-concept>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<general-noun-dump>"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70652",
+   "maxChoices": "",
+   "name": "problem-complex",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "<problem>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "catástrofe"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "dor de cabeça"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "questão"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "enrascada"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "saia justa"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "abacaxi"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "charada"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "quebra-cabeça"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "desafio mental"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "pergunta de um milhão"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "enigma"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70653",
+   "maxChoices": "",
+   "name": "idea-complex",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "<idea>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "posição"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "filosofia"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "proposta"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "hipótese"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "ponto de vista"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "julgamento"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "doutrina"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70654",
+   "maxChoices": "",
+   "name": "event-complex",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "<event>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "celebração"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "cerimônia"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "feriado"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "incidente"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "marco"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "jogo"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "festança"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "arrastapé"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "ritual"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70656",
+   "maxChoices": "",
+   "name": "creature-complex",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "<creature>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "bichinho"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "animal de estimação"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "fera"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "vira-lata"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "vertebrado"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "monstro"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "mamífero"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "réptil"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70657",
+   "maxChoices": "",
+   "name": "tool-complex",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "<tool>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "aparato"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "eletrodoméstico"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "engenhoca"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "truque"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "motor"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "computador"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "veículo"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70658",
+   "maxChoices": "",
+   "name": "material-complex",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "<material>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "têxtil"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "pano"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "pele"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "pelo"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "metal"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "madeira"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "plástico"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "fluido"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "caldo"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "néctar"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "gosma"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "secreção"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "terra"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "barro"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "papel"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "tijolo"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "pedra"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70659",
+   "maxChoices": "",
+   "name": "building-complex",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "<building>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "cabana"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "casa"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "lar"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "arquitetura"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "cômodo"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "escritório"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "moradia"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "maravilha arquitetônica"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "aposento"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70660",
+   "maxChoices": "",
+   "name": "person-complex",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "<person>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "camarada"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "moça"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "mortal"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "personalidade"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "fulano"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "tiozão"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "senhora"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "senhor"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "dona"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "donzela"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "alma"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70661",
+   "maxChoices": "",
+   "name": "food",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "petisco"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "refeição"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "banquete"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "piquenique"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "jantar"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "lanche"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "rango"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "papa"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70662",
+   "maxChoices": "",
+   "name": "body-complex",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "<body>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "carcaça"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "tronco"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "anatomia"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "saco de ossos"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "cadáver"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "silhueta"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70663",
+   "maxChoices": "",
+   "name": "body",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "corpo"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "figura"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "físico"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70664",
+   "maxChoices": "",
+   "name": "group",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "grupo"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "time"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "família"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "multidão"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "horda"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "galera"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "turma"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70665",
+   "maxChoices": "",
+   "name": "nature-places",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "selva"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "floresta"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "deserto"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "rio"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "corpo d'água"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "tundra"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "recife de coral"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "montanha"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "morro"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "vale"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "fundo do mar"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70715",
+   "maxChoices": "3",
+   "name": "place-adjective-simple",
+   "optional": false,
+   "placeholder": "brancoso",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "nada"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<size>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<good>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<bad>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<texture>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<emotion-good>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<emotion-bad>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<color>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<age>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<taste>"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70716",
+   "maxChoices": "2",
+   "name": "place-noun-simple-s1",
+   "optional": false,
+   "placeholder": "branco",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "lugar"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<thing>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<shape>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<material>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<building>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<idea>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<event>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<society>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<area>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<land>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<general-career-sector>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<abstract-concept>"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70718",
+   "maxChoices": "",
+   "name": "society",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "sociedade"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "civilização"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "comunidade"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "cultura"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70719",
+   "maxChoices": "",
+   "name": "land",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "terreno"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "território"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "ambiente"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "cenário"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70720",
+   "maxChoices": "",
+   "name": "area",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "local"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "zona"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "espaço"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "região"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "pedaço"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70722",
+   "maxChoices": "1",
+   "name": "place-verb-simple",
+   "optional": false,
+   "placeholder": "branqueia",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "é"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "tem"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "faz"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<place-see-simple>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<place-touch-simple>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<place-like-simple>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<place-dislike-simple>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<place-meet-simple>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<place-feel-simple>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<place-talk-to-simple>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<place-go-towards-simple>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<place-general-verb-dump>"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70724",
+   "maxChoices": "",
+   "name": "place-see-simple",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "vê"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "assiste a"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "observa"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "presencia"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "contempla"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "repara em"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "olha"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "nota"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70725",
+   "maxChoices": "",
+   "name": "place-touch-simple",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "toca"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "manipula"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "acaricia"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70726",
+   "maxChoices": "",
+   "name": "place-like-simple",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "curte"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "ama"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "adora"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "se deleita com"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "se interessa por"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "aprecia"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "desfruta"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70727",
+   "maxChoices": "",
+   "name": "place-dislike-simple",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "odeia"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "despreza"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "detesta"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "rejeita"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "não suporta"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "olha torto para"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70728",
+   "maxChoices": "",
+   "name": "place-meet-simple",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "encontra"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "conhece"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "é apresentado a"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70729",
+   "maxChoices": "",
+   "name": "place-feel-simple",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "sente"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "vive"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "percebe"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "é afetado por"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70731",
+   "maxChoices": "2",
+   "name": "place-noun-simple-s2",
+   "optional": false,
+   "placeholder": "branco",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "<idea-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<event>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<person>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<gadget>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<creature>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<shape>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<group>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<abstract-concept>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<period-of-time>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<nature-places>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<place-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<gerund>"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70733",
+   "maxChoices": "",
+   "name": "place-talk-to-simple",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "se comunica com"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "se conecta com"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "procura"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "fala com"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70734",
+   "maxChoices": "",
+   "name": "place-go-towards-simple",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "vai atrás de"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "viaja para"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "se muda para"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "faz viagem para"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70735",
+   "maxChoices": "",
+   "name": "abstract-concept",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "diversão"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "tempo"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "educação"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "ego"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "maldade"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "fracasso"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "fé"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "fragilidade"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "liberdade"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "ansiedade"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "beleza"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "esperança"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "loucura"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "inteligência"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "bondade"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "risada"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "independência"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "perda"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "luxo"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "amor"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "paciência"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "conforto"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "coragem"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "curiosidade"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "sucesso"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "talento"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "sabedoria"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "poder"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "sacrifício"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "feminilidade"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "magia"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "segurança"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "vergonha"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70736",
+   "maxChoices": "",
+   "name": "period-of-time",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "período"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "dia"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "era"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "vida"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "momento"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "estação"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "noite"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "hora"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70739",
+   "maxChoices": "3",
+   "name": "place-adjective-complex",
+   "optional": false,
+   "placeholder": "brancoso",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "nada"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<size-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<age-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<good-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<bad-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<texture-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<taste-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<emotion-good-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<emotion-bad-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<color-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<normal-weird>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<general-adjective-dump>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<gerund>"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70740",
+   "maxChoices": "2",
+   "name": "place-noun-complex",
+   "optional": false,
+   "placeholder": "branco",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "<place-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<thing>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<shape-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<creature-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<tool-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<material-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<building-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<idea-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<event-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<person-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<food>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<body-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<group>"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70741",
+   "maxChoices": "",
+   "name": "place-complex",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "<place>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "paradeiro"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "cantinho"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "cafundó"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "território"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "domínio"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "comunidade"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "campo"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "reino"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "cercado"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "vizinhança"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70744",
+   "maxChoices": "3",
+   "name": "person-adjective-simple",
+   "optional": false,
+   "placeholder": "brancoso",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "nada"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<size>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<age>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<good>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<bad>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<texture>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<taste>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<emotion-good>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<emotion-bad>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<alive-dead>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<color>"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70745",
+   "maxChoices": "",
+   "name": "alive-dead",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "falecido"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "partido"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "extinto"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "expirado"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "morto-vivo"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "descansando em paz"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "consciente"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "vivo"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "respirando"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "acordado"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "vivente"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70746",
+   "maxChoices": "2",
+   "name": "person-noun-simple",
+   "optional": false,
+   "placeholder": "branco",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "<person>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<thing>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<shape>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<material>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<idea>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<society>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<body>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<creature>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<idea>"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70747",
+   "maxChoices": "1",
+   "name": "person-verb-simple",
+   "optional": false,
+   "placeholder": "branqueia",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "é"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "tem"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "faz"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "<are-known-for>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<place-talk-to-simple>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<place-feel-simple>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<place-like-simple>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<place-dislike-simple>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<place-general-verb-dump>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<are-in-relation-to>"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70748",
+   "maxChoices": "",
+   "name": "are-known-for",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "ganhou fama por"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "se destaca por"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "brilha por"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "fica na memória por"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70749",
+   "maxChoices": "2",
+   "name": "person-noun-simple-s2",
+   "optional": false,
+   "placeholder": "branco",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "<person-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<event>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<abstract-concept>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<period-of-time>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<general-career-status>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<family-role>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<general-career-sector>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<media-type>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<event-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<gerund>"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70750",
+   "maxChoices": "",
+   "name": "general-career-sector",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "arte"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "ciência"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "esporte"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "matemática"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "educação"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "culinária"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "natureza"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "direito"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "informática"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "governo"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "indústria"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "religião"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "música"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "guerra"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70752",
+   "maxChoices": "",
+   "name": "general-career-status",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "superstar"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "celebridade"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "figura pública"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "líder"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "seguidor"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "herói"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "VIP"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "craque"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "chefe"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "zé-ninguém"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "perdedor"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "azarão"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "fracasso"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "ex-famoso"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "manda-chuva"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70754",
+   "maxChoices": "",
+   "name": "family-role",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "papai"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "mamãe"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "filho"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "filha"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "neto"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "vovó"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "vovô"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "adolescente"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "bebê"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "marido"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "esposa"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70755",
+   "maxChoices": "2",
+   "name": "person-noun-complex",
+   "optional": false,
+   "placeholder": "branco",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "<person-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<idea-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<problem-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<event-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<abstract-concept>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<period-of-time>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<family-role>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<general-career-sector>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<body-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<group>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<shape-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<creature-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<material-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<building-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<people-types>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<parts-of-body>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<gerund>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<general-noun-dump>"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70756",
+   "maxChoices": "",
+   "name": "people-types",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "dramático"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "delinquente"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "rainha do baile"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "gótico"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "churrasqueiro"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "destemido"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "virgem"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "atleta"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "bobão"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "palhaço da turma"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "rabugento"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "ambicioso"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "sabichão"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "fofo"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70757",
+   "maxChoices": "3",
+   "name": "person-adjective-complex",
+   "optional": false,
+   "placeholder": "brancoso",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "nada"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<size-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<age-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<good-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<bad-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<texture-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<taste-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<emotion-good-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<emotion-bad-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<normal-weird>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<alive-dead>"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70759",
+   "maxChoices": "3",
+   "name": "story-adjective-simple",
+   "optional": false,
+   "placeholder": "brancoso",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "nada"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<size>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<good>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<bad>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<texture>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<emotion-good>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<emotion-bad>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<color>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<age>"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70760",
+   "maxChoices": "2",
+   "name": "story-noun-simple",
+   "optional": false,
+   "placeholder": "branco",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "<person>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<place>"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "<thing>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<idea>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<event>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<problem>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<protagonist>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<villain>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<journey>"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "<abstract-concept>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<group>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<creature>"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70761",
+   "maxChoices": "",
+   "name": "involves",
+   "optional": false,
+   "placeholder": "envolve",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "envolve"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "é sobre"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "é"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "tem"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "trata de"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "também meio que é sobre"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70762",
+   "maxChoices": "2",
+   "name": "story-noun-simple-s2",
+   "optional": false,
+   "placeholder": "branco",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "<person-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<place-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<thing>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<idea>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<event>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<problem>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<protagonist>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<villain>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<genre>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<gerund>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<issues>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<abstract-concept>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<general-noun-dump>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<creature>"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70763",
+   "maxChoices": "",
+   "name": "media-type",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "filme"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "longa"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "livro"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "musical"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "cinema"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "teatro"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70764",
+   "maxChoices": "",
+   "name": "journey",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "jornada"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "aventura"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "história"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "narrativa"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "viagem"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "expedição"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70765",
+   "maxChoices": "",
+   "name": "protagonist",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "protagonista"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "herói"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "personagem"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "mocinho"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70766",
+   "maxChoices": "",
+   "name": "villain",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "vilão"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "inimigo"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "malvado"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "maldoso"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "capeta"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "bandido"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "arqui-inimigo"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70767",
+   "maxChoices": "",
+   "name": "genre",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "mistério"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "romance"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "suspense"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "fantasia"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "ficção"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "não ficção"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "comédia"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "tragédia"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "terror"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "ficção científica"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70769",
+   "maxChoices": "",
+   "name": "gerund",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "cantoria"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "dança"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "atuação"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "gritaria"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "pulo"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "vômito"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "choro"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "voo"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "morte"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "escrita"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "pensamento"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70771",
+   "maxChoices": "3",
+   "name": "story-adjective-complex",
+   "optional": false,
+   "placeholder": "brancoso",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "nada"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<size-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<age-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<good-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<bad-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<texture-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<emotion-good-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<emotion-bad-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<color-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<normal-weird>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<alive-dead>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<general-adjective-dump>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<media-style-adjective>"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70772",
+   "maxChoices": "2",
+   "name": "story-noun-complex",
+   "optional": false,
+   "placeholder": "branco",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "<person-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<idea-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<problem-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<event-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<abstract-concept>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<period-of-time>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<family-role>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<general-career-sector>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<body-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<group>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<shape-complex>"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "<creature-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<tool-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<material-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<building-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<gerund>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<nature-places>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<issues>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<people-types>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<media-type>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<general-noun-dump>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<place-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<parts-of-body>"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70805",
+   "maxChoices": "",
+   "name": "parts-of-body",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "dente"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "cabelo"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "joelho"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "tronco"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "braço"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "dedo"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "olho"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "ouvido"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "nariz"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "cotovelo"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "pé"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "dorso"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "lado"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70938",
+   "maxChoices": "",
+   "name": "issues",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "violência"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "crime"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "corrupção"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "clichê"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "surto"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "pesadelo"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "milagre"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "mal-entendido"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "tarefa chata"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "confusão"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "doença"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "destino"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "golpe"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "implosão"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "pancada na cabeça"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "distúrbio"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "hipocrisia"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "conflito"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "rixa"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "falência"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "dois pesos e duas medidas"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "culpa"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "preconceito"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "fome"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "trauma"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "71168",
+   "maxChoices": "1",
+   "name": "response-sentence",
+   "optional": false,
+   "placeholder": "Lembra bastante",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "Lembra bastante"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "Lembra um pouco"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "Não tem nada a ver com"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "Tem a mesma vibe de"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "É de um gênero diferente de"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "Não tem a mesma forma de"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "71187",
+   "maxChoices": "1",
+   "name": "story-verb-simple",
+   "optional": false,
+   "placeholder": "branqueia",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "é"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "tem"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "faz"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "vai para"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<wants>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<loves>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<hates>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<is>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<general-verb-dump>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<is-in-relation-to>"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "71735",
+   "maxChoices": "",
+   "name": "place",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "lugar"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "local"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "71745",
+   "maxChoices": "1",
+   "name": "place-general-verb-dump",
+   "optional": false,
+   "placeholder": "branqueia",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "pertence a"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "mora com"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "ajuda"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "conhece"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "fracassa com"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "muda"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "71749",
+   "maxChoices": "",
+   "name": "general-noun-dump",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "vexame"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "caso"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "dor"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "desastre"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "momento a sós"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "purgatório"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "gestão de tempo"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "cultura corporativa"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "levante"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "amor que escapou"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "influenciador"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "vício"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "praga"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "propaganda"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "gafe"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "duelo"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "soro"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "zoeira"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "provocação"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "esquisitice"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "mina de ouro"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "alma gêmea"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "carisma"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "soberba"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "prova"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "destino"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "burburinho"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "boato"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "linha do tempo"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "clima"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "papo reto"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "momento eureca"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "gesto"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "metamorfose"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "prêmio"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "garantia"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "autoestima"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "72729",
+   "maxChoices": "",
+   "name": "are-in-relation-to",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "se relaciona com"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "pertence a"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "se destaca por"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "namora com"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "73473",
+   "maxChoices": "1",
+   "name": "response-sentence-thing",
+   "optional": false,
+   "placeholder": "brancoso",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "Lembra bastante"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Lembra um pouco"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Não tem nada a ver com"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Tem a mesma vibe de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É maior que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É menor que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É mais geral que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É um caso mais específico que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Se encontra no mesmo lugar que"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "73474",
+   "maxChoices": "1",
+   "name": "response-sentence-person",
+   "optional": false,
+   "placeholder": "brancoso",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "Lembra bastante"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Lembra um pouco"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Não tem nada a ver com"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Tem mais fama que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Tem a mesma vibe de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Passa da altura de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Nasceu depois de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Faria amizade com"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "73475",
+   "maxChoices": "1",
+   "name": "response-sentence-place",
+   "optional": false,
+   "placeholder": "brancoso ",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "Lembra bastante"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Lembra um pouco"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Não tem nada a ver com"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Tem a mesma vibe de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Fica perto de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É maior que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É menor que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É mais geral que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É um caso mais específico que"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "73476",
+   "maxChoices": "1",
+   "name": "response-sentence-story",
+   "optional": false,
+   "placeholder": "brancoso",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "Lembra bastante"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Lembra um pouco"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Não tem nada a ver com"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Tem a mesma vibe de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É de um gênero diferente de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Não tem a mesma forma de"
+    }
+   ]
+  },
+  {
+   "amount": "4",
+   "id": "73477",
+   "maxChoices": "1",
+   "name": "response-sentence-clue",
+   "optional": false,
+   "placeholder": "A primeira letra é igual à de",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "A primeira letra é igual à de"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "A resposta soa como"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "Ah, já sei! Descreva"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "Está totalmente errado, mas é engraçado:"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "73527",
+   "maxChoices": "1",
+   "name": "gets-something-good",
+   "optional": false,
+   "placeholder": "branqueia",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "enche a cara"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "se casa"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "cai no funk"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "faz bobagem"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "73528",
+   "maxChoices": "1",
+   "name": "general-verb-dump-story-end",
+   "optional": false,
+   "placeholder": "branqueia",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "chora"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "grita"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "sonha"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "sorri"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "vai dormir"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "canta"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "faz sentido"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "arrasa"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "73529",
+   "maxChoices": "1",
+   "name": "story-verb-ending",
+   "optional": false,
+   "placeholder": "branqueia",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "morre"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "comemora"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<gets-something-good>"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "vive feliz para sempre"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<general-verb-dump-story-end>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<gets-something-bad>"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "vence"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "perde"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "vive"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "73530",
+   "maxChoices": "1",
+   "name": "gets-something-bad",
+   "optional": false,
+   "placeholder": "branqueia",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "perde a paciência"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "busca vingança"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "se machuca"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "se fere"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "desmorona emocionalmente"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "vira cadáver"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "74032",
+   "maxChoices": "",
+   "name": "general-adjective-dump",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "confuso"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "doloroso"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "falsinho"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "tóxico"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "educado"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "suspeito"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "puxa-saco"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "sensual"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "complicado"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "simples"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "nojento"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "de acabar com a alma"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "de aba reta"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "quase um cavalo"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "safado"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "amaldiçoado"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "superestimado"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "mecânico"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "cheio de babados"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "improvisado"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "providencial"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "cheiroso"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "hipócrita"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "forçado"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "sem regras"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "vendável"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "frágil"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "barulhento"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "vaidoso"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "multiuso"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "inofensivo"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "impotente"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "atrasado"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "sentimental"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "lucrativo"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "74400",
+   "maxChoices": "1",
+   "name": "person-pronoun-1",
+   "optional": false,
+   "placeholder": "Branco é",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "Esse cara é"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "Esse sujeito é"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "Esse ser é"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "Esse tipo é"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "74472",
+   "maxChoices": "1",
+   "name": "response-sentence-person-actor",
+   "optional": false,
+   "placeholder": "brancoso",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "Aparece em cena com"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Faz o mesmo tipo de filme que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Tem mais respeito que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É mais dramático que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Faz mais graça que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Lembra bastante"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Lembra um pouco"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Não tem nada a ver com"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Tem mais fama que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Tem a mesma vibe de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Passa da altura de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Nasceu depois de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Faria amizade com"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "74473",
+   "maxChoices": "1",
+   "name": "response-sentence-person-athlete",
+   "optional": false,
+   "placeholder": "brancoso",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "Joga um esporte diferente de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Joga o mesmo esporte que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Compete com"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Ficou famoso antes de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Lembra bastante"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Lembra um pouco"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Não tem nada a ver com"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Tem mais fama que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Tem a mesma vibe de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Passa da altura de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Nasceu depois de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Faria amizade com"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "74474",
+   "maxChoices": "1",
+   "name": "response-sentence-person-fictional",
+   "optional": false,
+   "placeholder": "brancoso",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "É tipo uma versão fictícia de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É do mesmo gênero que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É uma versão desenho de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É interpretado por alguém como"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Lembra bastante"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Lembra um pouco"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Não tem nada a ver com"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Tem mais fama que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Tem a mesma vibe de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Passa da altura de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Nasceu depois de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Faria amizade com"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "74475",
+   "maxChoices": "1",
+   "name": "response-sentence-person-historical",
+   "optional": false,
+   "placeholder": "brancoso",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "Não é da mesma época que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É da mesma época que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Teve mais poder que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Teve mais inteligência que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Ficou famoso muito antes de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Lembra bastante"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Lembra um pouco"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Não tem nada a ver com"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Tem mais fama que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Tem a mesma vibe de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Passa da altura de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Nasceu depois de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Faria amizade com"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "74476",
+   "maxChoices": "1",
+   "name": "response-sentence-story-tv",
+   "optional": false,
+   "placeholder": "brancoso",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "Alguns episódios lembram"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É a versão para a TV de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Tem o mesmo ator que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Lembra bastante"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Lembra um pouco"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Não tem nada a ver com"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Tem a mesma vibe de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É de um gênero diferente de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Não tem a mesma forma de"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "74477",
+   "maxChoices": "1",
+   "name": "response-sentence-story-movie",
+   "optional": false,
+   "placeholder": "brancoso",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "É o mesmo tipo de filme que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Tem mais orçamento que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Tem o mesmo ator que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Lembra bastante"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Lembra um pouco"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Não tem nada a ver com"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Tem a mesma vibe de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É de um gênero diferente de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Não tem a mesma forma de"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "74478",
+   "maxChoices": "1",
+   "name": "response-sentence-story-animation",
+   "optional": false,
+   "placeholder": "brancoso",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "É tipo uma versão animada de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É tipo uma versão infantil de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Lembra bastante"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Lembra um pouco"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Não tem nada a ver com"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Tem a mesma vibe de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É de um gênero diferente de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Não tem a mesma forma de"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "74479",
+   "maxChoices": "1",
+   "name": "response-sentence-story-book",
+   "optional": false,
+   "placeholder": "brancoso",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "É um livro mais antigo que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É o mesmo tipo de livro que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Lembra bastante"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Lembra um pouco"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Não tem nada a ver com"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Tem a mesma vibe de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É de um gênero diferente de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Não tem a mesma forma de"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "74480",
+   "maxChoices": "1",
+   "name": "response-sentence-story-comic",
+   "optional": false,
+   "placeholder": "brancoso",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "É tipo uma versão ilustrada de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Tem mais imagem que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Lembra bastante"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Lembra um pouco"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Não tem nada a ver com"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Tem a mesma vibe de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É de um gênero diferente de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Não tem a mesma forma de"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "74481",
+   "maxChoices": "1",
+   "name": "response-sentence-story-musical",
+   "optional": false,
+   "placeholder": "brancoso",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "É tipo uma versão musical de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Tem mais canto que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Lembra bastante"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Lembra um pouco"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Não tem nada a ver com"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Tem a mesma vibe de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É de um gênero diferente de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Não tem a mesma forma de"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "74482",
+   "maxChoices": "1",
+   "name": "response-sentence-place-state",
+   "optional": false,
+   "placeholder": "brancoso",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "É a versão americana de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É mais conservador que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Tem menos gente que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Lembra bastante"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Lembra um pouco"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Não tem nada a ver com"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Tem a mesma vibe de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Fica perto de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É maior que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É menor que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É mais geral que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É um caso mais específico que"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "74483",
+   "maxChoices": "1",
+   "name": "response-sentence-place-city",
+   "optional": false,
+   "placeholder": "brancoso",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "Fica no mesmo continente que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Fica num país diferente de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É mais metropolitano que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Lembra bastante"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Lembra um pouco"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Não tem nada a ver com"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Tem a mesma vibe de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Fica perto de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É maior que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É menor que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É mais geral que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É um caso mais específico que"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "74484",
+   "maxChoices": "1",
+   "name": "response-sentence-place-country",
+   "optional": false,
+   "placeholder": "brancoso",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "Faz fronteira com"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Fica no mesmo continente que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Lembra bastante"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Lembra um pouco"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Não tem nada a ver com"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Tem a mesma vibe de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Fica perto de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É maior que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É menor que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É mais geral que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É um caso mais específico que"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "74485",
+   "maxChoices": "1",
+   "name": "response-sentence-place-cultural",
+   "optional": false,
+   "placeholder": "brancoso",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "É um lugar bem específico como"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Tem mais importância cultural que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É mais antigo que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Lembra bastante"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Lembra um pouco"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Não tem nada a ver com"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Tem a mesma vibe de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Fica perto de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É maior que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É menor que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É mais geral que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É um caso mais específico que"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "74486",
+   "maxChoices": "1",
+   "name": "response-sentence-place-brand",
+   "optional": false,
+   "placeholder": "brancoso",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "É uma versão de marca de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É para quem também curte"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Está mais na moda que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Custa mais que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É sufocante como"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Lembra bastante"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Lembra um pouco"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Não tem nada a ver com"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Tem a mesma vibe de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Fica perto de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É maior que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É menor que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É mais geral que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É um caso mais específico que"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "74487",
+   "maxChoices": "1",
+   "name": "response-sentence-place-nature",
+   "optional": false,
+   "placeholder": "brancoso",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "É muuuuito maior que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É mais molhado que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É mais frio que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Tem mais turista que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Lembra bastante"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Lembra um pouco"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Não tem nada a ver com"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Tem a mesma vibe de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Fica perto de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É maior que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É menor que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É mais geral que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É um caso mais específico que"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "74488",
+   "maxChoices": "1",
+   "name": "response-sentence-place-fictional",
+   "optional": false,
+   "placeholder": "brancoso",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "É a versão fictícia de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É uma versão mágica de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Tem mais fama que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Lembra bastante"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Lembra um pouco"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Não tem nada a ver com"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Tem a mesma vibe de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Fica perto de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É maior que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É menor que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É mais geral que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É um caso mais específico que"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "74572",
+   "maxChoices": "2",
+   "name": "story-noun-s3",
+   "optional": false,
+   "placeholder": "branco",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "<media-type>"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "<genre>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<media-sensation>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<general-career-sector>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<person-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<place-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<period-of-time>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<shape-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<abstract-concept>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<event-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<issues>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<place-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<general-noun-dump>"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "74573",
+   "maxChoices": "",
+   "name": "media-sensation",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "fracasso de bilheteria"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "sucesso de bilheteria"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "sucesso"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "fracasso"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "best-seller"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "premiado"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "74574",
+   "maxChoices": "",
+   "name": "media-style-adjective",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "em quadrinhos"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "trágico"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "histórico"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "animado"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "ilustrado"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "live-action"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "musical"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "74586",
+   "maxChoices": "1",
+   "name": "response-sentence-person-celebrity",
+   "optional": false,
+   "placeholder": "brancoso",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "Lembra bastante"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Lembra um pouco"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Não tem nada a ver com"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Tem mais fama que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Tem a mesma vibe de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Passa da altura de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Nasceu depois de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Faria amizade com"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "74587",
+   "maxChoices": "1",
+   "name": "response-sentence-person-famous",
+   "optional": false,
+   "placeholder": "brancoso",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "É mais popular que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É menos atual que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Tem mais talento que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Tem mais inteligência que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Lembra bastante"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Lembra um pouco"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Não tem nada a ver com"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Tem mais fama que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Tem a mesma vibe de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Passa da altura de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Nasceu depois de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Faria amizade com"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "74588",
+   "maxChoices": "1",
+   "name": "response-sentence-person-artist",
+   "optional": false,
+   "placeholder": "brancoso",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "Nasceu antes de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É uma versão criativa de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Faz arte sobre"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Pinta melhor que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Lembra bastante"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Lembra um pouco"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Não tem nada a ver com"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Tem mais fama que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Tem a mesma vibe de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Passa da altura de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Nasceu depois de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Faria amizade com"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "74589",
+   "maxChoices": "1",
+   "name": "response-sentence-person-musician",
+   "optional": false,
+   "placeholder": "brancoso",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "É uma versão musical de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Canta melhor que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Faz música pior que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É mais old school que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É mais atual que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Lembra bastante"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Lembra um pouco"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Não tem nada a ver com"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Tem mais fama que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Tem a mesma vibe de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Passa da altura de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Nasceu depois de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Faria amizade com"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "74590",
+   "maxChoices": "1",
+   "name": "response-sentence-story-play",
+   "optional": false,
+   "placeholder": "brancoso",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "É mais famosa que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É encenada com mais frequência que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É uma história mais antiga que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Lembra bastante"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Lembra um pouco"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Não tem nada a ver com"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Tem a mesma vibe de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É de um gênero diferente de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Não tem a mesma forma de"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "74591",
+   "maxChoices": "1",
+   "name": "response-sentence-place-water",
+   "optional": false,
+   "placeholder": "brancoso",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "É muuuuito maior que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É mais molhado que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É mais frio que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Tem mais turista que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Lembra bastante"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Lembra um pouco"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Não tem nada a ver com"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Tem a mesma vibe de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Fica perto de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É maior que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É menor que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É mais geral que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É um caso mais específico que"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "74592",
+   "maxChoices": "1",
+   "name": "response-sentence-person-author",
+   "optional": false,
+   "placeholder": "brancoso",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "Os livros vendem mais que os de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Tem mais mistério que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Escreve sobre temas como"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Lembra bastante"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Lembra um pouco"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Não tem nada a ver com"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Tem mais fama que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Tem a mesma vibe de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Passa da altura de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Nasceu depois de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Faria amizade com"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "74607",
+   "maxChoices": "1",
+   "name": "response-sentence-person-leader",
+   "optional": false,
+   "placeholder": "brancoso",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "Tem mais poder que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É tipo a versão política de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Lembra bastante"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Lembra um pouco"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Tem mais fama que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Tem a mesma vibe de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Passa da altura de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Nasceu depois de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Faria amizade com"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "75282",
+   "maxChoices": "1",
+   "name": "response-sentence-person-mascot",
+   "optional": false,
+   "placeholder": "brancoso",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "É tipo uma versão animada de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Aparece em comerciais de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Tem menos de humano que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Dá mais medo que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Lembra bastante"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Lembra um pouco"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Não tem nada a ver com"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Tem mais fama que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Tem a mesma vibe de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Passa da altura de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Nasceu depois de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Faria amizade com"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "75306",
+   "maxChoices": "1",
+   "name": "response-sentence-story-myth",
+   "optional": false,
+   "placeholder": "brancoso",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "É uma história mais antiga que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É mais icônica que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Lembra bastante"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Lembra um pouco"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Não tem nada a ver com"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Tem a mesma vibe de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É de um gênero diferente de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Não tem a mesma forma de"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "75307",
+   "maxChoices": "1",
+   "name": "response-sentence-place-website",
+   "optional": false,
+   "placeholder": "brancoso",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "É mais digital que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É para quem também curte"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Lembra bastante"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Lembra um pouco"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Não tem nada a ver com"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Tem a mesma vibe de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Fica perto de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É maior que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É menor que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É mais geral que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É um caso mais específico que"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "75513",
+   "maxChoices": "1",
+   "name": "response-sentence-story-boovie",
+   "optional": false,
+   "placeholder": "brancoso",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "É o mesmo tipo de filme que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É um livro mais antigo que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Tem mais orçamento que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É o mesmo tipo de livro que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Tem o mesmo ator que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Lembra bastante"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Lembra um pouco"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Não tem nada a ver com"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Tem a mesma vibe de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É de um gênero diferente de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Não tem a mesma forma de"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "75514",
+   "maxChoices": "1",
+   "name": "response-sentence-thing-toy",
+   "optional": false,
+   "placeholder": "brancoso",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "É a versão infantil de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É mais retrô que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É tipo uma versão de marca de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "As crianças curtem mais que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Lembra bastante"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Lembra um pouco"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Não tem nada a ver com"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Tem a mesma vibe de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É maior que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É menor que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É mais geral que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É um caso mais específico que"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "75515",
+   "maxChoices": "1",
+   "name": "response-sentence-thing-game",
+   "optional": false,
+   "placeholder": "brancoso",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "É a versão em videogame de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É a versão em jogo de tabuleiro de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "As crianças curtem mais que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Lembra bastante"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Lembra um pouco"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Não tem nada a ver com"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Tem a mesma vibe de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É maior que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É menor que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É mais geral que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É um caso mais específico que"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "75516",
+   "maxChoices": "1",
+   "name": "response-sentence-thing-edible",
+   "optional": false,
+   "placeholder": "brancoso",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "É mais gostoso que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Custa mais que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É vendido no mesmo lugar que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É a versão de beber de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Lembra bastante"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Lembra um pouco"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Não tem nada a ver com"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Tem a mesma vibe de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É maior que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É menor que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É mais geral que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É um caso mais específico que"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "75517",
+   "maxChoices": "1",
+   "name": "response-sentence-thing-animal",
+   "optional": false,
+   "placeholder": "brancoso",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "Está mais vivo que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Os humanos curtem mais que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Mora no mesmo lugar que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Lembra bastante"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Lembra um pouco"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Não tem nada a ver com"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Tem a mesma vibe de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É maior que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É menor que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É mais geral que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "É um caso mais específico que"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,284 @@
+DEF EPISODE "GrandmasBirthday"
+    SET CHOOSABLE TRUE
+    SET EMERGENCY "EmergencyTasks"
+    SET NAME "Um Demônio para o Jantar"
+    SET DESCRIPTION "É o <font color='#AF0000'>666º aniversário da Vovó Pazuzu</font> e, mesmo ela sendo uma demônia da dor de três cabeças de quem ninguém gosta, a família vai dar uma festa para ela."
+    SET SUCCESS_MESSAGE "Ficamos encantados em saber que a festa de 666 anos da Vovó Pazuzu foi sem contratempos. Comemorar o aniversário de um parente chato é uma tradição humana antiga, como o piquenique da firma e fingir que gosta de suéter feito à mão."
+    SET FAILURE_MESSAGE "Chegou ao nosso conhecimento que o aniversário da Vovó Pazuzu foi um desastre total. Nossos infiltrados no asilo dela dizem que ela não parou de falar do péssimo momento que teve. Só um aviso: não esperem ver o nome de vocês no testamento."
+
+    REM : ------------------------------
+
+    REM : SCORE TARGETS
+    INCLUDE "../templates/default/score_target.eds"
+    
+    REM : TASK SCHEDULE
+    INCLUDE "../templates/default/schedule.eds"
+    
+    REM : MEALS
+    INCLUDE "../templates/default/meals.eds"
+
+    REM : ------------------------------
+     
+    REM : ROUND 1 STORY TASKS
+    SCHEDULE TASK "TravelPartySupplies" <1 8:00>
+    SCHEDULE TASK "CallFriendGrandma" <1 10:00>
+    SCHEDULE TASK "CleanParty" <1 13:00>
+         
+    REM : ROUND 2 STORY TASKS
+    SCHEDULE TASK "TravelGrammaPresent" <2 8:00>
+    SCHEDULE TASK "GatherGrandmaBouquet" <2 10:00>
+    SCHEDULE TASK "GrandmaHandmadeGift" <2 15:00>
+    SCHEDULE TASK "WrapGrandmasGift" <2 18:00>
+    
+    REM : ROUND 3 STORY TASKS
+    SCHEDULE TASK "GatherGrandmaMeal" <3 8:00>
+    SCHEDULE TASK "TravelPickupGrandma" <3 11:00>
+    SCHEDULE TASK "GrandmaSmallTalk" <3 15:00>
+    SCHEDULE TASK "GrandmaBlowCandles" <3 18:00>
+        
+END
+
+
+REM : ------------------------------
+
+
+REM : Get Party Supplies
+CLONE DEED "TravelCategory" "TravelGrammaSupplies"
+    SET INSTRUCTIONS "Ir de carro à loja buscar coisas para a festa"
+    SET CONTENT_ID "PARTYTOWNSHIP"
+END
+
+DEF TASK "TravelPartySupplies"
+    SET DURATION <8H>
+    SET NAME "Ir de carro à loja buscar coisas para a festa"
+    SET ASKER_NAME "Ir com alguém mais velho buscar coisas para a festa"
+    SET HELPER_NAME "Ir de carro à loja com <ASKER> buscar coisas para a festa"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET CAPTAIN "MATURE"
+    SET PARTICIPANT "YOUNG"
+    
+    STEP "1" "TravelGrammaSupplies"
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Buy Grandma's Present
+CLONE DEED "TravelCategory" "TravelGrammaPresent"
+    SET INSTRUCTIONS "Ir comprar um presente para a Vovó"
+    SET CATEGORY "SHOPPING"
+END
+
+DEF TASK "TravelGrammaPresent"
+    SET DURATION <8H>
+    SET NAME "Ir comprar um presente para a Vovó"
+    SET ASKER_NAME "Arranjar carona até a loja para comprar um presente para a vovó"
+    SET HELPER_NAME "Levar <ASKER> de carro à loja para comprar um presente para a vovó"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET CAPTAIN "MATURE"
+    SET PARTICIPANT "CHILDREN"
+
+    
+    STEP "1" "TravelGrammaPresent"
+    
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Pick up Grandma
+CLONE DEED "TravelCategory" "TravelPickupGrandma"
+    SET INSTRUCTIONS "Buscar a Vovó no asilo"
+    SET CONTENT_ID "EERIEACRES"
+END
+
+DEF TASK "TravelPickupGrandma"
+    SET DURATION <8H>
+    SET NAME "Buscar a Vovó no asilo"
+    SET ASKER_NAME "Ir com alguém mais velho buscar a Vovó"
+    SET HELPER_NAME "Ir com <ASKER> buscar a Vovó"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET CAPTAIN "MATURE"
+    SET PARTICIPANT "CHILDREN"
+
+
+    STEP "1" "TravelPickupGrandma"
+    
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Call Friend
+
+CLONE DEED "PhoneID" "CallHecuba"
+    SET INSTRUCTIONS "Ligar para a Tia Hécuba"
+    SET CONTENT_ID "HECUBA"
+END
+
+CLONE DEED "DialogBase" "GrandmaCallFriend"
+    SET INSTRUCTIONS "Falar com a Tia Hécuba"
+    SET CONTENT_ID "GRANDMAS_FRIEND"
+END
+
+DEF TASK "CallFriendGrandma"
+    SET DURATION <8H>
+    SET NAME "Convidar a Tia Hécuba para a festa"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+
+    STEP "1" "CallHecuba"
+    STEP "2" "GrandmaCallFriend"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" SUCCESS FAILURE
+END
+
+REM : Clean the house
+CLONE TASK "CleanHouse" "CleanParty"
+    SET NAME "Arrumar a casa para a festa"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+END
+
+REM : Handmade present
+CLONE TASK "MakeSlimeMess" "GrandmaHandmadeGift"
+    SET NAME "Fazer um presente artesanal para a vovó"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET CAPTAIN "CHILDREN"
+    SET DURATION <8H>
+
+END
+
+REM : Wrap present
+CLONE DEED "SwipeBase" "WrapGift"
+    SET INSTRUCTIONS "Embrulhar o presente da Vovó"
+    SET DIRECTION "LEFT,RIGHT,LEFT,RIGHT,LEFT,RIGHT"
+END
+
+CLONE DEED "Rotate360Counter" "UnspoolRibbon"
+    SET INSTRUCTIONS "Desenrolar a fita"
+END
+
+CLONE DEED "Hold3" "TapeDown"
+    SET INSTRUCTIONS "Colar os cantos com fita adesiva"    
+END
+
+CLONE DEED "Tap1" "Bow"
+    SET INSTRUCTIONS "Colocar um laço"
+END
+
+DEF TASK "WrapGrandmasGift"
+    SET DURATION <8H>
+    SET NAME "Embrulhar o presente da Vovó"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+
+    STEP "1" "WrapGift"
+    STEP "2" "TapeDown"
+    STEP "3" "UnspoolRibbon"
+    STEP "4" "Bow"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" "3" FAILURE
+    NEXT "3" "4" FAILURE
+    NEXT "4" SUCCESS FAILURE
+END
+
+
+REM : Gramma Meal Cook
+CLONE DEED "GatherMeal" "GrammaMealIngredients"
+    SET INSTRUCTIONS "Reunir ingredientes para a comida favorita da Vovó"
+    SET CATEGORY "DINNER"
+
+END
+
+DEF TASK "GatherGrandmaMeal"
+    SET DURATION <8H>
+    SET NAME "Reunir ingredientes para a comida favorita da Vovó"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET CAPTAINLESS_BEHAVIOR "KICK_ALL"
+    
+    STEP "1" "GrammaMealIngredients"
+
+    NEXT "1" SUCCESS FAILURE
+
+    CONSEQUENCE SUCCESS "CookGrandmaMeal"
+END
+
+
+REM : Gramma Meal Gather
+CLONE DEED "Tap3" "CramGrandmaMeal"
+    SET INSTRUCTIONS "Enfiar na geladeira até a festa"
+END
+
+DEF TASK "CookGrandmaMeal"
+    SET DURATION <8H>
+    SET NAME "Preparar a comida favorita da Vovó"
+    SET CAPTAIN "MATURE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+
+    STEP "1" "Stir"
+    STEP "2" "CramGrandmaMeal"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" SUCCESS FAILURE
+    
+    CONSEQUENCE SUCCESS "EatLunch"
+END
+
+REM : Blow out candles
+CLONE DEED "Hold5" "GrandmaBlowCandles"
+    SET INSTRUCTIONS "Sopre forte!"
+END
+
+DEF TASK "GrandmaBlowCandles"
+    SET NAME "Ajudar a Vovó a soprar as velinhas"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "GrandmaBlowCandles"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+
+REM : Make small talk with Grandma
+CLONE DEED "DialogID" "GrandmaSmallTalk"
+    SET INSTRUCTIONS "Jogar conversa fora com a Vovó"
+    SET CONTENT_ID "GRANDMAS_SMALLTALK"
+END
+
+DEF TASK "GrandmaSmallTalk"
+    SET NAME "Jogar conversa fora com a Vovó"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "GrandmaSmallTalk"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Make Grandma a bouquet
+CLONE DEED "GatherBase" "GatherGrandmaBouquet"
+    SET INSTRUCTIONS "Reunir ingredientes para o buquê"
+    SET CONTENT_ID "GRANDMAS_FLOWERS"
+END
+
+DEF TASK "GatherGrandmaBouquet"
+    SET DURATION <3H>
+    SET NAME "Fazer um buquê para a Vovó"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET CAPTAINLESS_BEHAVIOR "KICK_ALL"
+
+    STEP "1" "GatherGrandmaBouquet"
+
+    NEXT "1" SUCCESS FAILURE
+END

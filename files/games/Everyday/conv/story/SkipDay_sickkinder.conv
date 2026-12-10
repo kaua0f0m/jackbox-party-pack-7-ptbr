@@ -1,0 +1,17 @@
+MAIN(Vice Principal): Por que você está faltando à escola hoje?
+-THROW-> Estou vomitando por tudo.
+-FIND-> Eu desapareci.
+-CERN-> O CERN precisa de mim.
+-LOVE-> Eu amo a escola. Isto é um castigo.
+
+THROW(Vice Principal): Nojento. Fique em casa!
+-SUCCESS-> Bwahahaha!
+
+FIND(Vice Principal): Vamos acionar as autoridades
+-SUCCESS-> Uhhhh... esquece, me achei!
+
+CERN(Vice Principal): De novo!?
+-SUCCESS-> Isso é dinheiro de imposto suíço em ação!
+
+LOVE(Vice Principal): Duro, mas justo. 
+-SUCCESS-> Também estou dando o meu dever de casa para o gato comer. 

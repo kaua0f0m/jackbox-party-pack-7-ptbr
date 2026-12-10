@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "As três principais coisas sobre as quais os seus pais mentiram para você",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "drogas|álcool|felicidade|como se conheceram|como você foi concebido|quanto custou o carro|a viagem deles ao Novo México|o disco voador|de onde você veio",
+   "n": "SafetyQuips"
+  }
+ ]
+}

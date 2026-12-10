@@ -1,0 +1,6001 @@
+{
+ "content": [
+  {
+   "id": "71024",
+   "safetyAnswers": [
+    "destruir todos os pássaros",
+    "roubar as suas senhas da Netflix",
+    "tornar as sonecas ilegais",
+    "deixar meus músculos enormes",
+    "fazer todo o café desaparecer",
+    "ficar acordado além da minha hora de dormir",
+    "dar bigode para todo mundo"
+   ],
+   "signposts": [
+    {
+     "position": "middle",
+     "signpost": "Você deve estar se perguntando por que eu sou tão malvado"
+    },
+    {
+     "position": "middle",
+     "signpost": "Mas por que estou te contando o meu plano maligno agora?"
+    },
+    {
+     "position": "end",
+     "signpost": "Confesso: existe um jeito de me deter, mas você não vai gostar"
+    },
+    {
+     "position": "end",
+     "signpost": "RÁ RÁ RÁ RÁ RÁ RÁ RÁ RÁ RÁ RÁ!!!"
+    },
+    {
+     "position": "end",
+     "signpost": "Mas espera... e se eu decidisse não ser mau?"
+    },
+    {
+     "position": "middle",
+     "signpost": "Mas qual é a fonte do meu poder maligno? Que bom que perguntou."
+    },
+    {
+     "position": "middle",
+     "signpost": "Eu ainda lembro do momento, na 3ª série, em que bolei o meu plano..."
+    },
+    {
+     "position": "end",
+     "signpost": "O que farei depois que o meu plano estiver completo? Eu conto."
+    }
+   ],
+   "title": "Tremam de medo, mortais, pois nada pode deter o meu plano maligno de <BLANK>!",
+   "x": false
+  },
+  {
+   "id": "71417",
+   "safetyAnswers": [
+    "vacas lindas",
+    "a pessoa que senta do seu lado no trabalho",
+    "duendes"
+   ],
+   "signposts": [],
+   "title": "A Vida Secreta de <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71418",
+   "safetyAnswers": [
+    "o lanche perfeito",
+    "uma noite de sono bom",
+    "fama no YouTube"
+   ],
+   "signposts": [],
+   "title": "A Busca por <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71419",
+   "safetyAnswers": [
+    "uma casa minúscula",
+    "uns lobos",
+    "um tubarão para a sua família"
+   ],
+   "signposts": [],
+   "title": "Vá em Frente, Compre <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71420",
+   "safetyAnswers": [
+    "sapatos feitos de ouro",
+    "padrões extremamente baixos",
+    "hambúrgueres feitos de terra"
+   ],
+   "signposts": [],
+   "title": "Desafiando as Expectativas com <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71421",
+   "safetyAnswers": [
+    "uma reserva para jantar hoje à noite",
+    "alface com sabor de chocolate",
+    "mais cafeterias Starbucks"
+   ],
+   "signposts": [],
+   "title": "Por Que Precisamos de <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71422",
+   "safetyAnswers": [
+    "meus relacionamentos amorosos",
+    "bons cachorros",
+    "o fantasma da minha casa"
+   ],
+   "signposts": [],
+   "title": "Uma Breve História de <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71423",
+   "safetyAnswers": [
+    "concursos competitivos de quem pisca primeiro",
+    "um sanduíche muito bom",
+    "raio que dá para pegar"
+   ],
+   "signposts": [],
+   "title": "O Poder de <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71424",
+   "safetyAnswers": [
+    "memes demais da internet",
+    "uma boa fatia de pizza",
+    "dançar com força demais"
+   ],
+   "signposts": [],
+   "title": "Como <BLANK> Pode Arruinar a Sua Vida",
+   "x": false
+  },
+  {
+   "id": "71425",
+   "safetyAnswers": [
+    "eu e a minha beleza absurda",
+    "cachorros falantes",
+    "maquiagem permanente"
+   ],
+   "signposts": [],
+   "title": "Não Existe Futuro Sem <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71426",
+   "safetyAnswers": [
+    "forminhas de gelo diferentonas",
+    "Cheetos Flamin' Hot",
+    "marcas estavam tuitando"
+   ],
+   "signposts": [],
+   "title": "Como Era o Mundo Antes de <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71427",
+   "safetyAnswers": [
+    "Conversa indesejada",
+    "A adolescência",
+    "Terminar uma série de que eu nem gostava"
+   ],
+   "signposts": [],
+   "title": "<BLANK>. Aconteceu Comigo.",
+   "x": false
+  },
+  {
+   "id": "71428",
+   "safetyAnswers": [
+    "Michael Jordan",
+    "A outra Terra",
+    "Golfinhos com lasers"
+   ],
+   "signposts": [],
+   "title": "<BLANK> Vai Nos Salvar",
+   "x": false
+  },
+  {
+   "id": "71429",
+   "safetyAnswers": [
+    "O seu vaso sanitário",
+    "Frios deliciosos fora da validade",
+    "Alexa"
+   ],
+   "signposts": [],
+   "title": "<BLANK> Está Tentando Te Matar",
+   "x": false
+  },
+  {
+   "id": "71430",
+   "safetyAnswers": [
+    "um belo par de óculos escuros",
+    "notado pelos seus pais",
+    "cuecas melhores"
+   ],
+   "signposts": [],
+   "title": "Tenha <BLANK>, Fique Rico",
+   "x": false
+  },
+  {
+   "id": "71431",
+   "safetyAnswers": [
+    "Programação infantil de TV",
+    "Queimadura de sol",
+    "Um Buraco Profundo"
+   ],
+   "signposts": [],
+   "title": "<BLANK> e Por Que É Tão Bom",
+   "x": false
+  },
+  {
+   "id": "71432",
+   "safetyAnswers": [
+    "Ursos Inteligentes",
+    "Sanduíches de atum em avião",
+    "Um vizinho está acenando"
+   ],
+   "signposts": [],
+   "title": "Cuidado: <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71433",
+   "safetyAnswers": [
+    "Latir como um cachorro",
+    "comer papel",
+    "controlar os sonhos dos outros"
+   ],
+   "signposts": [],
+   "title": "Como Eu Aprendi a <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71434",
+   "safetyAnswers": [
+    "Minha manta pesada",
+    "O ator que faz o House",
+    "Bacon"
+   ],
+   "signposts": [],
+   "title": "<BLANK> e Eu: Uma História de Amor Moderna",
+   "x": false
+  },
+  {
+   "id": "71435",
+   "safetyAnswers": [
+    "Testador Profissional de Calças",
+    "Personagem de Parque Temático",
+    "Barraquinha de Limonada para Adultos"
+   ],
+   "signposts": [],
+   "title": "Meu Primeiro Emprego: <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71436",
+   "safetyAnswers": [
+    "Vacas Não São Cavalos",
+    "Eu Sei Voar",
+    "Que Eu Tenho um Barco"
+   ],
+   "signposts": [],
+   "title": "Você Acreditaria em <BLANK>?",
+   "x": false
+  },
+  {
+   "id": "71437",
+   "safetyAnswers": [
+    "Entrar na Companhia de Turnê do Stomp",
+    "Fazer Sanduíches de Olhos Fechados",
+    "Dab"
+   ],
+   "signposts": [],
+   "title": "Agora Eu Posso <BLANK>!",
+   "x": false
+  },
+  {
+   "id": "71438",
+   "safetyAnswers": [
+    "Patins em Linha",
+    "Vitaminas Mornas",
+    "Barulhos de Baleia"
+   ],
+   "signposts": [],
+   "title": "Vire a Sua Vida do Avesso com <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71439",
+   "safetyAnswers": [
+    "Gritar",
+    "Montaria em Touro",
+    "Hora do Banheiro"
+   ],
+   "signposts": [],
+   "title": "O Poder do <BLANK> Positivo",
+   "x": false
+  },
+  {
+   "id": "71440",
+   "safetyAnswers": [
+    "A Minha Invenção da Roda",
+    "O meu sorriso",
+    "Fantasmas"
+   ],
+   "signposts": [],
+   "title": "Fiquei Rico Por Causa de <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71441",
+   "safetyAnswers": [
+    "Sarah Jessica Parker",
+    "A Pequena Sereia",
+    "Um Golfinho que Agora É Meu Melhor Amigo"
+   ],
+   "signposts": [],
+   "title": "Como Eu Salvei a Vida de <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71442",
+   "safetyAnswers": [
+    "sentar num cacto",
+    "comer plástico",
+    "buscar as compras que eu pedi várias vezes para você buscar"
+   ],
+   "signposts": [],
+   "title": "Vá Lá Fora e <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71443",
+   "safetyAnswers": [
+    "sobre calças confortáveis",
+    "sushi de frutas",
+    "ir dormir, porque eu ainda estou acordado"
+   ],
+   "signposts": [],
+   "title": "Quando Eu Tinha a Sua Idade, Queria que Alguém Tivesse Me Dito <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71444",
+   "safetyAnswers": [
+    "fazer um pedido para a lua cheia",
+    "namorar um minotauro",
+    "espirrar, peidar e tossir ao mesmo tempo. Estou falando sério."
+   ],
+   "signposts": [],
+   "title": "Meu Conselho Para Você: Nunca <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71445",
+   "safetyAnswers": [
+    "aquele jantar horrível que você fez",
+    "abelhas assassinas",
+    "pesadelos"
+   ],
+   "signposts": [],
+   "title": "Combatendo <BLANK> Com Risadas!",
+   "x": false
+  },
+  {
+   "id": "71446",
+   "safetyAnswers": [
+    "encostar no meu rosto",
+    "terminar meus e-mails de trabalho com “beijos, te amo”",
+    "a minha matrícula na academia, porque não me deixam cancelar"
+   ],
+   "signposts": [],
+   "title": "Desculpe, Mas Eu Simplesmente Não Consigo Largar <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71447",
+   "safetyAnswers": [
+    "o seu medo de produtos de papel",
+    "a necessidade de velocidade",
+    "os costumes do café da manhã"
+   ],
+   "signposts": [],
+   "title": "Vivendo a Vida Ao Abrir Mão de <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71448",
+   "safetyAnswers": [
+    "construtor de boneco de neve",
+    "caminhoneiro de longa distância",
+    "estátua viva"
+   ],
+   "signposts": [],
+   "title": "Como Ser o Melhor <BLANK> do Mundo",
+   "x": false
+  },
+  {
+   "id": "71449",
+   "safetyAnswers": [
+    "humilhar você feito um campeão",
+    "ir ao mercado com fome",
+    "comer aquele inseto"
+   ],
+   "signposts": [],
+   "title": "Por Que Eu <BLANK>? Deixe-Me Contar",
+   "x": false
+  },
+  {
+   "id": "71450",
+   "safetyAnswers": [
+    "mãe de jogador de futebol",
+    "capitão de coreografia",
+    "crítico gastronômico freelancer"
+   ],
+   "signposts": [],
+   "title": "Libertando o Seu <BLANK> Interior",
+   "x": false
+  },
+  {
+   "id": "71451",
+   "safetyAnswers": [
+    "amante de banho de espuma",
+    "criador de unicórnios",
+    "transformer chamado Parafuso"
+   ],
+   "signposts": [],
+   "title": "Minha Vida Secreta Como <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71452",
+   "safetyAnswers": [
+    "bolinhas de isopor",
+    "várias versões menores de mim mesmo",
+    "pizza fria e café"
+   ],
+   "signposts": [],
+   "title": "Olhei Dentro de Mim e Só Encontrei <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71453",
+   "safetyAnswers": [
+    "um bebê fazendo joinha logo depois de nascer",
+    "Plutão",
+    "um hambúrguer com um donut no lugar do pão"
+   ],
+   "signposts": [],
+   "title": "Eu Vi <BLANK> e Isso Mudou a Minha Vida",
+   "x": false
+  },
+  {
+   "id": "71454",
+   "safetyAnswers": [
+    "fechar os olhos quando as pessoas estão falando",
+    "nadar numa piscina de dinheiro",
+    "ter um tapete que realmente combina com a sala"
+   ],
+   "signposts": [],
+   "title": "Como <BLANK> Me Fez Ter Tanto Sucesso na Vida",
+   "x": false
+  },
+  {
+   "id": "71455",
+   "safetyAnswers": [
+    "seus vizinhos enxeridos",
+    "cachorros fofíssimos",
+    "o latte de abóbora com especiarias"
+   ],
+   "signposts": [],
+   "title": "O Que Realmente Há de Errado com <BLANK>, e Por Que Você Deveria Se Preocupar",
+   "x": false
+  },
+  {
+   "id": "71456",
+   "safetyAnswers": [
+    "garoto-propaganda de vários produtos",
+    "detetive",
+    "lagosta e agora sou uma lagosta adulta"
+   ],
+   "signposts": [],
+   "title": "Eu Sou Ex-<BLANK> Adolescente",
+   "x": false
+  },
+  {
+   "id": "71457",
+   "safetyAnswers": [
+    "atualizou o seu perfil no LinkedIn",
+    "deu um soco numa cobra",
+    "desentupiu um vaso sanitário superentupido"
+   ],
+   "signposts": [],
+   "title": "Você Já <BLANK>? Eu Já, Otário",
+   "x": false
+  },
+  {
+   "id": "71458",
+   "safetyAnswers": [
+    "calar essa sua boca idiota",
+    "soltar pum no transporte público",
+    "beber o líquido de um velho pote de picles"
+   ],
+   "signposts": [],
+   "title": "Entendendo os Benefícios Incríveis de <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71459",
+   "safetyAnswers": [
+    "pausas dramáticas",
+    "tacos para gatos",
+    "sonhos lúcidos"
+   ],
+   "signposts": [],
+   "title": "Por Que Eu Inventei <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71460",
+   "safetyAnswers": [
+    "não um, mas dois Godzillas",
+    "o meu desejo de ser feliz",
+    "este quebra-cabeça idiota que tem peças idiotas demais"
+   ],
+   "signposts": [],
+   "title": "Como Eu Finalmente Derrotei <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71461",
+   "safetyAnswers": [
+    "guarda-florestal que lutou contra vários ursos",
+    "corretor de imóveis em Goiânia",
+    "lhama"
+   ],
+   "signposts": [],
+   "title": "O Que Aprendi no Meu Ano Como <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71462",
+   "safetyAnswers": [
+    "viciado em Tamagotchi",
+    "louco pelas professoras",
+    "furioso com calça de cintura baixa"
+   ],
+   "signposts": [],
+   "title": "Por Que Eu Sou Tão <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71463",
+   "safetyAnswers": [
+    "alergias sazonais",
+    "o seu novo irmãozinho... vamos conversar, garoto",
+    "aquela amiga do colégio que vende óleo essencial"
+   ],
+   "signposts": [],
+   "title": "Toc Toc. Quem É? <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71464",
+   "safetyAnswers": [
+    "os seus tuítes atenciosos",
+    "camisetas engraçadinhas",
+    "tábua de frios"
+   ],
+   "signposts": [],
+   "title": "Papo Reto. Ninguém Gosta de <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71465",
+   "safetyAnswers": [
+    "a esfiha de pizza",
+    "aquela vez que eu tive que ficar até tarde no trabalho",
+    "por que a cara de um pug parece amassada"
+   ],
+   "signposts": [],
+   "title": "Ida e Volta ao Inferno: A História de <BLANK>",
+   "x": true
+  },
+  {
+   "id": "71466",
+   "safetyAnswers": [
+    "queijo muito fedido",
+    "matérias do BuzzFeed",
+    "ser alguém que pede hambúrguer num restaurante chique"
+   ],
+   "signposts": [],
+   "title": "Uma Nova Maneira Surpreendente de Pensar Sobre <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71532",
+   "safetyAnswers": [
+    "Peixinho Dançarino",
+    "Umbigo",
+    "Mesa de Centro"
+   ],
+   "signposts": [],
+   "title": "Contemple: Meu Espantoso <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71542",
+   "safetyAnswers": [
+    "Apare Essas Cercas-Vivas Horrendas",
+    "Valorize a Esposa Incrível Dele",
+    "Desacelere e Aproveite Ser o Carlos"
+   ],
+   "signposts": [],
+   "title": "Eis Por Que o Meu Vizinho Precisa <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71543",
+   "safetyAnswers": [
+    "Dança, Dança, DAAAAAANÇA!",
+    "Aprenda Sobre o Leite",
+    "Confrontar o Meu Pai"
+   ],
+   "signposts": [],
+   "title": "Certo, Seus Cabeças-Duras, Está na Hora de <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71544",
+   "safetyAnswers": [
+    "Pagar Pensão",
+    "Droga",
+    "Obedecer à Bíblia"
+   ],
+   "signposts": [],
+   "title": "Ah, Droga, Esqueci de <BLANK>",
+   "x": true
+  },
+  {
+   "id": "71546",
+   "safetyAnswers": [
+    "Boa Forma",
+    "O Meu Casamento",
+    "Matemática"
+   ],
+   "signposts": [],
+   "title": "Por Que Eu Sou o Jar Jar Binks de <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71547",
+   "safetyAnswers": [
+    "Bebês",
+    "Palhaços",
+    "Nerds"
+   ],
+   "signposts": [],
+   "title": "<BLANK>? Comigo Não",
+   "x": false
+  },
+  {
+   "id": "71548",
+   "safetyAnswers": [
+    "Cabelo Estiloso",
+    "Incêndio Criminoso",
+    "Péssima Atitude"
+   ],
+   "signposts": [],
+   "title": "Eu Nunca Vou Pedir Desculpa Pelo Meu <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71549",
+   "safetyAnswers": [
+    "Vela Aromática",
+    "Baixas Expectativas",
+    "Angústia Adolescente"
+   ],
+   "signposts": [],
+   "title": "Aperte o Cinto, Porque Eu Vou Te Levar Para a Cidade de <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71551",
+   "safetyAnswers": [
+    "Sudoku",
+    "Insetos",
+    "Cócegas"
+   ],
+   "signposts": [],
+   "title": "Será Que <BLANK> É o Segredo da Imortalidade?",
+   "x": false
+  },
+  {
+   "id": "71552",
+   "safetyAnswers": [
+    "Assassino",
+    "Terapeuta",
+    "Dentista"
+   ],
+   "signposts": [],
+   "title": "Como Economizar Sendo o Seu Próprio <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71554",
+   "safetyAnswers": [
+    "Venha Me Enfrentar",
+    "Consertar o Meu Carro",
+    "Ler Revistas"
+   ],
+   "signposts": [],
+   "title": "Se Você Não <BLANK>, Eu Vou Te Destruir",
+   "x": false
+  },
+  {
+   "id": "71557",
+   "safetyAnswers": [
+    "Cueca Enfiada",
+    "Deprimir",
+    "Aprisionar"
+   ],
+   "signposts": [],
+   "title": "<BLANK> Você Mesmo, Fácil Como 1, 2, 3!",
+   "x": false
+  },
+  {
+   "id": "71558",
+   "safetyAnswers": [
+    "Imitadores do Elvis",
+    "Abelhas",
+    "A Lua"
+   ],
+   "signposts": [],
+   "title": "Se Eu Controlasse <BLANK>, Eis o Que Eu Mudaria",
+   "x": false
+  },
+  {
+   "id": "71559",
+   "safetyAnswers": [
+    "É Hora do Brigadeiro, Baby",
+    "Pássaros Não Existem",
+    "Livros São Chatos"
+   ],
+   "signposts": [],
+   "title": "Grite Comigo: <BLANK>!",
+   "x": false
+  },
+  {
+   "id": "71560",
+   "safetyAnswers": [
+    "Me Dando Desgosto",
+    "A Internet",
+    "Minha Pizzaria Que Também Vende Pássaros e Computadores",
+    "Raiva"
+   ],
+   "signposts": [
+    {
+     "position": "middle",
+     "signpost": "Mas por que eu mencionei tudo isso, afinal? A resposta é boba..."
+    },
+    {
+     "position": "end",
+     "signpost": "Uma Última Observação Sobre Pássaros, Computadores, Pizza..."
+    },
+    {
+     "position": "end",
+     "signpost": "Vamos, como povo, nos unir de um jeito parecido com estas três coisas e dizer..."
+    },
+    {
+     "position": "end",
+     "signpost": "Para encerrar, devo mencionar a quarta coisa que une pássaros, computadores e pizza..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Em contraste, aqui está algo totalmente diferente de pássaros, computadores e pizza..."
+    },
+    {
+     "position": "middle",
+     "signpost": "A interseção entre pássaros, computadores e pizza pode ser ilustrada em uma única imagem..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Por tempo demais foram vistos como coisas separadas, o que teve esta consequência terrível..."
+    }
+   ],
+   "title": "Pássaros, Computadores, Pizza: Estas Coisas Estão Todas Unidas Por <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71580",
+   "safetyAnswers": [
+    "Posto de Gasolina",
+    "Banheiro",
+    "Máfia"
+   ],
+   "signposts": [],
+   "title": "Minha Incrível Aventura Dentro de um <BLANK> Mal-Assombrado",
+   "x": false
+  },
+  {
+   "id": "71582",
+   "safetyAnswers": [
+    "um tatu",
+    "um fantasma que assombrava o meu apartamento",
+    "invisível",
+    "desaparecido"
+   ],
+   "signposts": [],
+   "title": "Você Vai Ficar Chocado ao Descobrir Que a Minha Alma Gêmea É <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71583",
+   "safetyAnswers": [
+    "um caminhão monstro",
+    "pelo menos 8 horas de sono"
+   ],
+   "signposts": [],
+   "title": "Não Fique Bravo, Fique <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71584",
+   "safetyAnswers": [
+    "Úmido",
+    "Formigários",
+    "Cadeiras de Balanço"
+   ],
+   "signposts": [],
+   "title": "Esqueça Tudo o Que Você Sabe: O Futuro É <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71585",
+   "safetyAnswers": [
+    "papel-toalha acolchoado",
+    "Cachorro"
+   ],
+   "signposts": [],
+   "title": "Largue Tudo e Tenha Fé em <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71586",
+   "safetyAnswers": [
+    "um carrinho de compras desgovernado",
+    "a minha sogra",
+    "extraterrestres canadenses"
+   ],
+   "signposts": [],
+   "title": "Como Eu Sobrevivi a um Encontro Imediato com <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71587",
+   "safetyAnswers": [
+    "Meias Coloridas",
+    "Rejeições Devastadoras",
+    "fantasmas"
+   ],
+   "signposts": [],
+   "title": "A Piada É Você. A Vida É Uma Tigela de <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71589",
+   "safetyAnswers": [
+    "Autoquarentena",
+    "Neandertais",
+    "Robôs"
+   ],
+   "signposts": [],
+   "title": "Como Encontrar o Amor Enquanto Você Está Até o Pescoço em <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71590",
+   "safetyAnswers": [
+    "Thor",
+    "Sacolas Plásticas de Mercado",
+    "Emoji de Cocô"
+   ],
+   "signposts": [
+    {
+     "position": "middle",
+     "signpost": "Não conseguimos uma entrevista de verdade com o seguinte indivíduo..."
+    },
+    {
+     "position": "end",
+     "signpost": "Todos nós sabemos como esta história termina..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Nosso biografado passou a adolescência se rebelando de jeitos incomuns, como..."
+    },
+    {
+     "position": "middle",
+     "signpost": "A vida dele foi uma rica tapeçaria, como ilustra esta foto famosa..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Eis por que ele se recusou a colaborar com o meu livro sobre ele..."
+    },
+    {
+     "position": "end",
+     "signpost": "Se eu não for processado, meu próximo livro será sobre..."
+    },
+    {
+     "position": "end",
+     "signpost": "O segredo do sucesso? É isto..."
+    },
+    {
+     "position": "end",
+     "signpost": "Acima de tudo, o seu legado é definido por uma coisa..."
+    },
+    {
+     "position": "end",
+     "signpost": "Existe um grande mistério que o meu livro não conseguiu responder..."
+    }
+   ],
+   "title": "<BLANK>: A Biografia Não Autorizada",
+   "x": false
+  },
+  {
+   "id": "71628",
+   "safetyAnswers": [
+    "Chorar e gritar",
+    "assar um pão muito bom",
+    "construir uma rede grande"
+   ],
+   "signposts": [],
+   "title": "Como Eu Fiz Um Milhão de Amigos Só <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71630",
+   "safetyAnswers": [
+    "Criar Periquitos",
+    "Ficar Quieto Pelo Menos Uma Vez",
+    "Fazer Pequenas Pessoas de Papel"
+   ],
+   "signposts": [],
+   "title": "A Sutil Arte de <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71631",
+   "safetyAnswers": [
+    "malabarismo de contato",
+    "falar dos seus sentimentos pelo menos uma vez",
+    "melhor velocidade de digitação"
+   ],
+   "signposts": [],
+   "title": "Manifestando Uma Vida Melhor Através de <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71633",
+   "safetyAnswers": [
+    "Folhas Crocantes de Outono",
+    "Um Peixinho Dourado",
+    "As Palavras Deles"
+   ],
+   "signposts": [],
+   "title": "<BLANK>: Algo Que Todo Mundo Deveria Comer!",
+   "x": false
+  },
+  {
+   "id": "71634",
+   "safetyAnswers": [
+    "Neve",
+    "A Coleção de Insetos",
+    "Arriscado"
+   ],
+   "signposts": [],
+   "title": "Não Existe Negócio Como o Negócio de <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71636",
+   "safetyAnswers": [
+    "Dormir em Pé",
+    "Desista dos Seus Sonhos",
+    "Assar Pão Ruim"
+   ],
+   "signposts": [],
+   "title": "Por Favor, Não Fique Bravo Quando Eu Disser Que Esta É a Melhor Forma de <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71637",
+   "safetyAnswers": [
+    "Ioga",
+    "Sonegar Impostos",
+    "Abrir um Canal no YouTube"
+   ],
+   "signposts": [
+    {
+     "position": "middle",
+     "signpost": "Não existem perguntas idiotas. Exceto esta..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Deixe-me soletrar para vocês, normais..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Vamos começar pelo básico!"
+    },
+    {
+     "position": "end",
+     "signpost": "O que eu, uma pessoa comum, posso fazer para ajudar?"
+    },
+    {
+     "position": "end",
+     "signpost": "Tudo isso pode ser resumido em uma imagem..."
+    },
+    {
+     "position": "end",
+     "signpost": "Agora que você entendeu, aqui está uma recompensa!"
+    },
+    {
+     "position": "middle",
+     "signpost": "Todo mundo sabe que esta é a chave do sucesso..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Caso isso seja difícil de entender, vou explicar esta próxima parte como se estivesse falando com um bebê..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Eu já fui uma pessoa comum, igualzinho a você, até fazer isto..."
+    },
+    {
+     "position": "end",
+     "signpost": "Agora que você é um especialista, deveria fazer isto..."
+    }
+   ],
+   "title": "<BLANK> 101: Uma Introdução Para Pessoas Comuns",
+   "x": false
+  },
+  {
+   "id": "71638",
+   "safetyAnswers": [
+    "Um Bom Casamento",
+    "Duas Facas Enferrujadas",
+    "Todos os Seus Blu-rays Favoritos"
+   ],
+   "signposts": [],
+   "title": "Usando <BLANK> Para Sobreviver aos Dias Finais",
+   "x": false
+  },
+  {
+   "id": "71639",
+   "safetyAnswers": [
+    "um sorriso vazio",
+    "herança",
+    "café demais"
+   ],
+   "signposts": [],
+   "title": "Dobre a Sua Renda com Trabalho Duro, Perseverança e <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71645",
+   "safetyAnswers": [
+    "Meu Pai",
+    "Um Elefante Gritando"
+   ],
+   "signposts": [],
+   "title": "<BLANK>: O Shakespeare do Nosso Tempo",
+   "x": false
+  },
+  {
+   "id": "71657",
+   "safetyAnswers": [
+    "Campo de Minigolfe",
+    "Bandeja de Petiscos",
+    "Gramado da Frente",
+    "banheiro"
+   ],
+   "signposts": [
+    {
+     "position": "middle",
+     "signpost": "Meus projetos iniciais eram assim..."
+    },
+    {
+     "position": "end",
+     "signpost": "Como eu sei que mandei bem?"
+    },
+    {
+     "position": "middle",
+     "signpost": "O erro inicial mais comum é..."
+    },
+    {
+     "position": "end",
+     "signpost": "Agora você deveria derrubar tudo e recomeçar, mas desta vez..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Usei apenas os melhores materiais..."
+    },
+    {
+     "position": "end",
+     "signpost": "Depois que você terminar, agora pode fazer isto..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Cuidado para evitar este erro comum..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Precisa de ajuda? É aqui que você deve procurar..."
+    },
+    {
+     "position": "end",
+     "signpost": "Agora que terminei, eis o que vou encarar em seguida..."
+    }
+   ],
+   "title": "Construindo um <BLANK> Perfeito, do Começo ao Fim",
+   "x": false
+  },
+  {
+   "id": "71658",
+   "safetyAnswers": [
+    "Um Manequim de Loja de Departamento",
+    "Uma Barata",
+    "Uma Grande Coisa"
+   ],
+   "signposts": [],
+   "title": "Viva a Sua Vida Como <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71659",
+   "safetyAnswers": [
+    "Gooooooolll",
+    "Pegue o Seu",
+    "Nham Nham Nham"
+   ],
+   "signposts": [],
+   "title": "Comece Todo Dia Olhando no Espelho e Gritando o Seguinte Mantra: <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71661",
+   "safetyAnswers": [
+    "Gatos",
+    "Compras Online",
+    "Amor Não Correspondido",
+    "Docinho gostoso!"
+   ],
+   "signposts": [
+    {
+     "position": "middle",
+     "signpost": "Não há como escapar de..."
+    },
+    {
+     "position": "end",
+     "signpost": "Mas a chave da cela é esta..."
+    },
+    {
+     "position": "middle",
+     "signpost": "É hora de te apresentar aos guardas..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Quem construiu esta prisão?"
+    },
+    {
+     "position": "end",
+     "signpost": "Esta é a única saída..."
+    },
+    {
+     "position": "end",
+     "signpost": "Se você pensar bem, tudo isso é uma metáfora, mas também é..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Por que você está preso aqui? Eu te conto..."
+    }
+   ],
+   "title": "Você Está Preso em uma Prisão Feita de <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71662",
+   "safetyAnswers": [
+    "Fraude de Seguro",
+    "Laticínios",
+    "O Seu Ex",
+    "Você Mesmo"
+   ],
+   "signposts": [
+    {
+     "position": "middle",
+     "signpost": "O lugar perfeito para um encontro é..."
+    },
+    {
+     "position": "end",
+     "signpost": "Certifique-se de terminar a noite com..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Impressione o seu par com um presente de..."
+    },
+    {
+     "position": "end",
+     "signpost": "Em vez de um beijo de boa-noite, tente isto..."
+    },
+    {
+     "position": "end",
+     "signpost": "A forma infalível de garantir um segundo encontro é..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Existe um único caminho verdadeiro para o coração de outra pessoa..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Lembre-se: é natural ficar nervoso com..."
+    }
+   ],
+   "title": "Como Se Preparar Para um Encontro com <BLANK>!",
+   "x": true
+  },
+  {
+   "id": "71672",
+   "safetyAnswers": [
+    "Robôs",
+    "Cream Cheese",
+    "Oceanos"
+   ],
+   "signposts": [],
+   "title": "Eu Não Preciso de Sorte Porque Eu Tenho <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71680",
+   "safetyAnswers": [
+    "Refrigerante",
+    "Bicicletas",
+    "Peixe"
+   ],
+   "signposts": [],
+   "title": "Acordem, Nerds, Nós Não Precisamos de <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71703",
+   "safetyAnswers": [
+    "dançar no chuveiro",
+    "comer mais pastas de castanhas",
+    "sonhar acordado"
+   ],
+   "signposts": [],
+   "title": "A Minha Vida Vai Melhorar Quando Eu Começar a <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71704",
+   "safetyAnswers": [
+    "gaiolas antigas de passarinho",
+    "Keanu Reeves",
+    "sonhos lúcidos"
+   ],
+   "signposts": [],
+   "title": "E Daí?! Eu Sou Obcecado por <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71705",
+   "safetyAnswers": [
+    "pilha dos meus arrependimentos pessoais",
+    "sonho em que eu estou pelado na escola",
+    "banheiro de posto de gasolina"
+   ],
+   "signposts": [],
+   "title": "Socorro! Estou Preso Em um <BLANK>",
+   "x": true
+  },
+  {
+   "id": "71706",
+   "safetyAnswers": [
+    "nuvens",
+    "Macaulay Culkin",
+    "ter um caminhão monstro"
+   ],
+   "signposts": [],
+   "title": "Pare de Falar de <BLANK>! Estou Falando Sério!",
+   "x": false
+  },
+  {
+   "id": "71707",
+   "safetyAnswers": [
+    "esfumado nos olhos",
+    "sanduíche de espaguete",
+    "equilíbrio entre vida e trabalho"
+   ],
+   "signposts": [],
+   "title": "Como Eu Consigo o <BLANK> Perfeito",
+   "x": false
+  },
+  {
+   "id": "71708",
+   "safetyAnswers": [
+    "Wolverines",
+    "Comprar um zoológico",
+    "uma dose saudável de medo"
+   ],
+   "signposts": [],
+   "title": "Apimente o Seu Casamento Com <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71709",
+   "safetyAnswers": [
+    "Salada de Atum",
+    "A Tia da Merenda",
+    "Capitão Fica Selvagem"
+   ],
+   "signposts": [],
+   "title": "O Motivo Pelo Qual Todo Mundo Me Chama de <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71711",
+   "safetyAnswers": [
+    "Balas Azedinhas",
+    "Água da Torneira Sem Filtro",
+    "As Habilidades Gerenciais Deles"
+   ],
+   "signposts": [],
+   "title": "Humanos Conseguem Sobreviver Só de <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71712",
+   "safetyAnswers": [
+    "comer um sanduíche gigante",
+    "fracassar para cima",
+    "dançar a Dança da Cadeira"
+   ],
+   "signposts": [],
+   "title": "Como <BLANK> Igual a um Cara Totalmente Radical",
+   "x": false
+  },
+  {
+   "id": "71715",
+   "safetyAnswers": [
+    "comeu um sanduíche gigante",
+    "se divorciou pela segunda vez",
+    "dançou com o diabo ao luar"
+   ],
+   "signposts": [],
+   "title": "Você Só Começa a Viver Depois de <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71719",
+   "safetyAnswers": [
+    "salmão selvagem",
+    "Uma omelete ruim",
+    "Ser um assassino"
+   ],
+   "signposts": [],
+   "title": "Como <BLANK> Me Traumatizou Para Sempre",
+   "x": false
+  },
+  {
+   "id": "71721",
+   "safetyAnswers": [
+    "meu pai não sabe cozinhar",
+    "o governo está controlando os pássaros",
+    "eu sou o garoto mais legal que você conhece"
+   ],
+   "signposts": [],
+   "title": "Podemos Nos Unir e Concordar Que <BLANK>?",
+   "x": false
+  },
+  {
+   "id": "71723",
+   "safetyAnswers": [
+    "uma série de injeções dolorosas",
+    "formigas amassadas",
+    "oração"
+   ],
+   "signposts": [],
+   "title": "Sério? Sim! Tenha uma Pele Mais Macia Com <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71736",
+   "safetyAnswers": [
+    "Lavar as Suas Roupas",
+    "Ligar para os Seus Pais",
+    "Fadas da Cozinha"
+   ],
+   "signposts": [],
+   "title": "Abra a Sua Mente Para a Possibilidade de <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71739",
+   "safetyAnswers": [
+    "Dançar",
+    "Ter um Jacaré",
+    "Uma Boa Sopa"
+   ],
+   "signposts": [],
+   "title": "O Medo É a Única Coisa Que Te Impede de <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71740",
+   "safetyAnswers": [
+    "Milho",
+    "Mesa de Sinuca",
+    "Dedos do Pé"
+   ],
+   "signposts": [],
+   "title": "Você Usou o Seu <BLANK> do Jeito Errado Durante a Vida Inteira, Seus Palhaços",
+   "x": false
+  },
+  {
+   "id": "71751",
+   "safetyAnswers": [
+    "Café da Manhã da Perdição",
+    "Espada de Lava",
+    "Assassinato por Aluguel"
+   ],
+   "signposts": [
+    {
+     "position": "middle",
+     "signpost": "Mas a história toda muda com a entrada deste novo e selvagem personagem..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Mas espere, você não esperava esta chocante reviravolta..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Enquanto isso, nos confins do espaço sideral..."
+    },
+    {
+     "position": "middle",
+     "signpost": "De repente, a história dá um salto de vinte anos..."
+    },
+    {
+     "position": "end",
+     "signpost": "Parece impossível que este filme tenha um final satisfatório, mas adivinha só... tem!"
+    },
+    {
+     "position": "end",
+     "signpost": "A cena final vai explodir a sua cabeça!"
+    },
+    {
+     "position": "end",
+     "signpost": "Enfim, continua assim por um tempo. Mas eu gostaria de encerrar falando sobre oportunidades de merchandising."
+    },
+    {
+     "position": "end",
+     "signpost": "Eu mencionei que tem vampiros? Isso é importante para o final."
+    },
+    {
+     "position": "middle",
+     "signpost": "De repente, um carro estaciona e dele sai..."
+    },
+    {
+     "position": "end",
+     "signpost": "De repente, sobem os créditos. Mas, depois dos créditos..."
+    }
+   ],
+   "title": "Agora vou descrever o enredo completo do roteiro cheio de ação que eu escrevi, intitulado “<BLANK>”",
+   "x": false
+  },
+  {
+   "id": "71755",
+   "safetyAnswers": [
+    "lobisomens existem",
+    "você precisa aprender a levantar 400 quilos no supino",
+    "não confie no Kevin"
+   ],
+   "signposts": [
+    {
+     "position": "middle",
+     "signpost": "Quando eu tinha a sua idade, eu tinha algumas ideias erradas sobre o mundo real..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Alguns de vocês perguntaram por que eu sou o orador da formatura, e eu vou dizer a verdade..."
+    },
+    {
+     "position": "end",
+     "signpost": "Vocês têm muitas coisas esquisitas das quais se orgulhar..."
+    },
+    {
+     "position": "end",
+     "signpost": "Gostaria de deixar vocês com uma frase da minha música favorita..."
+    },
+    {
+     "position": "end",
+     "signpost": "Por fim, ao saírem para o mundo, há uma coisa que vocês devem levar sempre consigo..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Espero que vocês se lembrem com carinho do tempo que passaram aqui e do nosso estranho mascote escolar..."
+    },
+    {
+     "position": "end",
+     "signpost": "Por fim, vou recitar o lema da nossa escola em latim e depois explicar o que significa..."
+    },
+    {
+     "position": "end",
+     "signpost": "Para encerrar, vamos cantar juntos o hino da nossa escola, “Para Sempre, Fiel ao Colégio Benton”"
+    },
+    {
+     "position": "middle",
+     "signpost": "Uma salva de palmas para o professor favorito de todos..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Todos os alunos daqui vão sentir saudade de assistir a esta aula..."
+    }
+   ],
+   "title": "Meu conselho para a turma de formandos do Colégio Liberdade é este: <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71763",
+   "safetyAnswers": [
+    "Emojis",
+    "Waffles",
+    "Carpinteiros"
+   ],
+   "signposts": [],
+   "title": "Subestime <BLANK> Por Sua Conta e Risco!",
+   "x": false
+  },
+  {
+   "id": "71764",
+   "safetyAnswers": [
+    "Jeans Confortável",
+    "Bolo de Forma",
+    "Eu"
+   ],
+   "signposts": [],
+   "title": "Está na Hora de a Sociedade Parar de Ignorar <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71765",
+   "safetyAnswers": [
+    "Leite de Amêndoas",
+    "Tinder",
+    "Beijar"
+   ],
+   "signposts": [],
+   "title": "Eu Acredito Que <BLANK> É um Milagre dos Tempos Modernos",
+   "x": false
+  },
+  {
+   "id": "71766",
+   "safetyAnswers": [
+    "queijos duros",
+    "os Super Mario Bros.",
+    "lagartos"
+   ],
+   "signposts": [],
+   "title": "Como Eu Aprendi a Deixar Pra Lá e Amar <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71767",
+   "safetyAnswers": [
+    "Capitalismo",
+    "Uma bela laranja madura",
+    "Açúcar"
+   ],
+   "signposts": [],
+   "title": "<BLANK>: O Que Faz o Mundo Girar",
+   "x": false
+  },
+  {
+   "id": "71768",
+   "safetyAnswers": [
+    "uma caixa de fósforos",
+    "Ingressos para um show de caminhões monstro",
+    "dois cavalos"
+   ],
+   "signposts": [],
+   "title": "<BLANK>: O Presente Perfeito Para Qualquer Ocasião",
+   "x": false
+  },
+  {
+   "id": "71769",
+   "safetyAnswers": [
+    "ensinar o meu gato a usar o vaso sanitário",
+    "celebração mundial",
+    "a nossa viagem à Disney"
+   ],
+   "signposts": [
+    {
+     "position": "middle",
+     "signpost": "Para as pessoas que tentam me impedir..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Como eu fiquei tão poderoso?"
+    },
+    {
+     "position": "end",
+     "signpost": "E agora, a joia da coroa do meu plano..."
+    },
+    {
+     "position": "end",
+     "signpost": "O meu plano tem ALGUMA falha?"
+    },
+    {
+     "position": "end",
+     "signpost": "O que eu vou fazer quando conseguir?"
+    },
+    {
+     "position": "middle",
+     "signpost": "Permitam-me explicar o meu esquema intrincado..."
+    },
+    {
+     "position": "end",
+     "signpost": "O meu plano tem uma falha. ESTA..."
+    },
+    {
+     "position": "end",
+     "signpost": "Junte-se a mim, ou isto vai acontecer com você..."
+    },
+    {
+     "position": "end",
+     "signpost": "E só para garantir que nada dê errado, o meu plano tem esta medida de segurança embutida..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Este plano vai funcionar muito melhor do que o meu último esquema..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Disseram que era impossível, mas agora eles contemplam isto com espanto..."
+    }
+   ],
+   "title": "É Tarde Demais! O Meu Plano Para <BLANK> Já Está em Andamento!",
+   "x": false
+  },
+  {
+   "id": "71770",
+   "safetyAnswers": [
+    "um festival gastronômico",
+    "o banco",
+    "o China in Box"
+   ],
+   "signposts": [],
+   "title": "Como Eu Fiz Todo Mundo Em <BLANK> Se Apaixonar por Mim",
+   "x": false
+  },
+  {
+   "id": "71771",
+   "safetyAnswers": [
+    "TV a Cabo",
+    "Matemática",
+    "conversar com qualquer pessoa mais velha que você"
+   ],
+   "signposts": [],
+   "title": "Por Que <BLANK> É Uma Total Perda de Tempo",
+   "x": false
+  },
+  {
+   "id": "71772",
+   "safetyAnswers": [
+    "Eu",
+    "a atuação do Ryan Reynolds como o Lanterna Verde em 2011",
+    "um copo refrescante de limonada"
+   ],
+   "signposts": [],
+   "title": "Quem Vai Nos Salvar? <BLANK>, Claro!",
+   "x": false
+  },
+  {
+   "id": "71773",
+   "safetyAnswers": [
+    "dono de jet ski",
+    "planta consciente",
+    "caçador de tesouros"
+   ],
+   "signposts": [],
+   "title": "As Alegrias de Ser um <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71774",
+   "safetyAnswers": [
+    "O dia em que eu ensinei o meu gato a usar o vaso",
+    "três dias antes do Natal",
+    "meu aniversário"
+   ],
+   "signposts": [],
+   "title": "Por Que <BLANK> Deveria Ser um Novo Feriado Nacional",
+   "x": false
+  },
+  {
+   "id": "71775",
+   "safetyAnswers": [
+    "filhote de elefante",
+    "grande crise interna",
+    "mestrado"
+   ],
+   "signposts": [],
+   "title": "Surpresa! Eu Vou Ter um <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71777",
+   "safetyAnswers": [
+    "“toca aqui”",
+    "pintura de casas",
+    "ficar agarradinho"
+   ],
+   "signposts": [],
+   "title": "Um Guia Para Iniciantes em <BLANK> Competitivo",
+   "x": false
+  },
+  {
+   "id": "71783",
+   "safetyAnswers": [
+    "Tragédia",
+    "Corrida Divertida",
+    "Incêndio de Lixo"
+   ],
+   "signposts": [],
+   "title": "Como Transformar Toda Festa em um <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71791",
+   "safetyAnswers": [
+    "Barba Gigante",
+    "Conjunto de Passos de Dança Incríveis",
+    "Enxame de Abelhas"
+   ],
+   "signposts": [],
+   "title": "Você Tem Que Parar de Se Esconder Atrás Desse <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71808",
+   "safetyAnswers": [
+    "Estufas",
+    "Arte Dadaísta",
+    "Criação de Pássaros"
+   ],
+   "signposts": [],
+   "title": "Tudo o Que Você Sabe Sobre <BLANK> Está Completamente Errado",
+   "x": false
+  },
+  {
+   "id": "71810",
+   "safetyAnswers": [
+    "um bom chá gelado",
+    "lavar a minha roupa de verdade",
+    "teatro musical"
+   ],
+   "signposts": [],
+   "title": "Como <BLANK> Me Tirou da Sarjeta e Me Levou a Uma Nova Vida",
+   "x": false
+  },
+  {
+   "id": "71811",
+   "safetyAnswers": [
+    "Semi-iluminação",
+    "humanidade básica",
+    "a cambalhota perfeita",
+    "dominação mundial",
+    "um clima geral descolado"
+   ],
+   "signposts": [
+    {
+     "position": "middle",
+     "signpost": "E esse é o passo um. Aqui vai o passo dois..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Aqui vai um passo secreto..."
+    },
+    {
+     "position": "middle",
+     "signpost": "O próximo passo é meio perigoso..."
+    },
+    {
+     "position": "end",
+     "signpost": "Sobra, adivinhou, o passo três..."
+    },
+    {
+     "position": "end",
+     "signpost": "Em que passo eu estava? Enfim, aqui vai a última parte..."
+    },
+    {
+     "position": "end",
+     "signpost": "O passo três é o mais difícil..."
+    },
+    {
+     "position": "end",
+     "signpost": "Deixe-me mostrar a melhor parte do último passo..."
+    }
+   ],
+   "title": "Três Passos Fáceis Para Alcançar <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71813",
+   "safetyAnswers": [
+    "as minhas próprias falhas",
+    "reality show",
+    "um bolo de carne ruim"
+   ],
+   "signposts": [],
+   "title": "Como <BLANK> Finalmente Me Convenceu a Abandonar a Sociedade",
+   "x": false
+  },
+  {
+   "id": "71814",
+   "safetyAnswers": [
+    "a Rainha da Inglaterra",
+    "um peso para os meus pais",
+    "Superman"
+   ],
+   "signposts": [],
+   "title": "Por Que Eu Larguei o Meu Emprego Para Virar <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71815",
+   "safetyAnswers": [
+    "taco",
+    "tuba",
+    "feijão"
+   ],
+   "signposts": [],
+   "title": "Uma Palavra Mudou a Minha Vida, e Foi <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71818",
+   "safetyAnswers": [
+    "Espião Ruim",
+    "fã de sertanejo",
+    "Vampiro"
+   ],
+   "signposts": [],
+   "title": "Isso Mesmo, Eu Sou Secretamente um <BLANK>. Não Conte pra Ninguém!",
+   "x": false
+  },
+  {
+   "id": "71819",
+   "safetyAnswers": [
+    "chocolates sem fim",
+    "abraços, por favor!",
+    "chapéus mais chiques",
+    "uma festa dançante!"
+   ],
+   "signposts": [
+    {
+     "position": "middle",
+     "signpost": "Eis o que eu fiz por vocês, camponeses ingratos!"
+    },
+    {
+     "position": "middle",
+     "signpost": "Como isso vai beneficiar o meu reino?"
+    },
+    {
+     "position": "end",
+     "signpost": "Não esqueçam as palavras sagradas da minha casa real..."
+    },
+    {
+     "position": "end",
+     "signpost": "O que acontecerá com os que se rebelarem?"
+    },
+    {
+     "position": "end",
+     "signpost": "Obedeçam aos meus caprichos e serão recompensados com isto..."
+    },
+    {
+     "position": "end",
+     "signpost": "Deixem-me mostrar como eu sou diferente dos outros reis..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Vejam só, eu recebi o seguinte presente..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Ora, isto não é tão difícil quanto a minha última exigência real..."
+    }
+   ],
+   "title": "Como Seu Rei, Eu Só Tenho Uma Exigência: <BLANK>",
+   "x": false
+  },
+  {
+   "id": "71820",
+   "safetyAnswers": [
+    "a minha atitude",
+    "o escondidinho arruinado",
+    "esta montanha de lixo"
+   ],
+   "signposts": [],
+   "title": "Por Que <BLANK> É Tudo Culpa Sua",
+   "x": false
+  },
+  {
+   "id": "71821",
+   "safetyAnswers": [
+    "taxidermia",
+    "os relacionamentos dos outros",
+    "fingir até conseguir"
+   ],
+   "signposts": [],
+   "title": "Torne-se um Especialista em <BLANK> em Menos de Cinco Minutos",
+   "x": false
+  },
+  {
+   "id": "72058",
+   "safetyAnswers": [
+    "porão secreto",
+    "caçador de monstros",
+    "roda-gigante"
+   ],
+   "signposts": [],
+   "title": "O Segredo Para a Casa Perfeita? <BLANK>!",
+   "x": false
+  },
+  {
+   "id": "72061",
+   "safetyAnswers": [
+    "Como Ser um Pirata",
+    "Tristeza",
+    "Qual Pizza Foi a Melhor"
+   ],
+   "signposts": [],
+   "title": "A Única Coisa Que Aprendi na Faculdade Foi <BLANK>",
+   "x": false
+  },
+  {
+   "id": "72062",
+   "safetyAnswers": [
+    "Meu Tio Jorge",
+    "Meu Barista",
+    "Toneladas de Fantasmas"
+   ],
+   "signposts": [],
+   "title": "Como Eu Me Tornei Melhor Amigo de <BLANK>",
+   "x": false
+  },
+  {
+   "id": "72065",
+   "safetyAnswers": [
+    "plantas carnívoras",
+    "um bom fermento natural",
+    "toneladas de aranhas"
+   ],
+   "signposts": [],
+   "title": "O Guia do Bad Boy Para <BLANK>",
+   "x": false
+  },
+  {
+   "id": "72131",
+   "safetyAnswers": [
+    "uma colmeia de abelhas",
+    "uma bola de sorvete de flocos",
+    "eu mau"
+   ],
+   "signposts": [
+    {
+     "position": "middle",
+     "signpost": "O que levou a este ultimato?"
+    },
+    {
+     "position": "middle",
+     "signpost": "Como eu descreveria o nosso amor?"
+    },
+    {
+     "position": "middle",
+     "signpost": "Como posso levar a culpa se o meu parceiro era obcecado por isto..."
+    },
+    {
+     "position": "end",
+     "signpost": "Existe uma terceira opção?"
+    },
+    {
+     "position": "end",
+     "signpost": "O único acordo que eu aceito é..."
+    },
+    {
+     "position": "end",
+     "signpost": "O que eu faço agora?"
+    },
+    {
+     "position": "end",
+     "signpost": "No fim, eu me sinto livre. Olhe para mim agora..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Qual foi o maior sinal de que as coisas estavam desmoronando?"
+    }
+   ],
+   "title": "Eu Mandei o Meu Parceiro Escolher: Ou Eu, Ou <BLANK>",
+   "x": true
+  },
+  {
+   "id": "72132",
+   "safetyAnswers": [
+    "acordar de manhã de verdade",
+    "mimosas à vontade",
+    "choro constante"
+   ],
+   "signposts": [],
+   "title": "Usando <BLANK> Para Se Tornar a Sua Melhor Versão",
+   "x": false
+  },
+  {
+   "id": "72134",
+   "safetyAnswers": [
+    "bebês",
+    "potes de iogurte vazios",
+    "maridos parrudos"
+   ],
+   "signposts": [],
+   "title": "Vida Real: Minha Casa Está Cheia de <BLANK>",
+   "x": false
+  },
+  {
+   "id": "72135",
+   "safetyAnswers": [
+    "o imposto de renda",
+    "milho verde na espiga",
+    "toda a história da humanidade"
+   ],
+   "signposts": [],
+   "title": "A Verdade Nojenta Sobre <BLANK>",
+   "x": false
+  },
+  {
+   "id": "72136",
+   "safetyAnswers": [
+    "uma sensação de paz",
+    "a pista do assassinato",
+    "uma vida com propósito"
+   ],
+   "signposts": [],
+   "title": "Encontrando <BLANK> Enquanto Eu Procurava as Minhas Meias",
+   "x": false
+  },
+  {
+   "id": "72138",
+   "safetyAnswers": [
+    "gerente intermediário",
+    "tomate maduro",
+    "pessoa muito triste"
+   ],
+   "signposts": [],
+   "title": "Em Breve, Atingirei a Minha Forma Final Como <BLANK>",
+   "x": false
+  },
+  {
+   "id": "72142",
+   "safetyAnswers": [
+    "sair de fininho de uma festa",
+    "amarrar o sapato",
+    "lavar a louça"
+   ],
+   "signposts": [],
+   "title": "O Guia Completo de <BLANK> com Orçamento Baixo!",
+   "x": false
+  },
+  {
+   "id": "72143",
+   "safetyAnswers": [
+    "pirata",
+    "bilionário",
+    "beijador de peixes"
+   ],
+   "signposts": [],
+   "title": "Nunca É Tarde Demais Para Se Tornar um <BLANK> Profissional",
+   "x": false
+  },
+  {
+   "id": "72145",
+   "safetyAnswers": [
+    "o filme do Sonic",
+    "o “S” maneiro",
+    "Garfield",
+    "o meu cabelo"
+   ],
+   "signposts": [
+    {
+     "position": "middle",
+     "signpost": "Preparem-se para a beleza que estou prestes a mostrar..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Não sou crítico de arte, mas aqui estão as minhas credenciais..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Eis o que está em exposição no nosso museu local..."
+    },
+    {
+     "position": "end",
+     "signpost": "O que isso nos diz sobre o futuro da cultura é o seguinte..."
+    },
+    {
+     "position": "end",
+     "signpost": "Temos que concordar que esta obra de arte vale pelo menos tanto quanto..."
+    },
+    {
+     "position": "end",
+     "signpost": "Toda outra arte é lixo! Especialmente esta..."
+    }
+   ],
+   "title": "Por Que <BLANK> É a Maior Obra de Arte do Nosso Tempo",
+   "x": false
+  },
+  {
+   "id": "72482",
+   "safetyAnswers": [
+    "trotes por telefone",
+    "minhocas",
+    "história da arte",
+    "boliche",
+    "pogs"
+   ],
+   "signposts": [],
+   "title": "Agora É Hora de Entrar em Pânico Por Causa de <BLANK>",
+   "x": false
+  },
+  {
+   "id": "72504",
+   "safetyAnswers": [
+    "um pouco de paz e sossego",
+    "elogios sem fim de desconhecidos",
+    "cookies saídos do forno"
+   ],
+   "signposts": [],
+   "title": "Por Que Eu Larguei Absolutamente Tudo Por <BLANK>",
+   "x": false
+  },
+  {
+   "id": "72506",
+   "safetyAnswers": [
+    "a sociedade",
+    "Charlize Theron",
+    "o meu gato"
+   ],
+   "signposts": [
+    {
+     "position": "middle",
+     "signpost": "A gente costumava ter tempos ótimos, como..."
+    },
+    {
+     "position": "end",
+     "signpost": "Um dia eles vão seguir em frente para uma nova vida com..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Eis o motivo pelo qual tudo ficou demais para mim..."
+    },
+    {
+     "position": "end",
+     "signpost": "Encontrei um novo amor da minha vida..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Eu conheço o ditado “ame quem está com você”, mas o ditado deveria ser..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Deixe-me mostrar este momento do nosso álbum de fotos..."
+    },
+    {
+     "position": "end",
+     "signpost": "Isso libera o meu tempo para a minha verdadeira paixão..."
+    }
+   ],
+   "title": "Por Que Eu Estou Terminando com <BLANK>",
+   "x": false
+  },
+  {
+   "id": "72507",
+   "safetyAnswers": [
+    "Redes sociais",
+    "luz do sol",
+    "Netflix"
+   ],
+   "signposts": [],
+   "title": "Eis o Que Eu Vou Fazer Com Você Se Roubar o Meu <BLANK>",
+   "x": false
+  },
+  {
+   "id": "72509",
+   "safetyAnswers": [
+    "pecuária industrial",
+    "Coca-Cola",
+    "O Meu Novo Romance"
+   ],
+   "signposts": [],
+   "title": "Uma Viagem Emocionante Pelo Mundo de <BLANK>",
+   "x": false
+  },
+  {
+   "id": "72510",
+   "safetyAnswers": [
+    "Cachorros Que Andam Só nas Patas Traseiras",
+    "trigonometria",
+    "Máquinas de Soda"
+   ],
+   "signposts": [],
+   "title": "Todos os Motivos Pelos Quais Eu Acho <BLANK> Aterrorizante",
+   "x": false
+  },
+  {
+   "id": "72511",
+   "safetyAnswers": [
+    "Henrique Fogaça",
+    "um cara que só usava jeans",
+    "pão"
+   ],
+   "signposts": [
+    {
+     "position": "middle",
+     "signpost": "Aqui vai uma metáfora que descreve perfeitamente o amor..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Mesmo com o coração cheio de amor, eu ainda me irrito com isto..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Como eu defino o amor?"
+    },
+    {
+     "position": "end",
+     "signpost": "Mal posso esperar para passar o resto dos meus dias fazendo a nossa coisa favorita..."
+    },
+    {
+     "position": "end",
+     "signpost": "Como é estar juntos?"
+    },
+    {
+     "position": "end",
+     "signpost": "Encontre alguém que trate você assim..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Se você ama alguma coisa, é isto que você faz..."
+    },
+    {
+     "position": "end",
+     "signpost": "Se a sua vida não tem amor, eis o que você pode fazer para consertar..."
+    },
+    {
+     "position": "end",
+     "signpost": "Tem mais uma coisa que eu também amo..."
+    }
+   ],
+   "title": "Eu Não Conhecia o Amor Verdadeiro Até Conhecer <BLANK>",
+   "x": true
+  },
+  {
+   "id": "72512",
+   "safetyAnswers": [
+    "boa técnica com faca",
+    "sonegação de impostos",
+    "por que ela comprou um motorhome"
+   ],
+   "signposts": [
+    {
+     "position": "end",
+     "signpost": "Antes de ir, a sua mãe pediu para eu te dizer mais uma coisa..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Eu já fui igualzinho a vocês..."
+    },
+    {
+     "position": "end",
+     "signpost": "Fico sem jeito de tocar no assunto, mas a sua mãe não para de falar sobre..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Vocês estão indo por um mau caminho, um caminho que leva a isto..."
+    },
+    {
+     "position": "end",
+     "signpost": "Por que eu estou aqui, de verdade? A sua mãe e eu temos isto em comum..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Isso pode ser confuso para vocês. Deixem-me simplificar com uma historinha..."
+    }
+   ],
+   "title": "Crianças, a Mãe de Vocês Me Trouxe Aqui Para Falar Sobre <BLANK>",
+   "x": true
+  },
+  {
+   "id": "72514",
+   "safetyAnswers": [
+    "um gatinho",
+    "o respeito dos meus colegas de trabalho",
+    "Um Nintendo Switch"
+   ],
+   "signposts": [],
+   "title": "Eu Era uma Casca de Pessoa. Ainda Sou, Mas Agora Eu Tenho <BLANK>",
+   "x": false
+  },
+  {
+   "id": "72515",
+   "safetyAnswers": [
+    "cowboy fracassado",
+    "fracasso total",
+    "pai de pet"
+   ],
+   "signposts": [],
+   "title": "Ei, Amigo, Seja o <BLANK> Que Você Quer Ver no Mundo",
+   "x": false
+  },
+  {
+   "id": "72516",
+   "safetyAnswers": [
+    "todas as suas espadas",
+    "o meu bom senso",
+    "o podcast sobre você"
+   ],
+   "signposts": [],
+   "title": "Por Que o Problema Não É Você, É <BLANK>",
+   "x": false
+  },
+  {
+   "id": "72518",
+   "safetyAnswers": [
+    "a Sadia faz o melhor lanche congelado",
+    "onde está o meu tesouro ruim",
+    "sobre os meus óleos essenciais"
+   ],
+   "signposts": [],
+   "title": "Eu Sou um Fantasma, e a Minha Pendência É Que Preciso Te Dizer <BLANK>",
+   "x": false
+  },
+  {
+   "id": "72646",
+   "safetyAnswers": [
+    "Este Zoológico de Contato",
+    "Roubar Tortas",
+    "Rir"
+   ],
+   "signposts": [
+    {
+     "position": "middle",
+     "signpost": "Você não vai dar risada quando eu te mostrar isto..."
+    },
+    {
+     "position": "end",
+     "signpost": "Agora vou compartilhar com vocês algo que é realmente muito engraçado..."
+    },
+    {
+     "position": "end",
+     "signpost": "Além disso, pare de chorar. E pare de..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Eis do que você deveria rir em vez disso..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Vou te contar uma coisa sobre as pessoas que acham esse tipo de coisa engraçada..."
+    },
+    {
+     "position": "end",
+     "signpost": "Espere, mudei de ideia. É engraçado, sim, e eis o porquê..."
+    }
+   ],
+   "title": "<BLANK> Não É Piada, Então Pare de Rir",
+   "x": false
+  },
+  {
+   "id": "72647",
+   "safetyAnswers": [
+    "Sorte",
+    "Pão",
+    "lobos"
+   ],
+   "signposts": [],
+   "title": "Não Existe <BLANK> Ruim",
+   "x": false
+  },
+  {
+   "id": "72650",
+   "safetyAnswers": [
+    "Um Hotel para Cachorros",
+    "Chiclete",
+    "Velhas Mansões Mal-Assombradas"
+   ],
+   "signposts": [
+    {
+     "position": "middle",
+     "signpost": "O que faz um adolescente como eu ser tão legal?"
+    },
+    {
+     "position": "end",
+     "signpost": "O que pessoas velhas como você podem aprender com isto?"
+    },
+    {
+     "position": "end",
+     "signpost": "Não deixe de contar o seguinte a um Adolescente Legal da sua vida..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Estou dando um tempo do skate para te dizer isto..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Aqui vão algumas gírias de adolescente que vocês, quadrados, não conhecem..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Esta próxima coisa é totalmente sem noção..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Todo mundo na escola está mandando esta próxima foto para todo mundo..."
+    },
+    {
+     "position": "end",
+     "signpost": "Se você contar para alguém o que eu disse aqui hoje, eu vou dizer que..."
+    },
+    {
+     "position": "end",
+     "signpost": "Você só queria poder ser assim..."
+    },
+    {
+     "position": "end",
+     "signpost": "Tchau, perdedores, preciso ir fazer esta coisa incrível..."
+    }
+   ],
+   "title": "Por Que Todos os Adolescentes Legais Estão Falando de <BLANK>? Eu Sou um Adolescente Legal, Então Eu Conto.",
+   "x": true
+  },
+  {
+   "id": "72652",
+   "safetyAnswers": [
+    "Taco Bell",
+    "Um Formigueiro",
+    "Onde Está o Wally"
+   ],
+   "signposts": [],
+   "title": "<BLANK> É um Mistério Que Vale a Pena Desvendar",
+   "x": false
+  },
+  {
+   "id": "72698",
+   "safetyAnswers": [
+    "Metais Preciosos",
+    "Insultos",
+    "Doces"
+   ],
+   "signposts": [],
+   "title": "Por Que Eu Mereço Todo o <BLANK>",
+   "x": false
+  },
+  {
+   "id": "72747",
+   "safetyAnswers": [
+    "sapateado",
+    "criar filhotes de corgi",
+    "estar distribuindo os meus milhões de reais"
+   ],
+   "signposts": [],
+   "title": "Lamento Anunciar Que Eu Não Vou Mais <BLANK>",
+   "x": false
+  },
+  {
+   "id": "72748",
+   "safetyAnswers": [
+    "sapatinhos de bebê",
+    "metros de Bubbaloo",
+    "assassinos"
+   ],
+   "signposts": [],
+   "title": "Para Onde Foram Todos os <BLANK>? A Resposta Pode Te Surpreender",
+   "x": false
+  },
+  {
+   "id": "72749",
+   "safetyAnswers": [
+    "gostar de longas conversas sobre barcos",
+    "morar num bom bairro com boas escolas",
+    "comer tomate"
+   ],
+   "signposts": [],
+   "title": "Se Você Quer Ser o Meu Amor, Você Precisa <BLANK>",
+   "x": true
+  },
+  {
+   "id": "72750",
+   "safetyAnswers": [
+    "microgerenciamento cuidadoso",
+    "uma série de más decisões",
+    "mingau de aveia"
+   ],
+   "signposts": [],
+   "title": "Como <BLANK> Me Fez a Pessoa Que Eu Sou Hoje",
+   "x": false
+  },
+  {
+   "id": "72754",
+   "safetyAnswers": [
+    "Groot",
+    "vários coelhinhos",
+    "o seu corretor da bolsa",
+    "um lobo com um computador"
+   ],
+   "signposts": [
+    {
+     "position": "middle",
+     "signpost": "Por que eu não revelei isto antes?"
+    },
+    {
+     "position": "end",
+     "signpost": "Só rezo para ainda conseguir deter o meu maior inimigo..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Você NÃO está surpreso? Bem, então isto talvez te dê um choque..."
+    },
+    {
+     "position": "end",
+     "signpost": "No fundo, eu ainda sou eu por causa disto..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Eis o motivo pelo qual eu escondi esta identidade..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Sinceramente, a primeira pista da minha identidade deveria ter sido esta..."
+    },
+    {
+     "position": "end",
+     "signpost": "Surpresa! Eu tenho outra identidade ainda mais secreta..."
+    },
+    {
+     "position": "end",
+     "signpost": "Eu também tenho uma voz secreta, que vou usar agora para terminar este discurso..."
+    }
+   ],
+   "title": "Chegou a Hora de Revelar a Minha Identidade Secreta... Eu Sou <BLANK>",
+   "x": false
+  },
+  {
+   "id": "72756",
+   "safetyAnswers": [
+    "horrível",
+    "comer sementes como um passarinho",
+    "principalmente cogumelos"
+   ],
+   "signposts": [],
+   "title": "Eu Encontrei a Chave da Juventude Eterna, e Ela É <BLANK>",
+   "x": false
+  },
+  {
+   "id": "72761",
+   "safetyAnswers": [
+    "TV a cabo",
+    "minhocas",
+    "sanduíches"
+   ],
+   "signposts": [],
+   "title": "Os Prazeres Proibidos de Incluir <BLANK> no Quarto",
+   "x": true
+  },
+  {
+   "id": "72763",
+   "safetyAnswers": [
+    "lavar as mãos",
+    "a sua mãe quer que você ligue",
+    "sobre os pratos do dia de hoje"
+   ],
+   "signposts": [
+    {
+     "position": "middle",
+     "signpost": "Este próximo ponto talvez faça você dizer “Eita, sô!” em concordância..."
+    },
+    {
+     "position": "end",
+     "signpost": "Mais um ponto antes de eu sumir por essa estrada solitária..."
+    },
+    {
+     "position": "middle",
+     "signpost": "A vida lá no sertão leva a gente a dar de cara com muita, bem, deixa eu mostrar pra vocês..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Agora, a última coisa que você quer ver por aí na estrada é..."
+    },
+    {
+     "position": "end",
+     "signpost": "Três coisas de que um vaqueiro precisa. 1. Chapéu. 2. Botas. 3..."
+    },
+    {
+     "position": "end",
+     "signpost": "Até a próxima, forasteiro, espero que a sua vida seja cheia disto..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Eu cavalgava no meu fiel cavalo quando testemunhei este motivo de preocupação..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Está vendo este distintivo no meu peito? Não sou o xerife, mas sou o responsável por isto..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Aqui vai uma coisa que você só vê no sertão..."
+    },
+    {
+     "position": "end",
+     "signpost": "A fronteira está cheia disto, se você souber onde procurar..."
+    },
+    {
+     "position": "end",
+     "signpost": "Boa viagem, amigos, e lembrem-se desta pequena pérola de sabedoria..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Preciso avisar: existe uma coisa que vai me fazer te desafiar para um duelo ao meio-dia..."
+    }
+   ],
+   "title": "E aí, pessoal. Sou só um vaqueiro que veio aqui para dizer que <BLANK>",
+   "x": false
+  },
+  {
+   "id": "72770",
+   "safetyAnswers": [
+    "decepção profissional",
+    "palhaço de circo",
+    "Rei do Giraffas"
+   ],
+   "signposts": [],
+   "title": "Sangue, Suor e Lágrimas: Minha Vida Como <BLANK>",
+   "x": false
+  },
+  {
+   "id": "72773",
+   "safetyAnswers": [
+    "comer os ricos",
+    "tirar uma soneca",
+    "jardinagem competitiva de telhado"
+   ],
+   "signposts": [],
+   "title": "Por Que <BLANK> Deveria Ser o Nosso Novo Passatempo Nacional",
+   "x": false
+  },
+  {
+   "id": "72774",
+   "safetyAnswers": [
+    "uma cafeteira vazia",
+    "um suéter macio",
+    "sapatos desamarrados"
+   ],
+   "signposts": [],
+   "title": "Sinceramente, a Única Coisa Que Me Faz Chorar É <BLANK>",
+   "x": false
+  },
+  {
+   "id": "72776",
+   "safetyAnswers": [
+    "óculos com grau do tamanho do mundo",
+    "a minha mãe",
+    "este site ruim"
+   ],
+   "signposts": [],
+   "title": "Como <BLANK> Está Mudando a Maneira Como Vemos o Mundo",
+   "x": false
+  },
+  {
+   "id": "72777",
+   "safetyAnswers": [
+    "Tamagotchis",
+    "tesouro de dragão",
+    "senha do Club Penguin"
+   ],
+   "signposts": [],
+   "title": "Cansei! Por Favor, Parem de Me Perguntar Sobre o Meu <BLANK>!",
+   "x": false
+  },
+  {
+   "id": "72785",
+   "safetyAnswers": [
+    "Formigas",
+    "Colecionadores de Moedas",
+    "Tubistas"
+   ],
+   "signposts": [],
+   "title": "Meus Anos de Vida Disfarçado Com <BLANK>",
+   "x": false
+  },
+  {
+   "id": "72787",
+   "safetyAnswers": [
+    "Chorar",
+    "Tomates",
+    "Ópera"
+   ],
+   "signposts": [],
+   "title": "Os Cientistas Riam de Mim, Mas Agora Precisam do Meu Conhecimento Sobre <BLANK>",
+   "x": false
+  },
+  {
+   "id": "72823",
+   "safetyAnswers": [
+    "Perdedor",
+    "Incendiário",
+    "Péssimo Pai ou Mãe"
+   ],
+   "signposts": [],
+   "title": "Depois de 25 Anos Como <BLANK>, Aprendi Umas Coisas Importantes",
+   "x": false
+  },
+  {
+   "id": "72833",
+   "safetyAnswers": [
+    "Arruinar a Minha Vida",
+    "Ficar Triste",
+    "Achar a Minha Casa"
+   ],
+   "signposts": [],
+   "title": "Usei a Internet Para <BLANK> e Você Também Pode",
+   "x": false
+  },
+  {
+   "id": "72838",
+   "safetyAnswers": [
+    "Se Perder em um Pântano",
+    "Encarar o sol",
+    "Se Esconder Debaixo da Sua Cama"
+   ],
+   "signposts": [],
+   "title": "Transforme a Sua Vida Inteira em Uma Hora <BLANK>",
+   "x": false
+  },
+  {
+   "id": "72967",
+   "safetyAnswers": [
+    "Um Pai",
+    "Morto",
+    "Legal"
+   ],
+   "signposts": [],
+   "title": "A Vida É Curta Demais Para Passar Sendo <BLANK>",
+   "x": false
+  },
+  {
+   "id": "72970",
+   "safetyAnswers": [
+    "botão de autodestruição",
+    "cachorro de escritório",
+    "CEO mirim"
+   ],
+   "signposts": [],
+   "title": "Toda Empresa Precisa de um <BLANK>",
+   "x": false
+  },
+  {
+   "id": "72985",
+   "safetyAnswers": [
+    "Fofo",
+    "uma morsa",
+    "Furioso"
+   ],
+   "signposts": [],
+   "title": "Eu Vi Deus e Estou Aqui Para Informar Que Deus É <BLANK>",
+   "x": true
+  },
+  {
+   "id": "73013",
+   "safetyAnswers": [
+    "Estantes",
+    "Pretzels",
+    "Charadas"
+   ],
+   "signposts": [
+    {
+     "position": "middle",
+     "signpost": "Por que isso é tão assustador?"
+    },
+    {
+     "position": "end",
+     "signpost": "Aqui estão algumas formas de enfrentar os nossos medos..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Aaaah! Desculpe, eu estava pensando nisto..."
+    },
+    {
+     "position": "middle",
+     "signpost": "De onde veio esse terror?"
+    },
+    {
+     "position": "middle",
+     "signpost": "Eis por que é ainda pior do que você pensa..."
+    },
+    {
+     "position": "end",
+     "signpost": "Quando estivermos livres desse medo, veremos um futuro novo e mais brilhante, cheio de..."
+    },
+    {
+     "position": "end",
+     "signpost": "Mas a boa notícia é que também temos uma coisa para nos alegrar..."
+    },
+    {
+     "position": "end",
+     "signpost": "A melhor forma de ser corajoso é..."
+    }
+   ],
+   "title": "Só Temos Uma Coisa a Temer: <BLANK>",
+   "x": false
+  },
+  {
+   "id": "73016",
+   "safetyAnswers": [
+    "Consumo de Frutas",
+    "Coleção de Selos",
+    "Acesso a Chicletes"
+   ],
+   "signposts": [],
+   "title": "Eu Maximizei a Minha Vida Maximizando o Meu <BLANK>",
+   "x": false
+  },
+  {
+   "id": "73017",
+   "safetyAnswers": [
+    "um rebanho de lagartos",
+    "ET Bilu",
+    "meu dragão imaginário"
+   ],
+   "signposts": [],
+   "title": "Não Dê Ouvidos à Razão! <BLANK> É o Bichinho de Estimação Ideal",
+   "x": false
+  },
+  {
+   "id": "73018",
+   "safetyAnswers": [
+    "livros da biblioteca",
+    "Macroeconomia",
+    "quem soltou o pum"
+   ],
+   "signposts": [],
+   "title": "Uma Conversa Íntima Sobre <BLANK>",
+   "x": false
+  },
+  {
+   "id": "73019",
+   "safetyAnswers": [
+    "coleção de espadas",
+    "manada de lagartos",
+    "artefatos assombrados"
+   ],
+   "signposts": [],
+   "title": "Por Que Eu Pretendo Ficar com o Meu <BLANK> Não Importa o Que Você Diga, Mãe",
+   "x": false
+  },
+  {
+   "id": "73020",
+   "safetyAnswers": [
+    "ficar sem salgadinho",
+    "o mundo inteiro",
+    "um sanduíche molhado"
+   ],
+   "signposts": [],
+   "title": "Aceitando a Realidade Aterrorizante de <BLANK>",
+   "x": false
+  },
+  {
+   "id": "73021",
+   "safetyAnswers": [
+    "Bala azedinha",
+    "osso",
+    "madeira"
+   ],
+   "signposts": [],
+   "title": "Como Fazer a Transição Para uma Dieta Baseada em <BLANK>",
+   "x": false
+  },
+  {
+   "id": "73022",
+   "safetyAnswers": [
+    "meu término",
+    "esta receita de lasanha",
+    "o estado do meu quarto"
+   ],
+   "signposts": [],
+   "title": "A Única Explicação Para <BLANK> São os Alienígenas",
+   "x": false
+  },
+  {
+   "id": "73023",
+   "safetyAnswers": [
+    "toneladas de queijo",
+    "uma esponja nova",
+    "voltar a dormir"
+   ],
+   "signposts": [],
+   "title": "Como <BLANK> Me Ajudou a Superar um Coração Partido",
+   "x": false
+  },
+  {
+   "id": "73025",
+   "safetyAnswers": [
+    "cuidar da sua vida",
+    "Paçoquitas",
+    "pão de queijo secreto"
+   ],
+   "signposts": [],
+   "title": "<BLANK>: A Chave Para uma Mente, um Corpo e uma Alma Melhores",
+   "x": false
+  },
+  {
+   "id": "73026",
+   "safetyAnswers": [
+    "a minha vida amorosa",
+    "a chegada à Lua",
+    "elevadores"
+   ],
+   "signposts": [],
+   "title": "<BLANK>: Fato ou Mito?",
+   "x": false
+  },
+  {
+   "id": "73027",
+   "safetyAnswers": [
+    "Terra",
+    "Roupas de Ginástica",
+    "Cócegas"
+   ],
+   "signposts": [],
+   "title": "Pânico Geral! Estamos Quase Sem <BLANK>!!!",
+   "x": false
+  },
+  {
+   "id": "73028",
+   "safetyAnswers": [
+    "Reality show",
+    "habilidades básicas de vida",
+    "como arrumar uma lava-louças"
+   ],
+   "signposts": [],
+   "title": "Por Que Deveríamos Ensinar <BLANK> nas Escolas",
+   "x": false
+  },
+  {
+   "id": "73029",
+   "safetyAnswers": [
+    "o meu quintal",
+    "um aterro sanitário com vista",
+    "algum outro planeta"
+   ],
+   "signposts": [],
+   "title": "Sério! Vamos Todos Nos Mudar Para <BLANK>",
+   "x": false
+  },
+  {
+   "id": "73031",
+   "safetyAnswers": [
+    "artista de sanduíche",
+    "pessoa ruim na internet",
+    "Coringa"
+   ],
+   "signposts": [],
+   "title": "Então, Você Decidiu Ser <BLANK>? Aqui Está Tudo o Que Você Precisa Saber!",
+   "x": false
+  },
+  {
+   "id": "73032",
+   "safetyAnswers": [
+    "desistir",
+    "fazer uma casinha de passarinho",
+    "treinar um time campeão de basquete"
+   ],
+   "signposts": [],
+   "title": "A Única Maneira de Ser Verdadeiramente Feliz É <BLANK>",
+   "x": false
+  },
+  {
+   "id": "73034",
+   "safetyAnswers": [
+    "Legolas",
+    "este sanduíche de presunto",
+    "um espantalho"
+   ],
+   "signposts": [],
+   "title": "Por Que <BLANK> É o Parceiro Romântico Perfeito",
+   "x": true
+  },
+  {
+   "id": "73035",
+   "safetyAnswers": [
+    "Imitadores do Jack Black",
+    "Um Ketchup Azedo",
+    "Um Computador Que Cheira Mal"
+   ],
+   "signposts": [],
+   "title": "Não Me Importa o Que Digam, o Mundo Precisa de <BLANK>!",
+   "x": false
+  },
+  {
+   "id": "73036",
+   "safetyAnswers": [
+    "meu pai",
+    "o Bob's do aeroporto",
+    "um vale-presente de R$ 100"
+   ],
+   "signposts": [],
+   "title": "Como <BLANK> É a Experiência Gastronômica Definitiva",
+   "x": false
+  },
+  {
+   "id": "73037",
+   "safetyAnswers": [
+    "Roubar a “Mona Lisa”",
+    "Ser um Palhaço Adorável",
+    "Comer Insetos"
+   ],
+   "signposts": [],
+   "title": "Não Cometa o Meu Erro: Eu Arruinei a Minha Vida <BLANK>",
+   "x": false
+  },
+  {
+   "id": "73038",
+   "safetyAnswers": [
+    "Fita Adesiva",
+    "Um Homem Muito Alto",
+    "Minhocas"
+   ],
+   "signposts": [],
+   "title": "Como Finalmente Conseguir <BLANK> Poderia Consertar Tudo na Minha Vida",
+   "x": false
+  },
+  {
+   "id": "73039",
+   "safetyAnswers": [
+    "Discoteca",
+    "Sociedade 2",
+    "Uma Roda de Tambores"
+   ],
+   "signposts": [],
+   "title": "Chegou a Hora de Derrubar Tudo e Substituir Tudo Por <BLANK>",
+   "x": false
+  },
+  {
+   "id": "73043",
+   "safetyAnswers": [
+    "Meu Pai",
+    "A Indústria do Cachorro-Quente",
+    "Um Rato Esperto"
+   ],
+   "signposts": [],
+   "title": "Eu Sou o Escolhido: Uma Profecia Previu Que Eu Sou <BLANK>",
+   "x": false
+  },
+  {
+   "id": "73048",
+   "safetyAnswers": [
+    "Muffins",
+    "Giz de Cera",
+    "Carrinhos de Bebê",
+    "Robôs"
+   ],
+   "signposts": [
+    {
+     "position": "middle",
+     "signpost": "Imagine esta cena fundamental..."
+    },
+    {
+     "position": "end",
+     "signpost": "O que leva ao emocionante clímax!"
+    },
+    {
+     "position": "end",
+     "signpost": "Se você investir no meu filme hoje, eis o que eu te dou..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Disseram que esta próxima parte custaria dinheiro demais..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Confira este storyboard que eu montei..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Este próximo ponto da trama é, admito, clichê, mas funciona..."
+    },
+    {
+     "position": "end",
+     "signpost": "Se você gostou desse pitch, vai adorar o meu outro roteiro, sobre..."
+    },
+    {
+     "position": "end",
+     "signpost": "O filme é só o começo. Aqui está a minha ideia para uma série derivada..."
+    },
+    {
+     "position": "end",
+     "signpost": "Eu também tenho uma ideia para um filme prequel..."
+    }
+   ],
+   "title": "Hollywood Tem Medo Demais de Fazer o Meu Filme Sobre <BLANK>",
+   "x": false
+  },
+  {
+   "id": "73049",
+   "safetyAnswers": [
+    "Procrastinação",
+    "Dia dos Namorados",
+    "Açúcar"
+   ],
+   "signposts": [
+    {
+     "position": "middle",
+     "signpost": "O que este tubarão come?"
+    },
+    {
+     "position": "end",
+     "signpost": "Qual é a sua boia emocional?"
+    },
+    {
+     "position": "middle",
+     "signpost": "Imagine isto te atacando debaixo d'água..."
+    },
+    {
+     "position": "end",
+     "signpost": "Ih! Vamos precisar de um maior..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Mas quem são os peixes-palhaço? A resposta pode te surpreender..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Este é o seu snorkel..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Este tubarão não te come. Ele faz algo ainda pior..."
+    },
+    {
+     "position": "end",
+     "signpost": "Acabaram as coisas para esta metáfora, então este próximo slide é das minhas últimas férias de verão..."
+    },
+    {
+     "position": "end",
+     "signpost": "E quem sou eu nesta metáfora? Eu sou esta linda criatura..."
+    },
+    {
+     "position": "end",
+     "signpost": "Se você quer atravessar o oceano da vida a nado, eis o que precisa fazer..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Você não consegue nadar mais rápido que o tubarão, mas pode..."
+    }
+   ],
+   "title": "A Vida É o Oceano e <BLANK> É o Tubarão",
+   "x": false
+  },
+  {
+   "id": "73050",
+   "safetyAnswers": [
+    "O Ritmo",
+    "Alergias Sazonais",
+    "Internet Discada"
+   ],
+   "signposts": [],
+   "title": "Em Vez de Se Entregar ao Desespero, Entregue-se a <BLANK>!",
+   "x": false
+  },
+  {
+   "id": "73051",
+   "safetyAnswers": [
+    "Trabalhar em Casa",
+    "Comprar um Formigário",
+    "Um Estoque Vitalício Grátis de Azeitonas"
+   ],
+   "signposts": [],
+   "title": "<BLANK> Parecia um Sonho Que Virou Realidade, Mas Virou um Pesadelo",
+   "x": false
+  },
+  {
+   "id": "73056",
+   "safetyAnswers": [
+    "Ser Adulto",
+    "Escovar um Cavalo Direito",
+    "Praticar Esportes"
+   ],
+   "signposts": [],
+   "title": "Sem Querer Me Gabar, Mas Eu Sou o Único no Mundo Que Consegue <BLANK>",
+   "x": false
+  },
+  {
+   "id": "73059",
+   "safetyAnswers": [
+    "Cuidar do Meu Filho",
+    "Dirigir um Caminhão Monstro",
+    "Entrar no Meu Quarteto de Barbearia"
+   ],
+   "signposts": [],
+   "title": "Ei, Espertinho, Você Acha Que É Bom Demais Para <BLANK>?",
+   "x": false
+  },
+  {
+   "id": "73062",
+   "safetyAnswers": [
+    "Ursos",
+    "Batata Frita de Pacote",
+    "Filmes do Tom Hanks"
+   ],
+   "signposts": [],
+   "title": "Aviso: Não Seja Vítima de <BLANK>",
+   "x": false
+  },
+  {
+   "id": "73063",
+   "safetyAnswers": [
+    "Achar Vaga de Estacionamento no Fim de Semana",
+    "Um Dia Ruim na Praia",
+    "Meu Gnomo do Banheiro"
+   ],
+   "signposts": [],
+   "title": "Cheguem Mais e Ouçam o Meu Conto de Lamentação Sobre <BLANK>",
+   "x": false
+  },
+  {
+   "id": "73066",
+   "safetyAnswers": [
+    "Meu Filho Gregório",
+    "O Quanto Você É Bom de Amarelinha",
+    "Golfinhos"
+   ],
+   "signposts": [],
+   "title": "Ah, Não, Cada Aspecto da Sua Vida É Controlado Por <BLANK>",
+   "x": false
+  },
+  {
+   "id": "73068",
+   "safetyAnswers": [
+    "Comecei a Engatinhar Como um Bebê",
+    "Me Cobri de Graxa",
+    "Prendi as Mãos em Ratoeiras"
+   ],
+   "signposts": [],
+   "title": "Ninguém Prestava Atenção em Mim, Mas Eu <BLANK> e Agora Sou a Sensação da Festa",
+   "x": false
+  },
+  {
+   "id": "73070",
+   "safetyAnswers": [
+    "Lobisomens",
+    "Sapatos Apertados",
+    "Meu Irmão ou Irmã"
+   ],
+   "signposts": [
+    {
+     "position": "middle",
+     "signpost": "Aquela sensação arrepiante que você sente pode ser por causa disto..."
+    },
+    {
+     "position": "end",
+     "signpost": "Como podemos matar esta fera?"
+    },
+    {
+     "position": "middle",
+     "signpost": "Nem o fogo consegue destruir isto..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Este próximo ponto vai te dar os maiores arrepios..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Parece lindo, mas aqui está a verdadeira ameaça..."
+    },
+    {
+     "position": "end",
+     "signpost": "Devemos um enorme pedido de desculpas à coisa que a gente achava que era o monstro..."
+    },
+    {
+     "position": "end",
+     "signpost": "A nossa melhor proteção provavelmente é isto..."
+    },
+    {
+     "position": "end",
+     "signpost": "Convoco o único e verdadeiro caçador capaz de nos salvar desta monstruosidade..."
+    },
+    {
+     "position": "end",
+     "signpost": "Hoje aprendemos uma lição importante sobre julgar um livro pela capa..."
+    }
+   ],
+   "title": "Acontece Que o Verdadeiro Monstro Era <BLANK> o Tempo Todo",
+   "x": false
+  },
+  {
+   "id": "73072",
+   "safetyAnswers": [
+    "Usar Jeans",
+    "Comer Pedras",
+    "Aveia"
+   ],
+   "signposts": [],
+   "title": "Parece Inocente, Mas <BLANK> Na Verdade É Incrivelmente Perigoso",
+   "x": false
+  },
+  {
+   "id": "73073",
+   "safetyAnswers": [
+    "O Tornadopocalipse",
+    "Pé-Grande",
+    "Ser Atacado por Centenas de Pombos"
+   ],
+   "signposts": [],
+   "title": "Se Você Quer Sobreviver a <BLANK>, Precisa Fazer Exatamente o Que Eu Mandar",
+   "x": false
+  },
+  {
+   "id": "73074",
+   "safetyAnswers": [
+    "Sopa",
+    "Novo Passo de Dança",
+    "Plano Para Extinguir os Elefantes"
+   ],
+   "signposts": [],
+   "title": "Ignore os Meus Críticos, Eles Estão Totalmente Errados Sobre o Meu <BLANK>",
+   "x": false
+  },
+  {
+   "id": "73076",
+   "safetyAnswers": [
+    "Que Os Cachorros Estão Conspirando Contra a Humanidade",
+    "Que o Hulk Hogan e o Incrível Hulk São Pessoas Diferentes",
+    "Que os Meus Pais Estão em um Calendário de Nus"
+   ],
+   "signposts": [],
+   "title": "Desculpe Se Pareço Abalado. Acabei de Descobrir <BLANK>",
+   "x": false
+  },
+  {
+   "id": "73077",
+   "safetyAnswers": [
+    "Podcast",
+    "Cacto",
+    "Cotovelos"
+   ],
+   "signposts": [],
+   "title": "Nada Pessoal, Mas Aqui Está uma Verdade Dura Sobre o Seu <BLANK>",
+   "x": false
+  },
+  {
+   "id": "73079",
+   "safetyAnswers": [
+    "Beijar o Optimus Prime",
+    "os Elfos da Keebler",
+    "My Little Pony"
+   ],
+   "signposts": [],
+   "title": "Minha Fanfic Sobre <BLANK> Não É Só Entretenimento, Muda Vidas",
+   "x": false
+  },
+  {
+   "id": "73080",
+   "safetyAnswers": [
+    "a minha atitude grosseira",
+    "cereal matinal",
+    "a economia da Finlândia"
+   ],
+   "signposts": [],
+   "title": "Qual É a Dessa de <BLANK>? Ah, Rapaz, Eu Vou Te Contar.",
+   "x": false
+  },
+  {
+   "id": "73082",
+   "safetyAnswers": [
+    "Meu frasco de xampu",
+    "Minha Bíblia especial",
+    "Um cardápio do Rodízio de Pizza"
+   ],
+   "signposts": [],
+   "title": "<BLANK> Talvez Nem Seja um Livro, Mas É o Único Livro Que Você Precisará Ler",
+   "x": false
+  },
+  {
+   "id": "73084",
+   "safetyAnswers": [
+    "YouTube",
+    "tatuagens na axila",
+    "Jornalismo"
+   ],
+   "signposts": [],
+   "title": "<BLANK>: A Melhor Forma de Decepcionar os Seus Pais",
+   "x": true
+  },
+  {
+   "id": "73086",
+   "safetyAnswers": [
+    "calça jeans boca de sino",
+    "um chapéu de fazendeiro",
+    "o meu próprio cabelo"
+   ],
+   "signposts": [],
+   "title": "Calem a Boca, Todos... A Partir de Agora Eu Só Vou Usar <BLANK>",
+   "x": false
+  },
+  {
+   "id": "73088",
+   "safetyAnswers": [
+    "Bibliotecas",
+    "Cartolas",
+    "Carrinhos de Trombada"
+   ],
+   "signposts": [],
+   "title": "Existe uma Guerra Contra <BLANK> e Eu Sou o General",
+   "x": false
+  },
+  {
+   "id": "73089",
+   "safetyAnswers": [
+    "Bom em Videogames",
+    "Dono de Moto",
+    "Um Pouquinho Mais Alto"
+   ],
+   "signposts": [],
+   "title": "Melhor do Que Ele: Albert Einstein Era Inteligente, Mas Eu Sou <BLANK>",
+   "x": false
+  },
+  {
+   "id": "73090",
+   "safetyAnswers": [
+    "Cachorro-Quente Pode Ser Sobremesa",
+    "Não Seja Devorado por Lobos",
+    "Gritar"
+   ],
+   "signposts": [],
+   "title": "A Minha Vida É Fundada em Um Princípio Simples: <BLANK>",
+   "x": false
+  },
+  {
+   "id": "73093",
+   "safetyAnswers": [
+    "A Loja de Pretzels",
+    "A Fábrica de Cornetas",
+    "Um Parque de Diversões Temático de Fraldas"
+   ],
+   "signposts": [],
+   "title": "Como Ex-Funcionário de <BLANK>, Eis o Que Eles Não Querem Que os Clientes Saibam",
+   "x": false
+  },
+  {
+   "id": "73096",
+   "safetyAnswers": [
+    "Entrar no Meu Quarto",
+    "Virar Barbeiro",
+    "Entrar no LinkedIn"
+   ],
+   "signposts": [],
+   "title": "Sinto Muito, Mas na Próxima Vez Que Você <BLANK>, o Seu Rosto Vai Cair",
+   "x": false
+  },
+  {
+   "id": "73097",
+   "safetyAnswers": [
+    "Pogs",
+    "O Laço Entre um Vaqueiro e o Seu Cavalo",
+    "Ir ao Parque Aquático"
+   ],
+   "signposts": [],
+   "title": "O Maior Tesouro do Mundo Não É a Riqueza, É <BLANK>, Seus Trouxas",
+   "x": false
+  },
+  {
+   "id": "73101",
+   "safetyAnswers": [
+    "NASA",
+    "Um Gato e um Rato Que Se Uniram Contra Mim",
+    "Elevadores"
+   ],
+   "signposts": [],
+   "title": "Um Jogo de Gato e Rato: Minha Rixa Contínua com <BLANK>",
+   "x": false
+  },
+  {
+   "id": "73102",
+   "safetyAnswers": [
+    "Café Descafeinado",
+    "Como os Celulares Funcionam",
+    "Amor Verdadeiro"
+   ],
+   "signposts": [],
+   "title": "Os Cientistas Não Conseguem Explicar <BLANK>, Mas Eu Descobri Sozinho",
+   "x": false
+  },
+  {
+   "id": "73109",
+   "safetyAnswers": [
+    "Fazer um Computador com Pernas",
+    "Inventar um Abridor de Latas Melhor",
+    "Me Dar Um Bilhão de Reais"
+   ],
+   "signposts": [],
+   "title": "Apesar de Toda a Mágica Tecnológica, o Vale do Silício Ainda Não Consegue <BLANK>",
+   "x": false
+  },
+  {
+   "id": "73114",
+   "safetyAnswers": [
+    "Um Atleta",
+    "Rei",
+    "Um Babaca"
+   ],
+   "signposts": [],
+   "title": "Claro, Eu Sou Patético, Mas E Se Eu Dissesse Que Também Sou <BLANK>?",
+   "x": false
+  },
+  {
+   "id": "73129",
+   "safetyAnswers": [
+    "Por Favor, Inventem um Salgadinho de Milho à Prova d'Água",
+    "Parem de Fazer Xixi no Mar",
+    "Atlântida É Para os Apaixonados",
+    "pássaros são maus"
+   ],
+   "signposts": [
+    {
+     "position": "middle",
+     "signpost": "Cuidado, pois eu comando o vento, as ondas e..."
+    },
+    {
+     "position": "middle",
+     "signpost": "As profundezas do oceano guardam visões além da sua compreensão humana, como..."
+    },
+    {
+     "position": "middle",
+     "signpost": "O meu tridente encantado fará isto..."
+    },
+    {
+     "position": "middle",
+     "signpost": "A lei submarina do reino oceânico é clara sobre isto..."
+    },
+    {
+     "position": "end",
+     "signpost": "A humanidade e os povos do mar podem coexistir?"
+    },
+    {
+     "position": "end",
+     "signpost": "Agora traduzirei o canto das baleias para vocês..."
+    },
+    {
+     "position": "end",
+     "signpost": "Tenho uma última pergunta sobre o mundo da superfície..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Mas o que um deus aquático como eu se importa com os problemas dos terrestres? Vocês têm algo que eu desejo..."
+    },
+    {
+     "position": "end",
+     "signpost": "Deixo-os agora com um último segredo sobre o mar..."
+    }
+   ],
+   "title": "Eu Sou o Senhor de Atlântida e a Minha Terrível Mensagem Para Vocês, Habitantes da Superfície, É <BLANK>",
+   "x": false
+  },
+  {
+   "id": "73130",
+   "safetyAnswers": [
+    "Lavar a Sua Roupa",
+    "Me Emprestar o Seu Cortador de Grama",
+    "Cuidar do Meu Filho",
+    "ensinar você a dançar"
+   ],
+   "signposts": [
+    {
+     "position": "middle",
+     "signpost": "O meu código de honra exige que eu te diga isto..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Apesar do que você ouviu, eu não sou um monstro. Na verdade, eu sou..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Eis por que eu sou um amigo valioso de se ter..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Por que eu deveria conceder este favor?"
+    },
+    {
+     "position": "end",
+     "signpost": "Agora você me deve uma dívida, que é esta..."
+    },
+    {
+     "position": "end",
+     "signpost": "Fico contente por termos chegado ao seguinte entendimento..."
+    },
+    {
+     "position": "end",
+     "signpost": "Bom, bom. Agora beije o meu anel e faça isto..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Já te contei a história do que aconteceu com o último homem que me pediu isto?"
+    },
+    {
+     "position": "end",
+     "signpost": "Suma daqui e conte isto aos seus amigos e familiares..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Eis o que você não entende sobre o meu negócio..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Não sou um criminoso qualquer, eis como eu comando a minha operação..."
+    },
+    {
+     "position": "end",
+     "signpost": "Procure o meu chefe da segurança e diga isto a ele..."
+    },
+    {
+     "position": "end",
+     "signpost": "Há um ditado da velha terra, um credo que todo mafioso segue..."
+    }
+   ],
+   "title": "Eu sou um poderoso chefão da máfia e, como favor, você me pediu para <BLANK>",
+   "x": false
+  },
+  {
+   "id": "73136",
+   "safetyAnswers": [
+    "Meu Jabuti de Estimação",
+    "Quando os Dinossauros Dominavam a Terra",
+    "Indigestão"
+   ],
+   "signposts": [
+    {
+     "position": "middle",
+     "signpost": "“Na luz da aurora, avistei uma cena de espantar...”"
+    },
+    {
+     "position": "middle",
+     "signpost": "“Por que franzo a testa assim? Vou contar-te o meu fim...”"
+    },
+    {
+     "position": "middle",
+     "signpost": "“O meu amor é fundo e puro, como mostra o retrato a seguir...”"
+    },
+    {
+     "position": "end",
+     "signpost": "“O meu destino está selado, um passado que não pode ser mudado...”"
+    },
+    {
+     "position": "end",
+     "signpost": "“Adeus, amigos, é hora de partir. Mas no peito vou guardar-vos aqui...”"
+    },
+    {
+     "position": "end",
+     "signpost": "“Em meio ao sombrio ar, sussurro estas palavras no meu quarto a escurecer...”"
+    },
+    {
+     "position": "middle",
+     "signpost": "“Uma coisa deve ser compreendida: este fato sobre a minha infância vivida...”"
+    },
+    {
+     "position": "end",
+     "signpost": "Se esta última parte lembra letras de música popular, é pura coincidência"
+    },
+    {
+     "position": "end",
+     "signpost": "Agora vou quebrar a métrica para compor um breve haicai..."
+    },
+    {
+     "position": "middle",
+     "signpost": "“Era uma ideia poderosa, que encheu a alma de emoção...”"
+    },
+    {
+     "position": "end",
+     "signpost": "“Agora enfim eu vejo, uma verdade profunda sobre a humanidade...”"
+    }
+   ],
+   "title": "Agora Lerei o Meu Poema Sobre Amor, Perda e <BLANK>",
+   "x": false
+  },
+  {
+   "id": "73143",
+   "safetyAnswers": [
+    "O Aquário",
+    "Enron",
+    "O Meu Escritório"
+   ],
+   "signposts": [],
+   "title": "Estou Avisando Aqueles Babacas da <BLANK>",
+   "x": false
+  },
+  {
+   "id": "73164",
+   "safetyAnswers": [
+    "Ben Affleck",
+    "Uma Caminha de Cachorro",
+    "Chateado com Isso"
+   ],
+   "signposts": [],
+   "title": "Minha História: Minha Mãe É uma Vela Aromática e Meu Pai É <BLANK>",
+   "x": false
+  },
+  {
+   "id": "73165",
+   "safetyAnswers": [
+    "Suricatos",
+    "Mulheres Ricas",
+    "Lutadores Profissionais de Luta Livre"
+   ],
+   "signposts": [],
+   "title": "História Real: Encontrei um “Lar” em uma Colônia de <BLANK>",
+   "x": false
+  },
+  {
+   "id": "73288",
+   "safetyAnswers": [
+    "a minha própria incompetência",
+    "um cachorro grande e inteligente",
+    "aquecimento global",
+    "redes sociais"
+   ],
+   "signposts": [
+    {
+     "position": "end",
+     "signpost": "Não me subestimem, pois vocês não estão preparados para o meu PRÓXIMO plano..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Droga! A pior parte foi quando..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Eu devia ter percebido que estava perdido quando..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Maldição! Como vou me recuperar da pior humilhação de todas..."
+    },
+    {
+     "position": "end",
+     "signpost": "Tolo que fui, eu ainda tinha esperança no meu plano maligno quando vi que..."
+    },
+    {
+     "position": "end",
+     "signpost": "Isto é só um contratempo momentâneo antes do meu triunfo sinistro!"
+    },
+    {
+     "position": "middle",
+     "signpost": "Eu devia saber que não devia confiar este plano ao meu capanga incompetente..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Olha só o que você fez com o meu covil maligno!"
+    },
+    {
+     "position": "middle",
+     "signpost": "Ah, não, a minha arma ultrassecreta está em ruínas!"
+    },
+    {
+     "position": "end",
+     "signpost": "Você pode ter vencido esta rodada, mas eu voltarei! E da próxima vez..."
+    }
+   ],
+   "title": "Maldição! O Meu Plano Nefasto Foi Frustrado, e Tudo Por Causa de <BLANK>",
+   "x": false
+  },
+  {
+   "id": "73289",
+   "safetyAnswers": [
+    "corretora de bitcoin",
+    "parque de diversões",
+    "laser da perdição"
+   ],
+   "signposts": [],
+   "title": "Por Que Você Precisa Ser o Primeiro Investidor no Meu Novo <BLANK>",
+   "x": false
+  },
+  {
+   "id": "73290",
+   "safetyAnswers": [
+    "girafas",
+    "filas enormes no banheiro",
+    "esses malditos celulares"
+   ],
+   "signposts": [],
+   "title": "Junte-se a Mim na Luta Contra a Tirania, a Opressão e <BLANK>",
+   "x": false
+  },
+  {
+   "id": "73295",
+   "safetyAnswers": [
+    "comprar um conversível",
+    "beijar tanto",
+    "vender o cachorro"
+   ],
+   "signposts": [
+    {
+     "position": "end",
+     "signpost": "Anima essa cara, campeão. Eu sei de uma coisa que vai te fazer sentir melhor..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Vou precisar que você seja corajoso, amigão, porque..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Tudo bem chorar nesta próxima parte..."
+    },
+    {
+     "position": "end",
+     "signpost": "Lembre-se de duas coisas. 1. Nós amamos você, e 2. ...."
+    },
+    {
+     "position": "middle",
+     "signpost": "A sua vida do dia a dia vai mudar? Vai, e eis como..."
+    },
+    {
+     "position": "end",
+     "signpost": "Esta família vai ficar bem, e eis o porquê..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Levamos a decisão para os seus avós e eles disseram..."
+    },
+    {
+     "position": "end",
+     "signpost": "Quando você for adulto, vai entender esta última parte..."
+    }
+   ],
+   "title": "Eis Por Que a Sua Mãe e Eu Estamos <BLANK>",
+   "x": true
+  },
+  {
+   "id": "73298",
+   "safetyAnswers": [
+    "um campeão de comer cachorro-quente",
+    "a múmia mais jovem do mundo",
+    "muito triste"
+   ],
+   "signposts": [],
+   "title": "Afastem-se! Ninguém vai atrapalhar o meu sonho de me tornar <BLANK>",
+   "x": false
+  },
+  {
+   "id": "73299",
+   "safetyAnswers": [
+    "‘Bee Movie’",
+    "‘O Poderoso Chefão III’",
+    "‘A Bíblia: O Filme’"
+   ],
+   "signposts": [],
+   "title": "Um Resumo Livre de Tudo o Que Consigo Lembrar do Filme <BLANK>",
+   "x": false
+  },
+  {
+   "id": "73300",
+   "safetyAnswers": [
+    "mitocôndria",
+    "todos os assassinatos desta noite",
+    "por que este bolo é tão gostoso"
+   ],
+   "signposts": [],
+   "title": "Ninguém Sai Desta Sala Até Descobrirmos a Verdade Sobre <BLANK>",
+   "x": false
+  },
+  {
+   "id": "73303",
+   "safetyAnswers": [
+    "uma consciência tranquila",
+    "um cachorro enorme que ronca",
+    "Margaritas 2 por 1 na Noite das Mulheres"
+   ],
+   "signposts": [],
+   "title": "Durma Melhor Com <BLANK> na Sua Cama",
+   "x": false
+  },
+  {
+   "id": "73304",
+   "safetyAnswers": [
+    "a lei do gelo",
+    "esquecer literalmente tudo o que você já soube",
+    "gravatas divertidas"
+   ],
+   "signposts": [],
+   "title": "<BLANK>: A Chave Para uma Reunião Eficiente",
+   "x": false
+  },
+  {
+   "id": "73305",
+   "safetyAnswers": [
+    "sobre a cratera debaixo dos seus pés",
+    "cavalos são legais",
+    "sobre a distorção temporal"
+   ],
+   "signposts": [],
+   "title": "Como Seu Advogado, Sou Legalmente Obrigado a Te Dizer <BLANK>",
+   "x": false
+  },
+  {
+   "id": "73306",
+   "safetyAnswers": [
+    "Hellmann's",
+    "A Loja de R$ 1,99",
+    "Radicalidade"
+   ],
+   "signposts": [],
+   "title": "Eis Todos os Motivos Pelos Quais Estou Renunciando ao Cargo de CEO da <BLANK>",
+   "x": false
+  },
+  {
+   "id": "73307",
+   "safetyAnswers": [
+    "Um Esqueleto",
+    "Confiança",
+    "Doze Cachorros"
+   ],
+   "signposts": [],
+   "title": "Como Foi Crescer Sem <BLANK>",
+   "x": false
+  },
+  {
+   "id": "73310",
+   "safetyAnswers": [
+    "uma revolução",
+    "ver o meu irmão se estabacar no tobogã d'água",
+    "choramingar"
+   ],
+   "signposts": [],
+   "title": "Não Existe Muita Coisa Melhor Que um Dia de Sol, uma Bebida Gelada e <BLANK>",
+   "x": false
+  },
+  {
+   "id": "73311",
+   "safetyAnswers": [
+    "Feliz",
+    "Um Viajante do Tempo",
+    "Presidente da Turma"
+   ],
+   "signposts": [],
+   "title": "Alguém Tem Que Contar a Verdade a Vocês... Vocês Nunca Vão Ser <BLANK>",
+   "x": false
+  },
+  {
+   "id": "73418",
+   "safetyAnswers": [
+    "Comer Brunch",
+    "Correr Rápido",
+    "Ser o Seu Próprio Advogado"
+   ],
+   "signposts": [],
+   "title": "Um Relacionamento Saudável Te Dá a Habilidade Secreta de <BLANK>",
+   "x": false
+  },
+  {
+   "id": "73419",
+   "safetyAnswers": [
+    "Barbas",
+    "Festas de Pizza",
+    "Hits do Momento"
+   ],
+   "signposts": [],
+   "title": "A Ciência Está Errada! O Corpo Humano É Movido a <BLANK>",
+   "x": false
+  },
+  {
+   "id": "73420",
+   "safetyAnswers": [
+    "Citar Filmes",
+    "Criar Filhos",
+    "Pular"
+   ],
+   "signposts": [],
+   "title": "A Inteligência Artificial Nunca Vai Substituir a Capacidade Humana de <BLANK>",
+   "x": false
+  },
+  {
+   "id": "73423",
+   "safetyAnswers": [
+    "Vivo",
+    "Faminto",
+    "Magnético"
+   ],
+   "signposts": [],
+   "title": "Ei, Cultura Jovem, Ser Descolado Não É Tão Importante Quanto Ser <BLANK>",
+   "x": false
+  },
+  {
+   "id": "73424",
+   "safetyAnswers": [
+    "Uma Bermuda Cargo",
+    "Um Pássaro na Minha Cabeça",
+    "Um Amor por Legumes"
+   ],
+   "signposts": [],
+   "title": "<BLANK> Não É uma Fraqueza, É um Quebra-Gelo Perfeito!",
+   "x": false
+  },
+  {
+   "id": "73426",
+   "safetyAnswers": [
+    "Pessoas Peladas",
+    "Dentes Caindo",
+    "Robôs Sem Rosto"
+   ],
+   "signposts": [],
+   "title": "Siga os Seus Sonhos e Cerque-se de <BLANK>",
+   "x": false
+  },
+  {
+   "id": "73428",
+   "safetyAnswers": [
+    "O Velho Oeste",
+    "Uma Bola de Hamster Gigante",
+    "Um Labirinto de Milho"
+   ],
+   "signposts": [],
+   "title": "Conheci o Amor da Minha Vida em <BLANK> e Você Também Pode",
+   "x": false
+  },
+  {
+   "id": "73449",
+   "safetyAnswers": [
+    "Cavalo",
+    "Pequena Pilha de Pedrinhas",
+    "Lança-Chamas",
+    "Lixo"
+   ],
+   "signposts": [
+    {
+     "position": "middle",
+     "signpost": "Isso já aconteceu com você?"
+    },
+    {
+     "position": "middle",
+     "signpost": "Tem que haver um jeito melhor!"
+    },
+    {
+     "position": "middle",
+     "signpost": "Gostou do que viu? Então eu tenho uma notícia para você..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Antes era tão difícil e frustrante..."
+    },
+    {
+     "position": "end",
+     "signpost": "É só contar até um... e pronto!"
+    },
+    {
+     "position": "end",
+     "signpost": "Repita comigo..."
+    },
+    {
+     "position": "end",
+     "signpost": "A sua vida agora é incrível, graças a este produto..."
+    },
+    {
+     "position": "end",
+     "signpost": "Pegue o seu cartão de crédito e faça o seguinte..."
+    },
+    {
+     "position": "middle",
+     "signpost": "O que inspirou esta invenção? É uma história com a qual você vai se identificar..."
+    },
+    {
+     "position": "end",
+     "signpost": "Mas espere! Se você comprar nos próximos cinco minutos, também leva isto..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Tudo isso é aprovado por uma celebridade famosíssima..."
+    },
+    {
+     "position": "end",
+     "signpost": "Precisa de um pouco mais de potência? Você pode comprar a nossa versão profissional..."
+    }
+   ],
+   "title": "Este Incrível <BLANK> Que Muda a Sua Vida Pode Ser Seu Por Apenas 4 Fáceis Parcelas de R$ 39,90",
+   "x": false
+  },
+  {
+   "id": "73454",
+   "safetyAnswers": [
+    "Plateia",
+    "Uva-Passa",
+    "Conceito de Moralidade"
+   ],
+   "signposts": [],
+   "title": "Com Licença, Mas Este <BLANK> É Inaceitável e Eu Exijo Falar com o Gerente",
+   "x": false
+  },
+  {
+   "id": "73455",
+   "safetyAnswers": [
+    "Aquele Rato Astuto",
+    "Meu Coral",
+    "Uma Abelha"
+   ],
+   "signposts": [],
+   "title": "Depois de Todos Estes Anos Me Escondendo, <BLANK> Finalmente Me Encontrou!",
+   "x": false
+  },
+  {
+   "id": "73467",
+   "safetyAnswers": [
+    "Papel Higiênico Reutilizável",
+    "Um Robô Que Sabe Chorar",
+    "Grampos Comestíveis"
+   ],
+   "signposts": [],
+   "title": "Já Estamos no Século 21! Por Que Ainda Não Inventaram <BLANK>?",
+   "x": false
+  },
+  {
+   "id": "73468",
+   "safetyAnswers": [
+    "Uma Nova Emoção Chamada Amor 2",
+    "Um Cavalo Que Sabe Sapatear",
+    "O Misterioso Vilão Conhecido Apenas Como Relojoeiro"
+   ],
+   "signposts": [],
+   "title": "Passei a Vida Tentando Provar a Existência de <BLANK>",
+   "x": false
+  },
+  {
+   "id": "73469",
+   "safetyAnswers": [
+    "O Porco Enorme",
+    "Seu Galpão",
+    "Vaca-Faca"
+   ],
+   "signposts": [],
+   "title": "O Pé-Grande É Só um Mito, Mas <BLANK> É Real Demais",
+   "x": false
+  },
+  {
+   "id": "73511",
+   "safetyAnswers": [
+    "gritar",
+    "um belo bife mal passado",
+    "boxe sem luvas"
+   ],
+   "signposts": [],
+   "title": "Por Que <BLANK> É o Tempero da Vida",
+   "x": false
+  },
+  {
+   "id": "73512",
+   "safetyAnswers": [
+    "o meu porão",
+    "o interior da minha mente",
+    "um hotel barato perto da Disney"
+   ],
+   "signposts": [],
+   "title": "Tchau, Perdedores! Eu Vou <BLANK>!",
+   "x": false
+  },
+  {
+   "id": "73513",
+   "safetyAnswers": [
+    "a minha tese",
+    "a enciclopédia inteira",
+    "Organizar um armário"
+   ],
+   "signposts": [],
+   "title": "<BLANK> Não É Tão Chato Quanto Você Pensa. Olha Como Eu Estou Me Divertindo!",
+   "x": false
+  },
+  {
+   "id": "73514",
+   "safetyAnswers": [
+    "George Clooney",
+    "a tia da merenda",
+    "aquele integrante dos Backstreet Boys"
+   ],
+   "signposts": [],
+   "title": "Por Que <BLANK> Não É Mais o Meu Melhor Amigo, Apesar do Que os Nossos Colares Querem Que Você Acredite",
+   "x": false
+  },
+  {
+   "id": "73515",
+   "safetyAnswers": [
+    "jet skis infinitos",
+    "instituições de proteção aos cães",
+    "o meu laser congelante do mundo"
+   ],
+   "signposts": [],
+   "title": "Sou um Aspirante a Gênio do Mal e Pretendo Usar a Minha Herança em <BLANK>",
+   "x": false
+  },
+  {
+   "id": "73517",
+   "safetyAnswers": [
+    "o meu novo negócio de carros",
+    "o Carlão do trabalho",
+    "a minha ex, que agora é a sua esposa",
+    "um sonho esquisito que eu tive"
+   ],
+   "signposts": [
+    {
+     "position": "middle",
+     "signpost": "Sim, estou prestes a chorar. Eis o porquê..."
+    },
+    {
+     "position": "end",
+     "signpost": "Para encerrar, existe uma bênção irlandesa perfeita para este momento..."
+    },
+    {
+     "position": "end",
+     "signpost": "Ah, a propósito, o DJ cancelou, mas temos outra coisa para a festa..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Por que eu fiquei calado sobre isso por tanto tempo? Eis o motivo..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Tem uma coisa sobre a qual vocês dois não foram sinceros..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Vocês provavelmente estão se perguntando como eu me encaixo no relacionamento de vocês..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Em vez de ter filhos, vocês deveriam fazer isto..."
+    },
+    {
+     "position": "end",
+     "signpost": "Antes de me expulsarem, tenho uma última coisa a dizer..."
+    },
+    {
+     "position": "end",
+     "signpost": "Se vocês querem que esse relacionamento dê certo, sigam o meu conselho..."
+    }
+   ],
+   "title": "Um Brinde ao Casal Feliz! Mas Eu Também Preciso Falar Sobre <BLANK>",
+   "x": false
+  },
+  {
+   "id": "73518",
+   "safetyAnswers": [
+    "o meu coração",
+    "o Louvre inteiro",
+    "as estatuetas de porcelana da minha mãe"
+   ],
+   "signposts": [],
+   "title": "É Literalmente Impossível Roubar <BLANK>... Ou Será??",
+   "x": false
+  },
+  {
+   "id": "73519",
+   "safetyAnswers": [
+    "beber água",
+    "cuidar da minha vida",
+    "comer uma única couve-de-bruxelas"
+   ],
+   "signposts": [],
+   "title": "Como <BLANK> Melhorou a Minha Produtividade e Me Tornou Imortal",
+   "x": false
+  },
+  {
+   "id": "73520",
+   "safetyAnswers": [
+    "por que ossos são sexy",
+    "dedos do pé",
+    "manobras radicais de skate"
+   ],
+   "signposts": [],
+   "title": "Não Sou Médico, Mas Agora Vou Te Dar Conselhos Médicos Sobre <BLANK>",
+   "x": false
+  },
+  {
+   "id": "73537",
+   "safetyAnswers": [
+    "Vovó",
+    "Minhoca",
+    "Caranguejo"
+   ],
+   "signposts": [],
+   "title": "Ei, Nerds, Eis Como Sobreviver a um Ataque de <BLANK>",
+   "x": false
+  },
+  {
+   "id": "73539",
+   "safetyAnswers": [
+    "Comprar um Jet Ski",
+    "Inventar uma Dança de Sucesso",
+    "Chutar o Meu Traseiro"
+   ],
+   "signposts": [],
+   "title": "Nos Próximos Dez Anos, Todo Mundo Vai <BLANK> ou Eu Como o Meu Chapéu",
+   "x": false
+  },
+  {
+   "id": "73540",
+   "safetyAnswers": [
+    "Dançar",
+    "Escorregar numa Casca de Banana",
+    "Assar Croissants"
+   ],
+   "signposts": [],
+   "title": "É Vergonhoso Admitir, Mas Eu Estou <BLANK> Agora",
+   "x": false
+  },
+  {
+   "id": "73541",
+   "safetyAnswers": [
+    "Meu Pai",
+    "Época de Imposto de Renda",
+    "um tubarãozinho bebê"
+   ],
+   "signposts": [
+    {
+     "position": "middle",
+     "signpost": "Claro, tudo isso foi posto em movimento há 100 anos..."
+    },
+    {
+     "position": "end",
+     "signpost": "Mas eis por que estou te contando isso agora..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Como uma cesta de gatinhos recém-nascidos entra nessa história? Boa pergunta..."
+    },
+    {
+     "position": "end",
+     "signpost": "Então, mais tarde, quando estiver um silêncio de morte e você ouvir com atenção... é isto que você vai ouvir..."
+    },
+    {
+     "position": "end",
+     "signpost": "Claro, nada disso é real. Ou será?!!"
+    },
+    {
+     "position": "end",
+     "signpost": "Espera... acho que eu ouvi alguma coisa. Olhe ali..."
+    },
+    {
+     "position": "end",
+     "signpost": "Os moradores concordam: está acontecendo de novo"
+    },
+    {
+     "position": "end",
+     "signpost": "Ai! Que barulho foi esse? Será esta coisa que eu vou mostrar?"
+    },
+    {
+     "position": "middle",
+     "signpost": "Uma coisa horrível aconteceu aqui há muito tempo..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Alguns dizem que é só uma lenda, mas como você explicaria isto..."
+    }
+   ],
+   "title": "Sentem em Volta da Fogueira e Preparem-se para Ficar Aterrorizados com o Conto de <BLANK>",
+   "x": true
+  },
+  {
+   "id": "73542",
+   "safetyAnswers": [
+    "Invocar o Diabo",
+    "Comer um Rato Vivo",
+    "Engolir R$ 50 em Moedas"
+   ],
+   "signposts": [],
+   "title": "Todos os Dias, Milhões de Pessoas <BLANK> Sem Nem Perceber",
+   "x": false
+  },
+  {
+   "id": "73543",
+   "safetyAnswers": [
+    "Confeiteiro",
+    "Palhaço de Rodeio",
+    "Cantor de Iodelei"
+   ],
+   "signposts": [],
+   "title": "Para Me Vingar Dos Meus Haters, Passei a Vida Treinando Para Ser <BLANK>",
+   "x": false
+  },
+  {
+   "id": "73544",
+   "safetyAnswers": [
+    "as minhas meias desaparecidas",
+    "Alasca",
+    "Por Que Pizza É Gostosa"
+   ],
+   "signposts": [
+    {
+     "position": "middle",
+     "signpost": "O culpado está nesta mesma sala!"
+    },
+    {
+     "position": "middle",
+     "signpost": "Agora apresento a vocês a maior pista..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Vocês provavelmente estão se perguntando por que eu reuni todos aqui hoje..."
+    },
+    {
+     "position": "end",
+     "signpost": "Um enigma diabólico com uma solução tortuosa..."
+    },
+    {
+     "position": "end",
+     "signpost": "Depois que eliminei o impossível, uma resposta se apresentou..."
+    },
+    {
+     "position": "end",
+     "signpost": "Em retrospecto, parece tão óbvio..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Eu não teria resolvido este caso sem a ajuda do meu fiel ajudante..."
+    },
+    {
+     "position": "end",
+     "signpost": "Só existe uma punição adequada para este ato perverso..."
+    },
+    {
+     "position": "end",
+     "signpost": "Policiais, prendam este vilão! E levem-no para..."
+    },
+    {
+     "position": "end",
+     "signpost": "Ah, mas o criminoso está com um disfarce astuto..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Quem poderia imaginar que a chave do mistério estava bem na nossa frente o tempo todo..."
+    }
+   ],
+   "title": "Depois de Examinar as Pistas, Eu Resolvi o Mistério de... <BLANK>",
+   "x": false
+  },
+  {
+   "id": "73552",
+   "safetyAnswers": [
+    "Pedir Pizza e Não Pagar",
+    "Jogar Coisas no Nosso Quintal",
+    "Mandar os Espiões Roubarem o Nosso Plano",
+    "Aprender a dar soco forte"
+   ],
+   "signposts": [
+    {
+     "position": "middle",
+     "signpost": "Muitas vidas foram perdidas para trazer esta informação a vocês..."
+    },
+    {
+     "position": "middle",
+     "signpost": "A nossa toupeira interceptou uma mensagem altamente confidencial..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Eis como os nossos agentes infiltrados descobriram este esquema nefasto..."
+    },
+    {
+     "position": "end",
+     "signpost": "Devemos responder com a única coisa que o inimigo entende..."
+    },
+    {
+     "position": "middle",
+     "signpost": "O que vocês verão a seguir jamais deve sair desta sala."
+    },
+    {
+     "position": "middle",
+     "signpost": "Permitam-me apresentar o nosso agente duplo..."
+    },
+    {
+     "position": "end",
+     "signpost": "Sua missão, caso decida aceitá-la, é esta..."
+    },
+    {
+     "position": "end",
+     "signpost": "Eu sei que podemos vencer, porque temos..."
+    }
+   ],
+   "title": "Tenho um Relatório dos Nossos Espiões! O Plano do Inimigo É <BLANK>",
+   "x": false
+  },
+  {
+   "id": "73560",
+   "safetyAnswers": [
+    "A Lavanderia",
+    "O Esgoto",
+    "A Fazenda Para Onde os Cachorros Vão Quando Ficam Velhos",
+    "a casa do meu vizinho"
+   ],
+   "signposts": [
+    {
+     "position": "middle",
+     "signpost": "Aqui está uma parada da viagem que eu queria ter pulado..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Evitei as armadilhas para turistas e achei esta joia escondida..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Teve um monumento particularmente interessante que eu vi..."
+    },
+    {
+     "position": "end",
+     "signpost": "Eis o que eu planejei para as minhas próximas férias..."
+    },
+    {
+     "position": "end",
+     "signpost": "Aprendi algo importante nesta viagem..."
+    },
+    {
+     "position": "end",
+     "signpost": "Antes de ir para lá, tenho um conselho..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Tirar esta próxima foto não foi fácil..."
+    },
+    {
+     "position": "end",
+     "signpost": "Se eu voltasse, tem uma coisa que eu definitivamente não faria de novo..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Comprei esta lembrancinha incrível..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Aqui está um dos famosos pontos turísticos que visitei..."
+    },
+    {
+     "position": "end",
+     "signpost": "Já voltei para casa, mas eis como a minha vida mudou para sempre..."
+    }
+   ],
+   "title": "Fiz Uma Viagem Incrível Para <BLANK> e Aqui Estão as Minhas Fotos",
+   "x": false
+  },
+  {
+   "id": "73562",
+   "safetyAnswers": [
+    "Preso em um Banheiro Químico",
+    "Pegando Fogo no Momento",
+    "Usando uma Capa"
+   ],
+   "signposts": [],
+   "title": "Isto Parece Muito Ruim, Mas Eu Tenho um Bom Motivo Para Estar <BLANK>",
+   "x": false
+  },
+  {
+   "id": "73563",
+   "safetyAnswers": [
+    "chorar durante um filme",
+    "levar uma bicada de gaivota voadora na virilha",
+    "ser transformado em porco por uma bruxa"
+   ],
+   "signposts": [],
+   "title": "Fere os Meus Sentimentos Quando Adolescentes Riem de Mim Toda Vez Que Eu <BLANK>",
+   "x": false
+  },
+  {
+   "id": "73572",
+   "safetyAnswers": [
+    "refeição no Madero",
+    "massagem em cabra",
+    "diploma de comunicação"
+   ],
+   "signposts": [],
+   "title": "Uma Explicação Dolorosamente Detalhada de Por Que Eu Não Vou Pagar Por Este <BLANK>",
+   "x": false
+  },
+  {
+   "id": "73573",
+   "safetyAnswers": [
+    "Uma aranha furiosa",
+    "Um prato de nachos",
+    "uma criança adorável"
+   ],
+   "signposts": [],
+   "title": "Os Motivos Pelos Quais Eu Não Vou Avisar um Amigo Que Ele Está com <BLANK> no Rosto",
+   "x": false
+  },
+  {
+   "id": "73761",
+   "safetyAnswers": [
+    "sair do Facebook",
+    "o vício deles no jornal da noite",
+    "todas as abelhas do quintal deles"
+   ],
+   "signposts": [],
+   "title": "Como Conversar com Seus Pais Sobre <BLANK>",
+   "x": false
+  },
+  {
+   "id": "73778",
+   "safetyAnswers": [
+    "Filósofo",
+    "Preguiça Veloz",
+    "Borboleta Com Atitude"
+   ],
+   "signposts": [
+    {
+     "position": "middle",
+     "signpost": "Estou com tanto medo agora, e eis o porquê..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Eis o que vai acontecer comigo..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Deixe-me mostrar como isto é ruim..."
+    },
+    {
+     "position": "end",
+     "signpost": "Queria estar com a minha arma de confiança, que é esta..."
+    },
+    {
+     "position": "end",
+     "signpost": "AAAAAAAAHHHHHHHHHH!"
+    },
+    {
+     "position": "end",
+     "signpost": "Ai, não! Ai, não! Ai, não! Eu não vi que isto também estava aqui!"
+    }
+   ],
+   "title": "Aaaaaah! Socorro! Tem um <BLANK> na Sala Comigo!!!",
+   "x": false
+  },
+  {
+   "id": "73793",
+   "safetyAnswers": [
+    "Esquadrão de Robôs: Time de Heróis",
+    "O Príncipe e a Coisa",
+    "Minhocas à Beça"
+   ],
+   "signposts": [
+    {
+     "position": "middle",
+     "signpost": "O primeiro ato é realmente chocante por causa disto..."
+    },
+    {
+     "position": "end",
+     "signpost": "Nem Shakespeare esperava este final..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Esta próxima parte me fez chorar"
+    },
+    {
+     "position": "middle",
+     "signpost": "Mal posso esperar para você conhecer o meu personagem favorito..."
+    },
+    {
+     "position": "end",
+     "signpost": "Esta peça não tem só drama, ação, comédia e tragédia, ela também tem isto..."
+    },
+    {
+     "position": "end",
+     "signpost": "Eu gostei particularmente desta reviravolta logo antes do intervalo..."
+    }
+   ],
+   "title": "Não É a Melhor Obra Dele, Mas Mais Gente Precisa Conhecer a Peça de Shakespeare “<BLANK>”",
+   "x": false
+  },
+  {
+   "id": "74027",
+   "safetyAnswers": [
+    "Livramos Daquele Coiote",
+    "Enchemos a sala de reunião de marshmallows",
+    "Adicionamos Banheiros"
+   ],
+   "signposts": [],
+   "title": "O Moral dos Funcionários Só Melhorou na Minha Empresa Quando Nós <BLANK>",
+   "x": false
+  },
+  {
+   "id": "74036",
+   "safetyAnswers": [
+    "Com Medo de Lava, Mas Apaixonado por Cascavéis",
+    "Uma girafa",
+    "um fantasma com emprego"
+   ],
+   "signposts": [],
+   "title": "Fiz um Teste de Personalidade e Ele Disse Que Eu Sou <BLANK>",
+   "x": false
+  },
+  {
+   "id": "74042",
+   "safetyAnswers": [
+    "Paizão",
+    "Um Evento Esportivo Local",
+    "A torradeira enquanto está torrando"
+   ],
+   "signposts": [],
+   "title": "É Sério! Seremos Amaldiçoados Para Sempre Se Perturbarmos <BLANK>",
+   "x": false
+  },
+  {
+   "id": "74056",
+   "safetyAnswers": [
+    "Travessas de Frutas",
+    "Precisar de um Apelido Melhor",
+    "Pinguins"
+   ],
+   "signposts": [],
+   "title": "Preparem-se Para Ouvir o Meu Desabafo, Porque Eu Estou Furioso Com <BLANK>",
+   "x": false
+  },
+  {
+   "id": "74062",
+   "safetyAnswers": [
+    "colocar o cliente em primeiro lugar",
+    "insultar o nobre cavalo",
+    "chamar a internet de “idiota”"
+   ],
+   "signposts": [
+    {
+     "position": "middle",
+     "signpost": "Agora é hora de falar sobre o incidente na copa..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Estou trazendo uma nova visão para esta empresa, uma que NÃO INCLUI..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Claro, o nosso antigo CEO ainda vai receber o seu pacote de rescisão de..."
+    },
+    {
+     "position": "end",
+     "signpost": "Quero que todos os funcionários se sintam à vontade para falar comigo sobre qualquer coisa, até..."
+    },
+    {
+     "position": "end",
+     "signpost": "Apesar das dificuldades do passado, vamos começar do zero e limpar os estragos de..."
+    },
+    {
+     "position": "end",
+     "signpost": "Está na hora de lembrar o slogan da nossa empresa..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Eu não sou um CEO comum, e eis como eu sou diferente..."
+    },
+    {
+     "position": "end",
+     "signpost": "Fizemos uma pesquisa com o público sobre a nossa empresa, e eis o que eles querem de nós..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Podemos virar o jogo vendendo este novo produto..."
+    },
+    {
+     "position": "end",
+     "signpost": "Tenho o prazer de anunciar que todos os funcionários vão receber isto como bônus..."
+    },
+    {
+     "position": "end",
+     "signpost": "Este é o comunicado oficial que a nossa assessoria de imprensa está divulgando..."
+    }
+   ],
+   "title": "Como Novo CEO Desta Empresa, Eu Não Vou Repetir o Erro do Meu Antecessor de <BLANK>",
+   "x": false
+  },
+  {
+   "id": "74294",
+   "safetyAnswers": [
+    "Casa Comigo, Gail!!!",
+    "Preciso da Sua Atenção o Tempo Todo",
+    "Você Estragou o Natal!!",
+    "festa de taco!"
+   ],
+   "signposts": [
+    {
+     "position": "middle",
+     "signpost": "Aqui estão algumas coisas que eu poderia ter dito em vez disso..."
+    },
+    {
+     "position": "middle",
+     "signpost": "O meu dia estava prestes a piorar muito depois disso..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Antes de gritar aquilo, eu pensei em fazer isto em vez disso..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Surpreendentemente, recebi apoio de uma pessoa improvável..."
+    },
+    {
+     "position": "end",
+     "signpost": "Isso tudo teve um grande efeito na minha carreira..."
+    },
+    {
+     "position": "end",
+     "signpost": "Eis o que eu aprendi..."
+    },
+    {
+     "position": "end",
+     "signpost": "Todos os locais de trabalho deveriam adotar esta política..."
+    },
+    {
+     "position": "end",
+     "signpost": "Isso tudo levou a..."
+    }
+   ],
+   "title": "Eis o Que Aconteceu Depois Que Eu Gritei “<BLANK>” Para o Meu Chefe",
+   "x": false
+  },
+  {
+   "id": "74300",
+   "safetyAnswers": [
+    "A Indústria de Laticínios",
+    "Onde Eu Estive Ontem à Noite",
+    "o sentido da vida"
+   ],
+   "signposts": [
+    {
+     "position": "middle",
+     "signpost": "E aqui vai mais uma coisinha..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Au au au, e mais uma coisa...."
+    },
+    {
+     "position": "middle",
+     "signpost": "Pois bem, eu estava explicando isto para um pug aqui do bairro. Você sabia que..."
+    },
+    {
+     "position": "end",
+     "signpost": "Au au! Obrigado."
+    },
+    {
+     "position": "end",
+     "signpost": "Au au au. Espero ter explicado direitinho."
+    },
+    {
+     "position": "end",
+     "signpost": "Eu fui bem? Eu ganho um petisco? PETISCO?"
+    },
+    {
+     "position": "middle",
+     "signpost": "Gatos são os piores e nunca conseguiriam explicar esta próxima coisa para você..."
+    },
+    {
+     "position": "end",
+     "signpost": "Auuuuuuuuuu acho mesmo que você deveria considerar esta próxima coisa..."
+    },
+    {
+     "position": "end",
+     "signpost": "Em conclusão, eis por que eu mereço um petisco..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Vou passar para o meu próximo ponto, a não ser que tenha uma bola? BOLA? BOLA?"
+    }
+   ],
+   "title": "Eu Sou Incrível em Fazer “Voz de Cachorro”, Então É Assim Que Vou Te Explicar <BLANK>",
+   "x": false
+  },
+  {
+   "id": "74304",
+   "safetyAnswers": [
+    "pai",
+    "poderes de pesadelo",
+    "habilidade de conversar com borboletas"
+   ],
+   "signposts": [
+    {
+     "position": "middle",
+     "signpost": "Eu percebo que você está com inveja, e eis o porquê..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Eu sou melhor que você... e você... eu sou até melhor que..."
+    },
+    {
+     "position": "end",
+     "signpost": "Agora eu gostaria de dizer por que vocês todos são um lixo"
+    },
+    {
+     "position": "middle",
+     "signpost": "Mas como eu cheguei a ser tão incrível?"
+    },
+    {
+     "position": "middle",
+     "signpost": "Aqui vai uma coisa que vai te fazer ferver de raiva..."
+    },
+    {
+     "position": "middle",
+     "signpost": "É normal sentir inveja quando você vê isto..."
+    },
+    {
+     "position": "end",
+     "signpost": "Só existe uma coisa em que eu não sou bom..."
+    },
+    {
+     "position": "end",
+     "signpost": "Eis como você pode se tornar incrível, como eu..."
+    },
+    {
+     "position": "end",
+     "signpost": "Não se sinta mal. Ainda existe uma coisa da qual você pode se orgulhar..."
+    },
+    {
+     "position": "end",
+     "signpost": "Tenho uma última mensagem para todos os meus haters..."
+    }
+   ],
+   "title": "Eu sou melhor que todos vocês por causa do meu <BLANK>",
+   "x": true
+  },
+  {
+   "id": "74310",
+   "safetyAnswers": [
+    "teoria das cordas",
+    "as melhores refeições do Sadia Mesa Pronta",
+    "macroeconomia"
+   ],
+   "signposts": [
+    {
+     "position": "middle",
+     "signpost": "Eu tenho uma história pessoal sobre esta próxima imagem..."
+    },
+    {
+     "position": "end",
+     "signpost": "Acho que todos aprendemos muito sobre mim, especialmente isto..."
+    },
+    {
+     "position": "end",
+     "signpost": "Pense neste próximo ponto como um “passe rasteiro” para a minha conclusão..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Eu não sou nem um pouco qualificado para falar sobre esta próxima coisa...."
+    },
+    {
+     "position": "middle",
+     "signpost": "Vamos todos ser adultos e guardar as risadinhas sobre o que eu vou abordar..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Francamente, eu agradeceria se vocês pudessem me explicar esta próxima imagem..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Na verdade eu sei muito sobre esta próxima coisa, porque também é importante no softbol..."
+    },
+    {
+     "position": "end",
+     "signpost": "Por favor, digam à diretoria da escola que eu mandei muito bem nesta última parte..."
+    },
+    {
+     "position": "end",
+     "signpost": "Certo, uma última coisa antes de eu começar o treino..."
+    },
+    {
+     "position": "end",
+     "signpost": "Não vou conseguir responder a perguntas sobre esta última coisa, então guardem as suas para vocês"
+    },
+    {
+     "position": "end",
+     "signpost": "É muita coisa para lembrar, então aqui está a única coisa que vocês precisam saber para a prova..."
+    }
+   ],
+   "title": "Eu Sou o Treinador de Softbol do Time B, Mas a Escola Diz Que Eu Tenho Que Ensinar Vocês Sobre <BLANK>",
+   "x": false
+  },
+  {
+   "id": "74324",
+   "safetyAnswers": [
+    "caminhões monstro",
+    "Brad Pitt",
+    "queijo palito"
+   ],
+   "signposts": [
+    {
+     "position": "middle",
+     "signpost": "Isto é melhor que a minha última religião, baseada nisto..."
+    },
+    {
+     "position": "end",
+     "signpost": "Se você se juntar a mim, eu posso prometer isto..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Eis o que nós vamos adorar..."
+    },
+    {
+     "position": "middle",
+     "signpost": "A verdade foi revelada a mim nesta visão divina..."
+    },
+    {
+     "position": "end",
+     "signpost": "Mas cuidado com este falso profeta..."
+    },
+    {
+     "position": "end",
+     "signpost": "Espere, estou recebendo outra revelação sagrada neste exato segundo..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Aqui está o nosso mandamento mais importante..."
+    }
+   ],
+   "title": "Reúnam-se, Meus Filhos: Por Que Eu Estou Fundando uma Nova Religião Baseada em <BLANK>",
+   "x": false
+  },
+  {
+   "id": "74326",
+   "safetyAnswers": [
+    "Star Trek",
+    "adestramento equestre",
+    "primeiros socorros"
+   ],
+   "signposts": [
+    {
+     "position": "middle",
+     "signpost": "Acho perturbadora a falta de fé de vocês na minha apresentação, então aqui vai o meu próximo ponto..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Pode ser que eu não consiga fazer a Corrida de Kessel em doze parsecs, mas eu TENHO algumas “curiosidades” interessantes..."
+    },
+    {
+     "position": "end",
+     "signpost": "O medo leva à raiva. A raiva leva ao ódio. O ódio leva ao sofrimento. Enfim, é importante ter fontes devidamente citadas, como esta..."
+    },
+    {
+     "position": "end",
+     "signpost": "Que a Força esteja com vocês, sempre, ou pelo menos até eu ler esta nota de rodapé..."
+    },
+    {
+     "position": "end",
+     "signpost": "*Ruído de R2D2*\nÉ isso mesmo, R2, EU DEVO contar a eles onde encontrar a minha pesquisa..."
+    },
+    {
+     "position": "end",
+     "signpost": "Examine os seus sentimentos e você saberá que isto é verdade..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Aqui está um Sarlacc metafórico no qual você não vai querer cair..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Você nunca encontrará um antro mais miserável de estatísticas e evidências do que este..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Estes não são os fatos que você procura..."
+    },
+    {
+     "position": "end",
+     "signpost": "Luke e Leia se beijando é tão errado quanto este problema persistente..."
+    }
+   ],
+   "title": "Uma Apresentação Sobre <BLANK> Temperada com Citações de Star Wars Para Manter a Sua Atenção",
+   "x": false
+  },
+  {
+   "id": "74327",
+   "safetyAnswers": [
+    "fingir que estamos dormindo",
+    "nos vestir de pássaros assustadores",
+    "subornar o outro time",
+    "virar bruxos"
+   ],
+   "signposts": [
+    {
+     "position": "middle",
+     "signpost": "Vamos falar um minutinho sobre aquele outro time..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Na época em que eu jogava futebol americano, meu treinador me deu um conselhinho..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Claro... a gente cometeu MUITOS erros malucos no primeiro tempo. Por exemplo...."
+    },
+    {
+     "position": "end",
+     "signpost": "Venho ensaiando este discurso inspirador o ano todo!"
+    },
+    {
+     "position": "end",
+     "signpost": "Se a gente, de algum jeito, ganhar este jogo, eis a minha promessa solene para vocês..."
+    },
+    {
+     "position": "end",
+     "signpost": "pensando bem, não tem como a gente ganhar. Então, aqui está o meu plano de fuga..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Lembrem-se, o nosso time tem uma arma secreta..."
+    },
+    {
+     "position": "end",
+     "signpost": "Só lembrem do lema do nosso time..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Eis o que vocês precisam saber sobre o craque do time adversário..."
+    },
+    {
+     "position": "end",
+     "signpost": "Depois que a gente ganhar, é assim que a gente vai comemorar..."
+    }
+   ],
+   "title": "Podemos virar este jogo de futebol americano no segundo tempo se seguirmos o meu plano maluco de <BLANK>",
+   "x": false
+  },
+  {
+   "id": "74348",
+   "safetyAnswers": [
+    "O Rei das Minhocas",
+    "Os Trens Ganhando Vida",
+    "Mágica"
+   ],
+   "signposts": [
+    {
+     "position": "middle",
+     "signpost": "Pedimos desculpas pelo seguinte transtorno..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Para contornar o atraso, utilize este meio de transporte alternativo..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Normalmente isto não deveria acontecer, mas esta precaução falhou..."
+    },
+    {
+     "position": "end",
+     "signpost": "Agradecemos por aguentar isto..."
+    },
+    {
+     "position": "end",
+     "signpost": "Prepare-se para movimentos bruscos da forma habitual..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Aqui vão alguns fatos interessantes para te distrair deste atraso..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Como pedido de desculpas, a linha de trem oferecerá os seguintes serviços..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Pedimos a todos os passageiros que façam o seguinte..."
+    },
+    {
+     "position": "end",
+     "signpost": "Se necessário, você pode usar qualquer uma das seguintes opções de transporte alternativo..."
+    },
+    {
+     "position": "end",
+     "signpost": "Ai, não! Tem alguma coisa no túnel! É um..."
+    }
+   ],
+   "title": "Atenção, Passageiros: Há um Grande Atraso nos Trens Devido a <BLANK>",
+   "x": false
+  },
+  {
+   "id": "74489",
+   "safetyAnswers": [
+    "Fazer Cócegas em Mim Mesmo",
+    "Citar o Borat",
+    "Assistir a Vídeos de Facas no YouTube"
+   ],
+   "signposts": [
+    {
+     "position": "middle",
+     "signpost": "Gostaria de direcionar a sua atenção para esta imagem da minha jornada emocional..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Se me permitem, gostaria de identificar a origem deste comportamento..."
+    },
+    {
+     "position": "end",
+     "signpost": "Isso pode ser sinal de um problema completamente diferente, como..."
+    },
+    {
+     "position": "end",
+     "signpost": "Continuo conversando sobre isso com um amigo, um familiar ou..."
+    },
+    {
+     "position": "end",
+     "signpost": "Eu pareço apresentar um caso clássico de..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Claro, este próximo problema vem da minha infância..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Eis um hábito prejudicial que está me atrapalhando..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Este é um exercício emocional útil..."
+    },
+    {
+     "position": "end",
+     "signpost": "O meu tempo está quase acabando, então por favor, considere isto..."
+    },
+    {
+     "position": "end",
+     "signpost": "No fim das contas, acho que esta imagem me ajuda a..."
+    }
+   ],
+   "title": "Como a Minha Terapeuta Disse, Eu Realmente Preciso Parar de <BLANK>",
+   "x": true
+  },
+  {
+   "id": "74490",
+   "safetyAnswers": [
+    "Impostos",
+    "Dirigir um Carro",
+    "Dor Lombar",
+    "Comer Saudável"
+   ],
+   "signposts": [],
+   "title": "Eu Sou Só Duas Crianças Empilhadas Dentro de um Sobretudo, Mas Sei Muito Sobre <BLANK>",
+   "x": false
+  },
+  {
+   "id": "74537",
+   "safetyAnswers": [
+    "Usar uma Camiseta Boba",
+    "usar bermuda",
+    "cutucar o nariz"
+   ],
+   "signposts": [
+    {
+     "position": "middle",
+     "signpost": "Ah, você acha que isto é um jogo?! Eis o que está em jogo..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Aqui está um fato que vai tirar esse sorrisinho da sua cara..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Quando eu tinha a sua idade, eu também achava “legal”..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Eu já fui igual a você, e paguei o preço..."
+    },
+    {
+     "position": "end",
+     "signpost": "Você pode fazer melhor! Isto poderia ser você..."
+    },
+    {
+     "position": "end",
+     "signpost": "Pense duas vezes antes de cometer um erro como este..."
+    },
+    {
+     "position": "end",
+     "signpost": "Não dá para escrever “Responsabilidade” sem..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Eis o que aconteceu com alguém que seguiu este caminho..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Quando você é jovem, a vida parece isto..."
+    },
+    {
+     "position": "end",
+     "signpost": "Se você não se endireitar, é aqui que você vai parar..."
+    },
+    {
+     "position": "end",
+     "signpost": "Você poderia ter um futuro brilhante pela frente, assim..."
+    },
+    {
+     "position": "end",
+     "signpost": "O que você está fazendo não é legal. Isto é legal..."
+    },
+    {
+     "position": "end",
+     "signpost": "Da próxima vez que eu te ver, espero isto..."
+    }
+   ],
+   "title": "Escutem Aqui, Seus Delinquentes, Eu Vim Assustar Vocês Para Nunca Mais <BLANK>",
+   "x": true
+  },
+  {
+   "id": "74600",
+   "safetyAnswers": [
+    "Você Tem Que Falar Feito Vaqueiro",
+    "se divirta com isso",
+    "lave as mãos"
+   ],
+   "signposts": [
+    {
+     "position": "middle",
+     "signpost": "Todo bruxo precisa deste artefato encantado..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Este feitiço vai cair na prova..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Os alunos devem entrar em uma destas casas mágicas..."
+    },
+    {
+     "position": "end",
+     "signpost": "Mas cuidado! Um perigo sobrenatural se esconde nestes salões de estudo!"
+    },
+    {
+     "position": "end",
+     "signpost": "Agora vou entoar as palavras de poder..."
+    },
+    {
+     "position": "end",
+     "signpost": "Se você é o Escolhido destinado a derrotar o Lorde das Trevas, tenho um conselho para você..."
+    },
+    {
+     "position": "middle",
+     "signpost": "O que “é” magia, afinal? A resposta pode te surpreender..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Eis um equívoco comum sobre o nosso mundo fantástico..."
+    },
+    {
+     "position": "middle",
+     "signpost": "TENTE não matar ninguém com magia, mas, se matar..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Esta é a fonte mística de toda a magia..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Você provavelmente vai encontrar esta criatura mágica..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Faça um teste para o time da escola e jogue este esporte mágico..."
+    },
+    {
+     "position": "end",
+     "signpost": "Se precisar chamar a Polícia dos Bruxos, eis o que você tem que fazer..."
+    },
+    {
+     "position": "end",
+     "signpost": "Preste muita atenção a esta profecia..."
+    },
+    {
+     "position": "end",
+     "signpost": "Você será expulso da escola se fizer o seguinte..."
+    }
+   ],
+   "title": "Bem-vindo à Escola de Bruxaria! A Regra Mais Importante da Magia É <BLANK>",
+   "x": false
+  },
+  {
+   "id": "74625",
+   "safetyAnswers": [
+    "Comeu o Último Pedaço de Pizza",
+    "Soltou Pum na Caminha do Cachorro",
+    "Dormiu Debaixo da Sua Cama por 3 Anos"
+   ],
+   "signposts": [
+    {
+     "position": "middle",
+     "signpost": "O motivo pelo qual eu fiz isso foi..."
+    },
+    {
+     "position": "end",
+     "signpost": "Eu sinto muito, muito mesmo, mas eu também fiz isto..."
+    },
+    {
+     "position": "end",
+     "signpost": "Se você não me perdoar, eu vou fugir para..."
+    },
+    {
+     "position": "end",
+     "signpost": "Agora seria um bom momento para admitir que também fui eu quem..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Eu não fiz isso sozinho. Eu tive ajuda de..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Aceitarei qualquer castigo, inclusive..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Foi assim que eu soube que precisava confessar..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Eis como eu executei o meu desprezível delito..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Eis por que as minhas ações foram tão ruins..."
+    },
+    {
+     "position": "end",
+     "signpost": "Eu tenho uma ideia de como consertar tudo..."
+    },
+    {
+     "position": "end",
+     "signpost": "Agora vou me banir para o único lugar adequado a pecadores como eu..."
+    },
+    {
+     "position": "end",
+     "signpost": "Eu já comecei a me redimir fazendo isto..."
+    },
+    {
+     "position": "end",
+     "signpost": "Segundo a tradição, o castigo para isto é..."
+    }
+   ],
+   "title": "Peço Perdão: Fui Eu Quem <BLANK>",
+   "x": false
+  },
+  {
+   "id": "74893",
+   "safetyAnswers": [
+    "Queijo",
+    "Pokémon",
+    "Peixe-Boi",
+    "bicho de festa"
+   ],
+   "signposts": [
+    {
+     "position": "middle",
+     "signpost": "É aqui que eu tenho que morar..."
+    },
+    {
+     "position": "end",
+     "signpost": "Mas, em muitos aspectos, eu sou igual a todo mundo. Por exemplo..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Mas como eu estou emocionalmente? Bem, eu sou metade..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Eu tenho um hobby especial? Ele está no próximo slide..."
+    },
+    {
+     "position": "middle",
+     "signpost": "É fácil para a maioria das pessoas, mas eu tenho dificuldade de fazer isto..."
+    },
+    {
+     "position": "end",
+     "signpost": "Se eu pudesse mudar uma coisa, porém, seria esta..."
+    },
+    {
+     "position": "end",
+     "signpost": "Posso ser só 50% humano, mas eu sou 100% isto..."
+    },
+    {
+     "position": "end",
+     "signpost": "Rejeitado por dois mundos, criei um novo lugar para mim..."
+    }
+   ],
+   "title": "Não É Fácil Ser Metade Humano, Metade <BLANK>",
+   "x": true
+  },
+  {
+   "id": "74894",
+   "safetyAnswers": [
+    "fantasma",
+    "dinossauro",
+    "bebê gigante"
+   ],
+   "signposts": [
+    {
+     "position": "middle",
+     "signpost": "Nesta próxima imagem é super fácil de notar..."
+    },
+    {
+     "position": "end",
+     "signpost": "Esta imagem final, na verdade, inclui cinco exemplos escondidos..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Esta próxima imagem tem um difícil... mas ele está lá..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Depois que você notar isto, não dá mais para deixar de ver..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Prepare-se para se chocar quando você vir isto..."
+    },
+    {
+     "position": "end",
+     "signpost": "Não está só nas imagens. Olhe ao redor da sala em que você está e se choque..."
+    },
+    {
+     "position": "end",
+     "signpost": "A lição aqui é que existe um pouquinho disto em todos nós..."
+    },
+    {
+     "position": "end",
+     "signpost": "Qual é o significado mais profundo disso? É bem simples..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Mas por que, você pode perguntar, isso está acontecendo?"
+    }
+   ],
+   "title": "Existe um <BLANK> escondido em cada uma destas imagens",
+   "x": false
+  },
+  {
+   "id": "74897",
+   "safetyAnswers": [
+    "Uma Bicicleta Ergométrica Falante",
+    "uma Mala Misteriosa Cheia de Dinheiro",
+    "Uvas"
+   ],
+   "signposts": [],
+   "title": "Eu Não Conhecia o Amor Até Encontrar <BLANK>",
+   "x": false
+  },
+  {
+   "id": "74902",
+   "safetyAnswers": [
+    "Comer Insetos",
+    "Encarar o sol",
+    "Fiapos de Secadora"
+   ],
+   "signposts": [],
+   "title": "“Eles” Dizem Que Faz Mal, Mas Eu Amo <BLANK>",
+   "x": false
+  },
+  {
+   "id": "74903",
+   "safetyAnswers": [
+    "espião",
+    "mentiroso",
+    "músico de jazz"
+   ],
+   "signposts": [
+    {
+     "position": "middle",
+     "signpost": "Esta próxima imagem me deixa extremamente irritado..."
+    },
+    {
+     "position": "end",
+     "signpost": "Na minha opinião de especialista, esta última imagem é a melhor coisa que eu já vi..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Às vezes uma imagem te reduz às lágrimas..."
+    },
+    {
+     "position": "end",
+     "signpost": "A única forma de comentar esta última imagem é com a voz de uma criancinha. Para ficar claro, vou falar igual a um bebezinho."
+    },
+    {
+     "position": "middle",
+     "signpost": "Um olho destreinado nunca notaria este próximo detalhe..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Este é um exemplo clássico de um problema que a minha profissão enfrenta o tempo todo..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Quando eu vi esta próxima imagem, ela desmentiu algo em que eu acreditava havia anos..."
+    },
+    {
+     "position": "end",
+     "signpost": "É exagero dizer que toda a cultura humana levou a esta próxima imagem? Veja por si mesmo."
+    },
+    {
+     "position": "end",
+     "signpost": "Eu não sou só um especialista... eu sou um artista. Esta próxima imagem é minha."
+    },
+    {
+     "position": "end",
+     "signpost": "Esta última imagem é o motivo pelo qual eu estou me aposentando, com efeito imediato..."
+    },
+    {
+     "position": "end",
+     "signpost": "Só tenho elogios para este último exemplo..."
+    },
+    {
+     "position": "end",
+     "signpost": "Esta última imagem é a pior coisa que eu já vi..."
+    }
+   ],
+   "title": "Vou comentar as imagens a seguir sob a perspectiva de um especialista em <BLANK>",
+   "x": false
+  },
+  {
+   "id": "74910",
+   "safetyAnswers": [
+    "drácula",
+    "meus vizinhos",
+    "Capitão Cachorrinho"
+   ],
+   "signposts": [
+    {
+     "position": "middle",
+     "signpost": "Eu tenho um superpoder perfeito para esta situação..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Este gadget prático do meu cinto de utilidades é exatamente o que precisamos..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Eu ajudaria, mas a minha única fraqueza me deixa sem poderes..."
+    },
+    {
+     "position": "end",
+     "signpost": "Se as coisas der errado, eis o meu plano B..."
+    },
+    {
+     "position": "end",
+     "signpost": "O prefeito está contando com a gente para fazer uma coisa..."
+    },
+    {
+     "position": "end",
+     "signpost": "Não se esqueçam do mais novo recruta da nossa equipe de super-heróis..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Deixem-me lembrar o que vai acontecer se não salvarmos o dia..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Descobrimos qual é o plano maligno deles..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Lembrem-se do motivo pelo qual formamos este esquadrão de super-heróis..."
+    },
+    {
+     "position": "end",
+     "signpost": "Se perdermos, temos um último truque na manga..."
+    }
+   ],
+   "title": "Colegas Super-Heróis, Eis o Que Precisamos Fazer Para Derrotar <BLANK>",
+   "x": false
+  },
+  {
+   "id": "74928",
+   "safetyAnswers": [
+    "Ensinar a Amar",
+    "Dar os Seus Dentes",
+    "Chutar"
+   ],
+   "signposts": [
+    {
+     "position": "middle",
+     "signpost": "Estamos bem envergonhados por não termos pego este erro antes da decolagem..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Você não vai gostar, mas não vai sobreviver se não fizer isto..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Não se preocupe, a sua nave está equipada com este dispositivo de emergência..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Descobrimos o que está causando o problema na sua nave espacial..."
+    },
+    {
+     "position": "end",
+     "signpost": "Eis o que você pode esperar depois do pouso..."
+    },
+    {
+     "position": "end",
+     "signpost": "Não entre em pânico, mas eis o que vai acontecer se você falhar..."
+    },
+    {
+     "position": "end",
+     "signpost": "Lembre-se de duas coisas: não respire demais e isto..."
+    }
+   ],
+   "title": "Apollo 13, Aqui É Houston. Para Consertar a Sua Nave Quebrada, Você Precisa <BLANK>",
+   "x": false
+  },
+  {
+   "id": "74932",
+   "safetyAnswers": [
+    "colheres e garfos",
+    "ser bonzinho",
+    "sonecas"
+   ],
+   "signposts": [
+    {
+     "position": "middle",
+     "signpost": "Mas espere, fica melhor..."
+    },
+    {
+     "position": "end",
+     "signpost": "Agora, vou cantar o novíssimo jingle..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Olha, eu não sou médico de verdade, mas, se fosse, eu diria..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Deixe-me contar sobre a minha relação pessoal com esta marca..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Eu não sou só um garoto-propaganda pago, isto também me afeta pessoalmente..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Eis a história inspiradora por trás desta marca..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Esta é a solução para um grande problema que todo mundo tem..."
+    },
+    {
+     "position": "end",
+     "signpost": "Não se esqueça do novíssimo slogan..."
+    },
+    {
+     "position": "end",
+     "signpost": "Eis outra coisa pela qual eu também me venderia..."
+    },
+    {
+     "position": "end",
+     "signpost": "Em vez de dinheiro, foi assim que me pagaram para dizer tudo isso..."
+    },
+    {
+     "position": "end",
+     "signpost": "Antes de ir, sou legalmente obrigado a informar este aviso de segurança..."
+    }
+   ],
+   "title": "O meu discurso inteiro é um anúncio pago de <BLANK>",
+   "x": false
+  },
+  {
+   "id": "74987",
+   "safetyAnswers": [
+    "Risadinha, o Palhaço",
+    "Um Nerd Triste",
+    "Um Homem Que Amava Trocadilhos Ruins"
+   ],
+   "signposts": [
+    {
+     "position": "middle",
+     "signpost": "A você, deixaram este bem valioso..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Existem alguns termos e condições antes de você receber a sua herança..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Esta próxima cláusula é bizarra, mas completamente legal...."
+    },
+    {
+     "position": "end",
+     "signpost": "Surpresa! Eles não estão mortos de verdade. Fingiram a própria morte para descobrir uma coisa..."
+    },
+    {
+     "position": "end",
+     "signpost": "E agora, apresento a vocês a joia mais preciosa da herança..."
+    },
+    {
+     "position": "end",
+     "signpost": "A maior parte da fortuna deles foi deixada para alguém inesperado..."
+    },
+    {
+     "position": "end",
+     "signpost": "O falecido queria que eu transmitisse esta última mensagem a todos vocês..."
+    },
+    {
+     "position": "middle",
+     "signpost": "O falecido doará o seguinte item a uma instituição de caridade local..."
+    }
+   ],
+   "title": "Agora Lerei o Último Testamento de <BLANK>",
+   "x": true
+  },
+  {
+   "id": "75046",
+   "safetyAnswers": [
+    "Uma Reunião Animada do Colégio",
+    "Este velho celeiro",
+    "Uma Casa... Uma Casa Mal-Assombrada"
+   ],
+   "signposts": [
+    {
+     "position": "middle",
+     "signpost": "Esta casa precisa de reforma, mas olhe este charme..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Esta é uma comodidade impressionante..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Localização, localização, localização! Você ficará a poucos passos de..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Esta propriedade tem uma história bem interessante..."
+    },
+    {
+     "position": "end",
+     "signpost": "O imóvel já vem mobiliado com um destes..."
+    },
+    {
+     "position": "end",
+     "signpost": "Antes de assinar, tem mais uma coisa que você deveria saber..."
+    },
+    {
+     "position": "end",
+     "signpost": "Não se preocupe, isto não estará aqui quando você se mudar..."
+    },
+    {
+     "position": "end",
+     "signpost": "Você provavelmente está se perguntando o que aconteceu com o último dono..."
+    }
+   ],
+   "title": "Olá, Eu Sou o Seu Corretor de Imóveis e Vim Fazer um Tour Por <BLANK>",
+   "x": false
+  },
+  {
+   "id": "75062",
+   "safetyAnswers": [
+    "Cachorros Grandes",
+    "Camisetas Engraçadinhas",
+    "Memes"
+   ],
+   "signposts": [
+    {
+     "position": "middle",
+     "signpost": "Esta é uma das peças mais finas do nosso acervo..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Esta próxima peça é incrivelmente valiosa, e o motivo é óbvio..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Pode olhar, mas não toque, porque este próximo item é extremamente perigoso..."
+    },
+    {
+     "position": "end",
+     "signpost": "Confira a lojinha, onde você pode comprar esta incrível lembrança..."
+    },
+    {
+     "position": "end",
+     "signpost": "Gostou da visita? Torne-se sócio e você ganha isto..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Esta peça causou uma enorme polêmica quando foi revelada pela primeira vez..."
+    },
+    {
+     "position": "end",
+     "signpost": "Você está passando agora pela cafeteria do museu, onde pode saborear um pouco disto..."
+    }
+   ],
+   "title": "Eu Sou o Seu Guia de Áudio do Museu. Vamos Visitar Esta Fascinante Exposição Sobre <BLANK>",
+   "x": false
+  },
+  {
+   "id": "75134",
+   "safetyAnswers": [
+    "Criar Vinte Filhotes",
+    "Virar o Rei da França",
+    "Fazer a Terra Ficar Presa em uma Guerra Intergaláctica"
+   ],
+   "signposts": [
+    {
+     "position": "middle",
+     "signpost": "Tudo começou como qualquer outro dia..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Então o meu vizinho excêntrico fez uma bagunça com isto..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Tentei um esquema maluco que só piorou as coisas..."
+    },
+    {
+     "position": "end",
+     "signpost": "No fim, eu também aprendi uma importante lição de vida..."
+    },
+    {
+     "position": "end",
+     "signpost": "O episódio terminou com um enorme suspense..."
+    },
+    {
+     "position": "end",
+     "signpost": "Quando tudo parecia perdido, algo inesperado salvou o dia..."
+    },
+    {
+     "position": "end",
+     "signpost": "Acontece que a resposta estava no meu bolso o tempo todo..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Eu tenho um emprego maluco. Aqui está onde eu trabalho..."
+    }
+   ],
+   "title": "Sou um Personagem de Sitcom e Vou Explicar Como Cheguei a Esta Situação Maluca em Que Estou <BLANK>",
+   "x": false
+  },
+  {
+   "id": "75348",
+   "safetyAnswers": [
+    "Roubando os Seus Eletrônicos",
+    "Exigindo Carne Crua em Vez de Leite com Biscoitos",
+    "Comemorando o Dia do Imposto em Vez do Natal"
+   ],
+   "signposts": [
+    {
+     "position": "middle",
+     "signpost": "Os meus elfos estão trabalhando duro para construir isto..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Em vez de um trenó, eis como eu estou viajando..."
+    },
+    {
+     "position": "end",
+     "signpost": "Foi tudo um sonho? Depois que você acordar, isto estará do lado da sua cama para provar que aconteceu de verdade..."
+    },
+    {
+     "position": "end",
+     "signpost": "A magia das festas só acontece se você acreditar em isto..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Imagine acordar com uma meia cheia DISTO..."
+    },
+    {
+     "position": "end",
+     "signpost": "Só existe um jeito de continuar na minha “lista dos bonzinhos” neste ano..."
+    },
+    {
+     "position": "middle",
+     "signpost": "Em vez de julgar entre travesso ou bonzinho, eis como eu estou julgando as crianças..."
+    },
+    {
+     "position": "end",
+     "signpost": "Então é bom ter cuidado, porque eu estou indo à sua casa com isto..."
+    }
+   ],
+   "title": "Ho Ho Ho, Eu Sou o Papai Noel, e Este Ano Eu Estou Fazendo as Coisas de Outro Jeito <BLANK>",
+   "x": false
+  }
+ ]
+}

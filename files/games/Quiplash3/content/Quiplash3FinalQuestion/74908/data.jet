@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Três coisas que aconteceram na Festa dos Monstros e que não dava para cantar",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "o Frankenstein fez cocô na calça|o Lobisomem roubou uns trocados|o Drácula quebrou o tornozelo|a Múmia entupiu a privada|o Drácula pegou mononucleose|acabaram os salsichinhas enrolados|foi mais uma pancadaria que uma dança|foi na Associação Cristã|todos foram muito educados",
+   "n": "SafetyQuips"
+  }
+ ]
+}

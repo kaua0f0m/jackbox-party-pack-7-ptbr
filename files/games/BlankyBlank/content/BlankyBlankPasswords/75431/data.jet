@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "Oficina do Papai Noel",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "place",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "fictional",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "medium",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "papai noel",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "Santa's Workshop|North Pole|santas workshop|the north pole|santa's toyshop|santas toyshop|santa's work shop|santas work shop|santas toy shop|santa's toy shop",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

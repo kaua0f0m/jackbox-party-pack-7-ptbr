@@ -1,0 +1,14 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "thing",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "É <article-1> <thing-noun-simple> <thing-adjective-simple>.|Isso <thing-verb-simple> <article-2> <thing-noun-simple>.|Nossa, é <thing-adjective-complex>!|Isso <thing-verb-simple> <article-2> <thing-noun-complex>.|Ah, <thing-noun-complex>!|Resumindo: é <article-1> <thing-noun-complex> <thing-adjective-complex>.",
+   "n": "Structures"
+  }
+ ]
+}

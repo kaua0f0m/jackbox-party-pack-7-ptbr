@@ -1,0 +1,39 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio"
+  },
+  {
+   "t": "S",
+   "v": "O Campeão de Descobrir que Sempre Foram Lindos",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "Descobrir que Sempre Foram Lindos",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "Você só precisava ver o seu eu de verdade.",
+   "n": "ResponseText"
+  }
+ ]
+}

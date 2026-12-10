@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "A Lagartinha Comilona",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "story",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "book",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "hard",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "faminto",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "The Very Hungry Caterpillar|Very Hungry Caterpillar|Hungry Caterpillar|The Hungry Caterpillar",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

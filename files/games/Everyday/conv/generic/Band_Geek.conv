@@ -1,0 +1,23 @@
+﻿MAIN(Band Geek): A banda marcial está feia! Quer doar dinheiro para ajudar a gente a comprar uniformes novos? 
+-DOLLAR-> Aqui vai um pila.
+-TWENTY-> Que tal vinte pratas?
+-NOMONEY-> Andar enquanto toca música é uma abominação.
+
+
+DOLLAR(Band Geek): Ah... valeu, acho. 
+-SUCCESS-> Você mandou muito bem no sousafone. 
+
+
+TWENTY(Band Geek): Eba! Válvulas de saliva novas para todo mundo!
+-SUCCESS-> Lembre-se de apoiar a arte local, mas NÃO demais.
+
+
+NOMONEY(Band Geek): Acho que vamos ter que cancelar o desfile... a não ser que você mude de ideia?
+-SUCCESS-> Jamais! Ou senta ou some daqui!
+-TRYAGAIN-> Hmm...
+
+
+TRYAGAIN(Band Geek): Oba! Quanto eu anoto para você?
+-DOLLAR-> Aqui vai um pila. 
+-TWENTY-> Que tal vinte pratas?
+-NOMONEY-> Andar enquanto toca música é uma abominação.

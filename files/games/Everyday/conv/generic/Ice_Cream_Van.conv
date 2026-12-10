@@ -1,0 +1,24 @@
+MAIN(Vendor): Bom dia! Que doce gelado você gostaria? As opções estão na lateral da van.
+-VANILLA-> Baunilha Confusa
+-CHOCO-> Choco-Explosão
+-GRAPE-> Uva Equivocada
+-NONE-> Eh, deixa pra lá....
+
+VANILLA(Vendor): Aqui está!
+-SUCCESS-> Um deleite sem graça!
+
+CHOCO(Vendor): Aqui está!
+-SUCCESS-> Chocolate-tástico!
+
+GRAPE(Vendor): Aqui está!
+-SUCCESS-> Não tem gosto de roxo o bastante
+
+NONE(Vendor): Última chance?
+-FAILURE-> Vai logo!
+-TRYAGAIN-> Talvez....
+
+TRYAGAIN(Vendor): Dar outra olhada?
+-VANILLA-> Baunilha Confusa
+-CHOCO-> Choco-Explosão
+-GRAPE-> Uva Equivocada
+-NONE-> Eh, deixa pra lá....

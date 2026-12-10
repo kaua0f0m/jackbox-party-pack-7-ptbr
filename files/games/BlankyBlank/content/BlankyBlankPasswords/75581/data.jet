@@ -1,0 +1,29 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "Código de Hamurabi",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "thing",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "hard",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "Codigo de Hamurabi|Code of Hammurabi|Hammurabi's Code|Hammurabi|Hammurabis Code|the hammurabi code",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

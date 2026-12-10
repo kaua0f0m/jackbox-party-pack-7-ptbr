@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Três coisas que você pode gritar se estiver bêbado ou tiver filhos",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "você não me conhece|por favor não me bata|você fez xixi?|cadê o seu sapato?|por que você está chorando|a gente está indo embora do zoológico|para de chutar|Free Bird!|eu te amo",
+   "n": "SafetyQuips"
+  }
+ ]
+}

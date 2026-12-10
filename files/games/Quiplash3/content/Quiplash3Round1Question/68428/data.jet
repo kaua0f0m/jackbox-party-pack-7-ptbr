@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "O verdadeiro motivo pelo qual você não vai à festa hoje à noite",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "Estou com preguiça|fui sequestrado por alienígenas que querem colher o meu cabelo|soube que o meu ex vai estar lá",
+   "n": "SafetyQuips"
+  }
+ ]
+}

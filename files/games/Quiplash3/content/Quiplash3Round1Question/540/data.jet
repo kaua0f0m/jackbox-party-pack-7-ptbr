@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Uma profissão de participante que NÃO te surpreenderia ver em <i>O Bacharel</i>",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "Entusiasta da Diversão|Protetor de Animais|Especialista em Embrulho de Presente",
+   "n": "SafetyQuips"
+  }
+ ]
+}

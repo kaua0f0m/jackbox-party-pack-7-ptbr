@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "Meu Primo Vinny",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "story",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "movie",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "medium",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "primo",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "My Cousin Vinny|My Cousin Vinnie|My Cousin Viny|My Cousin Vinie|My Cousin Vinni|My Cousin Vini",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

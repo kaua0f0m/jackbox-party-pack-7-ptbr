@@ -1,0 +1,17 @@
+MAIN(Producer): *lendo o roteiro* “Aonde você vai?”
+-DUCKS-> Precisamos salvar estes PATOS!
+-MUST-> Nós PRECISAMOS salvar estes patos!
+-THESE-> Precisamos salvar ESTES patos!
+-SAVE-> Precisamos SALVAR estes patos!
+
+DUCKS(Producer): Boa ênfase. Os patos SÃO importantes
+-SUCCESS-> Mandou bem!
+
+MUST(Producer): Por que você está falando esquisito?
+-SUCCESS-> Porque eu sou uma ESTRELA.
+
+THESE(Producer): Boa ênfase. Os outros patos são malignos.
+-SUCCESS-> Mandou bem!
+
+SAVE(Producer): Ótimo e a fala continua...
+-SUCCESS-> Porque eu AMO eles!

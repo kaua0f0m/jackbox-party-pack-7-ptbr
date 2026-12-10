@@ -1,0 +1,18 @@
+MAIN(Zoning): O que você está construindo no seu quintal?
+-HOUSE-> Uma casa na árvore ilegal
+-TOOL-> Um galpão de ferramentas aéreo
+-BIRD-> Um comedouro de pássaros anormalmente grande
+-WEIRD-> Nada. A minha árvore esquisita fez crescer uma casa!
+
+
+HOUSE(Zoning): Você não tem autorização para isso
+-SUCCESS-> Ugh... hora de pegar a carteira de suborno
+
+TOOL(Zoning): Parece plausível! Aproveite!
+-SUCCESS-> *Desliga* ...mas a minha família é que é a ferramenta.
+
+BIRD(Zoning): Parece plausível! Aproveite!
+-SUCCESS-> *Desliga*... mas a minha família é que são os pássaros.
+
+WEIRD(Zoning): Incrível! Você tem muita sorte!
+-SUCCESS-> *Desliga*... o nosso governo local é ruim?

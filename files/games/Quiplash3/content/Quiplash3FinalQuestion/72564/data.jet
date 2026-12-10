@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Os três passos para uma manhãzinha perfeita",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "acordar|descobrir onde você está|roubar o lugar|fazer café|comer cereal|voltar a dormir|lutar com o vampiro|abrir a cortina|revelar o nascer do sol",
+   "n": "SafetyQuips"
+  }
+ ]
+}

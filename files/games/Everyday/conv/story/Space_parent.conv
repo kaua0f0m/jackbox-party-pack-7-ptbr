@@ -1,0 +1,17 @@
+MAIN(Interviewer): O que você acha de ser a primeira família no espaço?
+-PROUD-> Orgulhoso
+-SCARED-> Assustado
+-BORED-> Entediado
+-CONFUSED-> Confuso e com fome
+
+PROUD(Interviewer): Deveria. 
+-SUCCESS-> Tire uma foto minha com a minha calça boa.
+
+SCARED(Interviewer): Deveria.
+-SUCCESS-> O espaço não é seguro?
+
+BORED(Interviewer): Vamos falar com alguém mais interessante.
+-SUCCESS-> Boa sorte!
+
+CONFUSED(Interviewer): Tome um lanchinho
+-SUCCESS-> Obrigado pelo seu apoio.

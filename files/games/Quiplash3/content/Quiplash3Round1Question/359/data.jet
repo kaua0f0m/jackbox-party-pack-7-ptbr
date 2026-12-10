@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Avaliação de hotel com uma estrela: “Colchão horrível, sem toalhas e <BLANK>”",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "roubaram a banheira|um buraco enorme na parede onde devia ter porta|tive que dividir a cama com o carregador de malas",
+   "n": "SafetyQuips"
+  }
+ ]
+}

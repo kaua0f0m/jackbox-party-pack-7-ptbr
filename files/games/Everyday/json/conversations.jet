@@ -1,0 +1,620 @@
+{
+ "payload": [
+  {
+   "id": "AUDIENCE_SCOLD",
+   "category": "AUDIENCE",
+   "icon": "CAT",
+   "name": "Dar bronca no gato",
+   "sourceFile": "audience_scold_cat.conv"
+  },
+  {
+   "id": "ACTION_FIGURES",
+   "category": "ACTIONFIGURES",
+   "icon": "HUMAN_2",
+   "name": "Fingir que os seus bonecos de ação estão conversando",
+   "sourceFile": "generic/Action_Figures.conv"
+  },
+  {
+   "id": "BAND_GEEK",
+   "category": "NEIGHBOR",
+   "icon": "HUMAN_3",
+   "name": "Doações para a banda marcial",
+   "sourceFile": "generic/Band_Geek.conv"
+  },
+  {
+   "id": "BIRDWATCHER",
+   "category": "NEIGHBOR",
+   "icon": "HUMAN_2",
+   "name": "Deixar o Observador de Pássaros entrar no quintal",
+   "sourceFile": "generic/Birdwatcher.conv"
+  },
+  {
+   "id": "BIRTHDAY_INVITE",
+   "category": "BIRTHDAYINVITE",
+   "icon": "HUMAN_3",
+   "name": "Conseguir um convite para o aniversário do colega de classe",
+   "sourceFile": "generic/Birthday_Invite.conv"
+  },
+  {
+   "id": "CABLECO",
+   "category": "MAKECALL",
+   "icon": "HUMAN_4",
+   "name": "Ligar para a empresa de TV a cabo",
+   "sourceFile": "generic/Cable_Co.conv"
+  },
+  {
+   "id": "COMPLAIN_ABOUT_KIDS",
+   "category": "RAMBLING",
+   "icon": "HUMAN_1",
+   "name": "Reclamar dos jovens de hoje em dia",
+   "sourceFile": "generic/Complain_About_Kids.conv"
+  },
+  {
+   "id": "DENTIST",
+   "category": "MAKECALL",
+   "icon": "HUMAN_2",
+   "name": "Marcar consulta no dentista",
+   "sourceFile": "generic/Dentist_Appt.conv"
+  },
+  {
+   "id": "FRIDGE_REPAIR",
+   "category": "MAKECALL",
+   "icon": "HUMAN_4",
+   "name": "Ligar para a assistência técnica da geladeira",
+   "sourceFile": "generic/Fix_Fridge.conv"
+  },
+  {
+   "id": "FRIDGE_PRANK",
+   "category": "MAKECALL",
+   "icon": "HUMAN_3",
+   "name": "Passar trote para um comércio local",
+   "sourceFile": "generic/Fridge_Prank.conv"
+  },
+  {
+   "id": "FRISBEE",
+   "category": "NEIGHBOR",
+   "icon": "HUMAN_4",
+   "name": "A criança quer o frisbee de volta",
+   "sourceFile": "generic/Frisbee.conv"
+  },
+  {
+   "id": "NEIGHBOR_GOSSIP",
+   "category": "NEIGHBOR",
+   "icon": "HUMAN_2",
+   "name": "Fofocar com o vizinho",
+   "sourceFile": "generic/Gossip_Neighbor.conv"
+  },
+  {
+   "id": "ICE_CREAM_VAN",
+   "category": "STREET",
+   "icon": "HUMAN_2",
+   "name": "Sorveteiro! SORVETEIRO!!!",
+   "sourceFile": "generic/Ice_Cream_Van.conv"
+  },
+  {
+   "id": "JOGGING",
+   "category": "NEIGHBOR",
+   "icon": "HUMAN_4",
+   "name": "Recusar o clube de corrida mais uma vez",
+   "sourceFile": "generic/Jogging.conv"
+  },
+  {
+   "id": "LIZARD_INSURANCE",
+   "category": "ANSWERPHONE",
+   "icon": "HUMAN_1",
+   "name": "O telemarketing está ligando",
+   "sourceFile": "generic/lizard_insurance.conv"
+  },
+  {
+   "id": "SUBSCRIBE_MAGS",
+   "category": "NEIGHBOR",
+   "icon": "HUMAN_4",
+   "name": "Vender assinaturas de revista",
+   "sourceFile": "generic/Magazines.conv"
+  },
+  {
+   "id": "MAGICIAN_CHAT",
+   "category": "NEIGHBOR",
+   "icon": "HUMAN_2",
+   "name": "O seu vizinho quer te mostrar um truque",
+   "sourceFile": "generic/Magician_Chat.conv"
+  },
+  {
+   "id": "MOTIVATIONAL_MANTRA",
+   "category": "MANTRA",
+   "icon": "HUMAN_1",
+   "name": "Recitar um mantra motivacional para si mesmo",
+   "sourceFile": "generic/Motivational_Mantra.conv"
+  },
+  {
+   "id": "LOST_MAIL",
+   "category": "NEIGHBOR",
+   "icon": "HUMAN_1",
+   "name": "O vizinho está com a sua correspondência",
+   "sourceFile": "generic/Neighbor_Accident_Mail.conv"
+  },
+  {
+   "id": "MISSING_PAPER",
+   "category": "NEIGHBOR",
+   "icon": "HUMAN_2",
+   "name": "O jornal do vizinho",
+   "sourceFile": "generic/Neighbor_Steal_Mail.conv"
+  },
+  {
+   "id": "NEMESIS_CHAT",
+   "category": "NEIGHBOR",
+   "icon": "HUMAN_2",
+   "name": "O seu arqui-inimigo te encontrou",
+   "sourceFile": "generic/Nemesis.conv"
+  },
+  {
+   "id": "NOISE",
+   "category": "NEIGHBOR",
+   "icon": "HUMAN_4",
+   "name": "O vizinho quer que você abaixe a música",
+   "sourceFile": "generic/Noise.conv"
+  },
+  {
+   "id": "COMPLIMENT_PETUNIAS",
+   "category": "PETUNIAS",
+   "icon": "HUMAN_1",
+   "name": "Elogiar as petúnias do vizinho",
+   "sourceFile": "generic/Petunians.conv"
+  },
+  {
+   "id": "RADIO_CONTEST",
+   "category": "ANSWERPHONE",
+   "icon": "HUMAN_3",
+   "name": "Ligar para o programa de rádio",
+   "sourceFile": "generic/Radio_Contest.conv"
+  },
+  {
+   "id": "SODA_POLL",
+   "category": "ANSWERPHONE",
+   "icon": "HUMAN_1",
+   "name": "Responder à pesquisa por telefone sobre o seu refrigerante favorito",
+   "sourceFile": "generic/Soda_Poll.conv"
+  },
+  {
+   "id": "SUGAR",
+   "category": "NEIGHBOR",
+   "icon": "HUMAN_2",
+   "name": "O vizinho quer açúcar",
+   "sourceFile": "generic/Sugar.conv"
+  },
+  {
+   "id": "TALK_SPORTS",
+   "category": "NEIGHBOR",
+   "icon": "HUMAN_1",
+   "name": "Conversar sobre esportes com o vizinho",
+   "sourceFile": "generic/Talk_Sports.conv"
+  },
+  {
+   "id": "TEACHER_PRANK_CALL",
+   "category": "PRANKCALL",
+   "icon": "HUMAN_1",
+   "name": "Passar trote para o seu professor",
+   "sourceFile": "generic/Teacher_Prank_Call.conv"
+  },
+  {
+   "id": "TEEN_GOSSIP",
+   "category": "TEENGOSSIP",
+   "icon": "HUMAN_2",
+   "name": "Fofocar com o Carlão Tagarela",
+   "sourceFile": "generic/teengossip.conv"
+  },
+  {
+   "id": "THREE_DOGS",
+   "category": "NEIGHBOR",
+   "icon": "HUMAN_2",
+   "name": "O seu vizinho não é três cachorros",
+   "sourceFile": "generic/Three_Dogs.conv"
+  },
+  {
+   "id": "TRIM_BRANCHES",
+   "category": "NEIGHBOR",
+   "icon": "HUMAN_3",
+   "name": "O vizinho quer que você pode os seus galhos",
+   "sourceFile": "generic/Trim_Branches.conv"
+  },
+  {
+   "id": "PIZZA_ORDER",
+   "category": "MAKECALL",
+   "icon": "HUMAN_3",
+   "name": "Pedir uma pizza",
+   "sourceFile": "generic/Vegan_Pizza_Order.conv"
+  },
+  {
+   "id": "PLACEHOLDER",
+   "category": "PLACEHOLDER",
+   "icon": "DEVIL_2",
+   "name": "Conversa provisória - remover todas as ocorrências antes do lançamento",
+   "sourceFile": "placeholder.conv"
+  },
+  {
+   "id": "BAND_AGENT",
+   "category": "STORY",
+   "icon": "HUMAN_3",
+   "name": "Assinar com o agente",
+   "sourceFile": "story/Band_agent.conv"
+  },
+  {
+   "id": "BAND_BREAKUP",
+   "category": "STORY",
+   "icon": "HUMAN_2",
+   "name": "Fim da banda",
+   "sourceFile": "story/Band_breakup.conv"
+  },
+  {
+   "id": "BARBECUE_INVITE1",
+   "category": "STORY",
+   "icon": "HUMAN_2",
+   "name": "Convite para o churrasco 1",
+   "sourceFile": "story/Barbecue_invite1.conv"
+  },
+  {
+   "id": "BARBECUE_INVITE2",
+   "category": "STORY",
+   "icon": "HUMAN_3",
+   "name": "Convite para o churrasco 2",
+   "sourceFile": "story/Barbecue_invite2.conv"
+  },
+  {
+   "id": "BARBECUE_INVITE3",
+   "category": "STORY",
+   "icon": "HUMAN_2",
+   "name": "Convite para o churrasco 3",
+   "sourceFile": "story/Barbecue_invite3.conv"
+  },
+  {
+   "id": "BEACHDAY_AC",
+   "category": "STORY",
+   "icon": "HUMAN_3",
+   "name": "Ar-condicionado na praia",
+   "sourceFile": "story/BeachDay_callAC.conv"
+  },
+  {
+   "id": "BEACHDAY_LIFEGUARD",
+   "category": "STORY",
+   "icon": "HUMAN_4",
+   "name": "Salva-vidas da praia",
+   "sourceFile": "story/BeachDay_lifeguard.conv"
+  },
+  {
+   "id": "BIGDANCE_GETDATE",
+   "category": "STORY",
+   "icon": "HUMAN_4",
+   "name": "Arranjar um par",
+   "sourceFile": "story/BigDance_getdate.conv"
+  },
+  {
+   "id": "BOSS_DINNER",
+   "category": "STORY",
+   "icon": "HUMAN_1",
+   "name": "Conversa de jantar com o chefe",
+   "sourceFile": "story/BossDinner_dinner.conv"
+  },
+  {
+   "id": "BOSS_FLATTER",
+   "category": "STORY",
+   "icon": "HUMAN_1",
+   "name": "Bajular o chefe",
+   "sourceFile": "story/BossDinner_flatter.conv"
+  },
+  {
+   "id": "BOSS_GREET",
+   "category": "STORY",
+   "icon": "HUMAN_1",
+   "name": "Cumprimentar o chefe",
+   "sourceFile": "story/BossDinner_Greet.conv"
+  },
+  {
+   "id": "BOSS_INVITE",
+   "category": "STORY",
+   "icon": "HUMAN_1",
+   "name": "Convidar o velho chefe",
+   "sourceFile": "story/BossDinner_invite.conv"
+  },
+  {
+   "id": "COUSINVISIT_GREET",
+   "category": "STORY",
+   "icon": "DEVIL_2",
+   "name": "Cumprimentar o primo",
+   "sourceFile": "story/CousinVisit_greet.conv"
+  },
+  {
+   "id": "DANGEROUSTREND_JOIN",
+   "category": "STORY",
+   "icon": "HUMAN_3",
+   "name": "Grupo do gronk",
+   "sourceFile": "story/DangerousTrend_joingroup.conv"
+  },
+  {
+   "id": "ENDOFTHEWORLD_NASA",
+   "category": "STORY",
+   "icon": "HUMAN_3",
+   "name": "Fim do mundo: NASA",
+   "sourceFile": "story/EndOfTheWorld_NASA.conv"
+  },
+  {
+   "id": "ENDOFTHEWORLD_PARENT",
+   "category": "STORY",
+   "icon": "HUMAN_1",
+   "name": "Fim do mundo: pais",
+   "sourceFile": "story/EndOfTheWorld_parent.conv"
+  },
+  {
+   "id": "ENDOFTHEWORLD_TEEN",
+   "category": "STORY",
+   "icon": "HUMAN_2",
+   "name": "Fim do mundo: adolescente",
+   "sourceFile": "story/EndOfTheWorld_teen.conv"
+  },
+  {
+   "id": "EXCHANGESTUDENT_PARENT",
+   "category": "STORY",
+   "icon": "DEVIL_4",
+   "name": "Ligar para os pais do estudante de intercâmbio",
+   "sourceFile": "story/ExchangeStudent_parent.conv"
+  },
+  {
+   "id": "FAME_BEG",
+   "category": "STORY",
+   "icon": "HUMAN_4",
+   "name": "Pedir uma segunda audição",
+   "sourceFile": "story/Fame_beg.conv"
+  },
+  {
+   "id": "FAME_BILLY",
+   "category": "STORY",
+   "icon": "HUMAN_2",
+   "name": "Conhecer o Billy",
+   "sourceFile": "story/Fame_meetbilly.conv"
+  },
+  {
+   "id": "FAME_REHEARSE",
+   "category": "STORY",
+   "icon": "HUMAN_4",
+   "name": "Audição com o produtor",
+   "sourceFile": "story/Fame_rehearse.conv"
+  },
+  {
+   "id": "FIRSTDATE_AKWARD",
+   "category": "STORY",
+   "icon": "HUMAN_2",
+   "name": "História constrangedora",
+   "sourceFile": "story/FirstDate_awkward.conv"
+  },
+  {
+   "id": "FIRSTDATE_GREET",
+   "category": "STORY",
+   "icon": "HUMAN_2",
+   "name": "Cumprimentar o Riley",
+   "sourceFile": "story/FirstDate_greet.conv"
+  },
+  {
+   "id": "FIRSTDATE_INVITE",
+   "category": "STORY",
+   "icon": "HUMAN_2",
+   "name": "Convidar o Riley",
+   "sourceFile": "story/FirstDate_invite.conv"
+  },
+  {
+   "id": "GRANDMAS_FRIEND",
+   "category": "STORY",
+   "icon": "DEVIL_4",
+   "name": "Ligar para a amiga da vovó",
+   "sourceFile": "story/GrandmasBirthday_friend.conv"
+  },
+  {
+   "id": "GRANDMAS_SMALLTALK",
+   "category": "STORY",
+   "icon": "DEVIL_1",
+   "name": "Ligar para a amiga da vovó",
+   "sourceFile": "story/GrandmasBirthday_smalltalk.conv"
+  },
+  {
+   "id": "HOUSEPEST_BAT",
+   "category": "STORY",
+   "icon": "HUMAN_3",
+   "name": "Dedetizador de pragas da casa",
+   "sourceFile": "story/HousePest_bat.conv"
+  },
+  {
+   "id": "LAWN_TOPIARY",
+   "category": "STORY",
+   "icon": "HUMAN_4",
+   "name": "Topiaria do jardim",
+   "sourceFile": "story/Lawn_topiary.conv"
+  },
+  {
+   "id": "MONEY_FIRED",
+   "category": "STORY",
+   "icon": "HUMAN_2",
+   "name": "Demitido",
+   "sourceFile": "story/Money_fired.conv"
+  },
+  {
+   "id": "MONEY_RAISE",
+   "category": "STORY",
+   "icon": "HUMAN_1",
+   "name": "Aumento",
+   "sourceFile": "story/Money_raise.conv"
+  },
+  {
+   "id": "MYSTERY_WITNESS",
+   "category": "STORY",
+   "icon": "HUMAN_2",
+   "name": "Testemunha fantasma",
+   "sourceFile": "story/Mystery_witness.conv"
+  },
+  {
+   "id": "NEWCAR_BRAG",
+   "category": "STORY",
+   "icon": "HUMAN_3",
+   "name": "Gabar-se do carro",
+   "sourceFile": "story/NewCar_brag.conv"
+  },
+  {
+   "id": "NEWSCHOOL_PTA",
+   "category": "STORY",
+   "icon": "HUMAN_2",
+   "name": "Papo da associação de pais e mestres",
+   "sourceFile": "story/NewSchool_PTA.conv"
+  },
+  {
+   "id": "POLITICS_ICECREAM",
+   "category": "STORY",
+   "icon": "HUMAN_2",
+   "name": "Liquidação de sorvete",
+   "sourceFile": "story/Politics_icecream.conv"
+  },
+  {
+   "id": "POLITICS_PETITION",
+   "category": "STORY",
+   "icon": "HUMAN_4",
+   "name": "Abaixo-assinado",
+   "sourceFile": "story/Politics_petition.conv"
+  },
+  {
+   "id": "POOL_BILL",
+   "category": "STORY",
+   "icon": "HUMAN_3",
+   "name": "Negociar a conta exorbitante",
+   "sourceFile": "story/Pool_bill.conv"
+  },
+  {
+   "id": "POX_CANCEL",
+   "category": "STORY",
+   "icon": "HUMAN_4",
+   "name": "Cancelar planos por causa da catapora",
+   "sourceFile": "story/Pox_cancelplans.conv"
+  },
+  {
+   "id": "POX_DOCTOR",
+   "category": "STORY",
+   "icon": "HUMAN_2",
+   "name": "Médico da catapora",
+   "sourceFile": "story/Pox_Doctor.conv"
+  },
+  {
+   "id": "REPORTCARD_TEACHER",
+   "category": "STORY",
+   "icon": "HUMAN_3",
+   "name": "Ligar para o professor",
+   "sourceFile": "story/ReportCard_callteacher.conv"
+  },
+  {
+   "id": "SCHOOLPLAY_AUDITION",
+   "category": "STORY",
+   "icon": "HUMAN_1",
+   "name": "AUDIÇÃO_DA_PEÇA_ESCOLAR",
+   "sourceFile": "story/SchoolPlay_audition.conv"
+  },
+  {
+   "id": "SKIPDAY_CHECKIN",
+   "category": "STORY",
+   "icon": "HUMAN_3",
+   "name": "Pular o check-in",
+   "sourceFile": "story/SkipDay_checkin.conv"
+  },
+  {
+   "id": "SKIPDAY_SICKKINDER",
+   "category": "STORY",
+   "icon": "HUMAN_4",
+   "name": "Matar aula do jardim de infância",
+   "sourceFile": "story/SkipDay_sickkinder.conv"
+  },
+  {
+   "id": "SKIPDAY_SICKSCHOOL",
+   "category": "STORY",
+   "icon": "HUMAN_3",
+   "name": "Matar aula",
+   "sourceFile": "story/SkipDay_sickschool.conv"
+  },
+  {
+   "id": "SKIPDAY_SICKWORK",
+   "category": "STORY",
+   "icon": "HUMAN_1",
+   "name": "Faltar ao trabalho",
+   "sourceFile": "story/SkipDay_sickwork.conv"
+  },
+  {
+   "id": "SLUMBERPARTY_WELCOME",
+   "category": "STORY",
+   "icon": "HUMAN_4",
+   "name": "Cumprimentar as crianças",
+   "sourceFile": "story/SlumberParty_welcomekids.conv"
+  },
+  {
+   "id": "SPACE_KID",
+   "category": "STORY",
+   "icon": "HUMAN_4",
+   "name": "Entrevista espacial: criança",
+   "sourceFile": "story/Space_kid.conv"
+  },
+  {
+   "id": "SPACE_PARENT",
+   "category": "STORY",
+   "icon": "HUMAN_1",
+   "name": "Entrevista espacial: pai ou mãe",
+   "sourceFile": "story/Space_parent.conv"
+  },
+  {
+   "id": "SPACE_SKIP",
+   "category": "STORY",
+   "icon": "HUMAN_2",
+   "name": "Espacial: pular o Moonley",
+   "sourceFile": "story/Space_skip.conv"
+  },
+  {
+   "id": "SPACE_TEEN",
+   "category": "STORY",
+   "icon": "HUMAN_3",
+   "name": "Entrevista espacial: adolescente",
+   "sourceFile": "story/Space_teen.conv"
+  },
+  {
+   "id": "TREEHOUSE_ZONING",
+   "category": "STORY",
+   "icon": "HUMAN_4",
+   "name": "Conselho de zoneamento",
+   "sourceFile": "story/Treehouse_zoning.conv"
+  },
+  {
+   "id": "UNCLEVISIT_AUNT",
+   "category": "STORY",
+   "icon": "DEVIL_1",
+   "name": "Tia Flemm",
+   "sourceFile": "story/UncleVisit_aunt.conv"
+  },
+  {
+   "id": "UNCLEVISIT_LEAVE",
+   "category": "STORY",
+   "icon": "DEVIL_2",
+   "name": "Tio vai embora",
+   "sourceFile": "story/UncleVisit_leave.conv"
+  },
+  {
+   "id": "VACATION_FRENCH1",
+   "category": "STORY",
+   "icon": "HUMAN_1",
+   "name": "Aula de francês 1",
+   "sourceFile": "story/Vacation_french1.conv"
+  },
+  {
+   "id": "VACATION_FRENCH2",
+   "category": "STORY",
+   "icon": "HUMAN_1",
+   "name": "Aula de francês 2",
+   "sourceFile": "story/Vacation_french2.conv"
+  },
+  {
+   "id": "VACATION_FRENCH3",
+   "category": "STORY",
+   "icon": "HUMAN_1",
+   "name": "Aula de francês 3",
+   "sourceFile": "story/Vacation_french3.conv"
+  }
+ ]
+}

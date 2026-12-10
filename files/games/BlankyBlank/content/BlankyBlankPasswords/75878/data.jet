@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "concessionária de carros",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "place",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "easy",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "concessionaria de carros|car dealership|car dealer|dealership|car salesman|car dealerships|car dealers|dealerships|car salesmen|vehicle local distribution|car store|car lot|used car dealer|used car lot",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

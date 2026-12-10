@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "Capitão Jack Sparrow",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "person",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "fictional",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "medium",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "pirata",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "Capitao Jack Sparrow|Captain Jack Sparrow|Jack Sparrow|Captain Sparrow|Captain Jack Sparow|Jack Sparow|Captain Sparow",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

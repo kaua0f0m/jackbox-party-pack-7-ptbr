@@ -1,0 +1,57 @@
+{
+ "content": [
+  {
+   "category": "thing",
+   "id": "70571",
+   "structures": [
+    "É <article-1> <thing-noun-simple> <thing-adjective-simple>.",
+    "Isso <thing-verb-simple> <article-2> <thing-noun-simple>.",
+    "Nossa, é <thing-adjective-complex>!",
+    "Isso <thing-verb-simple> <article-2> <thing-noun-complex>.",
+    "Ah, <thing-noun-complex>!",
+    "Resumindo: é <article-1> <thing-noun-complex> <thing-adjective-complex>."
+   ]
+  },
+  {
+   "category": "place",
+   "id": "70714",
+   "structures": [
+    "É <article-1> <place-noun-simple-s1> <place-adjective-simple>.",
+    "É onde você <place-verb-simple> <article-2> <place-noun-simple-s2>.",
+    "Quanto <place-noun-complex>!",
+    "Esse lugar tem <article-1> <place-noun-complex> <place-adjective-complex>.",
+    "É onde você <place-verb-simple> <article-2> <place-noun-complex>."
+   ]
+  },
+  {
+   "category": "person",
+   "id": "70743",
+   "structures": [
+    "Essa pessoa é <article-1> <person-noun-simple> <person-adjective-simple>.",
+    "Essa pessoa <person-verb-simple> <article-2> <person-noun-simple-s2>.",
+    "<person-pronoun-1> tão <person-adjective-complex>!",
+    "Tem fama de ter <article-1> <person-noun-complex> <person-adjective-complex>.",
+    "E essa pessoa <person-verb-simple> <article-2> <person-noun-complex>."
+   ]
+  },
+  {
+   "category": "story",
+   "id": "70758",
+   "structures": [
+    "É uma história sobre <article-1> <story-noun-simple> <story-adjective-simple>.",
+    "E tem <article-1> <story-noun-simple-s2> <story-adjective-simple>.",
+    "Uau! <article-1> <story-noun-complex> <story-adjective-complex>!",
+    "O herói <story-verb-simple> <article-2> <story-noun-complex>.",
+    "No fim, aparece <article-1> <story-noun-complex> <story-adjective-complex>.",
+    "Então, <article-2> <story-noun-complex> <story-verb-ending>."
+   ]
+  },
+  {
+   "category": "response",
+   "id": "71167",
+   "structures": [
+    "<response-sentence> <PLAYERGUESS>"
+   ]
+  }
+ ]
+}

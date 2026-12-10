@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "As três mentiras que você conta para si mesmo são...",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "o vaso não está vazando|eu conserto amanhã|não tem esgoto pra todo lado|eu não gosto de Supergatas|eu não pedi uma peruca grisalha|vocês não “precisam” me chamar de Sofia|eu fico bem de franja|eu sei cortar a minha própria franja|eu amo a minha cabeça raspada",
+   "n": "SafetyQuips"
+  }
+ ]
+}

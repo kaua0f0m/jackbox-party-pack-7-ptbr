@@ -1,0 +1,18 @@
+MAIN(Neighbor): Uma campanha política? Como posso ajudar?
+-PETITION-> Assinar o abaixo-assinado?
+-FORGE-> Forjar votos extras?
+-DONATION-> Fazer uma doação?
+-BROCHURE-> Pegar este folheto?
+
+
+PETITION(Neighbor): Claro. Por que não?
+-SUCCESS-> Assine bem grande!
+
+FORGE(Neighbor): Isso não é crime?
+-SUCCESS-> Também vamos legalizar isso!
+
+DONATION(Neighbor): Claro. Aqui estão R$ 200.
+-SUCCESS-> Quanto devo declarar...?
+
+BROCHURE(Neighbor): Claro. Por que não?
+-SUCCESS-> Eu mesmo fiz!

@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Os três presentes que todo pai quer em segredo no Dia dos Pais",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "bacon|carne|carne enrolada em bacon|um boné de time|uma camisa de time|esporte em comprimido|uma caneca de “Pai Nº 1”|uma gravata de “Pai Nº 1”|um lugar para chorar",
+   "n": "SafetyQuips"
+  }
+ ]
+}

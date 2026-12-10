@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "Crepúsculo",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "story",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "boovie",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "easy",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "vampiresco|vampiro|lobisomem",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "Crepusculo|Twilight|The Twilight Saga|Twilight Saga|Twilite",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

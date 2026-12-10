@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Três mandamentos que não passaram no corte",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "não odiarás|serás descolado|lavarás as mãos|chega de roupas|chega de dinheiro|muito mais nuggets de frango|a terça do taco é sagrada|não serás esquisito|te gabarás das maratonas",
+   "n": "SafetyQuips"
+  }
+ ]
+}

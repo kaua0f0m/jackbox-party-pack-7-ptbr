@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "A Bruxa de Blair",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "story",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "movie",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "medium",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "The Blair Witch Project|Blair Witch Project|Blair Witch|The Blair Witch|The Blaire Witch Project|Blaire Witch Project|Blaire Witch|The Blaire Witch",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

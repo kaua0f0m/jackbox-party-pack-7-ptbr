@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "farts|farting",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "But like WHOSE farts? Your farts? Their farts? Your collective farts... I have so many questions.",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "A pior frase de término: “Não é você, é <BLANK>”",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "minha amiga mais gata|meus padrões mais elevados|...na verdade é você mesmo",
+   "n": "SafetyQuips"
+  }
+ ]
+}

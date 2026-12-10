@@ -1,0 +1,18 @@
+MAIN(Cancel): Como assim você não pode vir?
+-WEATHER-> Estou meio mal.
+-PLAGUE-> Estou com a peste.
+-ENDS-> Está saindo pelas duas pontas.
+-CONT-> Sou contagioso e vou estar lá!
+
+
+WEATHER(Cancel): Melhoras!
+-SUCCESS-> ...e agora é hora de desmaiar.
+
+PLAGUE(Cancel): Vamos sentir a sua falta!
+-SUCCESS-> Conte ao mundo a minha história!
+
+ENDS(Cancel): Hã... melhoras!
+-SUCCESS-> ...e agora é hora de desmaiar.
+
+CONT(Cancel): Por favor... por favor, não
+-SUCCESS-> Os germes são os meus únicos amigos agora.

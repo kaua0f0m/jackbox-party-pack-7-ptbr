@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "fart|farts",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "Yeah. Obviously. Fart covers rock, it warps paper and it makes scissors rusty. Boom, there it is.",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "O que vence pedra, papel E tesoura?",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "a mãozinha de rock|o coração humano|uma granada de efeito moral do exército",
+   "n": "SafetyQuips"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "Hellboy",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "story",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "movie",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "medium",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "menino",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "Hell Boy|Hell-Boy|Hellboy II|Helboy",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

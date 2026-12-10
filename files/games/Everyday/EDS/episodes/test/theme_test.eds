@@ -1,0 +1,258 @@
+DEF EPISODE "ThemeTest"
+    SET CHOOSABLE FALSE
+
+    ROUND <1 8:00> <1 22:00> 2000 1000 1
+
+    SCHEDULE TASK "MiscThemeTest" <1 8:00>
+    SCHEDULE TASK "CleaningThemeTest" <1 8:00>
+    SCHEDULE TASK "FixingThemeTest" <1 8:00>
+    SCHEDULE TASK "CookingThemeTest" <1 8:00>
+    SCHEDULE TASK "ClothesThemeTest" <1 8:00>
+    SCHEDULE TASK "KitchenThemeTest" <1 8:00>
+    SCHEDULE TASK "BathroomThemeTest" <1 8:00>
+    SCHEDULE TASK "RecreationThemeTest" <1 8:00>
+    SCHEDULE TASK "BedroomThemeTest" <1 8:00>
+    SCHEDULE TASK "GuestThemeTest" <1 8:00>
+    SCHEDULE TASK "YardThemeTest" <1 8:00>
+    SCHEDULE TASK "PlayingThemeTest" <1 8:00>
+    SCHEDULE TASK "PaperworkThemeTest" <1 8:00>
+    SCHEDULE TASK "DecoratingThemeTest" <1 8:00>
+    SCHEDULE TASK "TalkingThemeTest" <1 8:00>
+    SCHEDULE TASK "ErrandThemeTest" <1 8:00>
+    SCHEDULE TASK "FamilyMomentThemeTest" <1 8:00>
+    SCHEDULE TASK "FamilyThemeTest" <1 8:00>
+    SCHEDULE TASK "SearchFindThemeTest" <1 8:00>
+    SCHEDULE TASK "StoryThemeTest" <1 8:00>
+    SCHEDULE TASK "SelfishThemeTest" <1 8:00>
+END
+
+DEF TASK "MiscThemeTest"
+    SET NAME "Uma Tarefa Variada"
+    SET CATEGORY "MEDIUM"
+    SET THEME "MISC"
+    SET DURATION <12H>
+
+    STEP "1" "Tap1"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+DEF TASK "CleaningThemeTest"
+    SET NAME "Uma Tarefa de Limpeza"
+    SET CATEGORY "MEDIUM"
+    SET THEME "CLEANING"
+    SET DURATION <12H>
+
+    STEP "1" "Tap1"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+DEF TASK "FixingThemeTest"
+    SET NAME "Uma Tarefa de Conserto"
+    SET CATEGORY "MEDIUM"
+    SET THEME "FIXING"
+    SET DURATION <12H>
+
+    STEP "1" "Tap1"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+DEF TASK "CookingThemeTest"
+    SET NAME "Uma Tarefa de Cozinha"
+    SET CATEGORY "MEDIUM"
+    SET THEME "COOKING"
+    SET DURATION <12H>
+
+    STEP "1" "Tap1"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+DEF TASK "ClothesThemeTest"
+    SET NAME "Uma Tarefa de Roupas"
+    SET CATEGORY "MEDIUM"
+    SET THEME "CLOTHES"
+    SET DURATION <12H>
+
+    STEP "1" "Tap1"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+DEF TASK "KitchenThemeTest"
+    SET NAME "Uma Tarefa da Cozinha"
+    SET CATEGORY "MEDIUM"
+    SET THEME "KITCHEN"
+    SET DURATION <12H>
+
+    STEP "1" "Tap1"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+DEF TASK "BathroomThemeTest"
+    SET NAME "Uma Tarefa do Banheiro"
+    SET CATEGORY "MEDIUM"
+    SET THEME "BATHROOM"
+    SET DURATION <12H>
+
+    STEP "1" "Tap1"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+DEF TASK "RecreationThemeTest"
+    SET NAME "Uma Tarefa de Lazer"
+    SET CATEGORY "MEDIUM"
+    SET THEME "RECREATION"
+    SET DURATION <12H>
+
+    STEP "1" "Tap1"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+DEF TASK "BedroomThemeTest"
+    SET NAME "Uma Tarefa do Quarto"
+    SET CATEGORY "MEDIUM"
+    SET THEME "BEDROOM"
+    SET DURATION <12H>
+
+    STEP "1" "Tap1"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+DEF TASK "GuestThemeTest"
+    SET NAME "Uma Tarefa de Visitas"
+    SET CATEGORY "MEDIUM"
+    SET THEME "GUESTS"
+    SET DURATION <12H>
+
+    STEP "1" "Tap1"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+DEF TASK "YardThemeTest"
+    SET NAME "Uma Tarefa de Jardinagem"
+    SET CATEGORY "MEDIUM"
+    SET THEME "YARD_WORK"
+    SET DURATION <12H>
+
+    STEP "1" "Tap1"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+DEF TASK "PlayingThemeTest"
+    SET NAME "Uma Tarefa de Brincadeira"
+    SET CATEGORY "MEDIUM"
+    SET THEME "PLAYING"
+    SET DURATION <12H>
+
+    STEP "1" "Tap1"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+DEF TASK "PaperworkThemeTest"
+    SET NAME "Uma Tarefa de Papelada"
+    SET CATEGORY "MEDIUM"
+    SET THEME "PAPERWORK"
+    SET DURATION <12H>
+
+    STEP "1" "Tap1"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+DEF TASK "DecoratingThemeTest"
+    SET NAME "Uma Tarefa de Decoração"
+    SET CATEGORY "MEDIUM"
+    SET THEME "DECORATING"
+    SET DURATION <12H>
+
+    STEP "1" "Tap1"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+DEF TASK "TalkingThemeTest"
+    SET NAME "Uma Tarefa de Conversa"
+    SET CATEGORY "MEDIUM"
+    SET THEME "TALKING"
+    SET DURATION <12H>
+
+    STEP "1" "Tap1"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+DEF TASK "ErrandThemeTest"
+    SET NAME "Uma Tarefa de Recado"
+    SET CATEGORY "MEDIUM"
+    SET THEME "ERRAND"
+    SET DURATION <12H>
+
+    STEP "1" "Tap1"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+DEF TASK "FamilyMomentThemeTest"
+    SET NAME "Uma Tarefa de Momento em Família"
+    SET CATEGORY "MEDIUM"
+    SET THEME "FAMILY_MOMENT"
+    SET DURATION <12H>
+
+    STEP "1" "Tap1"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+DEF TASK "FamilyThemeTest"
+    SET NAME "Uma Tarefa de Família"
+    SET CATEGORY "MEDIUM"
+    SET THEME "FAMILY_TASK"
+    SET DURATION <12H>
+
+    STEP "1" "Tap1"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+DEF TASK "SearchFindThemeTest"
+    SET NAME "Uma Tarefa de Busca"
+    SET CATEGORY "MEDIUM"
+    SET THEME "SEARCH_FIND"
+    SET DURATION <12H>
+
+    STEP "1" "Tap1"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+DEF TASK "StoryThemeTest"
+    SET NAME "Uma Tarefa da História"
+    SET CATEGORY "STORY"
+    SET THEME "TALKING"
+    SET DURATION <12H>
+
+    STEP "1" "Tap1"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+DEF TASK "SelfishThemeTest"
+    SET NAME "Uma Tarefa Egoísta"
+    SET CATEGORY "SELFISH"
+    SET THEME "TALKING"
+    SET DURATION <12H>
+
+    STEP "1" "Tap1"
+
+    NEXT "1" SUCCESS FAILURE
+END

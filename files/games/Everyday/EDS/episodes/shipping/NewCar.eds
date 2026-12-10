@@ -1,0 +1,288 @@
+DEF EPISODE "NewCar"
+    SET CHOOSABLE TRUE
+    SET EMERGENCY "EmergencyTasks"
+    SET NAME "Capetize Meu Carro"
+    SET DESCRIPTION "A família comprou um <font color='#AF0000'>carro novinho em folha</font> e todo mundo está apaixonado. Mas será que ele sobrevive à primeira semana na casa dos Diabos?"
+    SET SUCCESS_MESSAGE "Graças à sua manutenção meticulosa, o carro novo será um membro querido da família por muitos anos. Pelo menos até alguém vomitar no banco de trás."
+    SET FAILURE_MESSAGE "Um carro perde metade do valor ao sair da concessionária e todo o valor quando esta família assume o comando."
+
+
+    REM : ------------------------------
+
+    REM : SCORE TARGETS
+    INCLUDE "../templates/default/score_target.eds"
+    
+    REM : TASK SCHEDULE
+    INCLUDE "../templates/default/schedule.eds"
+    
+    REM : MEALS
+    INCLUDE "../templates/default/meals.eds"
+
+    REM : ------------------------------
+     
+    REM : ROUND 1 STORY TASKS
+    SCHEDULE TASK "CarMaintenance" <1 8:00>
+    SCHEDULE TASK "NameOnCar" <1 10:00>
+    SCHEDULE TASK "WashTheNewCar" <1 13:00>
+    SCHEDULE TASK "SearchCarPayment" <1 15:00>
+         
+    REM : ROUND 2 STORY TASKS
+    SCHEDULE TASK "BragNeighborCar" <2 8:00>
+    SCHEDULE TASK "JoyrideNewCar" <2 10:00>
+    SCHEDULE TASK "HideCarScratch" <2 13:00>
+    SCHEDULE TASK "GetScratchBuffed" <2 15:00>
+
+    REM : ROUND 3 STORY TASKS
+    SCHEDULE TASK "WashTheNewCarAgain" <3 8:00>
+    SCHEDULE TASK "TakeSelfieNewCar" <3 10:00>
+    SCHEDULE TASK "FindCarManual" <3 13:00>
+    SCHEDULE TASK "GetCarDetailed" <3 15:00>
+    SCHEDULE TASK "NewCarFamilyPhoto" <3 18:00>
+        
+END
+
+
+REM : ------------------------------
+
+REM : Define this episode's story tasks below
+
+REM : Do a little car maintenance
+CLONE DEED "Instructions5" "CarMaintenance"
+    SET INSTRUCTIONS "Fazer uma pequena manutenção no carro"
+
+    SET MECHANIC_0 "TAP"
+    SET INSTRUCTIONS_0 "Chutar os pneus"
+    SET MECHANIC_1 "SWIPE_DOWN"
+    SET INSTRUCTIONS_1 "Conferir o óleo"
+    SET MECHANIC_2 "TAP_HOLD"
+    SET INSTRUCTIONS_2 "Apertar uma mangueira esquisita"
+    SET MECHANIC_3 "ROTATE_CLOCK"
+    SET INSTRUCTIONS_3 "Apertar o que talvez seja uma porca de roda"
+    SET MECHANIC_4 "SWIPE_DOWN"
+    SET INSTRUCTIONS_4 "Fechar o capô antes de quebrar alguma coisa"
+END
+
+DEF TASK "CarMaintenance"
+    SET NAME "Fazer uma pequena manutenção no carro"
+    SET ASKER_NAME "Pedir ajuda com a manutenção do carro"
+    SET HELPER_NAME "Ajudar <ASKER> com a manutenção do carro"
+    SET CAPTAIN "ADULTS"
+    SET PARTICIPANT "YOUNG"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "CarMaintenance"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Write name on side of car
+CLONE DEED "ScrubMedium" "NameOnCar1"
+    SET INSTRUCTIONS "Rabiscar o seu nome no carro"
+END
+
+CLONE DEED "Nothing3" "NameOnCar2"
+    SET INSTRUCTIONS "Admirar o seu trabalho"
+END
+
+DEF TASK "NameOnCar"
+    SET NAME "Desenhar o seu nome no carro novo"
+    SET CAPTAIN "CHILDREN"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "NameOnCar1"
+    STEP "2" "NameOnCar2"
+
+    NEXT "1" "2" FAILURE
+    NEXT "2" SUCCESS FAILURE
+END
+
+REM : Wash the new car
+CLONE TASK "WashTheCar2" "WashTheNewCar"
+    SET NAME "Lavar o carro novo"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+END
+
+REM : Search for stuff to sell online to pay car payment
+CLONE DEED "SearchID" "SearchCarPayment"
+    SET INSTRUCTIONS "Procurar coisas para vender"
+    SET CONTENT_ID "NEWCAR"
+END
+
+DEF TASK "SearchCarPayment"
+    SET NAME "Procurar coisas para vender na internet e pagar a prestação do carro"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "SearchCarPayment"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : -----------------------------------------
+
+REM : Brag to neighbor about car
+CLONE DEED "DialogID" "BragNeighborCar"
+    SET INSTRUCTIONS "Se gabar do carro novo para o vizinho"
+    SET CONTENT_ID "NEWCAR_BRAG"
+END
+
+DEF TASK "BragNeighborCar"
+    SET NAME "Se gabar do carro para o vizinho"
+    SET CAPTAIN "ADULTS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "BragNeighborCar"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Go joyriding in the new car
+CLONE DEED "TravelCategory" "JoyrideNewCar"
+    SET INSTRUCTIONS "Sair para passear"
+    SET CATEGORY "SHOPPING"
+END
+
+DEF TASK "JoyrideNewCar"
+    SET NAME "Passear com o carro novo"
+    SET ASKER_NAME "Passear com o irmão no carro novo"
+    SET HELPER_NAME "Passear com <ASKER> no carro novo"
+    SET CAPTAIN "TEENS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "JoyrideNewCar"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Hide scratch from rest of family
+CLONE DEED "Instructions4" "HideCarScratch"
+    SET INSTRUCTIONS "Esconder o arranhão!"
+
+    SET MECHANIC_0 "SWIPE_DOWN"
+    SET INSTRUCTIONS_0 "Esfregar um monte de pasta de dente no arranhão"
+    SET MECHANIC_1 "ROTATE_CLOCK"
+    SET INSTRUCTIONS_1 "Limpar a área em movimentos circulares"
+    SET MECHANIC_2 "TAP_HOLD"
+    SET INSTRUCTIONS_2 "Lavar com a mangueira"
+    SET MECHANIC_3 "TAP"
+    SET INSTRUCTIONS_3 "Perceber que piorou"
+END
+
+DEF TASK "HideCarScratch"
+    SET NAME "Pedir ajuda para esconder o arranhão no carro novo"
+    SET ASKER_NAME "Pedir ajuda para esconder o arranhão no carro novo"
+    SET HELPER_NAME "Ajudar <ASKER> a esconder o arranhão no carro novo"
+    SET CAPTAIN "TEENS"
+    SET PARTICIPANT "YOUNG"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "HideCarScratch"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Get the scratch buffed out at the repair shop
+CLONE DEED "TravelCategory" "GetScratchBuffed"
+    SET INSTRUCTIONS "Mandar polir o arranhão na oficina"
+    SET CATEGORY "CAR"
+END
+
+DEF TASK "GetScratchBuffed"
+    SET NAME "Mandar polir o arranhão na oficina"
+    SET ASKER_NAME "Ir com o irmão mandar polir o arranhão na oficina"
+    SET HELPER_NAME "Ir com <ASKER> mandar polir o arranhão na oficina"
+    SET CAPTAIN "TEENS"
+    SET PARTICIPANT "YOUNG"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "GetScratchBuffed"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : -------------------------------
+
+REM : REM : Wash the new car
+CLONE TASK "WashTheCar2" "WashTheNewCarAgain"
+    SET NAME "Lavar o carro novo de novo, só por garantia"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+END
+
+REM : REM : Wash the new car
+CLONE TASK "TakeSelfieBase" "TakeSelfieNewCar"
+    SET NAME "Tirar uma selfie no capô do carro"
+    SET CAPTAIN "TEENS"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+END
+
+REM : Find the car manual you already lost
+CLONE TASK "FindBook" "FindCarManual"
+    SET NAME "Achar o manual do carro que você já perdeu"
+    SET ASKER_NAME "Pedir ajuda para achar o manual do carro que você já perdeu"
+    SET HELPER_NAME "Ajudar <ASKER> a achar o manual do carro que você já perdeu"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+END
+
+REM : Get the car detailed
+CLONE DEED "TravelCategory" "GetCarDetailed"
+    SET INSTRUCTIONS "Mandar fazer uma higienização completa no carro novo"
+    SET CATEGORY "CAR"
+END
+
+DEF TASK "GetCarDetailed"
+    SET NAME "Mandar polir o arranhão na oficina"
+    SET ASKER_NAME "Ir com alguém mais velho mandar fazer uma higienização completa no carro novo"
+    SET HELPER_NAME "Levar <ASKER> junto para mandar fazer uma higienização completa no carro novo"
+    SET CAPTAIN "ADULTS"
+    SET PARTICIPANT "YOUNG"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "GetCarDetailed"
+
+    NEXT "1" SUCCESS FAILURE
+END
+
+REM : Take family photo with car
+CLONE DEED "Nothing5" "NewCarFamilyPhoto"
+    SET INSTRUCTIONS "Diga “carro!”"
+    SET PARTICIPATION "ALL"
+END
+
+DEF TASK "NewCarFamilyPhoto"
+    SET NAME "Tirar a foto da família com o carro novo"
+    SET CAPTAIN "EVERYONE"
+    SET CATEGORY "STORY"
+    SET THEME "STORY"
+    SET DURATION <8H>
+
+    STEP "1" "NewCarFamilyPhoto"
+
+    NEXT "1" SUCCESS FAILURE
+END

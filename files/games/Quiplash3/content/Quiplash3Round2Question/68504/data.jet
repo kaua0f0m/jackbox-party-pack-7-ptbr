@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "my mom|my mother|my dad|my father|my parents|my folks|<PRONOUN> in-laws | in-laws|<PRONOUN> in laws | in laws|<PRONOUN> inlaws | inlaws",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "Yeah... I hate to say it, but the in-laws will always win those battles.",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "A decisão histórica da Suprema Corte de 2045: Minha Esposa x <BLANK>",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "colonos em Marte|aumento do nível do mar|minha esposa de IA",
+   "n": "SafetyQuips"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Numa realidade alternativa, a gente não joga <i>Quiplash</i> nas festas. A gente <BLANK>",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "olha para as próprias mãos em contemplação|toca órgãos individuais|joga outros jogos divertidos da Jackbox",
+   "n": "SafetyQuips"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "Música e Sedução",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "story",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "musical",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "medium",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "música",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "Musica e Seducao|The Music Man|Music Man",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

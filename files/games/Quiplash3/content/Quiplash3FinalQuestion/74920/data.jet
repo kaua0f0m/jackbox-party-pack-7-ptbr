@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "O seu plano de três passos para derrotar o King Kong",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "escalar o Empire State|descobrir por que ele está bravo|resolver com um abraço|se vestir de macaca sexy|ficar noivo|deixá-lo no altar, devastado",
+   "n": "SafetyQuips"
+  }
+ ]
+}

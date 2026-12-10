@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "farting|passing wind|tooting",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "Privacy, Please. I’m Farting. Ingenious!",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "Ideia para melhorar a plaquinha do quarto de hotel: “Privacidade, por favor. Estou <BLANK>”",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "vomitando no vaso|Se vestindo de mulher|tímido com as camareiras",
+   "n": "SafetyQuips"
+  }
+ ]
+}

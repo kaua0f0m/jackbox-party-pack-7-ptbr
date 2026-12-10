@@ -1,0 +1,17 @@
+MAIN(Riley): O meu ovinho recheado disse que você queria me conhecer?
+-COME-> Claro! Venha jantar!
+-HAVE-> Vamos te ter no jantar!
+-GUESS-> Jantar... acho?
+-NEVER-> Nunca mais ligue aqui
+
+COME(Riley): Claro. Por que não?
+-SUCCESS-> Foi agradável o bastante.
+
+HAVE(Riley): Haha, parece que você quer me comer.
+-SUCCESS-> Hmm... preciso de um prato principal novo.
+
+GUESS(Riley): ...sim?
+-SUCCESS-> Esta noite vai ser difícil.
+
+NEVER(Riley): Esta foi uma interação confusa...
+-SUCCESS-> Tenho que fazer o jantar para pedir desculpas.

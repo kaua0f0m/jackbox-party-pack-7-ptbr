@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "Arca de Noé",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "story",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "myth",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "easy",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "Arca de Noe|Noah's Ark|Naoh’s Ark|Noah|Noahs Ark|Noah's Arc|Noahs Arc|Naohs Ark|The Ark|The Arc",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

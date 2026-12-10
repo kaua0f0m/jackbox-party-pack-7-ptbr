@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasJokeAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Keywords"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "KeywordResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "KeywordResponseText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasPromptAudio"
+  },
+  {
+   "t": "A",
+   "v": "prompt",
+   "n": "PromptAudio"
+  },
+  {
+   "t": "S",
+   "v": "As crianças são feitas de “açúcar, tempero e tudo que é bom”. Do que são feitos os adultos?",
+   "n": "PromptText"
+  },
+  {
+   "t": "S",
+   "v": "arrependimento|raiva|pizza de borda recheada|dívida|mais dívida|esquemas de enriquecimento rápido|fundos de aposentadoria|conhecimento de jardinagem|opiniões no Facebook",
+   "n": "SafetyQuips"
+  }
+ ]
+}

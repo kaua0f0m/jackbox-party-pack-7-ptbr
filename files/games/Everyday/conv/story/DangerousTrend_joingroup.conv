@@ -1,0 +1,17 @@
+MAIN(Parent):O que você sabe sobre “gronkar”?
+-DANCE-> É uma dança....?
+-DRINK-> É uma bebida...?
+-INVENTED-> Eu inventei o “gronkar”!
+-NOTHING-> Nothing
+
+DANCE(Parent): Nem perto. Vamos mandar um folheto.
+-SUCCESS-> Finalmente! Umas respostas xerocadas!
+
+DRINK(Parent): Nem perto. Vamos mandar um folheto.
+-SUCCESS-> Finalmente! Umas respostas xerocadas!
+
+NOTHING(Parent): Pais jamais devem admitir ignorância
+-SUCCESS-> Espero que os meus filhos não percebam essa fraqueza
+
+INVENTED(Parent): Ótimo! Então você pode nos dizer o que é!
+-SUCCESS-> Ótimo! Com certeza não estou mentindo!
