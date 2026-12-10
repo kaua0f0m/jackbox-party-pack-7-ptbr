@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "Mark Twain",
+   "v": "Monteiro Lobato",
    "n": "Password"
   },
   {
@@ -27,7 +27,7 @@
   },
   {
    "t": "S",
-   "v": "Samuel Clemens|Samuel Langhorne Clemens|Twain|Sam Clemens|Mark Twian|Twian",
+   "v": "Lobato",
    "n": "AlternateSpellings"
   }
  ]

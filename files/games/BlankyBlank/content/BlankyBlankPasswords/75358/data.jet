@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "Meu Primo Vinny",
+   "v": "Minha Mãe é uma Peça",
    "n": "Password"
   },
   {
@@ -22,12 +22,12 @@
   },
   {
    "t": "S",
-   "v": "primo",
+   "v": "mãe|peça",
    "n": "ForbiddenWords"
   },
   {
    "t": "S",
-   "v": "My Cousin Vinny|My Cousin Vinnie|My Cousin Viny|My Cousin Vinie|My Cousin Vinni|My Cousin Vini",
+   "v": "Minha Mae e uma Peca",
    "n": "AlternateSpellings"
   }
  ]

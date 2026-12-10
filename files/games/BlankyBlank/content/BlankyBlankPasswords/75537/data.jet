@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "Sino da Liberdade",
+   "v": "Taça Jules Rimet",
    "n": "Password"
   },
   {
@@ -17,12 +17,12 @@
   },
   {
    "t": "S",
-   "v": "liberdade|sino",
+   "v": "taça",
    "n": "ForbiddenWords"
   },
   {
    "t": "S",
-   "v": "Liberty Bell|The Liberty Bell|The State House Bell|The Old State House Bell|Liberty Bel|The Philly Bell|The Freedom Bell|Freedom Bell|Philly Bell",
+   "v": "Taca Jules Rimet|Jules Rimet|taça do tri|taca do tri",
    "n": "AlternateSpellings"
   }
  ]

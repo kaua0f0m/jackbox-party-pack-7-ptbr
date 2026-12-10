@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "Nova Jersey",
+   "v": "Espírito Santo",
    "n": "Password"
   },
   {
@@ -22,12 +22,12 @@
   },
   {
    "t": "S",
-   "v": "novo|camisa",
+   "v": "espírito|santo",
    "n": "ForbiddenWords"
   },
   {
    "t": "S",
-   "v": "New Jersey|Jersey|New Jersy|NJ|Jersy|The Garden State",
+   "v": "Espirito Santo|ES",
    "n": "AlternateSpellings"
   }
  ]

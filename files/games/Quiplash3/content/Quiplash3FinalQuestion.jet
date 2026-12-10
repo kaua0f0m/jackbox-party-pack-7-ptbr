@@ -363,9 +363,9 @@
   {
    "id": "70449",
    "includesPlayerName": false,
-   "prompt": "Os três passos esquecidos do Cha-Cha Slide",
+   "prompt": "Os três passos esquecidos da Dança do Créu",
    "safetyQuips": [
-    "deslizar para o meio|pular 20 vezes|dar um mortal para trás",
+    "acelerar para a velocidade 6|pular 20 vezes|dar um mortal para trás",
     "requebrar|sacudir|Macarena",
     "deitar|cochilar|acordar num futuro distante"
    ],
@@ -879,10 +879,10 @@
   {
    "id": "70967",
    "includesPlayerName": false,
-   "prompt": "Três coisas que um vaqueiro diria além de “E aí, parceiro”",
+   "prompt": "Três coisas que um peão de rodeio diria além de “Segura, peão!”",
    "safetyQuips": [
-    "vocês todos|prossiga|cavalo",
-    "escarradeira|bom dia, camarada|cascavel",
+    "ô, trem bão|vai, boiadeiro|cavalo",
+    "cadê meu chapéu|bão demais|cascavel",
     "debandada!|ladrões de gado|sou emocionalmente distante"
    ],
    "us": true,
@@ -963,11 +963,11 @@
   {
    "id": "71012",
    "includesPlayerName": false,
-   "prompt": "Três coisas que desencorajam você de fazer no Grand Canyon",
+   "prompt": "Três coisas que desencorajam você de fazer nas Cataratas do Iguaçu",
    "safetyQuips": [
-    "gritar “cocozinho”|levar pedras para casa|encher de cimento",
-    "chamar de “O Grande Cânion”|dizer às crianças que o Papai Noel mora aqui|jogar moedinhas",
-    "chamar o seu burro de “jegue”|fingir que não está impressionado|fingir que não está vendo"
+    "gritar “cocozinho”|levar água para casa|fechar a torneira",
+    "chamar de “Cachoeirinha”|dizer às crianças que o Papai Noel mora aqui|jogar moedinhas",
+    "dar pipoca para os quatis|fingir que não está impressionado|fingir que não está vendo"
    ],
    "us": true,
    "x": false

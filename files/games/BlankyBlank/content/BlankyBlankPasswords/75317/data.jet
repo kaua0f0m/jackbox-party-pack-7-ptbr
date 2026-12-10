@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "Coelho do Trix",
+   "v": "Garoto Bombril",
    "n": "Password"
   },
   {
@@ -22,12 +22,12 @@
   },
   {
    "t": "S",
-   "v": "",
+   "v": "bombril",
    "n": "ForbiddenWords"
   },
   {
    "t": "S",
-   "v": "Trix Rabbit|Tricks Rabbit|The Trix Rabbit|Tricks the Rabbit|Trix the Rabbit|The Tricks Rabbit|Silly Rabbit",
+   "v": "garoto da Bombril|Carlos Moreno",
    "n": "AlternateSpellings"
   }
  ]

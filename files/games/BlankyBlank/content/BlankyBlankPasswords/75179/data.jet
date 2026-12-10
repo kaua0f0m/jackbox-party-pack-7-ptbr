@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "Dairy Queen",
+   "v": "Chiquinho Sorvetes",
    "n": "Password"
   },
   {
@@ -22,12 +22,12 @@
   },
   {
    "t": "S",
-   "v": "",
+   "v": "sorvete",
    "n": "ForbiddenWords"
   },
   {
    "t": "S",
-   "v": "DQ|The DQ|The Dairy Queen|Dairy Qeen|D.Q.|D Q",
+   "v": "Chiquinho|Chiquinho Sorvete",
    "n": "AlternateSpellings"
   }
  ]

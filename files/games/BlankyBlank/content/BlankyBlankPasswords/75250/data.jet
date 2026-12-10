@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "o Meio-Oeste",
+   "v": "Centro-Oeste",
    "n": "Password"
   },
   {
@@ -22,12 +22,12 @@
   },
   {
    "t": "S",
-   "v": "",
+   "v": "centro|oeste",
    "n": "ForbiddenWords"
   },
   {
    "t": "S",
-   "v": "The Midwest|Midwest|midwestern|the mid-west|the mid west|mid-west|midwest states|mid west|midwest america|Meio-Oeste|do Meio-Oeste",
+   "v": "o Centro-Oeste|Centro Oeste|centroeste",
    "n": "AlternateSpellings"
   }
  ]

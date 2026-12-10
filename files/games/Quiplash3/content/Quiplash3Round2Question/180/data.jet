@@ -32,12 +32,12 @@
   },
   {
    "t": "S",
-   "v": "Qual é o crime mais denunciado em Sabor Cidade?",
+   "v": "Qual é o crime mais denunciado na cozinha da Ana Maria Braga?",
    "n": "PromptText"
   },
   {
    "t": "S",
-   "v": "Intoxicação por Molho do Jegue|nada de toalha xadrez|o molho de pimenta é suave demais",
+   "v": "sequestro do Louro José|nada de toalha xadrez|o molho de pimenta é suave demais",
    "n": "SafetyQuips"
   }
  ]

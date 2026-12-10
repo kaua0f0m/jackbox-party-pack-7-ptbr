@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "Nancy Drew",
+   "v": "Emília",
    "n": "Password"
   },
   {
@@ -27,7 +27,7 @@
   },
   {
    "t": "S",
-   "v": "detective nancy drew|detective drew",
+   "v": "Emilia|boneca Emília|Emília do Sítio|boneca Emilia|Emilia do Sitio",
    "n": "AlternateSpellings"
   }
  ]

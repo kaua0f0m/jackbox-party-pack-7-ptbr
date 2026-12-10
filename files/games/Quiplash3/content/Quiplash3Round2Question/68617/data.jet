@@ -32,12 +32,12 @@
   },
   {
    "t": "S",
-   "v": "Uma pegadinha que o Abraham Lincoln adorava fazer na Casa Branca",
+   "v": "Uma pegadinha que o Dom Pedro II adorava fazer no Palácio Imperial",
    "n": "PromptText"
   },
   {
    "t": "S",
-   "v": "a Guerra Civil|colocar o chapéu num cachorro",
+   "v": "a Guerra do Paraguai|colocar a coroa num cachorro",
    "n": "SafetyQuips"
   }
  ]

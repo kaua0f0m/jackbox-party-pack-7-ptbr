@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "Atticus Finch",
+   "v": "Capitu",
    "n": "Password"
   },
   {
@@ -27,7 +27,7 @@
   },
   {
    "t": "S",
-   "v": "Atticus|Finch|Aticus Finch|Aticus|Mr. Finch|Mr Finch|Mister Finch|Atticuss Finch|Atticuss|Aticuss Finch|Aticuss",
+   "v": "Capitú|Capitolina",
    "n": "AlternateSpellings"
   }
  ]

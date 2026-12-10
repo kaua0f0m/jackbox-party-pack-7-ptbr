@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "Dale Earnhardt Jr.",
+   "v": "Rubens Barrichello",
    "n": "Password"
   },
   {
@@ -27,7 +27,7 @@
   },
   {
    "t": "S",
-   "v": "Dale Jr.|Dale Jr|Dale Junior|Earnhardt Jr.|Dale Earnhart Jr.|Dale Earnhardt|Earnhardt|Ralph Dale Earnhardt Jr.|Earnhart|Earnheart|Ralph Dale Earnhardt Jr|Dale Earnhart|Dale Earnhart Jr|The Pied Piper|Pied Piper",
+   "v": "Barrichello|Rubinho|Rubinho Barrichello|Barrichelo",
    "n": "AlternateSpellings"
   }
  ]

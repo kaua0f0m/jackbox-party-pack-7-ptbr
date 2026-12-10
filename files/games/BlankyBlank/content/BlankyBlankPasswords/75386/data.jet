@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "Boston",
+   "v": "Paraty",
    "n": "Password"
   },
   {
@@ -27,7 +27,7 @@
   },
   {
    "t": "S",
-   "v": "Bostin|Boston MA|Boston, MA|Boston Massachusetts|Boston, Massachusetts",
+   "v": "Parati|Paraty RJ",
    "n": "AlternateSpellings"
   }
  ]

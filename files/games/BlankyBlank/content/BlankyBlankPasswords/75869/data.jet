@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "Kansas",
+   "v": "Mato Grosso",
    "n": "Password"
   },
   {
@@ -22,12 +22,12 @@
   },
   {
    "t": "S",
-   "v": "",
+   "v": "mato|grosso",
    "n": "ForbiddenWords"
   },
   {
    "t": "S",
-   "v": "KS|Kansass|Kansas State|The Sunflower State",
+   "v": "MT|Mato Groso",
    "n": "AlternateSpellings"
   }
  ]

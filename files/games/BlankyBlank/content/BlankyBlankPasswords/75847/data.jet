@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "Dunkin'",
+   "v": "Kopenhagen",
    "n": "Password"
   },
   {
@@ -22,12 +22,12 @@
   },
   {
    "t": "S",
-   "v": "mergulhar",
+   "v": "chocolate",
    "n": "ForbiddenWords"
   },
   {
    "t": "S",
-   "v": "Dunkin Doughnuts|Dunking Donuts|Dunkin Donuts|Dunkin|Dunkin' Donuts|Dunkin' Doughnuts|DD|Dunking Doughnuts|D' D|D'D",
+   "v": "Kopenhague|Copenhagen|Kopenhaguen",
    "n": "AlternateSpellings"
   }
  ]

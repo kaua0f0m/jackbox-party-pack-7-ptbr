@@ -32,12 +32,12 @@
   },
   {
    "t": "S",
-   "v": "O que a marmota Phil faz nas férias de primavera?",
+   "v": "O que o Saci faz nas férias de julho?",
    "n": "PromptText"
   },
   {
    "t": "S",
-   "v": "Faz festa com a própria sombra|Sai com o Coelhinho da Páscoa|Fica em casa",
+   "v": "Faz festa com o próprio redemoinho|Sai com a Mula Sem Cabeça|Fica em casa",
    "n": "SafetyQuips"
   }
  ]

@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "Margaritaville",
+   "v": "Coco Bambu",
    "n": "Password"
   },
   {
@@ -22,12 +22,12 @@
   },
   {
    "t": "S",
-   "v": "",
+   "v": "coco",
    "n": "ForbiddenWords"
   },
   {
    "t": "S",
-   "v": "Jimmy Buffett's|Jimmy Buffetts|Jimmy Buffett's Margaritaville|Jimmy Buffetts Margaritaville|Jimmy Buffett Margaritaville| Margaritaville Cafes| Margaritaville Cafe|Margaritavile|Jimmy Bufett's Margaritaville|Jimmy Bufetts Margaritaville|Jimmy Bufett's|Jimmy Bufetts|Jimmy Buffet's Margaritaville|Jimmy Buffets Margaritaville|Jimmy Buffets|Jimmy Buffet's",
+   "v": "Coco Bambú|Cocobambu",
    "n": "AlternateSpellings"
   }
  ]

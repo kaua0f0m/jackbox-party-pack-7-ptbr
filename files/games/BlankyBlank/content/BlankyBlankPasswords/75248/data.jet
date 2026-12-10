@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "Chef Boyardee",
+   "v": "Dona Benta",
    "n": "Password"
   },
   {
@@ -22,12 +22,12 @@
   },
   {
    "t": "S",
-   "v": "",
+   "v": "benta",
    "n": "ForbiddenWords"
   },
   {
    "t": "S",
-   "v": "Boyardee|Chef Boyarde|Boyarde",
+   "v": "Dona Benta farinha|vovó Dona Benta|vovo Dona Benta",
    "n": "AlternateSpellings"
   }
  ]

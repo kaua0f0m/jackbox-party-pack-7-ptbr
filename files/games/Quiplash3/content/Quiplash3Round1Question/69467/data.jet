@@ -32,12 +32,12 @@
   },
   {
    "t": "S",
-   "v": "A faculdade comunitária estava condenada depois de adotar <BLANK> como mascote",
+   "v": "A faculdade particular da esquina estava condenada depois de adotar <BLANK> como mascote",
    "n": "PromptText"
   },
   {
    "t": "S",
-   "v": "Um monstro-de-gila selvagem|dívida do financiamento estudantil|o conceito de manutenção de carro",
+   "v": "Um calango selvagem|a dívida do Fies|o conceito de manutenção de carro",
    "n": "SafetyQuips"
   }
  ]

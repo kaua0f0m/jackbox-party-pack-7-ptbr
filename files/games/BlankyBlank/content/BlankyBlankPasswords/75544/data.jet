@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "LaCroix",
+   "v": "Guaraná Jesus",
    "n": "Password"
   },
   {
@@ -22,12 +22,12 @@
   },
   {
    "t": "S",
-   "v": "",
+   "v": "jesus|guaraná",
    "n": "ForbiddenWords"
   },
   {
    "t": "S",
-   "v": "la croy|lacrox|la croix|la crox|lacroy",
+   "v": "Guarana Jesus|refrigerante Jesus",
    "n": "AlternateSpellings"
   }
  ]

@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "Vanna White",
+   "v": "Lombardi",
    "n": "Password"
   },
   {
@@ -27,7 +27,7 @@
   },
   {
    "t": "S",
-   "v": "White|Vanna Marie White|Vanna Rosich|Rosich|Vana White|Vena White|Vanna Wite|Vinna White|Van White|Vanna Marie Rosich|Vanna Marie",
+   "v": "Luís Lombardi|Luis Lombardi|Lombardi do Silvio",
    "n": "AlternateSpellings"
   }
  ]

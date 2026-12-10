@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "Gritty",
+   "v": "Sujismundo",
    "n": "Password"
   },
   {
@@ -22,12 +22,12 @@
   },
   {
    "t": "S",
-   "v": "durão",
+   "v": "sujo",
    "n": "ForbiddenWords"
   },
   {
    "t": "S",
-   "v": "Philadelphia Flyers|Philly Flyers|Flyers",
+   "v": "Sujismundo da campanha",
    "n": "AlternateSpellings"
   }
  ]

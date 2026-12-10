@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "Stretch Armstrong",
+   "v": "Falcon",
    "n": "Password"
   },
   {
@@ -27,7 +27,7 @@
   },
   {
    "t": "S",
-   "v": "armstrong|stretch|stretchy armstron|estica",
+   "v": "boneco Falcon|Falcon da Estrela",
    "n": "AlternateSpellings"
   }
  ]

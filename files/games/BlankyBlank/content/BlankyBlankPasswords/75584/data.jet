@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "pizza rolls",
+   "v": "esfirra",
    "n": "Password"
   },
   {
@@ -27,7 +27,7 @@
   },
   {
    "t": "S",
-   "v": "Totinos|Totinos Pizza Rolls|Pizza Roll|Totinos Pizza Roll|Totino's|Totino's Pizza Rolls|Pizza Bites|Pocket Pizza",
+   "v": "esfiha|esfirra aberta|esfiha aberta",
    "n": "AlternateSpellings"
   }
  ]

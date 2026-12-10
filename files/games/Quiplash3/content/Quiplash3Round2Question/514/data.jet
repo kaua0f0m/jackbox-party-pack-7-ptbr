@@ -32,12 +32,12 @@
   },
   {
    "t": "S",
-   "v": "Do que as cabeças do Monte Rushmore reclamam",
+   "v": "Do que a estátua do Padre Cícero reclama",
    "n": "PromptText"
   },
   {
    "t": "S",
-   "v": "O Washington é esnobe|O Roosevelt não para de falar!|meu nariz está coçando!",
+   "v": "O calor de Juazeiro|Romeiro pisando no meu pé!|meu nariz está coçando!",
    "n": "SafetyQuips"
   }
  ]

@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "Foot Locker",
+   "v": "Centauro",
    "n": "Password"
   },
   {
@@ -22,12 +22,12 @@
   },
   {
    "t": "S",
-   "v": "pé",
+   "v": "",
    "n": "ForbiddenWords"
   },
   {
    "t": "S",
-   "v": "The Foot Locker|Footlocker|The Footlocker|Feet Locker",
+   "v": "loja Centauro",
    "n": "AlternateSpellings"
   }
  ]

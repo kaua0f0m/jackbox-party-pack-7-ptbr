@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "George Washington Carver",
+   "v": "Oswaldo Cruz",
    "n": "Password"
   },
   {
@@ -22,12 +22,12 @@
   },
   {
    "t": "S",
-   "v": "",
+   "v": "cruz",
    "n": "ForbiddenWords"
   },
   {
    "t": "S",
-   "v": "Carver|George Carver|Dr. Carver|Doctor Carver|Dr Carver|Dr. George Carver",
+   "v": "Osvaldo Cruz",
    "n": "AlternateSpellings"
   }
  ]

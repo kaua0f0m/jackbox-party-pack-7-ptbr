@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "Sandlot: Terrenão",
+   "v": "O Menino Maluquinho",
    "n": "Password"
   },
   {
@@ -22,12 +22,12 @@
   },
   {
    "t": "S",
-   "v": "",
+   "v": "menino",
    "n": "ForbiddenWords"
   },
   {
    "t": "S",
-   "v": "Sandlot: Terrenao|The Sandlot|Sandlot|The Sand Lot|Sand Lot",
+   "v": "Menino Maluquinho",
    "n": "AlternateSpellings"
   }
  ]

@@ -32,12 +32,12 @@
   },
   {
    "t": "S",
-   "v": "Para um casamento ser legal na Flórida, <BLANK> precisa estar presente na cerimônia",
+   "v": "Para um casamento ser válido no Piauí, <BLANK> precisa estar presente na cerimônia",
    "n": "PromptText"
   },
   {
    "t": "S",
-   "v": "um jacaré|a gangue de motoqueiros da região|um florida man",
+   "v": "um jacaré|a gangue de motoqueiros da região|um tio do pavê",
    "n": "SafetyQuips"
   }
  ]

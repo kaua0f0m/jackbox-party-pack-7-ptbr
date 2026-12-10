@@ -1739,8 +1739,8 @@
    "x": true
   },
   {
-   "contest": "O Campeão de “Deus Abençoe”",
-   "gameText": "“Deus Abençoe”",
+   "contest": "O Campeão de “Que Deus Te Dê em Dobro”",
+   "gameText": "“Que Deus Te Dê em Dobro”",
    "id": "74681",
    "includesPlayerName": false,
    "linkedPrompts": [
@@ -1959,8 +1959,8 @@
    "x": false
   },
   {
-   "contest": "O Campeão de Applebee's",
-   "gameText": "Applebee's",
+   "contest": "O Campeão de Rodízio de Pizza",
+   "gameText": "Rodízio de Pizza",
    "id": "74732",
    "includesPlayerName": false,
    "linkedPrompts": [

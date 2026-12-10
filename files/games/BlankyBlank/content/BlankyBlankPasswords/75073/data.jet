@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "Sarah Palin",
+   "v": "Enéas",
    "n": "Password"
   },
   {
@@ -27,7 +27,7 @@
   },
   {
    "t": "S",
-   "v": "Palin|Sarah Pallen|Pallen|Sara Palin|Sarah Pallin|Pallin|Sara Pallen|Sarah Paylen|Paylen",
+   "v": "Eneas|Enéas Carneiro|Eneas Carneiro",
    "n": "AlternateSpellings"
   }
  ]

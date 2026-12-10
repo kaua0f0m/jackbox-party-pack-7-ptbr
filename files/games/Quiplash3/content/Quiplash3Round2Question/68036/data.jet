@@ -32,12 +32,12 @@
   },
   {
    "t": "S",
-   "v": "Uma nova penalidade no futebol americano: o ataque perde 20 jardas por <BLANK>",
+   "v": "Nova regra no futebol: cartão amarelo para quem <BLANK>",
    "n": "PromptText"
   },
   {
    "t": "S",
-   "v": "usar ombreira de hóquei|existir|camisas para fora",
+   "v": "usar caneleira de hóquei|existir|jogar com a camisa para fora",
    "n": "SafetyQuips"
   }
  ]

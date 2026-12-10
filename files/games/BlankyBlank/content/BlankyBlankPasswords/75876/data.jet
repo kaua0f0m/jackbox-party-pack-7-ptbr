@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "The Container Store",
+   "v": "Daiso",
    "n": "Password"
   },
   {
@@ -22,12 +22,12 @@
   },
   {
    "t": "S",
-   "v": "conter|recipiente|loja",
+   "v": "",
    "n": "ForbiddenWords"
   },
   {
    "t": "S",
-   "v": "Container Store|The Containers Store|Containers Store",
+   "v": "Daiso Japan|Daisô",
    "n": "AlternateSpellings"
   }
  ]

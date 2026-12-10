@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "Candy Land",
+   "v": "Super Trunfo",
    "n": "Password"
   },
   {
@@ -22,12 +22,12 @@
   },
   {
    "t": "S",
-   "v": "doce",
+   "v": "trunfo",
    "n": "ForbiddenWords"
   },
   {
    "t": "S",
-   "v": "Candyland|candyland game",
+   "v": "Supertrunfo|Super-Trunfo",
    "n": "AlternateSpellings"
   }
  ]

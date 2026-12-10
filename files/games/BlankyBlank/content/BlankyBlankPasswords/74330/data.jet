@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "Guy Fieri",
+   "v": "Erick Jacquin",
    "n": "Password"
   },
   {
@@ -22,12 +22,12 @@
   },
   {
    "t": "S",
-   "v": "cara",
+   "v": "",
    "n": "ForbiddenWords"
   },
   {
    "t": "S",
-   "v": "Guy Firi|Guy Fury|Guy Feiri|Guy Ferry",
+   "v": "Jacquin|Erik Jacquin|Érick Jacquin",
    "n": "AlternateSpellings"
   }
  ]

@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "Megan Rapinoe",
+   "v": "Formiga",
    "n": "Password"
   },
   {
@@ -22,12 +22,12 @@
   },
   {
    "t": "S",
-   "v": "",
+   "v": "formiga",
    "n": "ForbiddenWords"
   },
   {
    "t": "S",
-   "v": "Rapinoe|Megan Anna Rapinoe|Meghan Rapinoe|Rapino|Megan Rapino|Meghan Rapino",
+   "v": "Miraildes Maciel Mota|jogadora Formiga",
    "n": "AlternateSpellings"
   }
  ]

@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "As Bruxas de Salem",
+   "v": "Auto da Compadecida",
    "n": "Password"
   },
   {
@@ -22,12 +22,12 @@
   },
   {
    "t": "S",
-   "v": "",
+   "v": "auto",
    "n": "ForbiddenWords"
   },
   {
    "t": "S",
-   "v": "The Crucible|Crucible",
+   "v": "O Auto da Compadecida|Alto da Compadecida",
    "n": "AlternateSpellings"
   }
  ]

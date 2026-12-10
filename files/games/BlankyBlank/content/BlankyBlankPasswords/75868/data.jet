@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "O Álamo",
+   "v": "Canudos",
    "n": "Password"
   },
   {
@@ -27,7 +27,7 @@
   },
   {
    "t": "S",
-   "v": "O Alamo|The Alamo|Alamo Mission|Alamo Mission in San Antonio|Remember the Alamo|The Battle of the Alamo|Battle of the Alamo|The Almo|Almo|The Allamo|Allamo",
+   "v": "Guerra de Canudos|Arraial de Canudos",
    "n": "AlternateSpellings"
   }
  ]

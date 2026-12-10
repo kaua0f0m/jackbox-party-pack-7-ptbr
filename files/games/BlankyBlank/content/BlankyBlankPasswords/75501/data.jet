@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "Best Buy",
+   "v": "Fast Shop",
    "n": "Password"
   },
   {
@@ -22,12 +22,12 @@
   },
   {
    "t": "S",
-   "v": "",
+   "v": "shop",
    "n": "ForbiddenWords"
   },
   {
    "t": "S",
-   "v": "bestbuy",
+   "v": "FastShop",
    "n": "AlternateSpellings"
   }
  ]

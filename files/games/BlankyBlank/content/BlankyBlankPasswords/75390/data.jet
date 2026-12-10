@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "Música e Sedução",
+   "v": "Os Saltimbancos",
    "n": "Password"
   },
   {
@@ -22,12 +22,12 @@
   },
   {
    "t": "S",
-   "v": "música",
+   "v": "",
    "n": "ForbiddenWords"
   },
   {
    "t": "S",
-   "v": "Musica e Seducao|The Music Man|Music Man",
+   "v": "Saltimbancos|Os Saltimbancos Trapalhões|Os Saltimbancos Trapalhoes",
    "n": "AlternateSpellings"
   }
  ]

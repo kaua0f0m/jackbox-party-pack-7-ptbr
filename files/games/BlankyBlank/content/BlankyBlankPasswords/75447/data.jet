@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "Urso Smokey",
+   "v": "Boitatá",
    "n": "Password"
   },
   {
@@ -22,12 +22,12 @@
   },
   {
    "t": "S",
-   "v": "fumacento|smokey|defumado",
+   "v": "cobra",
    "n": "ForbiddenWords"
   },
   {
    "t": "S",
-   "v": "Smokey Bear|Smokey the Bear|Smoky the Bear|Smoky Bear",
+   "v": "Boitata|Mboitatá|Baitatá|Mboitata|Baitata",
    "n": "AlternateSpellings"
   }
  ]

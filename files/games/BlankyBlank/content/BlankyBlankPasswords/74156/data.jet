@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "Mister Rogers",
+   "v": "Angélica",
    "n": "Password"
   },
   {
@@ -27,7 +27,7 @@
   },
   {
    "t": "S",
-   "v": "Mr Rogers|Fred Rogers|Mr. Rogers|Mr. Rodgers|Mister Rodgers|Mr Rodgers|Fred Rodgers|Rogers",
+   "v": "Angelica|Angélica Ksyvickis|Angelica Ksyvickis",
    "n": "AlternateSpellings"
   }
  ]

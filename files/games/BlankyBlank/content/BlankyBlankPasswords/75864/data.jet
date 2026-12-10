@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "Parque Nacional de Yellowstone",
+   "v": "Lençóis Maranhenses",
    "n": "Password"
   },
   {
@@ -22,12 +22,12 @@
   },
   {
    "t": "S",
-   "v": "amarelo",
+   "v": "lençol|lençóis",
    "n": "ForbiddenWords"
   },
   {
    "t": "S",
-   "v": "Yellowstone National Park|Yellowstone|Yellowstone Park|Yellow Stone|Yellow Stone Park|Yellow Stone National Park|Yellowstones National Park|Yellow Stones National Park|Yellowstones Park|Yellow Stones Park|Yellowstones|Yellow Stones",
+   "v": "Lencois Maranhenses|Lençois Maranhenses|Lençóis|Lencois",
    "n": "AlternateSpellings"
   }
  ]

@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "GameStop",
+   "v": "Santa Ifigênia",
    "n": "Password"
   },
   {
@@ -22,12 +22,12 @@
   },
   {
    "t": "S",
-   "v": "jogo|parar",
+   "v": "santa",
    "n": "ForbiddenWords"
   },
   {
    "t": "S",
-   "v": "Game Stop|Games Stop|gamestops|game stops",
+   "v": "Santa Ifigenia|Santa Efigênia|rua Santa Ifigênia|Santa Efigenia|rua Santa Ifigenia",
    "n": "AlternateSpellings"
   }
  ]

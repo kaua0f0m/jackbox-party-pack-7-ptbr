@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "Maine",
+   "v": "Amapá",
    "n": "Password"
   },
   {
@@ -27,7 +27,7 @@
   },
   {
    "t": "S",
-   "v": "Main|Mayne",
+   "v": "Amapa|o Amapá|o Amapa",
    "n": "AlternateSpellings"
   }
  ]

@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "Lunchables",
+   "v": "marmita",
    "n": "Password"
   },
   {
@@ -27,7 +27,7 @@
   },
   {
    "t": "S",
-   "v": "lunch-ables|lunchable|a lunchable|lunchible|lunchibles",
+   "v": "marmitex|quentinha|marmiteiro",
    "n": "AlternateSpellings"
   }
  ]

@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "Julia Child",
+   "v": "Palmirinha",
    "n": "Password"
   },
   {
@@ -27,7 +27,7 @@
   },
   {
    "t": "S",
-   "v": "Child|Julia|Julie Child|Julia Carolyn Child|Julia Childs",
+   "v": "Palmirinha Onofre|vovó Palmirinha|vovo Palmirinha",
    "n": "AlternateSpellings"
   }
  ]

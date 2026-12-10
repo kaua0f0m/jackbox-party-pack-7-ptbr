@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "Ron Burgundy",
+   "v": "Caco Antibes",
    "n": "Password"
   },
   {
@@ -22,12 +22,12 @@
   },
   {
    "t": "S",
-   "v": "homem|âncora|âncora",
+   "v": "",
    "n": "ForbiddenWords"
   },
   {
    "t": "S",
-   "v": "Burgundy|Ron burgendy|burgendy",
+   "v": "Caco|Caco Antibes Sai de Baixo",
    "n": "AlternateSpellings"
   }
  ]

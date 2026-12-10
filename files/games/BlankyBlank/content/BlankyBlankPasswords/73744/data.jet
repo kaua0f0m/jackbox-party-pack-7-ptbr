@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "AutoZone",
+   "v": "Posto Ipiranga",
    "n": "Password"
   },
   {
@@ -22,12 +22,12 @@
   },
   {
    "t": "S",
-   "v": "",
+   "v": "posto",
    "n": "ForbiddenWords"
   },
   {
    "t": "S",
-   "v": "The zone|Auto Zone|The Auto Zone|Get in the Zone|The AutoZone|Auto-Zone",
+   "v": "Ipiranga",
    "n": "AlternateSpellings"
   }
  ]

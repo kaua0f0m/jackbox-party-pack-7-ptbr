@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "Bugles",
+   "v": "Fandangos",
    "n": "Password"
   },
   {
@@ -27,7 +27,7 @@
   },
   {
    "t": "S",
-   "v": "Bugle|bugle chips|bugel|bugels",
+   "v": "Fandango|salgadinho Fandangos",
    "n": "AlternateSpellings"
   }
  ]

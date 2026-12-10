@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "Go-Gurt",
+   "v": "Danoninho",
    "n": "Password"
   },
   {
@@ -22,12 +22,12 @@
   },
   {
    "t": "S",
-   "v": "",
+   "v": "danone",
    "n": "ForbiddenWords"
   },
   {
    "t": "S",
-   "v": "Gogurt|GoGurt|Go Gurt",
+   "v": "Danone|Danoninhos",
    "n": "AlternateSpellings"
   }
  ]

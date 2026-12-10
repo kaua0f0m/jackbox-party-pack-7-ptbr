@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "Dollar Tree",
+   "v": "loja de 1,99",
    "n": "Password"
   },
   {
@@ -12,7 +12,7 @@
   },
   {
    "t": "S",
-   "v": "brand",
+   "v": "",
    "n": "Subcategory"
   },
   {
@@ -27,7 +27,7 @@
   },
   {
    "t": "S",
-   "v": "the dollar tree|dollar tree store|dollar tree stores|doller tree|the doller tree",
+   "v": "loja de 1 99|loja de um e noventa e nove|1,99|lojinha de 1,99",
    "n": "AlternateSpellings"
   }
  ]

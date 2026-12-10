@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "Seattle",
+   "v": "Manaus",
    "n": "Password"
   },
   {
@@ -27,7 +27,7 @@
   },
   {
    "t": "S",
-   "v": "Seattle Washington|Seattle Wa|Seattle, Washington|Seattle, Wa|Seatle|Seattel|Seeatle|Sceattle|Sceatle",
+   "v": "Manaus AM",
    "n": "AlternateSpellings"
   }
  ]

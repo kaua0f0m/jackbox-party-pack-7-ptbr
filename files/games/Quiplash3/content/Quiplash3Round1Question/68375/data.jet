@@ -32,12 +32,12 @@
   },
   {
    "t": "S",
-   "v": "O apelido do Capitão Crunch na Escola Naval",
+   "v": "O apelido do Popeye na Escola Naval",
    "n": "PromptText"
   },
   {
    "t": "S",
-   "v": "Aspirante Crunch|velho copo de leite com colher|parceiro de café da manhã",
+   "v": "Aspirante Espinafre|velho cachimbo|marujo bombado",
    "n": "SafetyQuips"
   }
  ]

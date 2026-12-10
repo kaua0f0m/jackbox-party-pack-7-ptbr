@@ -32,12 +32,12 @@
   },
   {
    "t": "S",
-   "v": "Três coisas que um vaqueiro diria além de “E aí, parceiro”",
+   "v": "Três coisas que um peão de rodeio diria além de “Segura, peão!”",
    "n": "PromptText"
   },
   {
    "t": "S",
-   "v": "vocês todos|prossiga|cavalo|escarradeira|bom dia, camarada|cascavel|debandada!|ladrões de gado|sou emocionalmente distante",
+   "v": "ô, trem bão|vai, boiadeiro|cavalo|cadê meu chapéu|bão demais|cascavel|debandada!|ladrões de gado|sou emocionalmente distante",
    "n": "SafetyQuips"
   }
  ]

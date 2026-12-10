@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "Costco",
+   "v": "Assaí Atacadista",
    "n": "Password"
   },
   {
@@ -22,12 +22,12 @@
   },
   {
    "t": "S",
-   "v": "",
+   "v": "atacado",
    "n": "ForbiddenWords"
   },
   {
    "t": "S",
-   "v": "cost co|cost-co|costco wholesale",
+   "v": "Assai Atacadista|Assaí|Assai",
    "n": "AlternateSpellings"
   }
  ]

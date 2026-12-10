@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "Dick's Sporting Goods",
+   "v": "Decathlon",
    "n": "Password"
   },
   {
@@ -27,7 +27,7 @@
   },
   {
    "t": "S",
-   "v": "Dick's|Dicks|Dick|Dicks Sporting Goods|Dick Sporting Goods|Dick's Sports|Dicks Sports|Dick Sports|Dick's Sports Goods|Dicks Sports Goods|Dick Sport Goods",
+   "v": "Decatlon|Decathlon loja",
    "n": "AlternateSpellings"
   }
  ]

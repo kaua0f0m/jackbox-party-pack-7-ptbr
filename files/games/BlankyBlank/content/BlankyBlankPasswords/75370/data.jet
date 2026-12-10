@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "Gigante Verde",
+   "v": "Baixinho da Kaiser",
    "n": "Password"
   },
   {
@@ -22,12 +22,12 @@
   },
   {
    "t": "S",
-   "v": "verde|alegre",
+   "v": "baixinho|kaiser",
    "n": "ForbiddenWords"
   },
   {
    "t": "S",
-   "v": "Jolly Green Giant|Green Giant|The Jolly Green Giant|The Green Giant|The Jolly Giant|Jolly Giant|The Jolly Green Jiant|The Green Jiant|The Jolly Jiant|Jolly Green Jiant|Green Jiant",
+   "v": "mascote da Kaiser",
    "n": "AlternateSpellings"
   }
  ]

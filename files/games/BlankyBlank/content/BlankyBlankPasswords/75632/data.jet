@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "Bop It",
+   "v": "Genius",
    "n": "Password"
   },
   {
@@ -27,7 +27,7 @@
   },
   {
    "t": "S",
-   "v": "Bop-It|Bop-It!|Bop It!|A Bop-it|A Bop It",
+   "v": "Genius Estrela|jogo Genius",
    "n": "AlternateSpellings"
   }
  ]

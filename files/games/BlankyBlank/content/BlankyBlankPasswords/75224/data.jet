@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "Banzé no Oeste",
+   "v": "O Cangaceiro Trapalhão",
    "n": "Password"
   },
   {
@@ -22,12 +22,12 @@
   },
   {
    "t": "S",
-   "v": "flamejante|sela",
+   "v": "trapalhão|cangaceiro",
    "n": "ForbiddenWords"
   },
   {
    "t": "S",
-   "v": "Banze no Oeste|Blazing Saddles|Blaze Saddles|Blazing Saddels|Blaze Saddels|Blazing Sadles|Blazing Sadels|Blazed Saddles|Blazed Saddels|Blazed Sadels|Blazed Sadles",
+   "v": "O Cangaceiro Trapalhao|Cangaceiro Trapalhão|Cangaceiro Trapalhao",
    "n": "AlternateSpellings"
   }
  ]

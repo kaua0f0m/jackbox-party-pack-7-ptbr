@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "cronut",
+   "v": "bolo de rolo",
    "n": "Password"
   },
   {
@@ -22,12 +22,12 @@
   },
   {
    "t": "S",
-   "v": "",
+   "v": "bolo|rolo",
    "n": "ForbiddenWords"
   },
   {
    "t": "S",
-   "v": "cronuts|crownut|crownuts|croughnuts|croughnut",
+   "v": "bolo-de-rolo|bolo rolo",
    "n": "AlternateSpellings"
   }
  ]

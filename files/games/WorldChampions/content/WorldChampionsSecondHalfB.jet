@@ -10,8 +10,8 @@
    "x": false
   },
   {
-   "contest": "O Campeão de Fãs de Monster Truck",
-   "gameText": "Fãs de Monster Truck",
+   "contest": "O Campeão de Fãs de Paredão de Som",
+   "gameText": "Fãs de Paredão de Som",
    "id": "69792",
    "includesPlayerName": false,
    "linkedPrompts": [],
@@ -91,8 +91,8 @@
    "x": false
   },
   {
-   "contest": "O Campeão de Assunto Quente",
-   "gameText": "Assunto Quente",
+   "contest": "O Campeão de Visual Emo",
+   "gameText": "Visual Emo",
    "id": "70479",
    "includesPlayerName": false,
    "linkedPrompts": [],
@@ -696,8 +696,8 @@
    "x": true
   },
   {
-   "contest": "O Campeão dos Papéis do Paul Giamatti",
-   "gameText": "Papéis do Paul Giamatti",
+   "contest": "O Campeão dos Papéis do Selton Mello",
+   "gameText": "Papéis do Selton Mello",
    "id": "72470",
    "includesPlayerName": false,
    "linkedPrompts": [],

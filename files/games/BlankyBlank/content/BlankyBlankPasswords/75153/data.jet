@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "Nova Orleans",
+   "v": "Olinda",
    "n": "Password"
   },
   {
@@ -27,7 +27,7 @@
   },
   {
    "t": "S",
-   "v": "New Orleans|nola|the big easy|new orlean",
+   "v": "Olinda PE",
    "n": "AlternateSpellings"
   }
  ]

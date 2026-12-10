@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "Abraham Lincoln",
+   "v": "Dom Pedro I",
    "n": "Password"
   },
   {
@@ -22,12 +22,12 @@
   },
   {
    "t": "S",
-   "v": "",
+   "v": "pedro",
    "n": "ForbiddenWords"
   },
   {
    "t": "S",
-   "v": "Lincoln|Abe Lincoln|Abe Lincon|Abraham Lincon",
+   "v": "D. Pedro I|Dom Pedro primeiro|Pedro I",
    "n": "AlternateSpellings"
   }
  ]

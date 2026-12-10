@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "Sr. Amendoim",
+   "v": "Elefante da Cica",
    "n": "Password"
   },
   {
@@ -22,12 +22,12 @@
   },
   {
    "t": "S",
-   "v": "maluco",
+   "v": "elefante",
    "n": "ForbiddenWords"
   },
   {
    "t": "S",
-   "v": "Mr. Peanut|Mister Peanut|Mr Peanut|Peanut",
+   "v": "elefantinho da Cica|Cica|Jotalhão|Jotalhao",
    "n": "AlternateSpellings"
   }
  ]

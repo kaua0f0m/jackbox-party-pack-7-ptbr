@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "Chuck E. Cheese",
+   "v": "buffet infantil",
    "n": "Password"
   },
   {
@@ -12,22 +12,22 @@
   },
   {
    "t": "S",
-   "v": "brand",
+   "v": "",
    "n": "Subcategory"
   },
   {
    "t": "S",
-   "v": "medium",
+   "v": "easy",
    "n": "Difficulty"
   },
   {
    "t": "S",
-   "v": "",
+   "v": "buffet",
    "n": "ForbiddenWords"
   },
   {
    "t": "S",
-   "v": "Chucky Cheese|Chucky E Cheese|Chuck E Cheese|Chucky Cheese's|Chuck E Cheese's",
+   "v": "bufê infantil|bufe infantil|buffet de festa infantil",
    "n": "AlternateSpellings"
   }
  ]

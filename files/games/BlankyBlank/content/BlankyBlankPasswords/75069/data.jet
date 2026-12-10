@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "Panera Bread",
+   "v": "Casa do Pão de Queijo",
    "n": "Password"
   },
   {
@@ -22,12 +22,12 @@
   },
   {
    "t": "S",
-   "v": "",
+   "v": "pão|queijo",
    "n": "ForbiddenWords"
   },
   {
    "t": "S",
-   "v": "Panera",
+   "v": "Casa do Pao de Queijo|pão de queijo|pao de queijo",
    "n": "AlternateSpellings"
   }
  ]

@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "Rent",
+   "v": "Ópera do Malandro",
    "n": "Password"
   },
   {
@@ -22,12 +22,12 @@
   },
   {
    "t": "S",
-   "v": "aluguel",
+   "v": "ópera|malandro",
    "n": "ForbiddenWords"
   },
   {
    "t": "S",
-   "v": "Rents|Rent Musical",
+   "v": "Opera do Malandro|A Ópera do Malandro|A Opera do Malandro",
    "n": "AlternateSpellings"
   }
  ]

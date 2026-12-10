@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "Hot Topic",
+   "v": "Galeria do Rock",
    "n": "Password"
   },
   {
@@ -22,12 +22,12 @@
   },
   {
    "t": "S",
-   "v": "quente",
+   "v": "rock|galeria",
    "n": "ForbiddenWords"
   },
   {
    "t": "S",
-   "v": "Hottopic|Hot Topics|Hotopic|Hottopics",
+   "v": "Galeria do Rock SP",
    "n": "AlternateSpellings"
   }
  ]

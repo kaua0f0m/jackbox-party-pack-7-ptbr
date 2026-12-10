@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "Home Depot",
+   "v": "Leroy Merlin",
    "n": "Password"
   },
   {
@@ -22,12 +22,12 @@
   },
   {
    "t": "S",
-   "v": "casa",
+   "v": "",
    "n": "ForbiddenWords"
   },
   {
    "t": "S",
-   "v": "The Depot|The Home Depot|The Homedepot|Homedepot|Home Depo|The Home Depo|homedepo|the homedepo",
+   "v": "Leroy|Leroy Merlim",
    "n": "AlternateSpellings"
   }
  ]

@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "Brooklyn",
+   "v": "Copacabana",
    "n": "Password"
   },
   {
@@ -22,12 +22,12 @@
   },
   {
    "t": "S",
-   "v": "nova york|nyc|nova iorque",
+   "v": "rio|rio de janeiro",
    "n": "ForbiddenWords"
   },
   {
    "t": "S",
-   "v": "Brooklin|Brooklynn|Brookelyn|Brookelin|Brooklyn NYC|Brooklyn New York|Brooklyn, New York|Brooklyn NY",
+   "v": "Copa|praia de Copacabana",
    "n": "AlternateSpellings"
   }
  ]

@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "Seabiscuit",
+   "v": "2 Filhos de Francisco",
    "n": "Password"
   },
   {
@@ -22,12 +22,12 @@
   },
   {
    "t": "S",
-   "v": "",
+   "v": "filho|francisco",
    "n": "ForbiddenWords"
   },
   {
    "t": "S",
-   "v": "Sea Biscuit|Seabiscit|Seabuscuit|Seabuscit|Seabescit",
+   "v": "Dois Filhos de Francisco",
    "n": "AlternateSpellings"
   }
  ]

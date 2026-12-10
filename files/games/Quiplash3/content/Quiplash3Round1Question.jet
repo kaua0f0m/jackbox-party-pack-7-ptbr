@@ -684,7 +684,7 @@
    "prompt": "Na história de fogueira mais sem graça, o jovem casal é aterrorizado por <BLANK>",
    "safetyQuips": [
     "as sogras deles",
-    "dívida do financiamento estudantil"
+    "a dívida do Fies"
    ],
    "us": false,
    "x": false
@@ -1171,7 +1171,7 @@
   {
    "id": "540",
    "includesPlayerName": false,
-   "prompt": "Uma profissão de participante que NÃO te surpreenderia ver em <i>O Bacharel</i>",
+   "prompt": "Uma profissão de participante que NÃO te surpreenderia ver no <i>Casamento às Cegas</i>",
    "safetyQuips": [
     "Entusiasta da Diversão",
     "Protetor de Animais",
@@ -1944,11 +1944,11 @@
   {
    "id": "68375",
    "includesPlayerName": false,
-   "prompt": "O apelido do Capitão Crunch na Escola Naval",
+   "prompt": "O apelido do Popeye na Escola Naval",
    "safetyQuips": [
-    "Aspirante Crunch",
-    "velho copo de leite com colher",
-    "parceiro de café da manhã"
+    "Aspirante Espinafre",
+    "velho cachimbo",
+    "marujo bombado"
    ],
    "us": true,
    "x": false
@@ -3193,9 +3193,9 @@
   {
    "id": "68838",
    "includesPlayerName": false,
-   "prompt": "A molecada hoje pula a primeira base e vai direto para <BLANK>",
+   "prompt": "A molecada hoje pula o “ficar” e vai direto para <BLANK>",
    "safetyQuips": [
-    "o gol",
+    "o casamento",
     "a garagem",
     "a caverna grudenta"
    ],
@@ -3733,11 +3733,11 @@
   {
    "id": "69073",
    "includesPlayerName": false,
-   "prompt": "Para um casamento ser legal na Flórida, <BLANK> precisa estar presente na cerimônia",
+   "prompt": "Para um casamento ser válido no Piauí, <BLANK> precisa estar presente na cerimônia",
    "safetyQuips": [
     "um jacaré",
     "a gangue de motoqueiros da região",
-    "um florida man"
+    "um tio do pavê"
    ],
    "us": true,
    "x": false
@@ -4209,10 +4209,10 @@
   {
    "id": "69467",
    "includesPlayerName": false,
-   "prompt": "A faculdade comunitária estava condenada depois de adotar <BLANK> como mascote",
+   "prompt": "A faculdade particular da esquina estava condenada depois de adotar <BLANK> como mascote",
    "safetyQuips": [
-    "Um monstro-de-gila selvagem",
-    "dívida do financiamento estudantil",
+    "Um calango selvagem",
+    "a dívida do Fies",
     "o conceito de manutenção de carro"
    ],
    "us": true,
@@ -4870,7 +4870,7 @@
   {
    "id": "70080",
    "includesPlayerName": false,
-   "prompt": "Sabia que Benjamin Franklin também inventou <BLANK>?",
+   "prompt": "Sabia que o Santos Dumont também inventou <BLANK>?",
    "safetyQuips": [
     "a infidelidade",
     "a Snuggie",

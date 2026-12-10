@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "Grandes Lagos",
+   "v": "Pantanal",
    "n": "Password"
   },
   {
@@ -27,7 +27,7 @@
   },
   {
    "t": "S",
-   "v": "The Great Lakes|Great Lakes|Great Lakes Of North America|The Great Lakes Of North America|North American Great Lakes|The North American Great Lakes|Great Lakes Basin|The Great Lakes Basin",
+   "v": "o Pantanal|pantanal mato-grossense",
    "n": "AlternateSpellings"
   }
  ]

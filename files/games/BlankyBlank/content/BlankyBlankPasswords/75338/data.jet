@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "Babe Ruth",
+   "v": "Ronaldinho Gaúcho",
    "n": "Password"
   },
   {
@@ -22,12 +22,12 @@
   },
   {
    "t": "S",
-   "v": "",
+   "v": "gaúcho",
    "n": "ForbiddenWords"
   },
   {
    "t": "S",
-   "v": "The Babe|The Bambino|George Ruth| George Herman Ruth|George Herman Ruth Jr.|The Sultan of Swat|\"Babe\" Ruth|Babe Ruth Jr.|Babe Ruth Jr|Babe|Babe Rooth|Ruth|Babe, o Porquinho Atrapalhado",
+   "v": "Ronaldinho Gaucho|Ronaldinho|R10",
    "n": "AlternateSpellings"
   }
  ]

@@ -32,12 +32,12 @@
   },
   {
    "t": "S",
-   "v": "A molecada hoje pula a primeira base e vai direto para <BLANK>",
+   "v": "A molecada hoje pula o “ficar” e vai direto para <BLANK>",
    "n": "PromptText"
   },
   {
    "t": "S",
-   "v": "o gol|a garagem|a caverna grudenta",
+   "v": "o casamento|a garagem|a caverna grudenta",
    "n": "SafetyQuips"
   }
  ]

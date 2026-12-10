@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "The West Wing",
+   "v": "O Bem-Amado",
    "n": "Password"
   },
   {
@@ -22,12 +22,12 @@
   },
   {
    "t": "S",
-   "v": "",
+   "v": "amado",
    "n": "ForbiddenWords"
   },
   {
    "t": "S",
-   "v": "West Wing|The Westwing|Westwing|The West Wings|West Wings|The Westwings|Westwings",
+   "v": "Bem Amado|O Bem Amado|Odorico Paraguaçu|Odorico Paraguacu",
    "n": "AlternateSpellings"
   }
  ]

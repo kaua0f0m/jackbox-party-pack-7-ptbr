@@ -32,12 +32,12 @@
   },
   {
    "t": "S",
-   "v": "Os três passos esquecidos do Cha-Cha Slide",
+   "v": "Os três passos esquecidos da Dança do Créu",
    "n": "PromptText"
   },
   {
    "t": "S",
-   "v": "deslizar para o meio|pular 20 vezes|dar um mortal para trás|requebrar|sacudir|Macarena|deitar|cochilar|acordar num futuro distante",
+   "v": "acelerar para a velocidade 6|pular 20 vezes|dar um mortal para trás|requebrar|sacudir|Macarena|deitar|cochilar|acordar num futuro distante",
    "n": "SafetyQuips"
   }
  ]

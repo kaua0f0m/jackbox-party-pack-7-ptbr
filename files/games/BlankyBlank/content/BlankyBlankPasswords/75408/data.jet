@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "Conde Chocula",
+   "v": "Leão do Imposto de Renda",
    "n": "Password"
   },
   {
@@ -22,12 +22,12 @@
   },
   {
    "t": "S",
-   "v": "",
+   "v": "leão|imposto",
    "n": "ForbiddenWords"
   },
   {
    "t": "S",
-   "v": "Count Chocula|Ct Chocula|Count Chocola|Count Choculla|Ct. Chocula",
+   "v": "Leao do Imposto de Renda|Leão da Receita|Leão da Receita Federal|leão do imposto|Leao da Receita|Leao da Receita Federal|leao do imposto",
    "n": "AlternateSpellings"
   }
  ]

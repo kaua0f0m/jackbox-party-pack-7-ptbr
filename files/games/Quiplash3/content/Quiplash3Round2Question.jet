@@ -362,9 +362,9 @@
   {
    "id": "180",
    "includesPlayerName": false,
-   "prompt": "Qual é o crime mais denunciado em Sabor Cidade?",
+   "prompt": "Qual é o crime mais denunciado na cozinha da Ana Maria Braga?",
    "safetyQuips": [
-    "Intoxicação por Molho do Jegue",
+    "sequestro do Louro José",
     "nada de toalha xadrez",
     "o molho de pimenta é suave demais"
    ],
@@ -1233,10 +1233,10 @@
   {
    "id": "514",
    "includesPlayerName": false,
-   "prompt": "Do que as cabeças do Monte Rushmore reclamam",
+   "prompt": "Do que a estátua do Padre Cícero reclama",
    "safetyQuips": [
-    "O Washington é esnobe",
-    "O Roosevelt não para de falar!",
+    "O calor de Juazeiro",
+    "Romeiro pisando no meu pé!",
     "meu nariz está coçando!"
    ],
    "us": true,
@@ -1581,11 +1581,11 @@
   {
    "id": "68036",
    "includesPlayerName": false,
-   "prompt": "Uma nova penalidade no futebol americano: o ataque perde 20 jardas por <BLANK>",
+   "prompt": "Nova regra no futebol: cartão amarelo para quem <BLANK>",
    "safetyQuips": [
-    "usar ombreira de hóquei",
+    "usar caneleira de hóquei",
     "existir",
-    "camisas para fora"
+    "jogar com a camisa para fora"
    ],
    "us": true,
    "x": false
@@ -1854,10 +1854,10 @@
   {
    "id": "68106",
    "includesPlayerName": false,
-   "prompt": "O que a marmota Phil faz nas férias de primavera?",
+   "prompt": "O que o Saci faz nas férias de julho?",
    "safetyQuips": [
-    "Faz festa com a própria sombra",
-    "Sai com o Coelhinho da Páscoa",
+    "Faz festa com o próprio redemoinho",
+    "Sai com a Mula Sem Cabeça",
     "Fica em casa"
    ],
    "us": true,
@@ -2737,7 +2737,7 @@
   {
    "id": "68504",
    "includesPlayerName": false,
-   "prompt": "A decisão histórica da Suprema Corte de 2045: Minha Esposa x <BLANK>",
+   "prompt": "A decisão histórica do STF em 2045: Minha Esposa x <BLANK>",
    "safetyQuips": [
     "colonos em Marte",
     "aumento do nível do mar",
@@ -2905,7 +2905,7 @@
   {
    "id": "68586",
    "includesPlayerName": false,
-   "prompt": "Um sinal claro de que você está num filme de Natal do canal Hallmark",
+   "prompt": "Um sinal claro de que você está num especial de fim de ano da Globo",
    "safetyQuips": [
     "você tem uma padaria",
     "você é uma princesa disfarçada",
@@ -3001,10 +3001,10 @@
   {
    "id": "68617",
    "includesPlayerName": false,
-   "prompt": "Uma pegadinha que o Abraham Lincoln adorava fazer na Casa Branca",
+   "prompt": "Uma pegadinha que o Dom Pedro II adorava fazer no Palácio Imperial",
    "safetyQuips": [
-    "a Guerra Civil",
-    "colocar o chapéu num cachorro"
+    "a Guerra do Paraguai",
+    "colocar a coroa num cachorro"
    ],
    "us": true,
    "x": false
@@ -4108,11 +4108,11 @@
   {
    "id": "69395",
    "includesPlayerName": false,
-   "prompt": "O título da música mais Bruce Springsteen que não existe",
+   "prompt": "O título da música mais Raul Seixas que não existe",
    "safetyQuips": [
-    "amantes da siderúrgica",
-    "new jersey é minha esposa",
-    "uma metáfora para a américa"
+    "Maluco Beleza 2",
+    "toca Raul na sua casa",
+    "Sociedade Alternativa do Bairro"
    ],
    "us": true,
    "x": false

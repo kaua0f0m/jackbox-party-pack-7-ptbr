@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "Super Soaker",
+   "v": "Pogobol",
    "n": "Password"
   },
   {
@@ -22,12 +22,12 @@
   },
   {
    "t": "S",
-   "v": "encharcado",
+   "v": "",
    "n": "ForbiddenWords"
   },
   {
    "t": "S",
-   "v": "supersoaker|nerf super soaker|nerf supersoaker|super soaker gun|nerf soaker|nerf supersoaker gun",
+   "v": "Pogo Bol|Pogoball|pogo ball",
    "n": "AlternateSpellings"
   }
  ]

@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "Rio Mississippi",
+   "v": "Rio Amazonas",
    "n": "Password"
   },
   {
@@ -22,12 +22,12 @@
   },
   {
    "t": "S",
-   "v": "",
+   "v": "rio",
    "n": "ForbiddenWords"
   },
   {
    "t": "S",
-   "v": "Mississippi River|misissippi|missisippi|mississipi|misissippi river|missisippi river|mississipi river|the mississippi|the mississippi river|the misissippi river|the misissippi|the missisippi river|the missisippi|the mississipi river|the mississipi|misisipi",
+   "v": "Amazonas|o Amazonas",
    "n": "AlternateSpellings"
   }
  ]

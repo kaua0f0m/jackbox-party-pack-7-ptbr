@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "Joe DiMaggio",
+   "v": "Garrincha",
    "n": "Password"
   },
   {
@@ -27,7 +27,7 @@
   },
   {
    "t": "S",
-   "v": "Joe D|Joe Di Maggio|The Yankee Clipper|Joltin' Joe|Joltin Joe|DiMaggio|Joe deemaggio|deemaggio",
+   "v": "Mané Garrincha|Mane Garrincha",
    "n": "AlternateSpellings"
   }
  ]

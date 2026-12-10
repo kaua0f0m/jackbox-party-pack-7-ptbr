@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "George Washington",
+   "v": "Marechal Deodoro",
    "n": "Password"
   },
   {
@@ -22,12 +22,12 @@
   },
   {
    "t": "S",
-   "v": "",
+   "v": "marechal",
    "n": "ForbiddenWords"
   },
   {
    "t": "S",
-   "v": "Washington|President Washington|President George Washington",
+   "v": "Deodoro da Fonseca|Deodoro|Marechal Deodoro da Fonseca",
    "n": "AlternateSpellings"
   }
  ]

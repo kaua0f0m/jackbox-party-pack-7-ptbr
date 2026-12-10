@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "Beanie Baby",
+   "v": "Tazo",
    "n": "Password"
   },
   {
@@ -27,7 +27,7 @@
   },
   {
    "t": "S",
-   "v": "Beanie Babys|Beany Baby|Beany Babies|Beanie Babies",
+   "v": "Tazos|tazo da Elma Chips",
    "n": "AlternateSpellings"
   }
  ]

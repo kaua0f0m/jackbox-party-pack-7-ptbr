@@ -32,12 +32,12 @@
   },
   {
    "t": "S",
-   "v": "Três coisas que desencorajam você de fazer no Grand Canyon",
+   "v": "Três coisas que desencorajam você de fazer nas Cataratas do Iguaçu",
    "n": "PromptText"
   },
   {
    "t": "S",
-   "v": "gritar “cocozinho”|levar pedras para casa|encher de cimento|chamar de “O Grande Cânion”|dizer às crianças que o Papai Noel mora aqui|jogar moedinhas|chamar o seu burro de “jegue”|fingir que não está impressionado|fingir que não está vendo",
+   "v": "gritar “cocozinho”|levar água para casa|fechar a torneira|chamar de “Cachoeirinha”|dizer às crianças que o Papai Noel mora aqui|jogar moedinhas|dar pipoca para os quatis|fingir que não está impressionado|fingir que não está vendo",
    "n": "SafetyQuips"
   }
  ]

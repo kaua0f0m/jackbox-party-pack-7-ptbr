@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "Declaração de Independência",
+   "v": "Lei Áurea",
    "n": "Password"
   },
   {
@@ -17,12 +17,12 @@
   },
   {
    "t": "S",
-   "v": "",
+   "v": "lei",
    "n": "ForbiddenWords"
   },
   {
    "t": "S",
-   "v": "Declaracao de Independencia|The Declaration of Independence|Declaration of Independence|U.S. Declaration of Independence|united states declaration of independence",
+   "v": "Lei Aurea|a Lei Áurea|a Lei Aurea",
    "n": "AlternateSpellings"
   }
  ]

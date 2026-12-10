@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "Farmácia CVS",
+   "v": "Drogasil",
    "n": "Password"
   },
   {
@@ -22,12 +22,12 @@
   },
   {
    "t": "S",
-   "v": "",
+   "v": "droga",
    "n": "ForbiddenWords"
   },
   {
    "t": "S",
-   "v": "Farmacia CVS|CVS Pharmacy|CVS|C V S|C.V.S.|CVS Health|CVS Parmacy|CVS Store",
+   "v": "Droga Sil|drogasil farmácia|drogasil farmacia",
    "n": "AlternateSpellings"
   }
  ]

@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "Represa Hoover",
+   "v": "Itaipu",
    "n": "Password"
   },
   {
@@ -27,7 +27,7 @@
   },
   {
    "t": "S",
-   "v": "Hoover Dam|Boulder Dam|Hoover Damn|The Hoover Dam|The Hoover Damn|Boulder Damn|The Boulder Dam|The Boulder Damn",
+   "v": "usina de Itaipu|Itaipu Binacional|hidrelétrica de Itaipu|hidreletrica de Itaipu",
    "n": "AlternateSpellings"
   }
  ]

@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "Sully Sullenberger",
+   "v": "Amyr Klink",
    "n": "Password"
   },
   {
@@ -27,7 +27,7 @@
   },
   {
    "t": "S",
-   "v": "Sully|Sullenberger|Chesley Sullenberger|Captain Sully|Captain Sullengerger|Suly",
+   "v": "Amir Klink|Amyr Klinck|Klink",
    "n": "AlternateSpellings"
   }
  ]

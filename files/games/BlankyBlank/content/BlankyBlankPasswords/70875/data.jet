@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "Museu Metropolitano de Arte",
+   "v": "MASP",
    "n": "Password"
   },
   {
@@ -22,12 +22,12 @@
   },
   {
    "t": "S",
-   "v": "",
+   "v": "museu",
    "n": "ForbiddenWords"
   },
   {
    "t": "S",
-   "v": "The Metropolitan Museum of Art|Metropolitan Museum of Art|The Met|Metropolitan Art Museum|Met|The Metropolitan Art Museum|The Metropolitan|Metropolitan Museum",
+   "v": "Museu de Arte de São Paulo|Museu de Arte de Sao Paulo",
    "n": "AlternateSpellings"
   }
  ]
