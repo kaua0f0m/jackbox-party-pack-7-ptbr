@@ -1,8 +1,8 @@
 # The Jackbox Party Pack 7 — Tradução PT-BR 🇧🇷
 
-Tradução **não oficial**, feita por fã, do **The Jackbox Party Pack 7** (versão Steam/PC) para o português do Brasil, com instalador e desinstalador.
+Tradução **não oficial**, feita por IA por **kaua0f0m**, do **The Jackbox Party Pack 7** (versão Steam/PC) para o português do Brasil, com instalador e desinstalador.
 
-> Você precisa ter o jogo original. Este repositório tem só os textos traduzidos: nenhum áudio, imagem ou executável da Jackbox Games. Projeto sem vínculo com a Jackbox Games.
+> Você precisa ter o jogo original. Este repositório tem só os textos traduzidos: nenhum áudio, imagem ou executável da Jackbox Games. Projeto sem vínculo com a Jackbox Games nem com o jackbox.pt.
 
 ## O que está traduzido
 
@@ -50,7 +50,7 @@ Outra opção é usar, na Steam, **Propriedades → Arquivos instalados → Veri
 
 A tela do jogo continua mostrando **jackbox.tv** de propósito. Para ver o **controle no celular em português**, os jogadores devem entrar em:
 
-### 👉 **[kaua0f0m.github.io/jackbox-lol](https://kaua0f0m.github.io/jackbox-lol)**
+### 👉 **[kaua0f0m.github.io/kontrolek](https://kaua0f0m.github.io/kontrolek)**
 
 e digitar o código da sala normalmente. Quem entrar pelo jackbox.tv também joga, mas vê o controle em inglês.
 
